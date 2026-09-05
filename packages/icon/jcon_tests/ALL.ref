@@ -724,7 +724,38 @@ s ----> "X"
 s := "x" ----> "x"
 s ~==:= "abc" ----> "abc"
 s ----> "abc"
-#------------------------------------------------------------------------ 4 case
+#---------------------------------------------------------------------- 4 btrees
+tree walk
+b
+c
+a
+leaves
+b
+c
+tree walk
+3
+4
+2
+5
+1
+leaves
+3
+4
+5
+tree walk
+2
+a
+d
+e
+c
+8
+a
+leaves
+2
+a
+d
+e
+#------------------------------------------------------------------------ 5 case
       null : &null
    default : 0
          1 : 1
@@ -749,7 +780,7 @@ s ----> "abc"
          c : co-expression_2(0)
    default : list_2(0)
          L : list_3(24)
-#---------------------------------------------------------------------- 5 center
+#---------------------------------------------------------------------- 6 center
 234
  1 
 2
@@ -768,7 +799,7 @@ s ----> "abc"
 <><12><>
 <><123><>
 <><12<><>
-#-------------------------------------------------------------------- 6 checkfpx
+#-------------------------------------------------------------------- 7 checkfpx
 This test of floating-point arithmetic is likely to show
 differences from platform to platform because of differences
 in floating-point precision and details of the routines that
@@ -1052,7 +1083,7 @@ copy(1.0) ----> 1.0
 trim(3.14159,58) ----> "3.14159"
 Image(2e13) ----> "2e+13"
 Image(0.0006) ----> "0.0006"
-#-------------------------------------------------------------------------- 7 ck
+#-------------------------------------------------------------------------- 8 ck
 This test of floating-point arithmetic is likely to show
 differences from platform to platform because of differences
 in floating-point precision and details of the routines that
@@ -1197,7 +1228,7 @@ abs(-3.0) ----> 3.0
 36. ^ 9. ----> 1.015599e+14
 -36. ^ 9 ----> -1.01559e+14
 -36. ^ -9 ----> -9.84640e-15
-#---------------------------------------------------------------------- 8 coerce
+#---------------------------------------------------------------------- 9 coerce
 +x          1     2     3     9
 -x         -1    -2    -3    -9
 *x          1     1     1     1
@@ -1252,7 +1283,7 @@ x ** y      2     1     2     2           2     1           x     2     2     x
 
   12578  .13459  ainorz  
   12345  678.9  cnost  
-#--------------------------------------------------------------------- 9 collate
+#-------------------------------------------------------------------- 10 collate
 "\xfd\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f\x90\x91\x92\x93\x94\x95\x96\x97\x98\x99\x9a\x9b\x9c\x9d\x9e\x9f\xa0\xa1\xa2\xa3\xa4\xa5\xa6\xa7\xa8\xa9\xaa\xab\xac\xad\xae\xaf\xb0\xb1\xb2\xb3\xb4\xb5\xb6\xb7\xb8\xb9\xba\xbb\xbc\xbd\xbe\xbf\xc0\xc1\xc2\xc3\xc4\xc5\xc6\xc7\xc8\xc9\xca\xcb\xcc\xcd\xce\xcf\xd0\xd1\xd2\xd3\xd4\xd5\xd6\xd7\xd8\xd9\xda\xdb\xdc\xdd\xde\xdf\xe0\xe1\xe2\xe3\xe4\xe5\xe6\xe7\xe8\xe9\xea\xeb\xec\xed\xee\xef\xf0\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xfc\xff\xfe"
 "\xfd\x01\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f\x90\x91\x92\x93\x94\x95\x96\x97\x98\x99\x9a\x9b\x9c\x9d\x9e\x9f\xa0\xa1\xa2\xa3\xa4\xa5\xa6\xa7\xa8\xa9\xaa\xab\xac\xad\xae\xaf\xb0\xb1\xb2\xb3\xb4\xb5\xb6\xb7\xb8\xb9\xba\xbb\xbc\xbd\xbe\xbf\xc0\xc1\xc2\xc3\xc4\xc5\xc6\xc7\xc8\xc9\xca\xcb\xcc\xcd\xce\xcf\xd0\xd1\xd2\xd3\xd4\xd5\xd6\xd7\xd8\xd9\xda\xdb\xdc\xdd\xde\xdf\xe0\xe1\xe2\xe3\xe4\xe5\xe6\xe7\xe8\xe9\xea\xeb\xec\xed\xee\xef\xf0\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xff\x01"
 "\x02\x01\xff\xfe\xfd\xfc\xfb\xfa\xf9\xf8\xf7\xf6\xf5\xf4\xf3\xf2\xf1\xf0\xef\xee\xed\xec\xeb\xea\xe9\xe8\xe7\xe6\xe5\xe4\xe3\xe2\xe1\xe0\xdf\xde\xdd\xdc\xdb\xda\xd9\xd8\xd7\xd6\xd5\xd4\xd3\xd2\xd1\xd0\xcf\xce\xcd\xcc\xcb\xca\xc9\xc8\xc7\xc6\xc5\xc4\xc3\xc2\xc1\xc0\xbf\xbe\xbd\xbc\xbb\xba\xb9\xb8\xb7\xb6\xb5\xb4\xb3\xb2\xb1\xb0\xaf\xae\xad\xac\xab\xaa\xa9\xa8\xa7\xa6\xa5\xa4\xa3\xa2\xa1\xa0\x9f\x9e\x9d\x9c\x9b\x9a\x99\x98\x97\x96\x95\x94\x93\x92\x91\x90\x8f\x8e\x8d\x8c\x8b\x8a\x89\x88\x87\x86\x85\x84\x83\x82\x81\x80\d~}|{zyxwvutsrqponmlkjihgfedcba`_^]\\[ZYXWVUTSRQPONMLKJIHGFEDCBA@?>=<;:9876543210/.-,+*)('&%$#\"! \x1f\x1e\x1d\x1c\e\x1a\x19\x18\x17\x16\x15\x14\x13\x12\x11\x10\x0f\x0e\r\f\v\n\t\b\x07\x06\x05\x04\x00\x01"
@@ -1377,7 +1408,136 @@ rogam
 rogma
 romag
 romga
-#----------------------------------------------------------------------- 10 cset
+#-------------------------------------------------------------------- 11 concord
+     1  Order, Coleoptera, (Beetles). Many beetles are colored so as
+     2  to resemble the surfaces which they habitually frequent, and they thus
+     3  escape detection by their enemies. Other species, for instance, diamond-beetles, are ornamented
+     4  with splendid colors, which are often arranged in stripes, spots, crosses,
+     5  and other elegant patterns.  Such colors can hardly serve directly as a protection, except in the case
+     6  of certain flower-feeding species; but they may serve as a warning or means of
+     7  recognition, on the same principle as the
+     8  phosphorescence of the glow-worm.
+     9  As with beetles the colors of the two sexes are generally alike, we have
+    10  no evidence that they have been gained through sexual selection; but this is
+    11  at least possible, for they may have been developed in one sex and then
+    12  transferred to the other; and this view is even in some degree probable
+    13  in those groups which possess other well-marked secondary
+    14  sexual characters. Blind beetles, which cannot, of course, behold each
+    15  other's beauty, never, as I hear from Mr. Waterhouse, Jr., exhibit bright
+    16  colors, though they often have polished coats; but the explanation of their
+    17  obscurity may be that they generally inhabit caves and other obscure stations.
+
+alike            : 9
+and              : 2, 5, 11, 12, 17
+are              : 1, 3, 4, 9
+arranged         : 4
+beauty           : 15
+been             : 10, 11
+beetles          : 1, 3, 9, 14
+behold           : 14
+blind            : 14
+bright           : 15
+but              : 6, 10, 16
+can              : 5
+cannot           : 14
+case             : 5
+caves            : 17
+certain          : 6
+characters       : 14
+coats            : 16
+coleoptera       : 1
+colored          : 1
+colors           : 4, 5, 9, 16
+course           : 14
+crosses          : 4
+degree           : 12
+detection        : 3
+developed        : 11
+diamond          : 3
+directly         : 5
+each             : 14
+elegant          : 5
+enemies          : 3
+escape           : 3
+even             : 12
+evidence         : 10
+except           : 5
+exhibit          : 15
+explanation      : 16
+feeding          : 6
+flower           : 6
+for              : 3, 11
+frequent         : 2
+from             : 15
+gained           : 10
+generally        : 9, 17
+glow             : 8
+groups           : 13
+habitually       : 2
+hardly           : 5
+have             : 9, 10, 11, 16
+hear             : 15
+inhabit          : 17
+instance         : 3
+least            : 11
+many             : 1
+marked           : 13
+may              : 6, 11, 17
+means            : 6
+never            : 15
+obscure          : 17
+obscurity        : 17
+often            : 4, 16
+one              : 11
+order            : 1
+ornamented       : 3
+other            : 3, 5, 12, 13, 17
+other's          : 15
+patterns         : 5
+phosphorescence  : 8
+polished         : 16
+possess          : 13
+possible         : 11
+principle        : 7
+probable         : 12
+protection       : 5
+recognition      : 7
+resemble         : 2
+same             : 7
+secondary        : 13
+selection        : 10
+serve            : 5, 6
+sex              : 11
+sexes            : 9
+sexual           : 10, 14
+some             : 12
+species          : 3, 6
+splendid         : 4
+spots            : 4
+stations         : 17
+stripes          : 4
+such             : 5
+surfaces         : 2
+that             : 10, 17
+the              : 2, 5, 7, 8, 9, 12, 16
+their            : 3, 16
+then             : 11
+they             : 2, 6, 10, 11, 16, 17
+this             : 10, 12
+those            : 13
+though           : 16
+through          : 10
+thus             : 2
+transferred      : 12
+two              : 9
+view             : 12
+warning          : 6
+waterhouse       : 15
+well             : 13
+which            : 2, 4, 13, 14
+with             : 4, 9
+worm             : 8
+#----------------------------------------------------------------------- 12 cset
 x:    123abc
 *x:   6
 !x:   123abc
@@ -1491,7 +1651,7 @@ x:    123abc
 '\xe1'  "\xe1"  225
 '\xf0'  "\xf0"  240
 '\xff'  "\xff"  255
-#------------------------------------------------------------------- 11 cxprimes
+#------------------------------------------------------------------- 13 cxprimes
 2
 3
 5
@@ -1517,9 +1677,46 @@ x:    123abc
 83
 89
 97
-#-------------------------------------------------------------------- 12 endetab
+#------------------------------------------------------------------- 14 diffwrds
+The
+There
+are
+by
+delete
+do
+end
+every
+first
+i
+in
+insert
+integers
+limit
+local
+main
+member
+primes
+procedure
+right
+s
+set
+sort
+the
+to
+write
+#-------------------------------------------------------------------- 15 endetab
 testing entab/detab(s)
-#-------------------------------------------------------------------- 13 errkwds
+testing entab/detab(s,5)
+testing entab/detab(s,8,12)
+testing entab/detab(s,11,18,30,36)
+testing entab/detab(s,11,60)
+testing entab/detab(s,2)
+testing entab/detab(s,2,4)
+testing entab/detab(s,3)
+testing entab/detab(s,3,4)
+testing entab/detab(s,5)
+testing entab/detab(s,5,7,10)
+#-------------------------------------------------------------------- 16 errkwds
 0
 fail
 fail
@@ -1538,7 +1735,7 @@ procedure or integer expected
 fail
 fail
 fail
-#--------------------------------------------------------------------- 14 errors
+#--------------------------------------------------------------------- 17 errors
 
 error in line 7:
    &error = -2
@@ -2072,7 +2269,7 @@ error in line 180:
    &errortext = "negative first argument to real exponentiation"
 (-36. ^ -9.) | monitor(&line) ----> 180
  eginopst
-#---------------------------------------------------------------------- 15 evalx
+#---------------------------------------------------------------------- 18 evalx
  ----> &null
 2 === +2 ----> 2
 3 === *"abc" ----> 3
@@ -2377,7 +2574,7 @@ y := 2 ----> 2
 (x <- y) & &fail ----> none
 x ----> 1
 y ----> 2
-#---------------------------------------------------------------------- 16 every
+#---------------------------------------------------------------------- 19 every
 a. 
 b. -3
 c. 1
@@ -2451,7 +2648,7 @@ t. 201
 t. 202
 u. 5
 u. -5
-#----------------------------------------------------------------------- 17 fncs
+#----------------------------------------------------------------------- 20 fncs
  ----> &null
 copy(1) ----> 1
 copy("abc") ----> "abc"
@@ -2907,7 +3104,7 @@ every write(seq(-10)) \ 10 ----> none
 25
 28
 every write(seq(,3)) \ 10 ----> none
-#---------------------------------------------------------------------- 18 fncs1
+#---------------------------------------------------------------------- 21 fncs1
  ----> &null
 f := open("foo.baz","w") ----> file(foo.baz)
 write(f,"hello world") ----> "hello world"
@@ -3082,7 +3279,7 @@ close(f) ----> file(fncs1.dat)
 5.75              1.398 1.089 0.861 -0.50 -0.59 2.397 314.1 1.749 1.592 
 6.0               1.405 1.107 0.960 -0.27 -0.29 2.449 403.4 1.791 1.630 
 6.25              1.412 1.123 0.999 -0.03 -0.03 2.5   518.0 1.832 1.668 
-#---------------------------------------------------------------------- 19 gener
+#---------------------------------------------------------------------- 22 gener
 test delete:    41,    3	[ok]
 test delete:    41,   11	[ok]
 test delete:    41,   23	[ok]
@@ -3125,7 +3322,7 @@ checking !T:
 checking key(T):
 
 [done]
-#------------------------------------------------------------------- 20 genqueen
+#------------------------------------------------------------------- 23 genqueen
 -------------
 | | | |Q| | |
 -------------
@@ -3181,7 +3378,7 @@ checking key(T):
 -------------
 | | | |Q| | |
 -------------
-#---------------------------------------------------------------------- 21 image
+#---------------------------------------------------------------------- 24 image
 	null : &null
     *2	integer : 47
     *7	real : 3.14159
@@ -3232,13 +3429,21 @@ checking key(T):
 "\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\xf9\xfa\xfb\xfc\xfd\xfe"
 
 '\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\xf9\xfa\xfb\xfc\xfd\xfe'
-#------------------------------------------------------------------------- 22 io
+#------------------------------------------------------------------------- 25 io
 file: &errout
 file: &input
 file: &output
 file: file(/dev/null)
 file: file(/etc/passwd)
 
+aaa
+bbbb
+ccccc
+dddddd
+eeeeeee
+ffffffff
+ggggggggg
+hhhhhhhhhh
 
 flush /etc/passwd: file(/etc/passwd)
 close /etc/passwd: file(/etc/passwd)
@@ -3360,7 +3565,7 @@ unca ipun o medneght draory
 twu ruods devargad en o yalluw wuud
 ond tha muma roths uitgroba
 --- done closing output pipe
-#---------------------------------------------------------------------- 23 iobig
+#---------------------------------------------------------------------- 26 iobig
 writing file(tmp3)
 reading file(tmp3)
 closing file(tmp3)
@@ -3368,7 +3573,167 @@ writing file(tmp4)
 reading file(tmp4)
 closing file(tmp4)
 no problems found
-#----------------------------------------------------------------------- 24 kwds
+#---------------------------------------------------------------------- 27 kross
+
+
+p
+elephants
+a
+n
+u
+t
+s
+
+  p
+elephants
+  a
+  n
+  u
+  t
+  s
+
+elephants
+   e
+   a
+   n
+   u
+   t
+   s
+
+     p
+     e
+elephants
+     n
+     u
+     t
+     s
+
+      p
+      e
+      a
+elephants
+      u
+      t
+      s
+
+       p
+       e
+       a
+       n
+       u
+elephants
+       s
+
+        p
+        e
+        a
+        n
+        u
+        t
+elephants
+
+
+r
+o
+a
+c
+h
+encroachment
+s
+
+  r
+  o
+  a
+encroachment
+  h
+  e
+  s
+
+encroachment
+   o
+   a
+   c
+   h
+   e
+   s
+
+    r
+encroachment
+    a
+    c
+    h
+    e
+    s
+
+     r
+     o
+encroachment
+     c
+     h
+     e
+     s
+
+      r
+      o
+      a
+encroachment
+      h
+      e
+      s
+
+       r
+       o
+       a
+       c
+encroachment
+       e
+       s
+
+         r
+         o
+         a
+         c
+         h
+encroachment
+         s
+
+
+gaggle
+e
+e
+s
+e
+
+gaggle
+  e
+  e
+  s
+  e
+
+gaggle
+   e
+   e
+   s
+   e
+
+     g
+gaggle
+     e
+     s
+     e
+
+     g
+     e
+gaggle
+     s
+     e
+
+     g
+     e
+     e
+     s
+gaggle
+#----------------------------------------------------------------------- 28 kwds
   &allocated: 0
   &allocated: 0
   &allocated: 46
@@ -3445,7 +3810,7 @@ no problems found
      &window: [failed]
           &x: [failed]
           &y: [failed]
-#---------------------------------------------------------------------- 25 large
+#---------------------------------------------------------------------- 29 large
 111111111111111111111 + 111111111111111111111 = 222222222222222222222
 111111111111111111111 + -111111111111111111111 = 0
 111111111111111111111 + 4 = 111111111111111111115
@@ -3736,7 +4101,7 @@ no problems found
 1180591620717411303424:1180591620717411303424
 1267650600228229401496703205376
 1267650600228229401496703205376:integer(~10^30)
-#----------------------------------------------------------------------- 26 left
+#----------------------------------------------------------------------- 30 left
 a
 d
 g
@@ -3761,7 +4126,7 @@ mno
 237>
 stu<>
 vwx><>
-#---------------------------------------------------------------------- 27 level
+#---------------------------------------------------------------------- 31 level
 1
 2
 3
@@ -3778,7 +4143,7 @@ vwx><>
 2
 2
 1
-#--------------------------------------------------------------------- 28 lexcmp
+#--------------------------------------------------------------------- 32 lexcmp
     s1    s2    <<   <<=    ==   ~==   >>=    >>
     ""    ""   ---    ""    ""   ---    ""   ---
     ""   "a"   "a"   "a"   ---   "a"   ---   ---
@@ -3815,7 +4180,7 @@ vwx><>
     ''   "c"   "c"   "c"   ---   "c"   ---   ---
     ''   'x'   "x"   "x"   ---   "x"   ---   ---
     ''   '2'   "2"   "2"   ---   "2"   ---   ---
-#---------------------------------------------------------------------- 29 lists
+#---------------------------------------------------------------------- 33 lists
 -2
 -2
 a. [0]
@@ -3868,7 +4233,7 @@ z. [18] 11 12 13 14 15 16 17 18 19 21 22 23 24 25 26 27 28 29
 x. [9] 21 22 23 24 25 26 27 28 29
 y. [9] 41 42 43 44 45 46 47 48 49
 z. [18] 61 62 63 64 65 66 67 68 69 71 72 73 74 75 76 77 78 79
-#------------------------------------------------------------------------ 30 map
+#------------------------------------------------------------------------ 34 map
 abcdef
 abcdef
 aBcDeF
@@ -3879,7 +4244,7 @@ a2c4e6
 A@C$E^
 
 cbcdef
-#------------------------------------------------------------------- 31 mathfunc
+#------------------------------------------------------------------- 35 mathfunc
 function sqrt(0.0) = 0.0
 function sqrt(0.25) = 0.5
 function sqrt(1.0) = 1.0
@@ -3959,10 +4324,82 @@ function atan(0.0, 1.0) = 0.0
 function atan(1.0, -1.0) = 2.356
 function atan(1.0, 0.0) = 1.571
 function atan(1.0, 1.0) = 0.785
-#--------------------------------------------------------------------- 32 mffsol
+#-------------------------------------------------------------------- 36 meander
+accbcabbaa
+14434241332312211
+AAACCCCBCCCACCBBCCBACCABCCAACBCBCACBBBCBBACBABCBAACACABBCABACAABCAAABBBBABBAABABAAAA
+#--------------------------------------------------------------------- 37 mffsol
 1 metafile 1250 1000 0 0 0 init
-#--------------------------------------------------------------------- 33 mindfa
-Enter states (1 character names): Enter input alphabet: Enter Final states (subset of states): What is the start state? 
+581 950 (A) text
+751 880 (B) text
+880 751 (C) text
+950 581 (D) text
+950 398 (E) text
+880 228 (F) text
+751 99 (G) text
+581 29 (H) text
+398 29 (I) text
+228 99 (J) text
+99 228 (K) text
+29 398 (L) text
+29 581 (M) text
+99 751 (N) text
+228 880 (O) text
+398 950 (P) text
+250 255 0 color
+1100 960 (1) text
+587 941 begin 750 874 line 874 750 line 941 587 line 587 941 line
+874 750 line stroke 750 874 begin 941 587 line stroke
+941 412 begin 874 249 line 750 125 line 587 58 line 941 412 line
+750 125 line stroke 874 249 begin 587 58 line stroke
+412 58 begin 249 125 line 125 249 line 58 412 line 412 58 line
+125 249 line stroke 249 125 begin 58 412 line stroke
+58 587 begin 125 750 line 249 874 line 412 941 line 58 587 line
+249 874 line stroke 125 750 begin 412 941 line stroke
+97 210 71 color
+1100 920 (2) text
+587 941 begin 941 412 line 412 58 line 58 587 line 587 941 line
+412 58 line stroke 941 412 begin 58 587 line stroke
+750 874 begin 874 249 line 249 125 line 125 750 line 750 874 line
+249 125 line stroke 874 249 begin 125 750 line stroke
+874 750 begin 750 125 line 125 249 line 249 874 line 874 750 line
+125 249 line stroke 750 125 begin 249 874 line stroke
+941 587 begin 587 58 line 58 412 line 412 941 line 941 587 line
+58 412 line stroke 587 58 begin 412 941 line stroke
+200 165 142 color
+1100 880 (3) text
+587 941 begin 587 58 line 125 249 line 125 750 line 587 941 line
+125 249 line stroke 587 58 begin 125 750 line stroke
+750 874 begin 750 125 line 58 412 line 58 587 line 750 874 line
+58 412 line stroke 750 125 begin 58 587 line stroke
+874 750 begin 874 249 line 412 58 line 412 941 line 874 750 line
+412 58 line stroke 874 249 begin 412 941 line stroke
+941 587 begin 941 412 line 249 125 line 249 874 line 941 587 line
+249 125 line stroke 941 412 begin 249 874 line stroke
+47 120 213 color
+1100 840 (4) text
+587 941 begin 874 249 line 58 412 line 249 874 line 587 941 line
+58 412 line stroke 874 249 begin 249 874 line stroke
+750 874 begin 941 412 line 125 249 line 412 941 line 750 874 line
+125 249 line stroke 941 412 begin 412 941 line stroke
+874 750 begin 587 58 line 249 125 line 58 587 line 874 750 line
+249 125 line stroke 587 58 begin 58 587 line stroke
+941 587 begin 750 125 line 412 58 line 125 750 line 941 587 line
+412 58 line stroke 750 125 begin 125 750 line stroke
+253 30 99 color
+1100 800 (5) text
+587 941 begin 750 125 line 249 125 line 412 941 line 587 941 line
+249 125 line stroke 750 125 begin 412 941 line stroke
+750 874 begin 587 58 line 412 58 line 249 874 line 750 874 line
+412 58 line stroke 587 58 begin 249 874 line stroke
+874 750 begin 941 412 line 58 412 line 125 750 line 874 750 line
+58 412 line stroke 941 412 begin 125 750 line stroke
+941 587 begin 874 249 line 125 249 line 58 587 line 941 587 line
+125 249 line stroke 874 249 begin 58 587 line stroke
+255 255 255 color
+0 0 (16 players, 5 rounds, 20 matches) text
+#--------------------------------------------------------------------- 38 mindfa
+Enter states (1 character names): Enter input alphabet: Enter Final states (subset of states): What is the start state? enter delta(a,0) = enter delta(a,1) = enter delta(b,0) = enter delta(b,1) = enter delta(c,0) = enter delta(c,1) = enter delta(d,0) = enter delta(d,1) = enter delta(e,0) = enter delta(e,1) = enter delta(f,0) = enter delta(f,1) = enter delta(g,0) = enter delta(g,1) = enter delta(h,0) = enter delta(h,1) = 
 
 
 Original Deterministic Finite Automaton is:
@@ -3971,9 +4408,398 @@ Original Deterministic Finite Automaton is:
 
 where:
 
-	Start state is 
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
 	Delta: 
-#----------------------------------------------------------------------- 34 misc
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+
+
+
+Original Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {a,b,c,d,e,f,g,h}
+	S = {0,1}
+	F = {d}
+	Start state is a
+	Delta: 
+	d(a,0) = b	d(a,1) = a
+	d(b,0) = a	d(b,1) = c
+	d(c,0) = d	d(c,1) = b
+	d(d,0) = d	d(d,1) = a
+	d(e,0) = d	d(e,1) = f
+	d(f,0) = g	d(f,1) = e
+	d(g,0) = f	d(g,1) = g
+	d(h,0) = g	d(h,1) = d
+
+
+
+Reduced Deterministic Finite Automaton is:
+
+	(Q,S,delta,q0,F)
+
+where:
+
+	Q = {ag,bf,ce,d}
+	S = {0,1}
+	F = {d}
+	Start state is ag
+	Delta: 
+	d(ag,0) = bf	d(ag,1) = ag
+	d(bf,0) = ag	d(bf,1) = ce
+	d(ce,0) = d	d(ce,1) = bf
+	d(d,0) = d	d(d,1) = ag
+#----------------------------------------------------------------------- 39 misc
 2
 3
 b
@@ -4054,7 +4880,7 @@ record constructor recordAsVariable
 3
 OK to get here
 done
-#---------------------------------------------------------------------- 35 nargs
+#---------------------------------------------------------------------- 40 nargs
   1 abs
   1 acos
   4 any
@@ -4141,7 +4967,7 @@ done
   1 where
  -1 write
  -1 writes
-#-------------------------------------------------------------------- 36 numeric
+#-------------------------------------------------------------------- 41 numeric
 integer(2) ----> 2
 integer("2") ----> 2
 integer(" 2") ----> 2
@@ -4253,7 +5079,7 @@ abs(0) ----> 0
 -1 ~= -0 ----> 0
 36 ^ -9 ----> 0
 -36 ^ -9 ----> 0
-#--------------------------------------------------------------------- 37 others
+#--------------------------------------------------------------------- 42 others
 1	one
 2	two
 3	three
@@ -4384,7 +5210,60 @@ The primes are:
   83
   89
   97
-#---------------------------------------------------------------------- 38 parse
+A                   2
+B                   1
+D                   1
+I                   1
+L                   1
+N                   1
+O                   2
+R                   1
+T                   2
+This                1
+U                   1
+W                   1
+a                   1
+and                 1
+characters          1
+column              1
+do                  3
+end                 2
+every               2
+in                  1
+initial             1
+input               2
+lcase               1
+left                1
+letters             4
+line                3
+local               1
+main                2
+many                1
+n                   2
+procedure           3
+processes           1
+results             1
+scan                1
+sort                1
+standard            1
+static              1
+t                   4
+tab                 2
+table               1
+the                 2
+ucase               1
+upto                1
+using               1
+while               1
+wide                1
+with                1
+wordcount           2
+words               1
+write               1
+writes              1
+x                   3
+y                   4
+#---------------------------------------------------------------------- 43 parse
 19683
 1
 -2
@@ -4396,7 +5275,16 @@ The primes are:
 2
 3
 xy
-#--------------------------------------------------------------------- 39 primes
+#--------------------------------------------------------------------- 44 prefix
+x
+x
++(x,1)
+-(-(x,y),z)
++(*(3,delta),1)
++(x,1)
+^(2,^(2,n))
+/(^(x,n),+(z,1))
+#--------------------------------------------------------------------- 45 primes
 2
 3
 5
@@ -4422,7 +5310,70 @@ xy
 83
 89
 97
-#--------------------------------------------------------------------- 40 queens
+#-------------------------------------------------------------------- 46 profsum
+  calls  totaltime   inmethod  method
+      1   1536 77%   1536 77%  System.initProperties(Ljava/util/Properties;)Ljava/util/Properties;
+      1   1806 90%    105  5%  System.initializeSystemClass()V
+      2    126  6%     92  5%  sun/io/CharToByteConverter.getConverter(Ljava/lang/String;)Lsun/io/CharToByteConverter;
+      1     76  4%     51  3%  sun/io/CharacterEncoding.<clinit>()V
+      4     37  2%     35  2%  Integer.toString(II)Ljava/lang/String;
+      2     25  1%     22  1%  sun/io/CharacterEncoding.aliasName(Ljava/lang/String;)Ljava/lang/String;
+      2    160  8%     20  1%  PrintStream.<init>(Ljava/io/OutputStream;Z)V
+      4     52  3%     15  1%  StringBuffer.append(I)Ljava/lang/StringBuffer;
+    376     25  1%     15  1%  Hashtable.put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     84     14  1%     14  1%  String.getChars(II[CI)V
+      4     79  4%     12  1%  Thread.<init>()V
+      1      8  0%      8  0%  Character.<clinit>()V
+      2      8  0%      8  0%  Class.forName(Ljava/lang/String;)Ljava/lang/Class;
+      2    137  7%      8  0%  OutputStreamWriter.<init>(Ljava/io/OutputStream;)V
+    406      8  0%      8  0%  String.hashCode()I
+      5      8  0%      6  0%  System.getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      1      5  0%      5  0%  Hashtable.<init>(IF)V
+     85      5  0%      5  0%  String.<init>([C)V
+      1      3  0%      3  0%  System.nullInputStream()Ljava/io/InputStream;
+      1      3  0%      3  0%  Hashtable.rehash()V
+      2      3  0%      3  0%  BufferedWriter.<init>(Ljava/io/Writer;I)V
+     21      3  0%      3  0%  Locale.toLowerCase(Ljava/lang/String;)Ljava/lang/String;
+    491      3  0%      3  0%  String.<init>(II[C)V
+      2      2  0%      2  0%  String.toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+      2      2  0%      2  0%  OutputStreamWriter.<init>(Ljava/io/OutputStream;Lsun/io/CharToByteConverter;)V
+      4      2  0%      2  0%  String.<init>(Ljava/lang/StringBuffer;)V
+      5      2  0%      2  0%  ThreadGroup.add(Ljava/lang/Thread;)V
+      1      1  0%      1  0%  Integer.<clinit>()V
+      1      1  0%      1  0%  ThreadGroup.<init>()V
+      1      1  0%      1  0%  Compiler.<clinit>()V
+      1      1  0%      1  0%  sun/io/CharToByteConverter.<clinit>()V
+      1      1  0%      1  0%  Properties.<clinit>()V
+      1      1  0%      1  0%  BufferedWriter.flushBuffer()V
+      1      3  0%      1  0%  PrintStream.println(Ljava/lang/String;)V
+      1      1  0%      1  0%  FileDescriptor.<clinit>()V
+      3      1  0%      1  0%  BufferedOutputStream.flushBuffer()V
+      5      1  0%      1  0%  ThreadGroup.checkAccess()V
+      8      2  0%      1  0%  Hashtable.get(Ljava/lang/Object;)Ljava/lang/Object;
+      6     13  1%      1  0%  StringBuffer.append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+      1     11  1%      1  0%  Locale.<clinit>()V
+     21     10  0%      1  0%  Locale.<init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     42      6  0%      1  0%  Locale.toUpperCase(Ljava/lang/String;)Ljava/lang/String;
+     43      3  0%      1  0%  String.toCharArray()[C
+      1      3  0%      0  0%  System.<clinit>()V
+      1      2  0%      0  0%  PrintStream.write(Ljava/lang/String;)V
+      1      2  0%      0  0%  PrintStream.print(Ljava/lang/String;)V
+      1      5  0%      0  0%  Hashtable.<init>()V
+      1      5  0%      0  0%  Properties.<init>()V
+      1      5  0%      0  0%  Properties.<init>(Ljava/util/Properties;)V
+      1      3  0%      0  0%  HelloWorldApp.main([Ljava/lang/String;)V
+      1      1  0%      0  0%  OutputStreamWriter.flushBuffer()V
+      2      1  0%      0  0%  PrintStream.write([BII)V
+      2      1  0%      0  0%  Locale.getDefault()Ljava/util/Locale;
+      2    127  6%      0  0%  sun/io/CharToByteConverter.getDefault()Lsun/io/CharToByteConverter;
+      2      3  0%      0  0%  BufferedWriter.<init>(Ljava/io/Writer;)V
+      2      1  0%      0  0%  BufferedOutputStream.flush()V
+      4      2  0%      0  0%  Properties.getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      4      3  0%      0  0%  Thread.init(Ljava/lang/ThreadGroup;Ljava/lang/Runnable;Ljava/lang/String;)V
+      6     13  1%      0  0%  StringBuffer.<init>(Ljava/lang/String;)V
+      4      2  0%      0  0%  Properties.getProperty(Ljava/lang/String;)Ljava/lang/String;
+      0      0  0%  -2004 -100%  <unknown caller>
+#--------------------------------------------------------------------- 47 queens
 6-Queens:
 solution: 1
   -------------------------
@@ -4483,7 +5434,7 @@ solution: 4
   -------------------------
   |   | Q |   |   |   |   |
   -------------------------
-#---------------------------------------------------------------------- 41 radix
+#---------------------------------------------------------------------- 48 radix
 "2r101111": 47
 "3r201": 19
 "4r11213": 359
@@ -4527,7 +5478,7 @@ solution: 4
 "36rIcon": 856247
 "36r123456789AEIOU": 180468505894476358686
 "36rZYXWVYTSRQPONMLKJIHGFEDCBA9876543210": 106300512295600039567362168178520907819968174883825255684
-#--------------------------------------------------------------------- 42 random
+#--------------------------------------------------------------------- 49 random
 
          0  i  2114
  453816694  i  4124
@@ -4593,7 +5544,7 @@ solution: 4
 1380138031  L  20
  425567097  R  2
  407906811  R  2
-#--------------------------------------------------------------------- 43 recent
+#--------------------------------------------------------------------- 50 recent
 
 sort(L):
   integer  3
@@ -5036,7 +5987,16 @@ x[1, 1, "one"] --> 1
 x[1, 2, 2, 2] --> 3
 x[1, 2] := ["abcd", "defg"] --> list_57(2)
 x[1, 2, 2, 2] --> "e"
-#--------------------------------------------------------------------- 44 record
+#--------------------------------------------------------------------- 51 recogn
+accepted
+rejected
+accepted
+accepted
+rejected
+rejected
+rejected
+rejected
+#--------------------------------------------------------------------- 52 record
 1 2
 3 4
 5 6
@@ -5052,7 +6012,7 @@ x[1, 2, 2, 2] --> "e"
 3
 7
  11 22 73 74 
-#---------------------------------------------------------------------- 45 right
+#---------------------------------------------------------------------- 53 right
 c
 f
 i
@@ -5077,7 +6037,16 @@ mno
 <237
 <>stu
 <><vwx
-#----------------------------------------------------------------------- 46 scan
+#---------------------------------------------------------------------- 54 roman
+XIII
+IV
+VI
+cannot convert
+cannot convert
+XXXIX
+MMMCMXCIX
+cannot convert
+#----------------------------------------------------------------------- 55 scan
  ----> &null
 2
 2
@@ -5211,7 +6180,7 @@ c
 b
 a
 "abcdef" ? (tab(0) & (while write(move(-1)))) ----> none
-#---------------------------------------------------------------------- 47 scan1
+#---------------------------------------------------------------------- 56 scan1
 fail
 fail
 7
@@ -5291,7 +6260,7 @@ fail
  skips?skips 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
  upprs?ascii 
  upprs?skips 8 23 38 53 68 83 98 113 128 
-#---------------------------------------------------------------------- 48 scan2
+#---------------------------------------------------------------------- 57 scan2
 simple
 fg
 3
@@ -5337,7 +6306,7 @@ y
 1
 4
 1
-#----------------------------------------------------------------------- 49 sets
+#----------------------------------------------------------------------- 58 sets
      empty : 0 :
 set
     insert : 1 : &null
@@ -5381,9 +6350,9 @@ set
 
          x : 7 : 1 2 3 5 6 7 9
          y : 7 : 0 2 3 4 5 6 9
-#---------------------------------------------------------------------- 50 sieve
+#---------------------------------------------------------------------- 59 sieve
 There are 168 primes in the first 1000 integers.
-#-------------------------------------------------------------------- 51 sorting
+#-------------------------------------------------------------------- 60 sorting
 0:
 1:
 2:
@@ -5887,12 +6856,12 @@ key=6 record r2_2(2)
 key=6 record r2_4(2)
 key=8 record r5_11(5)
 key=8 record r5_15(5)
-#-------------------------------------------------------------------- 52 statics
+#-------------------------------------------------------------------- 61 statics
 &null
 1
 1
 2
-#--------------------------------------------------------------------- 53 string
+#--------------------------------------------------------------------- 62 string
  ----> &null
 s := "abcd" ----> "abcd"
 s := "x" ----> "x"
@@ -6124,7 +7093,7 @@ bal('+','[','[',"[[2*x[+3[+[5*y[") ----> none
 bal('+','([','])',"([2*x)+3]+(5*y]") ----> 10
 bal(,,,"()+()") ----> 1
 bal(&cset,,,"()+()") ----> 1
-#-------------------------------------------------------------------- 54 string1
+#-------------------------------------------------------------------- 63 string1
 type string
 *s  5
 s:  abcde
@@ -6162,7 +7131,7 @@ c3: "b"
 c4: "cdef"
 c5: "3.14159"
 c6: "abcdef"
-#--------------------------------------------------------------------- 55 struct
+#--------------------------------------------------------------------- 64 struct
  ----> &null
 list(0) ----> list_1(0)
 list(0,1) ----> list_2(0)
@@ -6522,7 +7491,7 @@ procedure main
 &null
 every write(image(!r)) ----> none
  a: -2035912587 847198497 
-#-------------------------------------------------------------------- 56 subjpos
+#-------------------------------------------------------------------- 65 subjpos
   &pos=1   &subject=""
 
 s :=      "cat"         &pos=1   &subject="cat"
@@ -6585,7 +7554,7 @@ p :=          4 FAILED  &pos=2   &subject="x"
 &pos=3 x=3
 &pos=1 x=3
 &pos=1 x=2
-#------------------------------------------------------------------ 57 substring
+#------------------------------------------------------------------ 66 substring
 A. a
 B. a
 B. b
@@ -6954,7 +7923,7 @@ P a3de
 Q f4ij
 Q k5mno
 Q k6mno
-#---------------------------------------------------------------------- 58 table
+#---------------------------------------------------------------------- 67 table
    initial : 0 :
  >> 
  >> 3 3 
@@ -6973,7 +7942,7 @@ k 3
 v 7
        30s : 5 : [0]30 [1]31 [2]32 [3]33 [4]34
        50s : 5 : [0]50 [1]51 [2]52 [3]53 [4]54
-#----------------------------------------------------------------------- 59 trim
+#----------------------------------------------------------------------- 68 trim
 "abc"
 "abc"
 "abc  "
@@ -6984,7 +7953,7 @@ v 7
 ""
 ""
 ""
-#------------------------------------------------------------------------ 60 var
+#------------------------------------------------------------------------ 69 var
 &pos &subject: 3 abcde
 &pos &subject: 1 wxyz
 "main"
@@ -7099,3 +8068,57 @@ global identifiers:
    variable = function variable
    write = function write
 ----------------------------------------------------------------------
+#-------------------------------------------------------------------- 70 wordcnt
+A                   2
+B                   1
+D                   1
+I                   1
+L                   1
+N                   1
+O                   2
+R                   1
+T                   2
+This                1
+U                   1
+W                   1
+a                   1
+and                 1
+characters          1
+column              1
+do                  3
+end                 2
+every               2
+in                  1
+initial             1
+input               2
+lcase               1
+left                1
+letters             4
+line                3
+local               1
+main                2
+many                1
+n                   2
+procedure           3
+processes           1
+results             1
+scan                1
+sort                1
+standard            1
+static              1
+t                   4
+tab                 2
+table               1
+the                 2
+ucase               1
+upto                1
+using               1
+while               1
+wide                1
+with                1
+wordcount           2
+words               1
+write               1
+writes              1
+x                   3
+y                   4

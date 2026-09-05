@@ -411,7 +411,53 @@ procedure main()
 end
 
 global i, s, c, one, two, x
-#------------------------------------------------------------------------ 4 case
+#---------------------------------------------------------------------- 4 btrees
+#SRC: V9SAM
+
+#
+#          B I N A R Y   T R E E S
+#
+
+#  This program accepts string representations of binary trees from
+#  standard input.  It performs a tree walk and lists the leaves of
+#  each tree.
+
+record node(data,ltree,rtree)
+
+procedure main()
+   local line, tree;
+   while line := read() do $(
+      tree := tform(line);
+      write("tree walk");
+      every write(walk(tree));
+      write("leaves");
+      every write(leaves(tree))
+      $);
+end
+
+procedure tform(s)
+   local value,left,right;
+   if /s then return;
+   s ? if value := tab(upto('(')) then $(
+      move(1);
+      left := tab(bal(','));
+      move(1);
+      right := tab(bal(')'));
+      return node(value,tform(left),tform(right))
+      $)
+      else return node(s);
+end
+
+procedure walk(t)
+   suspend walk(\t.ltree | \t.rtree);
+   return t.data;
+end
+
+procedure leaves(t)
+   if not(\t.ltree | \t.rtree) then return t.data;
+   suspend leaves(\t.ltree | \t.rtree);
+end
+#------------------------------------------------------------------------ 5 case
 #SRC: JCON
 
 record rec(a)
@@ -446,7 +492,7 @@ end
 
 procedure foo()
 end
-#---------------------------------------------------------------------- 5 center
+#---------------------------------------------------------------------- 6 center
 #SRC: JCON
 
 procedure main()
@@ -469,7 +515,7 @@ procedure main()
     write(center("123",9,"<>"));
     write(center("12",9,"<>"));
 end
-#-------------------------------------------------------------------- 6 checkfpx
+#-------------------------------------------------------------------- 7 checkfpx
 #SRC: V9GEN
 
 procedure main()
@@ -599,7 +645,7 @@ procedure Image(x)
          }
       };
 end
-#-------------------------------------------------------------------------- 7 ck
+#-------------------------------------------------------------------------- 8 ck
 #SRC: V9GEN
 
 procedure main()
@@ -792,7 +838,7 @@ procedure Image(x)
          }
       };
 end
-#---------------------------------------------------------------------- 8 coerce
+#---------------------------------------------------------------------- 9 coerce
 #SRC: JCON
 
 #  check coercion of operator arguments
@@ -860,7 +906,7 @@ procedure binop(o, i, r, c, s)
       right(o(s, c) | "---", 6));
    return;
 end
-#--------------------------------------------------------------------- 9 collate
+#-------------------------------------------------------------------- 10 collate
 #SRC: V9GEN
 
 procedure main()
@@ -941,7 +987,41 @@ procedure permute(s)
       suspend x || permute(t)
       };
 end
-#----------------------------------------------------------------------- 10 cset
+#-------------------------------------------------------------------- 11 concord
+#SRC: V9GEN
+
+procedure main()
+   local letters, line, wordlist, word, words, maxword, lineno, i;
+   local j, lines, numbers;
+   letters := &lcase ++ &ucase ++ '\'';
+   words := table("");
+   maxword := lineno := 0;
+   while line := read() do {
+      lineno +:= 1;
+      write(right(lineno,6),"  ",line);
+      line := map(line);				# fold to lowercase
+      i := 1;
+      while j := upto(letters,line,i) do {
+         i := many(letters,line,j);
+         word := line[j:i];
+         if *word < 3 then next;			# skip short words
+         maxword <:= *word;			# keep track of longest word
+						# if it's a new word, start set
+         if *words[word] = 0 then words[word] := set([lineno])
+         else insert(words[word],lineno)	# else add the line number
+         }
+      };
+   write();
+   wordlist := sort(words);			# sort by words
+   i := 0;
+   while word := wordlist[i +:= 1][1] do {
+      lines := "";				# build up line numbers
+      numbers := sort(wordlist[i][2]);
+      while lines ||:= get(numbers) || ", ";
+      write(left(word,maxword + 2),": ",lines[1:-2])
+      };
+end
+#----------------------------------------------------------------------- 12 cset
 #SRC: JCON
 
 # test csets and character conversions
@@ -1027,7 +1107,7 @@ procedure kw(label, value)
    return;
 end
 
-#------------------------------------------------------------------- 11 cxprimes
+#------------------------------------------------------------------- 13 cxprimes
 #SRC: JCON
 
 #  prime number generation using co-expressions
@@ -1049,7 +1129,24 @@ procedure sieve(x, s)
       if t % x ~= 0 then suspend t
    };
 end
-#-------------------------------------------------------------------- 12 endetab
+#------------------------------------------------------------------- 14 diffwrds
+#SRC: V9SAM
+
+#
+#          D I F F E R E N T   W O R D S
+#
+
+#  This program lists all the different words in the input text.
+#  The definition of a "word" is naive.
+
+procedure main()
+   words := set();
+   while text := read() do
+      text ? while tab(upto(&letters)) do
+         insert(words,tab(many(&letters)));
+   every write(!sort(words));
+end
+#-------------------------------------------------------------------- 15 endetab
 #SRC: V9GEN
 #OPT: -fe
 
@@ -1200,7 +1297,7 @@ procedure setup (line);		# interpret and report a column spec line
    write (")");
    return p;
 end
-#-------------------------------------------------------------------- 13 errkwds
+#-------------------------------------------------------------------- 16 errkwds
 #SRC: JCON
 #OPT: -fe
 
@@ -1226,7 +1323,7 @@ procedure main()
 	write(&errortext | "fail");
 	write(image(&errorvalue) | "fail");
 end
-#--------------------------------------------------------------------- 14 errors
+#--------------------------------------------------------------------- 17 errors
 #SRC: V9GEN
 #OPT: -fe
 
@@ -1432,7 +1529,7 @@ procedure monitor(line)
    write("   &errorvalue = ", image(&errorvalue));
    return line;
 end
-#---------------------------------------------------------------------- 15 evalx
+#---------------------------------------------------------------------- 18 evalx
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -1668,7 +1765,7 @@ procedure main()
    p16();
 end
 
-#---------------------------------------------------------------------- 16 every
+#---------------------------------------------------------------------- 19 every
 #SRC: JCON
 
 procedure main()
@@ -1703,7 +1800,7 @@ end
 procedure f(n)
    suspend n | -n;
 end
-#----------------------------------------------------------------------- 17 fncs
+#----------------------------------------------------------------------- 20 fncs
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -1891,7 +1988,7 @@ end
 procedure wf (v)
     writes(left(v,5)," ");
     end
-#---------------------------------------------------------------------- 18 fncs1
+#---------------------------------------------------------------------- 21 fncs1
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -1967,7 +2064,7 @@ procedure q5()
 procedure wf (v)
     writes(left(v,5)," ");
     end
-#---------------------------------------------------------------------- 19 gener
+#---------------------------------------------------------------------- 22 gener
 #SRC: V9GEN
 
 ##    gener.icn -- test generation in parallel with inserts/deletes
@@ -2109,7 +2206,7 @@ procedure stale()
    write();
    return;
 end
-#------------------------------------------------------------------- 20 genqueen
+#------------------------------------------------------------------- 23 genqueen
 #SRC: APP
 
 ############################################################################
@@ -2210,7 +2307,7 @@ procedure writeboard ()
    end # procedure writeboard
 
 
-#---------------------------------------------------------------------- 21 image
+#---------------------------------------------------------------------- 24 image
 #SRC: JCON
 
 #  test image(), serial(), *x, and explicit conversion functions
@@ -2294,7 +2391,7 @@ end
 procedure pad(x)
    return right(image(\x) | "---", 13);
 end
-#------------------------------------------------------------------------- 22 io
+#------------------------------------------------------------------------- 25 io
 #SRC: JCON
 
 #  I/O test -- writes ./tmp1 and ./tmp2 as well as stdout
@@ -2509,7 +2606,7 @@ procedure tpipe()
 
    return;
 end
-#---------------------------------------------------------------------- 23 iobig
+#---------------------------------------------------------------------- 26 iobig
 #  test text and binary I/O in many different lengths from tiny to huge
 
 procedure main()
@@ -2560,7 +2657,40 @@ procedure bingen();		#: generate tougher strings for binary file
    suspend repl("\^@", 1037);
    suspend h;
 end
-#----------------------------------------------------------------------- 24 kwds
+#---------------------------------------------------------------------- 27 kross
+#SRC: V9SAM
+
+#
+#          W O R D   I N T E R S E C T I O N S
+#
+
+#  This program procedure accepts string pairs from standard input, with
+#  the strings separated by semicolons.  It then diagrams all the
+#  intersections of the two strings in a common character.
+
+procedure main()
+   local line, j;
+   while line := read() do $(
+      write();
+      j := upto(':',line);
+      cross(line$<1:j$>,line$<j+1:0$>)
+      $);
+end
+
+procedure cross(s1,s2)
+   local j, k;
+   every j := upto(s2,s1) do
+      every k := upto(s1$<j$>,s2) do
+         xprint(s1,s2,j,k);
+end
+
+procedure xprint(s1,s2,j,k)
+   write();
+   every write(right(s2$<1 to k-1$>,j));
+   write(s1);
+   every write(right(s2$<k+1 to *s2$>,j));
+end
+#----------------------------------------------------------------------- 28 kwds
 #SRC: JCON
 
 #  kwds.icn -- check keywords, as best can do reproducibly
@@ -2645,7 +2775,7 @@ end
 procedure nmap(s)
    return map(s, "0123456789", "nnnnnnnnnn");
 end
-#---------------------------------------------------------------------- 25 large
+#---------------------------------------------------------------------- 29 large
 #SRC: V9GEN
 
 procedure main ()
@@ -2684,7 +2814,7 @@ end
 
 procedure foo(x)
 end
-#----------------------------------------------------------------------- 26 left
+#----------------------------------------------------------------------- 30 left
 #SRC: JCON
 
 procedure main()
@@ -2716,7 +2846,7 @@ procedure main()
    write(left("stu", 5, "<>"));
    write(left("vwx", 6, "<>"));
 end
-#---------------------------------------------------------------------- 27 level
+#---------------------------------------------------------------------- 31 level
 #SRC: JCON
 
 procedure main()
@@ -2738,7 +2868,7 @@ procedure bar(n)
 	suspend 1 to n do write(&level);
 	write(&level);
 end
-#--------------------------------------------------------------------- 28 lexcmp
+#--------------------------------------------------------------------- 32 lexcmp
 #SRC: JCON
 
 # lexical comparison test
@@ -2766,7 +2896,7 @@ procedure wr(s)
    writes(right(image(\s) | "---", 6));
    return;
 end
-#---------------------------------------------------------------------- 29 lists
+#---------------------------------------------------------------------- 33 lists
 #SRC: JCON
 
 procedure main()
@@ -2856,7 +2986,7 @@ procedure limage(label, lst)
    write();
    return;
 end
-#------------------------------------------------------------------------ 30 map
+#------------------------------------------------------------------------ 34 map
 #SRC: JCON
 
 procedure main()
@@ -2871,7 +3001,7 @@ procedure main()
     write(map("", "abcdef", "!@#$%^"));
     write(map("abcdef", "aa", "bc"));
 end
-#------------------------------------------------------------------- 31 mathfunc
+#------------------------------------------------------------------- 35 mathfunc
 #SRC: JCON
 
 #  test math functions including argument coercion
@@ -2908,7 +3038,43 @@ procedure r(v)
    else
       return integer(v * 1000 - 0.5) / 1000.0;
 end
-#--------------------------------------------------------------------- 32 mffsol
+#-------------------------------------------------------------------- 36 meander
+#SRC: V9SAM
+
+#
+#          M E A N D E R I N G   S T R I N G S
+#
+
+#  This main procedure accepts specifications for meandering strings
+#  from standard input with the alphabet separated from the length by
+#  a colon.
+
+procedure main()
+   local line, alpha, n;
+   while line := read() do $(
+      line ? if $(
+         alpha := tab(upto(':')) &
+         move(1) &
+         n := integer(tab(0))
+         $)
+         then write(meander(alpha,n)) 
+         else stop("*** erroneous input ***")
+      $);
+end
+
+procedure meander(alpha,n)
+   local result, t, i, c, k;
+   i := k := *alpha;
+   t := n-1;
+   result := repl(alpha$<1$>,t);
+   while c := alpha$<i$> do $(
+      if find(result$<-t:0$> || c,result)
+      then i -:= 1
+      else $(result ||:= c; i := k$)
+      $);
+   return result;
+end
+#--------------------------------------------------------------------- 37 mffsol
 #SRC: V9GEN
 
 ##  mffsol.icn -- show solution graphically in mff format
@@ -3025,7 +3191,7 @@ procedure newcolor()
 	if lum > 96 then return
     };
     end
-#--------------------------------------------------------------------- 33 mindfa
+#--------------------------------------------------------------------- 38 mindfa
 #SRC: V9GEN
 
 ### mindfa -- minimize a DFA
@@ -3242,7 +3408,7 @@ local l,t1,t2;
    if *l = 0 then fail;
    return l;
 end
-#----------------------------------------------------------------------- 34 misc
+#----------------------------------------------------------------------- 39 misc
 #SRC: JCON
 
 record message(who,gap,what)
@@ -3371,7 +3537,7 @@ procedure nullsuspend()
    suspend;
    suspend;
 end
-#---------------------------------------------------------------------- 35 nargs
+#---------------------------------------------------------------------- 40 nargs
 #SRC: JCON
 
 #  check return values from args()
@@ -3470,7 +3636,7 @@ end
 procedure nargs(p, s)
    write(right(args(p),3), " ", s);
 end
-#-------------------------------------------------------------------- 36 numeric
+#-------------------------------------------------------------------- 41 numeric
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -3665,7 +3831,7 @@ procedure main()
    p21();
 end
 
-#--------------------------------------------------------------------- 37 others
+#--------------------------------------------------------------------- 42 others
 #SRC: V9GEN
 
 
@@ -3766,7 +3932,7 @@ procedure wordcount(n)
    every i := 1 to *x - 1 by 2 do
       write(left(x[i],n),x[i + 1]);
 end
-#---------------------------------------------------------------------- 38 parse
+#---------------------------------------------------------------------- 43 parse
 #SRC: JCON
 
 # test grouping of various operators
@@ -3788,7 +3954,51 @@ end
 procedure g(x)
 	return x+2;
 end
-#--------------------------------------------------------------------- 39 primes
+#--------------------------------------------------------------------- 44 prefix
+#SRC: V9SAM
+
+#
+#          I N F I X - T O - P R E F I X   C O N V E R S I O N
+#
+
+#  This program accepts infix expressions from standard input and
+#  writes the corresponding prefix expressions to standard output.
+
+procedure main()
+   while write(prefix(read()));
+end
+
+procedure prefix(s)
+   s := strip(s);
+   return lassoc(s,'+-' | '*/') | rassoc(s,'^') | s;
+end
+
+procedure strip(s)
+   while s ? (="(" & s <- tab(bal(')')) & pos(-1));
+   return s;
+end
+
+procedure lassoc(s,c)
+   local j;
+   s ? every j := bal(c);
+   return form(s,\j);
+end
+
+procedure rassoc(s,c)
+   local j;
+   return form(s,s ? bal(c));
+end
+
+procedure form(s,k)
+   local a1, a2, op;
+   s ? $(
+      a1 := tab(k);
+      op := move(1);
+      a2 := tab(0)
+      $);
+   return op || "(" || prefix(a1) || "," || prefix(a2) || ")";
+end
+#--------------------------------------------------------------------- 45 primes
 #SRC: JCON
 
 # a simple and slow prime number generator
@@ -3801,7 +4011,140 @@ procedure main()
       write(i)
    };
 end
-#--------------------------------------------------------------------- 40 queens
+#-------------------------------------------------------------------- 46 profsum
+#SRC: APP
+
+#  profsum -- read and summarize profiling data from "java -prof"
+#
+#  usage:  profsum [-t] [file]	-- typically: profsum java.prof
+#
+#	-t	sort on total time instead of time in method
+#
+#  3-jul-97/gmt
+#  5-jun-98/gmt
+
+
+
+record method(name, ncalls, tself, tcalled, tlocal)
+
+global ptab
+
+
+
+procedure main(args)
+   local f, line, p, l, tlocal, ttotal, pctlocal, pcttotal, sorttotal;
+
+   if args[1] == "-t" then
+      sorttotal := get(args);
+
+   if *args > 0 then
+      f := open(args[1]) | stop(&progname, ": can't open ", args[1])
+   else
+      f := &input;
+
+   while line := read(f) do line ? {
+      if ="count" then
+          next;
+      if not any(&digits) then
+          break;
+      accumulate()
+      };
+
+   l := [];
+   ttotal := 0;
+   every p := !ptab do {
+      p.tlocal := p.tself - p.tcalled;
+      if p.tlocal > 0 then
+         ttotal +:= p.tlocal;
+      put(l, p)
+   };
+
+   if \sorttotal then
+      l := sortf(l, 3)
+   else
+      l := sortf(l, 5);
+
+   write("  calls  totaltime   inmethod  method");
+
+   while p := pull(l) do {
+      if p.tlocal > 0 then
+	 pctlocal := (100 * p.tlocal + ttotal / 2) / ttotal
+      else
+	 pctlocal := (100 * p.tlocal - ttotal / 2) / ttotal;
+      pcttotal := ((100 * p.tself) + (ttotal / 2)) / ttotal;
+      write(
+	 pad(p.ncalls, 7),
+	 pad(p.tself, 7), " ",
+         pad(pcttotal, 2), "%",
+	 pad(p.tlocal, (if pcttotal = 100 then 6 else 7)), " ",
+         pad(pctlocal, 2), "%",
+	 "  ",
+	 p.name);
+      };
+
+end
+
+
+
+procedure lookup(s)
+   local p;
+   initial ptab := table();
+
+   if p := \ptab[s] then
+      return p
+   else
+      return ptab[s] := method(s, 0, 0, 0);
+end
+
+
+
+procedure accumulate()
+   local count, caller, callee, time, p, q;
+
+   count := integer(tab(many(&digits)));
+   tab(many(' '));
+   callee := tab(upto(' '));
+   tab(many(' '));
+   caller := tab(upto(' '));
+   if caller ||:= =" caller" then
+      caller ||:= tab(upto(' '));
+   tab(many(' '));
+   time := integer(tab(many(&digits)));
+
+   caller := fixname(caller);
+   callee := fixname(callee);
+
+   p := lookup(callee);
+   p.tself +:= time;
+   p.ncalls +:= count;
+
+   q := lookup(caller);
+   q.tcalled +:= time;
+
+   return;
+end
+
+
+
+procedure fixname(s)
+   s ? {
+      # strip "meaningless" prefix
+      ="jcon/" | (="java/" & tab(upto('/') + 1)) | (="p_l$" & tab(upto('$')));
+      return tab(0)
+   };
+end
+
+
+
+#  pad(s, n) -- pad string to length n, never truncating
+
+procedure pad(s, n)
+   if *s < n then
+      return right(s, n)
+   else
+      return s;
+end
+#--------------------------------------------------------------------- 47 queens
 #SRC: IPL
 
 ############################################################################
@@ -3900,7 +4243,7 @@ procedure show()
       };
    write();
 end
-#---------------------------------------------------------------------- 41 radix
+#---------------------------------------------------------------------- 48 radix
 #SRC: V9/201909
 #  radix.icn -- test radix conversion in linker vs runtime
 
@@ -3964,7 +4307,7 @@ procedure try(s, i)
 	else
 		write(image(s), ": got ", j, ", but expected ", i);
 end
-#--------------------------------------------------------------------- 42 random
+#--------------------------------------------------------------------- 49 random
 #SRC: JCON
 
 #  test of random selection
@@ -4024,7 +4367,7 @@ procedure rtest()
 #   write(right(&random,10), "  T  ", ?T)
    return;
 end
-#--------------------------------------------------------------------- 43 recent
+#--------------------------------------------------------------------- 50 recent
 #SRC: V9GEN
 
 procedure main ()
@@ -4317,7 +4660,38 @@ procedure same (a, b)
 	if a[i] ~=== b[i] then fail;
     return;
     end
-#--------------------------------------------------------------------- 44 record
+#--------------------------------------------------------------------- 51 recogn
+#SRC: V9SAM
+
+#
+#          C F L   R E C O G N I T I O N
+#
+
+#  This program takes strings from standard input and determines
+#  whether or not they are sentences in the language defined by <s>.
+
+procedure main()
+   local line;
+   while line := read() do
+      if recogn(s,line) then write("accepted") else write("rejected");
+end
+
+procedure recogn(goal,text)
+   return text ? (goal() & pos(0));
+end
+
+#  <s> ::= a <s> | <t> b | c
+
+procedure s()
+   suspend (="a" || s()) | (t() || ="b") | ="c";
+end
+
+#  <t> ::= d <s> d | e | f
+
+procedure t()
+   suspend (="d" || s() || ="d") | ="e" | ="f";
+end
+#--------------------------------------------------------------------- 52 record
 #SRC: JCON
 
 record simple(f)
@@ -4361,7 +4735,7 @@ procedure main()
    every !b +:= 70;
    every writes(" ", !a | !b | "\n");
 end
-#---------------------------------------------------------------------- 45 right
+#---------------------------------------------------------------------- 53 right
 #SRC: JCON
 
 procedure main()
@@ -4393,7 +4767,33 @@ procedure main()
    write(right("stu", 5, "<>"));
    write(right("vwx", 6, "<>"));
 end
-#----------------------------------------------------------------------- 46 scan
+#---------------------------------------------------------------------- 54 roman
+#SRC: V9SAM
+
+#
+#          R O M A N   N U M E R A L S
+#
+
+#  This program takes Arabic numerals from standard input and writes
+#  the corresponding Roman numerals to standard outout.
+
+procedure main()
+   local n;
+   while n := read() do
+      write(roman(n) | "cannot convert");
+end
+
+procedure roman(n)
+   local arabic, result;
+   static equiv;
+   initial equiv := $<"","I","II","III","IV","V","VI","VII","VIII","IX"$>;
+   integer(n) > 0 | fail;
+   result := "";
+   every arabic := !n do
+      result := map(result,"IVXLCDM","XLCDM**") || equiv$<arabic+1$>;
+   if find("*",result) then fail else return result;
+end
+#----------------------------------------------------------------------- 55 scan
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -4455,7 +4855,7 @@ procedure main()
    p4();
 end
 
-#---------------------------------------------------------------------- 47 scan1
+#---------------------------------------------------------------------- 56 scan1
 #SRC: JCON
 
 procedure main()
@@ -4540,7 +4940,7 @@ procedure main()
       every writes(" ", "upprs?skips" | upto(skips) | "\n")
       };
 end
-#---------------------------------------------------------------------- 48 scan2
+#---------------------------------------------------------------------- 57 scan2
 #SRC: JCON
 
 # test maintenance of scanning environments.
@@ -4592,7 +4992,7 @@ procedure foo()
 	"zxc" ? suspend upto(&lcase);
 	suspend upto(&lcase);
 end
-#----------------------------------------------------------------------- 49 sets
+#----------------------------------------------------------------------- 58 sets
 #SRC: JCON
 
 # set test
@@ -4674,7 +5074,7 @@ procedure wset(label, S)
    write();
    return;
 end
-#---------------------------------------------------------------------- 50 sieve
+#---------------------------------------------------------------------- 59 sieve
 #SRC: V9SAM
 
 #
@@ -4697,7 +5097,7 @@ procedure main(args)
    # write("The primes are:")
    # every write(right(!primes,*limit + 1))
 end
-#-------------------------------------------------------------------- 51 sorting
+#-------------------------------------------------------------------- 60 sorting
 #SRC: JCON
 
 # test sorting and copying
@@ -4932,7 +5332,7 @@ procedure wsortf(L, n)
       };
    return;
 end
-#-------------------------------------------------------------------- 52 statics
+#-------------------------------------------------------------------- 61 statics
 #SRC: JCON
 
 procedure main()
@@ -4959,7 +5359,7 @@ procedure p()
    write(c);
 
 end
-#--------------------------------------------------------------------- 53 string
+#--------------------------------------------------------------------- 62 string
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -5091,7 +5491,7 @@ end
 
 global s
 
-#-------------------------------------------------------------------- 54 string1
+#-------------------------------------------------------------------- 63 string1
 #SRC: JCON
 
 # string test -- including operations on string *constants*
@@ -5146,7 +5546,7 @@ procedure main()
    write("c5: ", image(3.14 || 159));
    write("c6: ", image('abc' || 'def'));
 end
-#--------------------------------------------------------------------- 55 struct
+#--------------------------------------------------------------------- 64 struct
 #SRC: V9GEN
 
 record array(a,b,c,d,e,f,g)
@@ -5351,7 +5751,7 @@ end
 
 global s, t, x, r
 global a, a1, a2, a3, a4
-#-------------------------------------------------------------------- 56 subjpos
+#-------------------------------------------------------------------- 65 subjpos
 #SRC: JCON
 
 procedure main()
@@ -5434,7 +5834,7 @@ procedure ws();	# write state of &setpos and &subject
    write("  &pos=", image(&pos), "   &subject=", image(&subject));
    return;
 end
-#------------------------------------------------------------------ 57 substring
+#------------------------------------------------------------------ 66 substring
 #SRC: JCON
 
 # string subscripting test
@@ -5500,7 +5900,7 @@ procedure main()
    every s[2:4] := !"456" do { write("Q ", s); s := "klmno" };
    
 end
-#---------------------------------------------------------------------- 58 table
+#---------------------------------------------------------------------- 67 table
 #SRC: JCON
 
 # table test
@@ -5598,7 +5998,7 @@ procedure tdump(label, T)
    write();
    return;
 end
-#----------------------------------------------------------------------- 59 trim
+#----------------------------------------------------------------------- 68 trim
 #SRC: JCON
 
 procedure main()
@@ -5613,7 +6013,7 @@ procedure main()
     write(image(trim("", ' ')));
     write(image(trim("")));
 end
-#------------------------------------------------------------------------ 60 var
+#------------------------------------------------------------------------ 69 var
 #SRC: V9GEN
 
 procedure main(a)
@@ -5682,4 +6082,31 @@ procedure recurse(a,b);	# to build up some context for display()
       write(repl('-',70))
       };
    return;
+end
+#-------------------------------------------------------------------- 70 wordcnt
+#SRC: V9SAM
+
+#
+#          W O R D   C O U N T I N G
+#
+
+#  This program tabulates the words in standard input and writes the
+#  results with the words in a column 20 characters wide.  The definition
+#  of a "word" is naive.
+
+procedure main()
+   wordcount(20);
+end
+
+procedure wordcount(n)
+   local t, line, x, i;
+   static letters;
+   initial letters := &lcase ++ &ucase;
+   t := table(0);
+   while line := read() do
+      line ? while tab(upto(letters)) do
+         t$<tab(many(letters))$> +:= 1;
+   x := sort(t,3);
+   every i := 1 to *x - 1 by 2 do
+      write(left(x$<i$>,n),x$<i + 1$>);
 end
