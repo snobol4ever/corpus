@@ -1,12 +1,17 @@
-# UNGRADABLE.tsv -- dotnet: shipped, ruled UNGRADABLE by the ORACLE's own behavior, never ours.
-# Columns: name<TAB>CLASS<TAB>reason (lib_inventory.sh's documented, gate-tested shape).
-# The five BOM entries and chap7 are measured in test_snobol4_dotnet_suite.sh's own header/UNSCR loop.
-1brc.sno	ORACLE_REFUSES	sbl -bf halts at line 56 with ERROR 121 -- len argument is negative or too large; a graceful fatal report (rc=0), not a completed run
-asgn1.sno	ORACLE_REFUSES	sbl -bf halts at line 5 with ERROR 038 -- goto undefined label; a graceful fatal report (rc=0), not a completed run
-expr_parser_stub.sno	ORACLE_REFUSES	sbl -bf halts at line 20 with ERROR 248 -- attempted redefinition of system function; a graceful fatal report (rc=0), not a completed run
-chap7.sno	CONTAINER_OR_LIBRARY	a textbook chapter's worth of separate example programs concatenated into one file (2 top-level END statements), not a single gradable program; the oracle silently runs only the first chunk rather than refusing the file
-SourceLines001.sno	ORACLE_REFUSES	carries a UTF-8 BOM at byte 0; sbl -bf misreads it as part of the first label and SIGSEGVs or halts with a parse-time fatal before finishing a normal report
-SourceLines002.sno	ORACLE_REFUSES	carries a UTF-8 BOM at byte 0; sbl -bf misreads it as part of the first label and SIGSEGVs or halts with a parse-time fatal before finishing a normal report
-SourceLines003.sno	ORACLE_REFUSES	carries a UTF-8 BOM at byte 0; sbl -bf misreads it as part of the first label and SIGSEGVs or halts with a parse-time fatal before finishing a normal report
-Test.sno	ORACLE_REFUSES	carries a UTF-8 BOM at byte 0; sbl -bf misreads it as part of the first label and SIGSEGVs or halts with a parse-time fatal before finishing a normal report
-Test2.sno	ORACLE_REFUSES	carries a UTF-8 BOM at byte 0; sbl -bf misreads it as part of the first label and SIGSEGVs or halts with a parse-time fatal before finishing a normal report
+# UNGRADABLE.tsv -- dotnet: the lockdown bucket. MIRRORS OUTSIDE_SPITBOL_BASELINE.tsv beside it ROW FOR
+# ROW; the runner compares the two every run and says so aloud when they drift. That file is THE RECORD and
+# carries the source check; this one keeps the four inventory numbers summing to shipped. Edit them together.
+# Rewritten coo 2026-09-08 from the record; the reasons were already oracle-side and are kept, with the
+# source check added.
+# ⛔ Every reason here is ORACLE-SIDE ONLY. lib_inventory.sh REFUSES a reason that names our own compiler,
+# and it reads the WHOLE FILE including comments, so even a rule cited by title can trip it.
+# Columns: name <TAB> REASON <TAB> evidence.
+1brc.sno	ORACLE_REFUSES	does not run in SPITBOL: ERROR 121 -- len argument is negative or too large, 1brc.sno(56), a graceful fatal report at rc=0; source checked 2026-09-08 (coo): stmt 56 `fmt LEN(SIZE(v) - 1) . x REM . d = x '.' d          :(RETURN)` -- LEN is handed SIZE(v)-1, which is -1 when v is the empty string, and SPITBOL treats a negative LEN as fatal rather than as a pattern that simply fails.
+asgn1.sno	ORACLE_REFUSES	does not run in SPITBOL: ERROR 038 -- goto undefined label, asgn1.sno(5), a graceful fatal report at rc=0; source checked 2026-09-08 (coo): stmt 5 `INPUT(.words, 3, "words.txt")                         :F(error)` -- the failure goto names label `error`, which the program never defines, so SPITBOL stops at the goto rather than at the INPUT.
+expr_parser_stub.sno	ORACLE_REFUSES	does not run in SPITBOL: ERROR 248 -- attempted redefinition of system function, expr_parser_stub.sno(20), a graceful fatal report at rc=0; source checked 2026-09-08 (coo): stmt 20 `DEFINE('ITEM()')` -- the program defines a function named ITEM, which collides with a name SPITBOL already carries; the same collision class as the DATA-prototype accessors in spitbol_testpgms test6 and test7.
+SourceLines001.sno	ORACLE_REFUSES	does not run in SPITBOL: the file opens with a UTF-8 BOM, SourceLines001.sno(1); source checked 2026-09-08 (coo): stmt 1 begins with bytes ef bb bf before any SNOBOL4 text -- sbl -bf reads those three bytes as part of the first label and dies at parse time, so the oracle never reaches the program.
+SourceLines002.sno	ORACLE_REFUSES	does not run in SPITBOL: the file opens with a UTF-8 BOM, SourceLines002.sno(1); source checked 2026-09-08 (coo): stmt 1 begins with bytes ef bb bf before any SNOBOL4 text -- same parse-time death as SourceLines001; the SNOBOL4 after the BOM is never read.
+SourceLines003.sno	ORACLE_REFUSES	does not run in SPITBOL: the file opens with a UTF-8 BOM, SourceLines003.sno(1); source checked 2026-09-08 (coo): stmt 1 begins with bytes ef bb bf before any SNOBOL4 text -- same parse-time death as SourceLines001.
+Test.sno	ORACLE_REFUSES	does not run in SPITBOL: the file opens with a UTF-8 BOM, Test.sno(1); source checked 2026-09-08 (coo): stmt 1 begins with bytes ef bb bf before any SNOBOL4 text -- same parse-time death as SourceLines001.
+Test2.sno	ORACLE_REFUSES	does not run in SPITBOL: the file opens with a UTF-8 BOM, Test2.sno(1); source checked 2026-09-08 (coo): stmt 1 begins with bytes ef bb bf before any SNOBOL4 text -- same parse-time death as SourceLines001.
+chap7.sno	CONTAINER_OR_LIBRARY	does not run in SPITBOL as one program: the file carries 2 top-level END statements, chap7.sno; source checked 2026-09-08 (coo): `grep -c '^[[:space:]]*END'` reads 2 -- a textbook chapter's worth of separate example programs concatenated into one file, so sbl -bf stops at the first END and the rest is never a program. Not an ORACLE_REFUSES: the oracle behaves correctly, the file is simply not a single program.
