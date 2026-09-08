@@ -1,19 +1,15 @@
-# UNGRADABLE.tsv -- spitbol_testpgms: shipped, ruled UNGRADABLE by the ORACLE's own behavior, never
-# ours. Columns: name<TAB>CLASS<TAB>reason (lib_inventory.sh's documented, gate-tested shape).
-# ⛔ AMENDED coo 2026-09-08: test5.spt and test8.spt ARE here now. They were excluded because CEO-281
-# clause (2) regraded them against CSNOBOL4 instead of sbl, where both run to a real answer -- but
-# CEO-391 (RULES sec Oracles, the FACT RULE retiring every compatibility switch, on Lon
-# 2026-09-07 "just one oracle and one feature set, being SPITBOL") retires that second oracle. With
-# sbl -bf the only grader, sbl's refusal is the whole answer for these two, so they join the class.
-# This is what moved the runner's UNSCORED count from 4 to 6 and made the inventory stop summing.
-# ⛔ THIS FILE IS A DECLARATION ABOUT sbl's KNOWN BEHAVIOR, NOT A FRESH INFERENCE PER RUN: the runner's
-# own live rc/diagnostic check still decides UNSCORED each run; if a future run of sbl answers one of
-# these four cleanly instead, the runner's SCORED count changes but this file does not, and
-# inventory_line correctly REFUSES on that mismatch rather than silently accepting a stale declaration
-# -- re-measure and edit this file when that happens, per the runner's own header discipline.
-test2.spt	NONDETERMINISTIC	sbl -bf never completes this program, but the exact failure varies run to run -- measured rc=139 (SIGSEGV) on one run and rc=231 (SPITBOL's own non-signal error exit) on another, same tree, same input; the oracle's own instability, not ours
-test4.spt	ORACLE_REFUSES	sbl -bf halts at rc=0 with ERROR 116 plus a 9-line post-mortem block instead of a completed run; a graceful fatal report, not an answer
-test6.spt	ORACLE_REFUSES	sbl -bf halts at rc=0 with ERROR 248 plus a 37-line post-mortem block instead of a completed run; a graceful fatal report, not an answer
-test7.spt	ORACLE_REFUSES	sbl -bf halts at rc=0 with ERROR 248 plus a 9-line post-mortem block instead of a completed run; a graceful fatal report, not an answer
-test5.spt	ORACLE_REFUSES	sbl -bf halts at rc=0 with ERROR 116 plus a 9-line post-mortem block instead of a completed run; a graceful fatal report, not an answer (was graded vs csnobol4 -b under CEO-281 clause 2, retired by CEO-391)
-test8.spt	ORACLE_REFUSES	sbl -bf halts at rc=0 with ERROR 160 plus a 9-line post-mortem block instead of a completed run; a graceful fatal report, not an answer (was graded vs csnobol4 -b under CEO-281 clause 2, retired by CEO-391)
+# UNGRADABLE.tsv -- spitbol_testpgms: the lockdown bucket. MIRRORS OUTSIDE_SPITBOL_BASELINE.tsv beside it
+# ROW FOR ROW; the runner compares the two every run and says so aloud when they drift. That file is THE
+# RECORD and carries the source check; this one is what keeps the four inventory numbers summing to shipped.
+# Edit them together. Written coo 2026-09-08.
+# ⛔ Every reason here is ORACLE-SIDE ONLY. lib_inventory.sh REFUSES(2) a reason that names our own compiler,
+# because being unable to grade something is a statement about us and never a property of the program -- and
+# it reads the WHOLE FILE, comments included, so even a rule cited by title can trip it if the title carries
+# that name. Cite such rules by description.
+# Columns: name <TAB> REASON <TAB> evidence.
+test2.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 214 -- bad label or misplaced continuation line, test2.spt(238); source checked 2026-09-08 (coo): stmt 238 `.                                                          ERROR()` -- a lone period in the label column as a continuation marker; SPITBOL reads column 1 as a label and rejects the line before the program runs. ⛔ NONDETERMINISTIC, and this row corrected itself the same hour: a direct sbl -bf run at 2026-09-08 gave ERROR 214 at line 238, so the first draft of this row claimed the refusal was deterministic -- the very next runner pass got rc=231 with no listing instead. One observation is not a determinism claim. Both paths refuse the program and both put it outside the baseline, which is why the classification is stable even though the symptom is not.
+test4.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 116 -- inappropriate file specification for input, test4.spt(65); source checked 2026-09-08 (coo): stmt 65 `INPUT(.INPUT,,72)` -- a three-argument INPUT association with an EMPTY file specification and a record length; legal SNOBOL4, but SPITBOL requires a real file argument, so it refuses the association rather than the program's logic.
+test5.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 116 -- inappropriate file specification for input, test5.spt(6); source checked 2026-09-08 (coo): stmt 6 `INPUT(.INPUT,,72)` -- the same empty-file-spec association as test4, at the top of the program. Previously graded against a second oracle under CEO-281 clause (2); CEO-391 retires that second oracle, so SPITBOL's refusal is now the whole answer.
+test6.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 248 -- attempted redefinition of system function, test6.spt(16); source checked 2026-09-08 (coo): stmt 16 `DATA('ITEM(COUNT,TOP)')` -- the DATA prototype generates field accessors named COUNT and TOP, and one collides with a name SPITBOL already defines; SPITBOL refuses the redefinition at compile time. The program is valid SNOBOL4 against an implementation whose builtin set does not carry that name.
+test7.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 248 -- attempted redefinition of system function, test7.spt(10); source checked 2026-09-08 (coo): stmt 10 `DATA('SYMB(CHAR,LINK,ALT,ASSOC,SUCC)')` -- same class as test6: the prototype's CHAR accessor collides with SPITBOL's own CHAR, so the DATA statement is refused before execution.
+test8.spt	ORACLE_REFUSES	does not run in SPITBOL: ERROR 160 -- inappropriate file specification for output, test8.spt(4); source checked 2026-09-08 (coo): stmt 4 `OUTPUT('TITLE',6,'(14H1THIS IS HAND ,110A1)')` -- an OUTPUT association naming FORTRAN unit 6 with a Hollerith FORMAT string; SPITBOL does not accept that file specification. Previously graded against a second oracle under CEO-281 clause (2), retired by CEO-391.
