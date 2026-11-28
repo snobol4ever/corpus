@@ -13773,6 +13773,18 @@ t { my $msg = "hello"; my class Foo { method Str { $msg } }; say Foo.new.Str; }
 hello
 ```
 
+## exceptions__a_hyperop_on_lists_of_unequal_length_is_x_hyperop_nondwim
+
+```Raku
+class C { has $.x is required }; try C.new; say $!.^name;
+my @a = 1,2; my @b = 1,2,3; try { my @c = @a >>+<< @b }; say $!.^name;
+```
+
+```stdout
+X::Attribute::Required
+X::HyperOp::NonDWIM
+```
+
 ## exceptions__k11
 
 ```Raku
