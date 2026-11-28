@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=1715 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=74 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,69
+# shape: entries=1716 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=74 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,70
 entry	part	cluster	shells
 emitter_refusal__unicode_e_is_the_constant_e	chunk:17	family:emitter_refusal	
 ladder__rung00_hello	chunk:01	family:ladder	
@@ -1082,6 +1082,7 @@ join_range_array_9	chunk:11	feat:join	join range_op sigil_array
 ladder__rung029_quote_qw_no_interpolation	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 ladder__rung02_arith_prefix_plus_counts_a_scalar_or_hash_element_that_holds_an_array_or_hash	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 ladder__rung04_arrays_a_hole_in_an_array_is_the_empty_string_in_str_join_and_interpolation_but_any_in_gist	chunk:11	feat:join	join sigil_array string_concat
+ladder__rung04_arrays_a_sequence_seeded_by_an_array_reads_the_seed_as_it_pulls	chunk:15	feat:range_op	range_op sigil_array
 ladder__rung04_arrays_the_numeric_methods_of_an_array_a_list_and_a_hash_answer_the_element_count	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 ladder__rung05_hashes_a_hash_assignment_as_the_last_statement_of_a_block_is_kept	chunk:09	feat:sigil_hash	if sigil_hash sub
 ladder__rung06_control_a_with_or_without_modifier_inside_parentheses_yields_empty_when_it_does_not_hold	chunk:06	feat:sigil_array	say sigil_array
@@ -1400,7 +1401,7 @@ ladder__rung15_blocks_a_my_declaration_without_a_value_keeps_what_a_begin_check_
 ladder__rung07_subs_a_literal_passed_to_an_is_rw_parameter_throws_x_parameter_rw	chunk:10	feat:try	sigil_array sub try
 exceptions__a_qualified_private_call_with_trust_reaches_the_method	chunk:06	feat:has	has method range_op
 ladder__rung02_arithmetic_rat_smartmatch_truthiness_function_forms_and_type_checks	chunk:10	feat:smartmatch	say smartmatch string_concat
-ladder__rung07_subs_a_sub_declared_in_a_module_is_called_and_referenced_by_its_qualified_name_and_through_our	chunk:16	feat:our	our string_concat sub
+ladder__rung07_subs_a_sub_declared_in_a_module_is_called_and_referenced_by_its_qualified_name_and_through_our	chunk:17	feat:our	our string_concat sub
 ladder__rung14_roles_a_role_body_lexical_and_a_type_capture_as_the_target_of_new_are_read_by_its_methods	chunk:12	feat:method	method string_concat
 sub_range_say_replace_1	chunk:15	feat:range_op	range_op say sub
 ladder__rung12_exceptions_a_die_in_the_condition_of_if_or_unless_aborts_the_statement	chunk:15	feat:unless	if try unless
@@ -1509,7 +1510,7 @@ sub_junction_say_replace_1	chunk:16	feat:junction	if junction say sub
 ladder__rung03_strings_the_method_assign_form_inside_an_expression_stores_and_yields_the_new_value	chunk:14	feat:string_concat	say sigil_array string_concat sub
 ladder__rung04_arrays_push_unshift_append_prepend_splice_shift_and_pop_on_a_number_die_and_push_of_an_array_literal_lives	chunk:10	feat:try	for for_with_say sigil_array try
 ladder__rung01_variables_a_coercion_type_on_a_variable_or_a_parameter_converts_the_value_it_is_given	chunk:10	feat:smartmatch	regex smartmatch string_concat sub
-when_while_replace_1	chunk:15	feat:unless	if unless when while
+when_while_replace_1	chunk:16	feat:unless	if unless when while
 ladder__rung02_arithmetic_power_assigned_and_compound_assigned	chunk:13	feat:sub_with_return	return sigil_array sub sub_with_return
 sub_for_say_replace_1	chunk:07	feat:for_with_say	for for_with_say say sub
 ladder__rung13_classes_an_rw_accessor_takes_compound_assignment_and_increment_and_a_readonly_one_dies	chunk:10	feat:try	has string_concat try
