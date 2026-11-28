@@ -642,6 +642,20 @@ say "";
 4
 ```
 
+## hyper_prefix__a-hyper-prefix-applies-to-each-element
+
+```Raku
+say ^«(2,1);
+say words ^«(2,1);
+say -« (1,2,3);
+```
+
+```stdout
+(^2 ^1)
+(0 1 0)
+(-1 -2 -3)
+```
+
 ## ladder__rung01_variables_the_finish_pod_variable_holds_the_text_after_the_marker
 
 ```Raku
