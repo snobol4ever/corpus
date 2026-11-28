@@ -3445,6 +3445,17 @@ class Cat { }
 (Cat)
 ```
 
+## exceptions__k9
+
+```Raku
+use MONKEY-SEE-NO-EVAL; class Foo { }
+try EVAL ｢new Foo｣; say $!.^name;
+```
+
+```stdout
+X::Obsolete
+```
+
 ## hash_13
 
 ```Raku
