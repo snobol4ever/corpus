@@ -7430,6 +7430,17 @@ use MONKEY-SEE-NO-EVAL; try EVAL ｢T.new!T::p｣; say $!.^name;
 X::Method::Private::Permission
 ```
 
+## exceptions__k8
+
+```Raku
+subset Digit of Int where ^10;
+use MONKEY-SEE-NO-EVAL; try EVAL ｢my Digit $x = 10｣; say $!.^name;
+```
+
+```stdout
+X::TypeCheck::Assignment
+```
+
 ## hash_15
 
 ```Raku
