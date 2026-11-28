@@ -308,6 +308,7 @@ test_stmt_pfx_react	chunk:04	feat:say	say
 test_try_basic	chunk:10	feat:try	try
 c_site__slip_coerces_its_arguments_into_a_slip	chunk:04	feat:say	say
 exceptions__a_compile_time_sorry_is_thrown_in_an_x_comp_group	chunk:10	feat:try	try
+exceptions__k6	chunk:10	feat:try	try
 ladder__rung01_variables_no_strict_declares_a_hash_that_is_only_read	chunk:09	feat:sigil_hash	sigil_hash
 ladder__rung01_variables_no_strict_declares_an_array_that_is_only_read_inside_a_block	chunk:05	feat:sigil_array	sigil_array
 ladder__rung027_quote_q_plain_spaced	chunk:02	family:ladder	

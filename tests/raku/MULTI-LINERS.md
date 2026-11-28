@@ -1959,6 +1959,17 @@ try EVAL ｢1__0｣; say $!.^name, " ", $!.sorrows[0].message;
 X::Comp::Group Only isolated underscores are allowed inside numbers
 ```
 
+## exceptions__k6
+
+```Raku
+spurt "k6a", "x"; spurt "k6b", "";
+try "k6a".IO.copy("k6b", :createonly); say $!.^name; unlink "k6a", "k6b";
+```
+
+```stdout
+X::IO::Copy
+```
+
 ## ladder__rung01_variables_no_strict_declares_a_hash_that_is_only_read
 
 ```Raku
