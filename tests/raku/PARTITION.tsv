@@ -846,6 +846,7 @@ ladder__rung18_two_arg_block	chunk:15	feat:sort	sigil_array sort
 ladder__rung18_two_arg_block_reduce_concat	chunk:13	feat:string_concat	sigil_array string_concat
 ladder__rung18_two_arg_block_sort_string	chunk:15	feat:sort	sigil_array sort
 ladder__rung19_block_methcall_sort_by_key	chunk:15	feat:sort	sigil_array sort
+meth_hyper_range_named_adverbs__hyper-on-a-range-with-named-adverbs	chunk:14	feat:map	map range_op say
 mixin__but_with_an_anonymous_role	chunk:11	feat:method	method
 multi_2	chunk:12	feat:multi	multi return
 parser__bare_ident_expr	chunk:04	feat:say	say
