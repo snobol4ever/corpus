@@ -11212,6 +11212,17 @@ say ~@o; say @o.join("-"); say "[@o[]]"; say @o.gist;
 [(Any) (Any) x]
 ```
 
+## ladder__rung04_arrays_a_sequence_seeded_by_an_array_reads_the_seed_as_it_pulls
+
+```Raku
+my @p = 2, 3, 5, -> $n is copy { repeat { $n += 2 } until $n %% none @p ... { $_ * $_ >= $n }; $n } ... *;
+say @p[^10];
+```
+
+```stdout
+(2 3 5 7 11 13 17 19 23 29)
+```
+
 ## ladder__rung04_arrays_the_numeric_methods_of_an_array_a_list_and_a_hash_answer_the_element_count
 
 ```Raku
