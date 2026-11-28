@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=1706 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=73 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,60
+# shape: entries=1709 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=74 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,63
 entry	part	cluster	shells
 emitter_refusal__unicode_e_is_the_constant_e	chunk:17	family:emitter_refusal	
 ladder__rung00_hello	chunk:01	family:ladder	
@@ -147,6 +147,7 @@ simple_assign_45	chunk:03	family:smoke
 simple_program_12	chunk:03	family:smoke	
 simple_program_22	chunk:03	family:smoke	
 simple_program_38	chunk:03	family:smoke	
+hyper_prefix__a-hyper-prefix-applies-to-each-element	chunk:17	family:hyper_prefix	
 ladder__rung01_variables_the_finish_pod_variable_holds_the_text_after_the_marker	chunk:01	family:ladder	
 ladder__rung026_lit_radix_bigint	chunk:01	family:ladder	
 ladder__rung026_lit_radix_bracket_list	chunk:01	family:ladder	
@@ -218,7 +219,7 @@ ladder__rung028_quote_qq_guard_literal_sigils	chunk:05	feat:sigil_array	sigil_ar
 ladder__rung03_strings_multi_concat	chunk:13	feat:string_concat	string_concat
 ladder__rung03_strings_the_raku_method_escapes_a_newline_and_the_sigil_characters	chunk:02	family:ladder	
 ladder__rung08_surface_tree_maps	chunk:02	family:ladder	
-ladder__rung09_string_methods_split_method	chunk:16	feat:split	split
+ladder__rung09_string_methods_split_method	chunk:17	feat:split	split
 ladder__rung13_classes_the_compile_time_variable_module_names_the_enclosing_module	chunk:08	feat:sub	sub
 parser__assign_bare	chunk:16	family:parser	
 parser__atom_array	chunk:05	feat:sigil_array	sigil_array
@@ -361,7 +362,7 @@ ladder__rung14_roles_does_ok_asks_the_does_method	chunk:02	family:ladder
 rewrite__rr10_test	chunk:08	feat:sub	sub
 ladder__rung025_kw_nan_nan_is_nan	chunk:04	feat:say	say
 rewrite__rr02_pod	chunk:08	feat:sub	sub
-ladder__rung03_strings_trans_takes_several_pairs_tr_style_strings_with_ranges_and_the_c_d_s_adverbs	chunk:14	feat:range_op	range_op
+ladder__rung03_strings_trans_takes_several_pairs_tr_style_strings_with_ranges_and_the_c_d_s_adverbs	chunk:15	feat:range_op	range_op
 ladder__rung02_arithmetic_rat_exact_with_big_numerators_and_the_64_bit_denominator_limit	chunk:04	feat:say	say
 a_list_of_odd_length_refuses_map_and_a_list_of_pairs_is_a_map	chunk:10	feat:try	say try
 array_30	chunk:05	feat:sigil_array	sigil_array
@@ -384,7 +385,7 @@ hash_11	chunk:09	feat:sigil_hash	sigil_hash
 hash_12	chunk:09	feat:sigil_hash	sigil_hash
 hash_16	core	core	sigil_hash sprintf
 hash_17	core	core	sigil_hash sprintf
-hash_18	chunk:16	feat:sprintf	sigil_hash sprintf
+hash_18	chunk:17	feat:sprintf	sigil_hash sprintf
 hash_6	chunk:09	feat:sigil_hash	sigil_hash
 hash_7	chunk:09	feat:sigil_hash	sigil_hash
 hash_8	chunk:09	feat:sigil_hash	sigil_hash
@@ -645,7 +646,7 @@ ladder__rung942_kw_supply_list_and_name	chunk:02	family:ladder
 proc__run_captures_out	chunk:17	family:proc	
 raku_stdin__stdin_bare_slurp	chunk:17	family:raku_stdin	
 raku_stdin__stdin_get_twice	chunk:17	family:raku_stdin	
-roast_hang__flat_of_a_lazy_list	chunk:14	feat:range_op	range_op say
+roast_hang__flat_of_a_lazy_list	chunk:15	feat:range_op	range_op say
 roast_hang__power_overflow	chunk:10	feat:try	say try
 simple_assign_103	chunk:03	family:smoke	
 simple_assign_104	chunk:03	family:smoke	
@@ -704,7 +705,7 @@ ladder__rung10_given_when_multiple_when	chunk:16	feat:when	given when
 ladder__rung11_junctions	chunk:15	feat:junction	if junction
 ladder__rung11_junctions_all	chunk:15	feat:junction	if junction
 ladder__rung11_junctions_none	chunk:15	feat:junction	if junction
-ladder__rung11_junctions_one	chunk:15	feat:junction	if junction
+ladder__rung11_junctions_one	chunk:16	feat:junction	if junction
 ladder__rung942_kw_supply_tap_runs_the_block_afresh	chunk:02	family:ladder	
 roast_causes__rc09_a_user_candidate_on_a_builtin_infix_is_dispatched	chunk:12	feat:multi	multi return
 simple_assign_108	chunk:03	family:smoke	
@@ -783,7 +784,7 @@ say_58	chunk:04	feat:say	say
 say_60	chunk:04	feat:say	say
 say_79	chunk:04	feat:say	say
 simple_assign_127	chunk:13	feat:string_concat	string_concat
-simple_assign_27	chunk:13	feat:return	return
+simple_assign_27	chunk:14	feat:return	return
 sub_6	chunk:08	feat:sub	sub
 test_seq_op	chunk:15	feat:range_op	range_op sigil_array
 where__a_multi_reads_its_parameter_in_its_where_block	chunk:12	feat:multi	multi sub
@@ -930,20 +931,20 @@ emitter_refusal__a_lexical_is_read_in_a_closure_beside_a_role_that_binds_its_nam
 emitter_refusal__a_routine_reads_an_outer_lexical_another_routine_binds_as_a_parameter	chunk:08	feat:sub	sub
 given_1	chunk:16	feat:given	given
 join_array_16	chunk:10	feat:join	join sigil_array
-join_array_4	chunk:10	feat:join	join sigil_array
-join_array_5	chunk:10	feat:join	join sigil_array
-join_array_6	chunk:10	feat:join	join sigil_array
+join_array_4	chunk:11	feat:join	join sigil_array
+join_array_5	chunk:11	feat:join	join sigil_array
+join_array_6	chunk:11	feat:join	join sigil_array
 ladder__rung028_quote_qq_guard_array_index	chunk:06	feat:sigil_array	sigil_array
 ladder__rung028_quote_qq_guard_escaped_sigils	chunk:06	feat:sigil_array	sigil_array
 ladder__rung07_subs_a_sigilless_parameter_aliases_a_variable_argument	chunk:08	feat:sub	sub
 ladder__rung12_exceptions_a_handled_failure_prints_as_handled_with_its_message	chunk:17	feat:print	print
 ladder__rung16_bool_relops_numeric_context	chunk:04	feat:say	say
-ladder__rung20_paren_group_list	chunk:10	feat:join	join
+ladder__rung20_paren_group_list	chunk:11	feat:join	join
 match_var__a_match_variable_written_in_non_ascii_digits	chunk:09	feat:smartmatch	regex smartmatch string_concat
 multi_1	chunk:12	feat:multi	multi return
 multi_sub_1	chunk:12	feat:multi	multi sub
 roast_hang__lazy_index_list	chunk:15	feat:range_op	range_op sigil_array
-roast_hang__sequence_to_a_range	chunk:15	feat:junction	junction range_op say
+roast_hang__sequence_to_a_range	chunk:16	feat:junction	junction range_op say
 roast_hang__splice_of_a_lazy_array	chunk:15	feat:range_op	range_op sigil_array
 rx_group__a_group_gives_iterations_back	chunk:09	feat:smartmatch	regex smartmatch string_concat
 rx_group__a_star_over_a_group_matches_zero_iterations	chunk:09	feat:smartmatch	regex smartmatch string_concat
@@ -967,10 +968,10 @@ while_5	chunk:14	feat:while	while
 array_say_3	chunk:06	feat:sigil_array	say sigil_array
 array_say_6	chunk:06	feat:sigil_array	say sigil_array
 code_class__the_mro_of_a_declared_class	chunk:14	feat:map	join map
-ladder__rung021_quote_lt_gt_newline	chunk:10	feat:join	join sigil_array
+ladder__rung021_quote_lt_gt_newline	chunk:11	feat:join	join sigil_array
 ladder__rung026_lit_radix_call_variable	chunk:13	feat:string_concat	string_concat
 ladder__rung03_strings	chunk:13	feat:string_concat	string_concat
-ladder__rung04_arrays_slip_method_flattens_into_the_list	chunk:10	feat:join	join sigil_array
+ladder__rung04_arrays_slip_method_flattens_into_the_list	chunk:11	feat:join	join sigil_array
 ladder__rung07_proto_body_runs_around_the_candidate	chunk:12	feat:multi	multi
 ladder__rung07_proto_redispatches_args_as_passed	chunk:12	feat:multi	multi string_concat
 listop__map_and_grep_keep_a_pointy_blocks_signature	chunk:06	feat:sigil_array	sigil_array
@@ -987,7 +988,7 @@ ladder__rung07_proto_wraps_candidates	chunk:12	feat:multi	multi string_concat
 ladder__rung07_spread_a_capture	chunk:12	feat:multi	multi sub
 ladder__rung07_subs_tail_if_false_returns_to_the_caller	chunk:11	feat:if	if sub
 ladder__rung07_subs_user_circumfix_with_constant_delimiters_and_unicode_brackets	chunk:08	feat:sub	sub
-ladder__rung09_regex_the_subst_method_with_x_zero_replaces_nothing	chunk:12	feat:regex	regex
+ladder__rung09_regex_the_subst_method_with_x_zero_replaces_nothing	chunk:13	feat:regex	regex
 ladder__rung10_given_when_when_with_range	chunk:16	feat:when	given range_op when
 ladder__rung12_exceptions_fail	chunk:08	feat:sub	sub
 ladder__rung13_classes_semicolon_between_members	chunk:06	feat:has	has method
@@ -1011,7 +1012,7 @@ hash_say_5	chunk:09	feat:sigil_hash	say sigil_hash
 ladder__rung03_strings_num_stringifies_round_trip	chunk:13	feat:string_concat	string_concat
 ladder__rung04_arrays_rotate_takes_its_count_from_a_string_or_a_rational	chunk:13	feat:string_concat	sigil_array string_concat
 promise__await_returns_the_result_or_rethrows_the_cause	chunk:10	feat:try	try
-promise__start_runs_its_block_at_creation	chunk:11	feat:try	try
+promise__start_runs_its_block_at_creation	chunk:10	feat:try	try
 token_say_2	chunk:16	feat:token	regex say token
 ladder__rung023_kw_nil_fresh_scalar_defined_or	chunk:13	feat:string_concat	string_concat
 ladder__rung023_kw_nil_nil_scalar_reset	chunk:05	feat:say	say
@@ -1022,7 +1023,7 @@ scrip_test_rk_grammar_parse	chunk:16	feat:token	regex token
 ladder__rung023_kw_nil_nil_literal_raku	chunk:13	feat:sub_with_return	return sub sub_with_return
 ladder__rung024_kw_inf_num_scalar_raku	chunk:05	feat:say	say
 ladder__rung03_strings_an_escaped_sigil_in_a_double_quoted_string_is_a_literal_dollar_or_at	chunk:06	feat:sigil_array	sigil_array
-scrip_test_rk_join	chunk:10	feat:join	join say sub
+scrip_test_rk_join	chunk:11	feat:join	join say sub
 ladder__rung09_string_methods_sub_forms_and_chomp_crlf	chunk:13	feat:string_concat	string_concat
 ladder__rung07_subs_a_module_declared_in_a_bare_block_registers_its_subs_for_the_qualified_call	chunk:16	feat:our	our string_concat sub
 ladder__rung13_classes_eval_of_a_class_name_or_its_literal_is_the_class_type_object	chunk:02	family:ladder	
@@ -1051,7 +1052,7 @@ for_say_5	chunk:07	feat:for_with_say	for for_with_say say
 for_say_6	chunk:07	feat:for_with_say	for for_with_say say
 for_say_7	chunk:07	feat:for_with_say	for for_with_say say
 for_say_8	chunk:07	feat:for_with_say	for for_with_say say
-join_array_say_1	chunk:10	feat:join	join say sigil_array
+join_array_say_1	chunk:11	feat:join	join say sigil_array
 ladder__rung01_variables_an_array_in_a_list_declaration_takes_the_rest_of_the_list	chunk:13	feat:string_concat	sigil_array string_concat
 ladder__rung07_subs_bare_multi_call	chunk:12	feat:multi	multi sub
 ladder__rung08_for_loop	chunk:07	feat:for_with_say	for for_with_say range_op
@@ -1066,17 +1067,17 @@ emitter_refusal__a_destructured_parameter_is_read_in_a_closure	chunk:15	feat:gre
 for_range_6	chunk:07	feat:for_with_say	for for_with_say range_op
 for_say_4	chunk:07	feat:for_with_say	for for_with_say say
 given_replace_1	chunk:16	feat:given	given string_concat
-join_range_array_2	chunk:10	feat:join	join range_op sigil_array
-join_range_array_3	chunk:10	feat:join	join range_op sigil_array
-join_range_array_4	chunk:10	feat:join	join range_op sigil_array
-join_range_array_5	chunk:10	feat:join	join range_op sigil_array
-join_range_array_6	chunk:10	feat:join	join range_op sigil_array
-join_range_array_7	chunk:10	feat:join	join range_op sigil_array
-join_range_array_8	chunk:10	feat:join	join range_op sigil_array
-join_range_array_9	chunk:10	feat:join	join range_op sigil_array
+join_range_array_2	chunk:11	feat:join	join range_op sigil_array
+join_range_array_3	chunk:11	feat:join	join range_op sigil_array
+join_range_array_4	chunk:11	feat:join	join range_op sigil_array
+join_range_array_5	chunk:11	feat:join	join range_op sigil_array
+join_range_array_6	chunk:11	feat:join	join range_op sigil_array
+join_range_array_7	chunk:11	feat:join	join range_op sigil_array
+join_range_array_8	chunk:11	feat:join	join range_op sigil_array
+join_range_array_9	chunk:11	feat:join	join range_op sigil_array
 ladder__rung029_quote_qw_no_interpolation	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 ladder__rung02_arith_prefix_plus_counts_a_scalar_or_hash_element_that_holds_an_array_or_hash	chunk:09	feat:sigil_hash	sigil_array sigil_hash
-ladder__rung04_arrays_a_hole_in_an_array_is_the_empty_string_in_str_join_and_interpolation_but_any_in_gist	chunk:10	feat:join	join sigil_array string_concat
+ladder__rung04_arrays_a_hole_in_an_array_is_the_empty_string_in_str_join_and_interpolation_but_any_in_gist	chunk:11	feat:join	join sigil_array string_concat
 ladder__rung04_arrays_the_numeric_methods_of_an_array_a_list_and_a_hash_answer_the_element_count	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 ladder__rung05_hashes_a_hash_assignment_as_the_last_statement_of_a_block_is_kept	chunk:09	feat:sigil_hash	if sigil_hash sub
 ladder__rung06_control_a_with_or_without_modifier_inside_parentheses_yields_empty_when_it_does_not_hold	chunk:06	feat:sigil_array	say sigil_array
@@ -1088,7 +1089,7 @@ ladder__rung08_for_a_labelled_while_in_parentheses_leaves_on_last	chunk:14	feat:
 ladder__rung08_for_redo_in_a_while_restarts_the_body_without_testing_the_condition	chunk:14	feat:while	if while
 ladder__rung09_regex_a_unicode_general_category_assertion_matches_by_short_or_long_name	chunk:09	feat:smartmatch	regex say smartmatch string_concat
 ladder__rung10_smartmatch_the_right_side_is_evaluated_with_the_topic_set_to_the_left_and_restored_after	chunk:09	feat:smartmatch	smartmatch string_concat
-ladder__rung12_exceptions_a_unit_scoped_sub_in_an_eval_throws_x_unitscope_invalid	chunk:11	feat:try	smartmatch string_concat sub try
+ladder__rung12_exceptions_a_unit_scoped_sub_in_an_eval_throws_x_unitscope_invalid	chunk:10	feat:try	smartmatch string_concat sub try
 ladder__rung13_classes_a_method_invocant_named_other_than_self_binds_the_object_and_keeps_the_parameters	chunk:11	feat:method	method string_concat
 ladder__rung13_classes_a_method_invocant_named_self_keeps_the_parameters	chunk:11	feat:method	method string_concat
 ladder__rung13_classes_a_parameter_subsignature_reads_an_objects_accessors	chunk:06	feat:has	has sub
@@ -1099,7 +1100,7 @@ ladder__rung19_block_a_grep_block_that_is_a_bare_regex_matches_each_element	chun
 ladder__rung19_block_the_grep_method_takes_a_regex_as_its_matcher	chunk:15	feat:grep	grep join sigil_array
 loop_2	chunk:15	feat:loop	if loop
 loop_3	chunk:15	feat:loop	if loop
-parser__try_nested	chunk:11	feat:try	if try
+parser__try_nested	chunk:10	feat:try	if try
 roast_causes__rc12_batch_of_zero_is_out_of_range	chunk:14	feat:map	join map say try
 say_89	chunk:13	feat:string_concat	say string_concat
 say_replace_18	chunk:06	feat:has	has say
@@ -1138,17 +1139,17 @@ while_3	chunk:14	feat:while	if while
 c_site__a_builtin_named_at_run_time_is_called	chunk:07	feat:for_with_say	for for_with_say
 c_site__smartmatch_calls_a_routine_on_its_right	chunk:09	feat:smartmatch	smartmatch string_concat sub
 class_method_replace_10	chunk:11	feat:method	method
-class_method_replace_11	chunk:11	feat:method	method
+class_method_replace_11	chunk:12	feat:method	method
 class_method_replace_14	chunk:12	feat:method	method
 class_method_replace_6	chunk:12	feat:method	method
 class_method_replace_7	chunk:12	feat:method	method
 class_replace_1	chunk:06	feat:has	has
 class_replace_2	chunk:06	feat:has	has
 class_say_replace_23	chunk:05	feat:say	say
-exceptions__a_compile_error_takes_rakudos_class_by_its_message	chunk:11	feat:try	regex smartmatch string_concat try
+exceptions__a_compile_error_takes_rakudos_class_by_its_message	chunk:10	feat:try	regex smartmatch string_concat try
 given_2	chunk:16	feat:given	given string_concat
-join_array_13	chunk:10	feat:join	join sigil_array
-join_range_array_1	chunk:10	feat:join	join range_op sigil_array
+join_array_13	chunk:11	feat:join	join sigil_array
+join_range_array_1	chunk:11	feat:join	join range_op sigil_array
 ladder__rung07_spread_positional_args	chunk:08	feat:sub	sigil_array sub
 ladder__rung07_subs_optional_params	chunk:13	feat:sub_with_return	return sub sub_with_return
 multi_sub_say_4	chunk:12	feat:multi	multi say sub
@@ -1173,24 +1174,24 @@ rewrite__rr01_names	chunk:09	feat:sub	sigil_array sub
 say_53	chunk:11	feat:if	if say
 sub_18	chunk:13	feat:sub_with_return	return sub sub_with_return
 complex__a_complex_value_in_the_operators	chunk:13	feat:string_concat	say string_concat
-complex__the_parts_of_a_complex_and_its_real	chunk:11	feat:try	say try
+complex__the_parts_of_a_complex_and_its_real	chunk:10	feat:try	say try
 ladder__rung07_spread_a_slurpy_array	chunk:12	feat:multi	multi sigil_array sub
-raku_stdin__stdin_get_then_lines	chunk:10	feat:join	join sigil_array
+raku_stdin__stdin_get_then_lines	chunk:11	feat:join	join sigil_array
 role__a_parametric_role_gives_each_composer_its_own_lexicals	chunk:12	feat:method	method
 user_op__a_prefix_operator_takes_the_same_rule	chunk:12	feat:multi	multi string_concat sub
 while_say_1	chunk:14	feat:while	say while
 ladder__rung07_spread_into_a_multi	chunk:12	feat:multi	multi sigil_array
 ladder__rung16_bool_relops_logical_or_in_a_condition	chunk:14	feat:while	if while
-proc__shell_runs_through_sh	chunk:10	feat:join	join sigil_array
+proc__shell_runs_through_sh	chunk:11	feat:join	join sigil_array
 roast_causes__rc04_paren_semilist_keeps_every_statement	chunk:06	feat:sigil_array	say sigil_array
 say_23	chunk:11	feat:if	if say
 sort_array_say_1	chunk:15	feat:sort	say sigil_array sort
 sub_sig__an_anonymous_parameter_destructures_by_named_keys	chunk:12	feat:multi	multi sub
 while_6	chunk:14	feat:while	if while
 while_7	chunk:14	feat:while	if while
-setting_method__str_eval_wider	chunk:11	feat:try	say try
+setting_method__str_eval_wider	chunk:10	feat:try	say try
 ladder__rung024_kw_inf_inf_smartmatch	chunk:09	feat:smartmatch	smartmatch string_concat
-ladder__rung024_kw_inf_inf_to_int_failure	chunk:11	feat:try	say try
+ladder__rung024_kw_inf_inf_to_int_failure	chunk:10	feat:try	say try
 ladder__rung13_classes_public_attribute	chunk:06	feat:has	has
 promise__then_allof_anyof	chunk:14	feat:map	map sigil_array
 ladder__rung13_classes_a_class_own_bool_and_defined_answer_every_truth_and_definedness_context	chunk:11	feat:if	if method say
@@ -1206,11 +1207,11 @@ array_say_4	chunk:06	feat:sigil_array	say sigil_array
 ladder__rung04_arrays_scalar_container_subscripts	chunk:09	feat:sigil_hash	if sigil_hash
 metaops__reversed_assignment_forms	chunk:09	feat:sigil_hash	sigil_array sigil_hash
 scrip_test_rk_re32	chunk:07	feat:for_with_say	for for_with_say say sub
-ladder__rung03_strings_an_array_interpolates_in_a_double_quoted_string_only_when_a_subscript_or_a_call_follows	chunk:10	feat:join	join sigil_array sigil_hash
+ladder__rung03_strings_an_array_interpolates_in_a_double_quoted_string_only_when_a_subscript_or_a_call_follows	chunk:11	feat:join	join sigil_array sigil_hash
 ladder__rung14_roles_a_parametric_role_binds_its_parameters_in_its_methods	chunk:12	feat:method	method string_concat
 benchmark_pi-sequential-iteration	chunk:14	feat:while	if while
 hash_say_replace_3	chunk:09	feat:sigil_hash	say sigil_hash
-complex__a_complex_truth_coercions_sign_and_is_prime_in_more_forms	chunk:11	feat:try	say try
+complex__a_complex_truth_coercions_sign_and_is_prime_in_more_forms	chunk:10	feat:try	say try
 ladder__rung07_subs_a_multi_sub_is_chosen_by_its_named_parameters_and_a_nullary_loses_to_an_optional_named	chunk:12	feat:multi	multi sigil_array string_concat
 ladder__rung02_arithmetic_rat_rounding_comparison_sums_and_mixed_operands	chunk:14	feat:map	map range_op say
 emitter_refusal__a_pointy_blocks_destructured_is_copy_parameter_binds	chunk:09	feat:smartmatch	regex smartmatch string_concat sub
@@ -1247,7 +1248,7 @@ class_say_replace_7	chunk:06	feat:has	has say
 class_say_replace_8	chunk:06	feat:has	has say
 class_say_replace_9	chunk:06	feat:has	has say
 emitter_refusal__a_method_of_a_class_inside_a_closure_argument_reads_its_lexical	chunk:12	feat:method	method sub
-exceptions__a_hyperop_on_lists_of_unequal_length_is_x_hyperop_nondwim	chunk:11	feat:try	has sigil_array try
+exceptions__a_hyperop_on_lists_of_unequal_length_is_x_hyperop_nondwim	chunk:10	feat:try	has sigil_array try
 exceptions__k11	chunk:12	feat:multi	method multi try
 for_range_10	chunk:07	feat:for_with_say	for for_with_say range_op
 for_range_say_5	chunk:07	feat:for_with_say	for for_with_say range_op say
@@ -1258,7 +1259,7 @@ ladder__rung06_control_a_ternary_branch_that_is_a_block_ending_in_return_leaves_
 ladder__rung06_control_an_eager_prefix_on_a_gather_runs_it_to_the_end	chunk:07	feat:for_with_say	for for_with_say range_op
 ladder__rung06_control_an_if_modifier_inside_parentheses_yields_empty_when_false	chunk:15	feat:unless	if sigil_array unless
 ladder__rung07_subs_a_nested_sub_shadows_a_top_level_sub_of_the_same_name_inside_its_enclosing_sub	chunk:13	feat:sub_with_return	return string_concat sub sub_with_return
-ladder__rung07_subs_an_array_parameter_with_a_subsignature_unpacks_its_elements	chunk:10	feat:join	join sigil_array string_concat sub
+ladder__rung07_subs_an_array_parameter_with_a_subsignature_unpacks_its_elements	chunk:11	feat:join	join sigil_array string_concat sub
 ladder__rung07_subs_named_params	chunk:13	feat:sub_with_return	return string_concat sub sub_with_return
 ladder__rung07_subs_two_subs_may_each_declare_a_nested_sub_of_the_same_name	chunk:13	feat:sub_with_return	return string_concat sub sub_with_return
 ladder__rung08_for_a_for_statement_in_parentheses_runs	chunk:07	feat:for_with_say	for for_with_say range_op
@@ -1276,7 +1277,7 @@ ladder__rung09_regex_a_class_match_never_starts_inside_a_multibyte_character	chu
 ladder__rung10_given_when_a_code_topic_smartmatched_against_a_number_is_false	chunk:10	feat:smartmatch	smartmatch string_concat sub
 ladder__rung10_smartmatch_an_array_against_a_hash_is_true_when_any_element_is_a_key	chunk:09	feat:sigil_hash	say sigil_hash smartmatch string_concat
 ladder__rung10_smartmatch_two_distinct_objects_do_not_match_each_other_but_an_object_matches_itself	chunk:10	feat:smartmatch	smartmatch string_concat
-ladder__rung13_classes_a_method_invocant_with_a_type_is_checked_against_the_object	chunk:11	feat:try	method say try
+ladder__rung13_classes_a_method_invocant_with_a_type_is_checked_against_the_object	chunk:10	feat:try	method say try
 ladder__rung13_classes_a_method_slurpy_array_takes_every_positional_argument	chunk:12	feat:method	method sigil_array string_concat
 ladder__rung13_classes_a_multi_method_with_a_slurpy_is_chosen_by_the_leading_argument_types	chunk:12	feat:multi	method multi sigil_array
 ladder__rung13_classes_a_parenthesised_has_declares_each_attribute	chunk:06	feat:has	has method
@@ -1292,8 +1293,8 @@ method_lexical__a_method_writes_and_the_variable_outlives_the_return	chunk:12	fe
 method_lexical__the_routine_writes_after_the_class_is_declared	chunk:12	feat:method	method sub
 method_say_replace_1	chunk:14	feat:return	method return say
 multi_sub_array_3	chunk:12	feat:multi	multi sigil_array string_concat sub
-multi_sub_array_4	chunk:13	feat:multi	multi sigil_array string_concat sub
-say_replace_10	chunk:12	feat:regex	if regex say
+multi_sub_array_4	chunk:12	feat:multi	multi sigil_array string_concat sub
+say_replace_10	chunk:13	feat:regex	if regex say
 say_replace_11	chunk:13	feat:regex	if regex say
 say_replace_12	chunk:13	feat:regex	if regex say
 say_replace_13	chunk:13	feat:regex	if regex say
@@ -1347,7 +1348,7 @@ class_method_say_replace_35	chunk:12	feat:method	method say
 code_class__a_code_value_knows_its_class	chunk:10	feat:smartmatch	smartmatch string_concat sub
 for_range_say_6	chunk:07	feat:for_with_say	for for_with_say range_op say
 for_range_say_7	chunk:07	feat:for_with_say	for for_with_say range_op say
-join_range_array_10	chunk:10	feat:join	join range_op sigil_array
+join_range_array_10	chunk:11	feat:join	join range_op sigil_array
 ladder__rung07_subs_multi_dispatch	chunk:13	feat:sub_with_return	multi return sub sub_with_return
 rw_method__assign_through_rw_method	chunk:06	feat:has	has method
 sub_say_try_1	chunk:16	feat:die	die say sub try
@@ -1367,7 +1368,7 @@ ladder__rung13_classes	chunk:14	feat:return	method return
 ladder__rung13_classes_named_arg_constructor	chunk:06	feat:has	has method
 ladder__rung14_roles_smartmatch	chunk:10	feat:smartmatch	smartmatch string_concat
 say_try_die_7	chunk:16	feat:die	die say string_concat try
-eval_redefines__a_sub_an_eval_redefines_fails_its_call_without_a_crash	chunk:11	feat:try	string_concat sub try
+eval_redefines__a_sub_an_eval_redefines_fails_its_call_without_a_crash	chunk:10	feat:try	string_concat sub try
 ladder__rung14_roles	chunk:14	feat:return	method return
 ladder__rung14_roles_override	chunk:14	feat:return	method return
 mixin__a_mixed_in_value_answers_its_boxed_value	chunk:10	feat:smartmatch	method smartmatch string_concat
@@ -1375,12 +1376,12 @@ rw_method__compound_assign_through_rw_method	chunk:06	feat:has	has method
 sub_for_say_1	chunk:07	feat:for_with_say	for for_with_say say sub
 ladder__rung15_blocks_reduce_with_a_block_of_three_or_more_parameters_takes_that_many_items_a_step	chunk:15	feat:range_op	range_op say sigil_array string_concat
 ladder__rung06_control_with_orwith_and_without_test_definedness_and_bind_the_topic	chunk:13	feat:sub_with_return	return sub sub_with_return
-ladder__rung07_subs_an_array_parameter_assigned_to_a_scalar_or_chosen_by_a_ternary	chunk:10	feat:join	join sigil_array sub
+ladder__rung07_subs_an_array_parameter_assigned_to_a_scalar_or_chosen_by_a_ternary	chunk:11	feat:join	join sigil_array sub
 ladder__rung08_for_a_destructuring_signature_takes_types_smileys_and_traits	chunk:09	feat:sigil_hash	for for_with_say sigil_hash
 ladder__rung09_regex_the_subst_method_takes_a_closure_replacement_a_pointy_block_and_g_on_a_string_needle	chunk:13	feat:regex	range_op regex string_concat
 ladder__rung14_roles_attributes	chunk:06	feat:has	has method
 ladder__rung14_roles_composition	chunk:14	feat:return	method return
-ladder__rung02_arithmetic_a_division_by_zero_builds_a_zero_denominator_rat_as_rakudo_does	chunk:11	feat:try	say string_concat try
+ladder__rung02_arithmetic_a_division_by_zero_builds_a_zero_denominator_rat_as_rakudo_does	chunk:10	feat:try	say string_concat try
 ladder__rung13_classes_private_attribute	chunk:06	feat:has	has method
 builtin_table__bt13_raku_user_sub_shadows_builtin	chunk:13	feat:sub_with_return	return string_concat sub sub_with_return
 ladder__rung04_arrays_an_array_literal_of_one_iterable_argument_spreads_it_the_single_argument_rule	chunk:14	feat:map	map sigil_array sub
@@ -1391,7 +1392,7 @@ ladder__rung19_block_methcall_sort_by_a_two_arg_comparator_block_past_64_element
 sub_say_5	chunk:13	feat:string_concat	say string_concat sub
 benchmark_spinner	chunk:17	feat:for	for sigil_array sub
 ladder__rung15_blocks_a_my_declaration_without_a_value_keeps_what_a_begin_check_init_or_enter_phaser_stored	chunk:09	feat:sigil_hash	sigil_array sigil_hash string_concat
-ladder__rung07_subs_a_literal_passed_to_an_is_rw_parameter_throws_x_parameter_rw	chunk:11	feat:try	sigil_array sub try
+ladder__rung07_subs_a_literal_passed_to_an_is_rw_parameter_throws_x_parameter_rw	chunk:10	feat:try	sigil_array sub try
 ladder__rung02_arithmetic_rat_smartmatch_truthiness_function_forms_and_type_checks	chunk:10	feat:smartmatch	say smartmatch string_concat
 ladder__rung07_subs_a_sub_declared_in_a_module_is_called_and_referenced_by_its_qualified_name_and_through_our	chunk:16	feat:our	our string_concat sub
 ladder__rung14_roles_a_role_body_lexical_and_a_type_capture_as_the_target_of_new_are_read_by_its_methods	chunk:12	feat:method	method string_concat
@@ -1465,13 +1466,13 @@ for_range_array_replace_1	chunk:07	feat:for_with_say	for for_with_say range_op s
 rewrite__rr12_concurrency	chunk:14	feat:map	join map range_op sigil_array
 roast_hang__iterator_role_methods	chunk:16	feat:junction	junction range_op sigil_array while
 rw_method__method_plain_formal_sees_value	chunk:12	feat:method	method sigil_array sub
-ladder__rung07_subs_a_core_routine_written_without_arguments_is_a_call	chunk:11	feat:try	if smartmatch string_concat try
+ladder__rung07_subs_a_core_routine_written_without_arguments_is_a_call	chunk:10	feat:try	if smartmatch string_concat try
 lazy_capture__a_capture_of_a_lazy_list_throws_x_cannot_lazy	chunk:14	feat:map	map range_op say try
-pair_class__literal_pair_is_immutable_array_pair_writes	chunk:11	feat:try	for for_with_say sigil_array try
+pair_class__literal_pair_is_immutable_array_pair_writes	chunk:10	feat:try	for for_with_say sigil_array try
 roast_causes__rc07_pairs_values_are_the_elements_containers	chunk:09	feat:sigil_hash	for for_with_say sigil_array sigil_hash
 token_say_replace_1	chunk:16	feat:token	if regex say token
 class_method_sort_replace_1	chunk:15	feat:sort	method return sort
-exceptions__an_eval_of_a_class_with_an_unknown_parent_or_a_second_declaration_is_refused	chunk:11	feat:try	method range_op smartmatch string_concat try
+exceptions__an_eval_of_a_class_with_an_unknown_parent_or_a_second_declaration_is_refused	chunk:10	feat:try	method range_op smartmatch string_concat try
 ladder__rung04_arrays_a_seq_over_an_infinite_range_is_lazy_and_says_dots	chunk:15	feat:grep	grep map range_op say
 ladder__rung04_arrays_an_array_is_one_mutable_object_an_element_store_writes_it_in_place_for_every_name_that_holds_it	chunk:07	feat:for_with_say	for for_with_say sigil_array sub
 ladder__rung024_kw_inf_inf_range	chunk:07	feat:for_with_say	for for_with_say if range_op say
@@ -1479,33 +1480,33 @@ ladder__rung13_classes_a_class_literal_written_with_leading_colons_is_the_class_
 sub_sig__a-call-through-a-code-value-binds-a-slurpy-that-is-not-last	chunk:14	feat:map	map say sigil_array sub
 core__rc06_value_call_forms	chunk:13	feat:string_concat	say sigil_array string_concat sub
 ladder__rung15_blocks_a_list_holding_a_lazy_gather_renders_after_its_seq_is_reified_not_during	chunk:07	feat:for_with_say	for for_with_say string_concat sub
-private_call__a_postfix_on_a_declaration_and_an_unqualified_private_call	chunk:11	feat:try	method sigil_array try
-rewrite__rr03_containers	chunk:11	feat:try	sigil_array sigil_hash sub try
+private_call__a_postfix_on_a_declaration_and_an_unqualified_private_call	chunk:10	feat:try	method sigil_array try
+rewrite__rr03_containers	chunk:10	feat:try	sigil_array sigil_hash sub try
 ladder__rung08_for_a_pointy_block_body_resumes_the_range_at_its_own_depth_each_pass	chunk:07	feat:for_with_say	for for_with_say range_op sigil_array
 benchmark_divide-and-conquer	chunk:07	feat:for_with_say	for for_with_say if sub
 ladder__rung08_for_a_rw_loop_variable_and_the_topic_write_back_to_the_array_and_is_copy_does_not	chunk:07	feat:for_with_say	for for_with_say if sigil_array
 pair_class__pairs_over_hash_cells_keep_hash_reads	chunk:14	feat:map	for for_with_say map sigil_hash
 ladder__rung04_arrays_in_numeric_context_count_their_elements	chunk:14	feat:while	for for_with_say sigil_array while
 ladder__rung07_subs_an_is_rw_parameter_writes_back_to_a_scalar_or_an_element_argument	chunk:07	feat:for_with_say	for for_with_say sigil_array sub
-roast_causes__rc02_colonpair_angle_named	chunk:11	feat:try	sigil_array sigil_hash sub try
+roast_causes__rc02_colonpair_angle_named	chunk:10	feat:try	sigil_array sigil_hash sub try
 sub_say_replace_2	chunk:11	feat:if	if say string_concat sub
-ladder__rung01_variables_compound_assignment_and_element_increment	chunk:10	feat:join	join sigil_array sigil_hash string_concat
+ladder__rung01_variables_compound_assignment_and_element_increment	chunk:11	feat:join	join sigil_array sigil_hash string_concat
 sub_while_say_replace_1	chunk:14	feat:while	if say sub while
-ladder__rung12_exceptions_try_yields_a_code_value_call_and_a_sub_whose_last_statement_is_a_try_returns_it	chunk:11	feat:try	method sub try
+ladder__rung12_exceptions_try_yields_a_code_value_call_and_a_sub_whose_last_statement_is_a_try_returns_it	chunk:10	feat:try	method sub try
 ladder__rung13_classes_nqp_create_and_bindattr	chunk:06	feat:has	has method string_concat
-ladder__rung04_arrays_hash_of_a_list_flattens_it_and_an_odd_number_of_elements_throws_x_hash_store_oddnumber	chunk:11	feat:try	say sigil_array sigil_hash try
-ladder__rung12_exceptions_a_method_a_string_lacks_throws_x_method_notfound	chunk:11	feat:try	has method try
+ladder__rung04_arrays_hash_of_a_list_flattens_it_and_an_odd_number_of_elements_throws_x_hash_store_oddnumber	chunk:10	feat:try	say sigil_array sigil_hash try
+ladder__rung12_exceptions_a_method_a_string_lacks_throws_x_method_notfound	chunk:10	feat:try	has method try
 ladder__rung05_hashes_a_colon_pair_used_as_a_value_is_a_pair_in_a_hash_a_list_and_a_scalar	chunk:09	feat:sigil_hash	say sigil_array sigil_hash sub
 ladder__rung13_classes_a_forward_declared_class_stub_gives_way_to_the_full_class_and_typed_attributes_stay_attributes	chunk:06	feat:has	has method range_op
 rewrite__rr08_dispatch	chunk:12	feat:multi	multi string_concat sub try
 sub_junction_say_replace_1	chunk:16	feat:junction	if junction say sub
-ladder__rung03_strings_the_method_assign_form_inside_an_expression_stores_and_yields_the_new_value	chunk:13	feat:string_concat	say sigil_array string_concat sub
-ladder__rung04_arrays_push_unshift_append_prepend_splice_shift_and_pop_on_a_number_die_and_push_of_an_array_literal_lives	chunk:11	feat:try	for for_with_say sigil_array try
+ladder__rung03_strings_the_method_assign_form_inside_an_expression_stores_and_yields_the_new_value	chunk:14	feat:string_concat	say sigil_array string_concat sub
+ladder__rung04_arrays_push_unshift_append_prepend_splice_shift_and_pop_on_a_number_die_and_push_of_an_array_literal_lives	chunk:10	feat:try	for for_with_say sigil_array try
 ladder__rung01_variables_a_coercion_type_on_a_variable_or_a_parameter_converts_the_value_it_is_given	chunk:10	feat:smartmatch	regex smartmatch string_concat sub
 when_while_replace_1	chunk:15	feat:unless	if unless when while
 ladder__rung02_arithmetic_power_assigned_and_compound_assigned	chunk:13	feat:sub_with_return	return sigil_array sub sub_with_return
 sub_for_say_replace_1	chunk:07	feat:for_with_say	for for_with_say say sub
-ladder__rung13_classes_an_rw_accessor_takes_compound_assignment_and_increment_and_a_readonly_one_dies	chunk:11	feat:try	has string_concat try
+ladder__rung13_classes_an_rw_accessor_takes_compound_assignment_and_increment_and_a_readonly_one_dies	chunk:10	feat:try	has string_concat try
 sub_say_try_replace_1	core	core	die if say sub try
 scrip_test_rk_given	chunk:16	feat:when	given range_op say sub when
 ladder__rung02_arithmetic_fatrat_keeps_every_digit	chunk:07	feat:for_with_say	for for_with_say range_op say
@@ -1521,7 +1522,7 @@ class_method_say_replace_5	chunk:06	feat:has	has method return say
 class_method_say_replace_57	chunk:06	feat:has	has method return say
 class_method_say_replace_8	chunk:06	feat:has	has method return say
 for_range_say_8	core	core	die for for_with_say range_op say try
-ladder__rung02_arithmetic_div_and_modulo_by_zero_return_a_failure	chunk:11	feat:try	for for_with_say range_op sigil_array try
+ladder__rung02_arithmetic_div_and_modulo_by_zero_return_a_failure	chunk:10	feat:try	for for_with_say range_op sigil_array try
 ladder__rung06_control_a_bare_block_with_a_statement_modifier_is_run_by_it	chunk:15	feat:unless	for for_with_say if range_op unless
 ladder__rung10_given_when_a_dot_call_on_the_topic_is_a_call_of_the_topic	chunk:16	feat:given	given say smartmatch string_concat sub
 method_lexical__a_while_bodys_lexical	chunk:14	feat:while	method sigil_array sub while
@@ -1567,23 +1568,23 @@ class_method_multi_replace_4	chunk:12	feat:multi	method multi return say
 compiler_object__rc2-use-nqp-gives-can	chunk:10	feat:smartmatch	method regex smartmatch string_concat
 core__rc12_sort_reduce_forms	chunk:15	feat:sort	map range_op say sigil_array sort
 block_default__a_block_parameter_default_in_more_forms	chunk:14	feat:map	map say sigil_array string_concat sub
-ladder__rung04_arrays_cross_zip_flat_and_unpacking	chunk:10	feat:join	for for_with_say join range_op sigil_array
+ladder__rung04_arrays_cross_zip_flat_and_unpacking	chunk:11	feat:join	for for_with_say join range_op sigil_array
 ladder__rung15_blocks_map_grep_first_named_sub_and_n_arity_blocks	chunk:15	feat:grep	grep join map sigil_array sub
 ladder__rung13_classes_inheritance	chunk:14	feat:return	method range_op return string_concat
 ladder__rung11_a_junction_on_the_right_of_smartmatch_and_in_grep_threads_over_its_eigenstates	chunk:15	feat:grep	grep range_op say smartmatch string_concat
 ladder__rung16_bool_bool_pick_and_bool_roll_are_a_coin	chunk:09	feat:sigil_hash	for for_with_say sigil_hash smartmatch string_concat
 sub_for_range_replace_2	chunk:07	feat:for_with_say	for for_with_say range_op say sub
 builtin_table__bt12_raku_indirect_name	chunk:07	feat:for_with_say	for for_with_say sigil_array string_concat sub
-roast_causes__rc11_a_positional_does_not_index_by_key	chunk:11	feat:try	range_op say sigil_array sigil_hash try
+roast_causes__rc11_a_positional_does_not_index_by_key	chunk:10	feat:try	range_op say sigil_array sigil_hash try
 ladder__rung09_regex_a_smartmatch_against_a_code_value_held_in_a_hash_element_or_a_variable_calls_it	chunk:09	feat:sigil_hash	say sigil_array sigil_hash smartmatch string_concat
 scrip_test_rk_unique_sum	chunk:07	feat:for_with_say	for for_with_say say sigil_array sub
 ladder__rung13_classes_a_typed_declaration_with_dot_assign_calls_the_type_and_a_colon_variable_pair_is_a_named_pair	chunk:09	feat:sigil_hash	has method sigil_hash sub
 sub_for_array_1	chunk:08	feat:for_with_say	for for_with_say say sigil_array sub
-ladder__rung03_strings_the_q_family_quotes_build_their_text	chunk:10	feat:join	for for_with_say join sigil_array string_concat
-ladder__rung13_classes_a_dollar_bang_or_dollar_dot_attribute_interpolates_in_a_string	chunk:11	feat:try	has method string_concat try
+ladder__rung03_strings_the_q_family_quotes_build_their_text	chunk:11	feat:join	for for_with_say join sigil_array string_concat
+ladder__rung13_classes_a_dollar_bang_or_dollar_dot_attribute_interpolates_in_a_string	chunk:10	feat:try	has method string_concat try
 ladder__rung09_regex_substitution_and_transliteration_agree_with_rakudo	chunk:10	feat:smartmatch	if range_op regex smartmatch string_concat
 ladder__rung13_classes_an_attribute_array_element_is_assigned_in_place_inside_a_method_and_its_loops	chunk:07	feat:has	for for_with_say has method
-ladder__rung01_variables_a_typed_variable_that_a_block_or_closure_changes_is_the_same_variable	chunk:11	feat:try	has method string_concat try
+ladder__rung01_variables_a_typed_variable_that_a_block_or_closure_changes_is_the_same_variable	chunk:10	feat:try	has method string_concat try
 ladder__rung04_arrays_a_bound_scalar_and_a_bound_element_share_one_container_with_what_they_bind	chunk:08	feat:for_with_say	for for_with_say if say sigil_array
 benchmark_rc-forest-fire-stringify	chunk:08	feat:for_with_say	for for_with_say sigil_array string_concat sub
 class_method_replace_1	chunk:07	feat:has	has method return string_concat
@@ -1613,11 +1614,11 @@ class_method_say_replace_21	chunk:07	feat:has	has method return say string_conca
 class_method_multi_replace_5	chunk:12	feat:multi	method multi return say string_concat
 exceptions__a_multi_call_two_candidates_tie_for_is_ambiguous	chunk:12	feat:multi	method multi smartmatch string_concat sub try
 core__rc13_callable_smartmatch	chunk:15	feat:grep	grep map range_op sigil_array smartmatch string_concat
-exceptions__a_coercion_parameter_refuses_an_uncoercible_argument	chunk:11	feat:try	method smartmatch string_concat sub try
+exceptions__a_coercion_parameter_refuses_an_uncoercible_argument	chunk:10	feat:try	method smartmatch string_concat sub try
 c_site__a-generator-inside-an-eval-is-planned-as-a-generator	chunk:08	feat:for_with_say	for for_with_say range_op say sigil_array sub
-ladder__rung04_arrays_join_flattens_its_list_arguments_as_a_slurpy_and_keeps_array_elements_itemized	chunk:10	feat:join	for for_with_say join range_op say sigil_array
+ladder__rung04_arrays_join_flattens_its_list_arguments_as_a_slurpy_and_keeps_array_elements_itemized	chunk:11	feat:join	for for_with_say join range_op say sigil_array
 ladder__rung07_subs_an_array_pattern_parameter_binds_its_elements_for_a_sub_and_a_multi	core	core	join multi return sigil_array string_concat sub sub_with_return
-ladder__rung18_two_arg_block_do_for_collects_and_await_is_its_value	chunk:10	feat:join	for for_with_say join range_op say sigil_array
+ladder__rung18_two_arg_block_do_for_collects_and_await_is_its_value	chunk:11	feat:join	for for_with_say join range_op say sigil_array
 sub_when_for_replace_1	chunk:16	feat:when	for for_with_say say sigil_array sub when
 ladder__rung14_roles_a_role_declares_regexes_and_attributes_beside_methods	chunk:16	feat:token	has method regex string_concat token
 ladder__rung15_blocks_a_closure_in_a_sub_reads_an_enum_value_and_a_constant_that_sub_declares	chunk:15	feat:grep	grep join map say sigil_array sub
@@ -1628,13 +1629,13 @@ sub_for_loop_replace_1	chunk:15	feat:loop	for for_with_say loop say sigil_array 
 sub_for_range_replace_1	chunk:08	feat:for_with_say	for for_with_say range_op say sigil_array sub
 sigilless__a-sigilless-name-the-scope-declares-wins-over-a-routine-of-its-spelling	chunk:12	feat:multi	for for_with_say multi range_op sigil_array sub
 class_method_say_replace_15	chunk:07	feat:has	has method return say string_concat
-scrip_test_rk_seq_consumers_arr	chunk:10	feat:join	for for_with_say join say sigil_array sub
+scrip_test_rk_seq_consumers_arr	chunk:11	feat:join	for for_with_say join say sigil_array sub
 benchmark_rc-9-billion-names	chunk:08	feat:for_with_say	for for_with_say if range_op sigil_array sub
 scrip_test_rk_subs	chunk:13	feat:sub_with_return	if multi return say string_concat sub sub_with_return
 method_sub_for_replace_1	chunk:08	feat:for_with_say	for for_with_say method say sigil_array sub
 ladder__rung02_arithmetic_power_in_every_right_hand_side_position	chunk:14	feat:while	return sigil_array sigil_hash sub sub_with_return while
 sub_junction_smartmatch_1	core	core	if junction range_op regex say smartmatch string_concat sub
-ladder__rung12_exceptions_fail_returns_a_failure_that_is_undefined_handled_by_its_methods_and_thrown_when_sunk_and_shift_and_pop_of_an_empty_array_return_one	chunk:11	feat:try	say sigil_array smartmatch string_concat sub try
+ladder__rung12_exceptions_fail_returns_a_failure_that_is_undefined_handled_by_its_methods_and_thrown_when_sunk_and_shift_and_pop_of_an_empty_array_return_one	chunk:10	feat:try	say sigil_array smartmatch string_concat sub try
 ladder__rung01_variables_a_package_variable_is_declared_with_our_and_read_by_its_qualified_name	core	core	method our sigil_array sigil_hash sub
 multi_sub_smartmatch_replace_1	core	core	if multi range_op regex say smartmatch string_concat sub
 ladder__rung04_arrays_binding_an_array_to_an_element_aliases_it_and_pop_shift_a_zen_slice_and_an_element_store_value_agree_with_rakudo	chunk:08	feat:for_with_say	for for_with_say if range_op sigil_array sub
@@ -1649,14 +1650,14 @@ core__rc09_named_forms	chunk:15	feat:sort	has map method range_op sigil_array so
 method_lexical__a_closure_in_a_method_a_for_block_and_a_role	chunk:08	feat:for_with_say	for for_with_say method range_op string_concat sub
 topic__a_block_argument_reads_the_loops_topic	chunk:16	feat:given	for for_with_say given map range_op sigil_array sub
 core__rc11_nested_sort_reduce	chunk:15	feat:sort	join map range_op say sigil_array sort sub
-roast_causes__rc01_lone_interpolation_is_str	chunk:11	feat:try	regex say sigil_array sigil_hash smartmatch string_concat try
+roast_causes__rc01_lone_interpolation_is_str	chunk:10	feat:try	regex say sigil_array sigil_hash smartmatch string_concat try
 ladder__rung09_regex_match_methods_agree_with_rakudo	core	core	join map regex regex_with_smartmatch smartmatch string_concat token
 benchmark_rc-perfect-shuffle	chunk:15	feat:loop	if loop range_op return sigil_array sub sub_with_return
-ladder__rung12_exceptions_a_call_that_resolves_to_no_routine_raises_a_catchable_exception_inside_try_and_eval	chunk:11	feat:try	for for_with_say regex smartmatch string_concat sub try
-scrip_test_rk_array_literal	chunk:10	feat:join	for for_with_say join range_op say sigil_array sub
+ladder__rung12_exceptions_a_call_that_resolves_to_no_routine_raises_a_catchable_exception_inside_try_and_eval	chunk:10	feat:try	for for_with_say regex smartmatch string_concat sub try
+scrip_test_rk_array_literal	chunk:11	feat:join	for for_with_say join range_op say sigil_array sub
 sub_smartmatch_say_replace_1	chunk:10	feat:smartmatch	if range_op regex say smartmatch string_concat sub
 ladder__rung04_arrays_pop_and_shift_inside_an_expression_still_remove_the_element	chunk:08	feat:for_with_say	for for_with_say range_op say sigil_array string_concat sub
-ladder__rung09_regex_quote_adverbs_and_interpolation_agree_with_rakudo	chunk:10	feat:join	if join regex say sigil_array smartmatch string_concat
+ladder__rung09_regex_quote_adverbs_and_interpolation_agree_with_rakudo	chunk:11	feat:join	if join regex say sigil_array smartmatch string_concat
 sub_smartmatch_say_replace_2	chunk:10	feat:smartmatch	if range_op regex say smartmatch string_concat sub
 ladder__rung08_for_last_and_next_with_a_label_leave_or_continue_the_labelled_loop_through_nested_loops	chunk:15	feat:loop	for for_with_say if loop range_op string_concat while
 sub_regex_smartmatch_replace_1	core	core	if regex regex_with_smartmatch say smartmatch string_concat sub
@@ -1684,7 +1685,7 @@ ladder__rung09_regex_grammars_protos_actions_and_lexical_regexes_agree_with_raku
 benchmark_merge-sort	core	core	for for_with_say if range_op sigil_array sort sub unless
 benchmark_point_class_add1	chunk:15	feat:loop	for has loop method return string_concat while
 ladder__rung02_arithmetic_rat_as_an_argument_a_receiver_and_a_container_element_agrees_with_rakudo	chunk:17	feat:split	join range_op say sigil_array sigil_hash smartmatch split string_concat
-ladder__rung07_subs_a_subset_is_a_type_and_a_where_clause_checks_a_parameter	chunk:11	feat:try	has method say smartmatch string_concat sub try
+ladder__rung07_subs_a_subset_is_a_type_and_a_where_clause_checks_a_parameter	chunk:10	feat:try	has method say smartmatch string_concat sub try
 scrip_test_rk_given18	chunk:16	feat:when	for for_with_say given loop say sigil_array sub when
 exceptions__an_assignment_to_a_read_only_parameter_dies	core	core	for for_with_say regex sigil_array smartmatch split string_concat sub try
 rewrite__rr09_smartmatch	core	core	given grep junction range_op regex say sigil_array smartmatch string_concat when
