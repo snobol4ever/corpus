@@ -1247,6 +1247,7 @@ class_say_replace_7	chunk:06	feat:has	has say
 class_say_replace_8	chunk:06	feat:has	has say
 class_say_replace_9	chunk:06	feat:has	has say
 emitter_refusal__a_method_of_a_class_inside_a_closure_argument_reads_its_lexical	chunk:12	feat:method	method sub
+exceptions__a_hyperop_on_lists_of_unequal_length_is_x_hyperop_nondwim	chunk:11	feat:try	has sigil_array try
 exceptions__k11	chunk:12	feat:multi	method multi try
 for_range_10	chunk:07	feat:for_with_say	for for_with_say range_op
 for_range_say_5	chunk:07	feat:for_with_say	for for_with_say range_op say
