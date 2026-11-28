@@ -288,7 +288,7 @@ simple_program_42	chunk:13	feat:string_concat	string_concat
 simple_program_51	chunk:16	feat:sprintf	sprintf
 simple_program_52	chunk:16	feat:sprintf	sprintf
 simple_program_53	chunk:16	feat:sprintf	sprintf
-simple_program_54	chunk:16	feat:sprintf	sprintf
+simple_program_54	chunk:17	feat:sprintf	sprintf
 simple_program_55	chunk:17	feat:sprintf	sprintf
 simple_program_63	chunk:12	feat:regex	regex
 simple_program_64	chunk:12	feat:regex	regex
@@ -703,7 +703,7 @@ ladder__rung03_strings_a_heredoc_terminator_indent_counts_tab_stops_of_eight_col
 ladder__rung04_arrays_push_pop	chunk:05	feat:sigil_array	sigil_array
 ladder__rung10_given_when_multiple_when	chunk:16	feat:when	given when
 ladder__rung11_junctions	chunk:15	feat:junction	if junction
-ladder__rung11_junctions_all	chunk:15	feat:junction	if junction
+ladder__rung11_junctions_all	chunk:16	feat:junction	if junction
 ladder__rung11_junctions_none	chunk:16	feat:junction	if junction
 ladder__rung11_junctions_one	chunk:16	feat:junction	if junction
 ladder__rung942_kw_supply_tap_runs_the_block_afresh	chunk:02	family:ladder	
@@ -794,6 +794,7 @@ array_say_9	chunk:05	feat:sigil_array	say sigil_array
 class_method_2	chunk:14	feat:return	method return
 curry__a_smartmatch_chain_with_a_star_curries_as_one	chunk:09	feat:smartmatch	say smartmatch string_concat
 emitter_refusal__a_sub_inside_a_closure_argument_reads_its_lexical	chunk:08	feat:sub	sub
+exceptions__a_qualified_private_call_without_trust_throws_permission	chunk:10	feat:try	method try
 hash_15	chunk:09	feat:sigil_hash	sigil_hash
 join_array_1	chunk:10	feat:join	join sigil_array
 join_array_10	chunk:10	feat:join	join sigil_array
@@ -813,10 +814,10 @@ join_hash_3	chunk:10	feat:join	join sigil_hash
 ladder__rung01_variables_a_declarator_bind_takes_the_whole_comma_list	chunk:05	feat:sigil_array	sigil_array
 ladder__rung027_quote_q_a_adverb	chunk:05	feat:sigil_array	sigil_array
 ladder__rung027_quote_q_plain_raw	chunk:09	feat:sigil_hash	sigil_array sigil_hash
-ladder__rung027_quote_q_s_adverb	chunk:12	feat:regex	regex
+ladder__rung027_quote_q_s_adverb	chunk:13	feat:regex	regex
 ladder__rung027_quote_q_s_adverb_backslash	chunk:13	feat:regex	regex
 ladder__rung028_quote_qq_array_range	chunk:15	feat:range_op	range_op sigil_array
-ladder__rung04_arrays_an_itemized_array_is_one_element_of_a_slurpy_a_join_and_a_flat	chunk:10	feat:join	join sigil_array sub
+ladder__rung04_arrays_an_itemized_array_is_one_element_of_a_slurpy_a_join_and_a_flat	chunk:11	feat:join	join sigil_array sub
 ladder__rung04_arrays_slice	chunk:15	feat:range_op	range_op sigil_array
 ladder__rung06_control_a_while_bodys_own_my_variable_is_not_the_enclosing_variable	chunk:14	feat:while	while
 ladder__rung06_control_an_if_statement_in_parentheses_gives_its_value	chunk:11	feat:if	if
@@ -1093,7 +1094,7 @@ ladder__rung12_exceptions_a_unit_scoped_sub_in_an_eval_throws_x_unitscope_invali
 ladder__rung13_classes_a_method_invocant_named_other_than_self_binds_the_object_and_keeps_the_parameters	chunk:11	feat:method	method string_concat
 ladder__rung13_classes_a_method_invocant_named_self_keeps_the_parameters	chunk:11	feat:method	method string_concat
 ladder__rung13_classes_a_parameter_subsignature_reads_an_objects_accessors	chunk:06	feat:has	has sub
-ladder__rung15_blocks_an_anonymous_method_reads_self	chunk:11	feat:method	method string_concat
+ladder__rung15_blocks_an_anonymous_method_reads_self	chunk:12	feat:method	method string_concat
 ladder__rung15_blocks_grep	chunk:15	feat:grep	grep sigil_array
 ladder__rung15_blocks_map	chunk:14	feat:map	map sigil_array
 ladder__rung19_block_a_grep_block_that_is_a_bare_regex_matches_each_element	chunk:15	feat:grep	grep join sigil_array
@@ -1390,10 +1391,11 @@ ladder__rung09_string_methods_raku_regex_classes_and_captures	chunk:10	feat:smar
 sub_say_replace_1	chunk:11	feat:if	if say sub
 ladder__rung04_arrays_a_non_literal_left_of_xx_is_a_thunk_evaluated_once_per_repetition	chunk:09	feat:sub	say sigil_array sub
 ladder__rung19_block_methcall_sort_by_a_two_arg_comparator_block_past_64_elements	chunk:15	feat:sort	range_op say sigil_array sort
-sub_say_5	chunk:13	feat:string_concat	say string_concat sub
+sub_say_5	chunk:14	feat:string_concat	say string_concat sub
 benchmark_spinner	chunk:17	feat:for	for sigil_array sub
 ladder__rung15_blocks_a_my_declaration_without_a_value_keeps_what_a_begin_check_init_or_enter_phaser_stored	chunk:09	feat:sigil_hash	sigil_array sigil_hash string_concat
 ladder__rung07_subs_a_literal_passed_to_an_is_rw_parameter_throws_x_parameter_rw	chunk:10	feat:try	sigil_array sub try
+exceptions__a_qualified_private_call_with_trust_reaches_the_method	chunk:06	feat:has	has method range_op
 ladder__rung02_arithmetic_rat_smartmatch_truthiness_function_forms_and_type_checks	chunk:10	feat:smartmatch	say smartmatch string_concat
 ladder__rung07_subs_a_sub_declared_in_a_module_is_called_and_referenced_by_its_qualified_name_and_through_our	chunk:16	feat:our	our string_concat sub
 ladder__rung14_roles_a_role_body_lexical_and_a_type_capture_as_the_target_of_new_are_read_by_its_methods	chunk:12	feat:method	method string_concat
@@ -1556,7 +1558,7 @@ class_method_say_replace_24	chunk:06	feat:has	has method return say
 class_method_say_replace_25	chunk:06	feat:has	has method return say
 class_method_say_replace_32	chunk:06	feat:has	has method return say
 ladder__rung08_for_next_in_a_for_over_a_range_continues_with_the_next_element	chunk:07	feat:for_with_say	for for_with_say if range_op string_concat
-method_lexical__an_attribute_default_a_where_clause_and_two_classes_of_one_role	chunk:06	feat:has	has method string_concat sub
+method_lexical__an_attribute_default_a_where_clause_and_two_classes_of_one_role	chunk:07	feat:has	has method string_concat sub
 rx_code__from_roman_sums_the_takes_of_a_quantified_group	chunk:10	feat:smartmatch	for for_with_say regex smartmatch string_concat sub
 class_method_multi_replace_2	chunk:12	feat:multi	method multi return say
 class_method_say_replace_16	chunk:14	feat:return	method return say string_concat
@@ -1593,7 +1595,7 @@ sub_for_array_replace_1	chunk:08	feat:for_with_say	for for_with_say say sigil_ar
 ladder__rung04_arrays_a_caret_range_keeps_its_endpoints_numifies_and_smartmatches_as_rakudo_does	chunk:10	feat:smartmatch	range_op say sigil_array smartmatch string_concat
 scrip_test_rk_map_grep_sort24	chunk:08	feat:for_with_say	for for_with_say say sigil_array sub
 ladder__rung13_classes_can_returns_invokable_methods_found_up_the_parents_and_knows_a_builtin_methods_name	chunk:08	feat:for_with_say	for for_with_say method string_concat
-benchmark_point_class_add2	chunk:14	feat:while	for has method while
+benchmark_point_class_add2	chunk:15	feat:while	for has method while
 benchmark_send-more-money-loops	chunk:15	feat:unless	if loop string_concat unless while
 smartmatch_say_4	chunk:10	feat:smartmatch	if range_op regex say smartmatch string_concat
 class_method_array_replace_1	chunk:07	feat:has	has method return say sigil_array
