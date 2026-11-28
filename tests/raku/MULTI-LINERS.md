@@ -12326,6 +12326,22 @@ big
 2
 ```
 
+## ladder__rung09_regex_make_in_a_regex_code_block_sets_the_matchs_made
+
+```Raku
+if "42" ~~ / \d+ { make $/.Int * 2 } / { say $/.made }
+"42" ~~ / \d+ { say $/.Str } /;
+"42" ~~ / (\d) \d { say $0 } /;
+"7" ~~ / \d { make "seven" } /; say $/.made;
+```
+
+```stdout
+84
+42
+｢4｣
+seven
+```
+
 ## range_array_10
 
 ```Raku
