@@ -44,7 +44,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 43,angles-geometric-normalization-and-conversion-2,rosetta-raku__angles-geometric-normalization-and-conversion-2,rosetta-raku,22,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0
 44,anonymous-recursion-1,rosetta-raku__anonymous-recursion-1,rosetta-raku,10,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0
 45,anonymous-recursion-2,rosetta-raku__anonymous-recursion-2,rosetta-raku,2,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
-46,anti-primes,rosetta-raku__anti-primes,rosetta-raku,22,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
+46,anti-primes,rosetta-raku__anti-primes,rosetta-raku,22,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
 47,ap-rys-constant,rosetta-raku__ap-rys-constant,rosetta-raku,15,0,0,131072,4096,300,,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 48,append-numbers-at-same-position-in-strings,rosetta-raku__append-numbers-at-same-position-in-strings,rosetta-raku,5,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0
 49,apply-a-callback-to-an-array,rosetta-raku__apply-a-callback-to-an-array,rosetta-raku,19,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0
@@ -227,7 +227,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 226,create-an-object-native-demonstration-2,rosetta-raku__create-an-object-native-demonstration-2,rosetta-raku,15,0,1,131072,4096,300,,,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 227,csv-to-html-translation-1,rosetta-raku__csv-to-html-translation-1,rosetta-raku,28,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,0,1,0,1,0,0,1,0,1,0,0,0
 228,cuban-primes-2,rosetta-raku__cuban-primes-2,rosetta-raku,9,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
-229,cuban-primes-3,rosetta-raku__cuban-primes-3,rosetta-raku,5,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+229,cuban-primes-3,rosetta-raku__cuban-primes-3,rosetta-raku,5,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 230,cubic-special-primes,rosetta-raku__cubic-special-primes,rosetta-raku,11,0,0,131072,4096,300,,,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0
 231,cumulative-standard-deviation-1,rosetta-raku__cumulative-standard-deviation-1,rosetta-raku,12,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0
 232,cumulative-standard-deviation-2,rosetta-raku__cumulative-standard-deviation-2,rosetta-raku,8,0,0,131072,4096,300,,,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0
@@ -335,7 +335,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 334,factor-perfect-numbers,rosetta-raku__factor-perfect-numbers,rosetta-raku,48,0,0,131072,4096,300,,,1,0,1,0,1,0,1,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,1,1,0
 335,factorial-1,rosetta-raku__factorial-1,rosetta-raku,2,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 336,factorial-2,rosetta-raku__factorial-2,rosetta-raku,2,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-337,factorial-primes,rosetta-raku__factorial-primes,rosetta-raku,11,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0
+337,factorial-primes,rosetta-raku__factorial-primes,rosetta-raku,11,0,0,131072,4096,549,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0
 338,factorions,rosetta-raku__factorions,rosetta-raku,33,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,0,1,0
 339,factorize-string-into-lyndon-words,rosetta-raku__factorize-string-into-lyndon-words,rosetta-raku,21,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,1,1,0
 340,factors-of-a-mersenne-number,rosetta-raku__factors-of-a-mersenne-number,rosetta-raku,23,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0
@@ -578,7 +578,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 577,loops-for-3,rosetta-raku__loops-for-3,rosetta-raku,1,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 578,loops-for-with-a-specified-step-1,rosetta-raku__loops-for-with-a-specified-step-1,rosetta-raku,5,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0
 579,loops-for-with-a-specified-step-3,rosetta-raku__loops-for-with-a-specified-step-3,rosetta-raku,1,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-580,loops-increment-loop-index-within-loop-body,rosetta-raku__loops-increment-loop-index-within-loop-body,rosetta-raku,5,0,0,131072,4096,3600,,,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
+580,loops-increment-loop-index-within-loop-body,rosetta-raku__loops-increment-loop-index-within-loop-body,rosetta-raku,5,0,0,131072,4096,300,,,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
 581,loops-n-plus-one-half,rosetta-raku__loops-n-plus-one-half,rosetta-raku,7,0,0,131072,4096,300,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 582,loops-while-1,rosetta-raku__loops-while-1,rosetta-raku,1,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 583,loops-while-2,rosetta-raku__loops-while-2,rosetta-raku,1,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
@@ -677,7 +677,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 676,numbers-in-base-10-that-are-palindromic-in-bases-2-4-and-16,rosetta-raku__numbers-in-base-10-that-are-palindromic-in-bases-2-4-and-16,rosetta-raku,2,0,0,131072,4096,300,,,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
 677,numbers-in-base-16-representation-that-cannot-be-written-with-decimal-digits-1,rosetta-raku__numbers-in-base-16-representation-that-cannot-be-written-with-decimal-digits-1,rosetta-raku,2,0,0,131072,4096,300,,,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 678,numbers-in-base-16-representation-that-cannot-be-written-with-decimal-digits-2,rosetta-raku__numbers-in-base-16-representation-that-cannot-be-written-with-decimal-digits-2,rosetta-raku,12,0,0,131072,4096,300,,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
-679,numbers-k-such-that-the-last-letter-of-k-is-the-same-as-the-first-letter-of-k+1,rosetta-raku__numbers-k-such-that-the-last-letter-of-k-is-the-same-as-the-first-letter-of-k+1,rosetta-raku,63,0,0,131072,4096,3600,,,1,0,1,0,1,0,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,1,1,0
+679,numbers-k-such-that-the-last-letter-of-k-is-the-same-as-the-first-letter-of-k+1,rosetta-raku__numbers-k-such-that-the-last-letter-of-k-is-the-same-as-the-first-letter-of-k+1,rosetta-raku,63,0,0,131072,4096,543,,,1,0,1,0,1,0,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,1,1,0
 680,numbers-whose-binary-and-ternary-digit-sums-are-prime,rosetta-raku__numbers-whose-binary-and-ternary-digit-sums-are-prime,rosetta-raku,1,0,0,131072,4096,300,,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
 681,numbers-with-prime-digits-whose-sum-is-13,rosetta-raku__numbers-with-prime-digits-whose-sum-is-13,rosetta-raku,5,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 682,numbers-with-same-digit-set-in-base-10-and-base-16,rosetta-raku__numbers-with-same-digit-set-in-base-10-and-base-16,rosetta-raku,28,0,0,131072,4096,300,,,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0
@@ -776,12 +776,12 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 775,primality-by-wilsons-theorem,rosetta-raku__primality-by-wilsons-theorem,rosetta-raku,18,0,1,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0
 776,prime-groups-counting,rosetta-raku__prime-groups-counting,rosetta-raku,18,0,1,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0
 777,prime-groups,rosetta-raku__prime-groups,rosetta-raku,13,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
-778,prime-numbers-which-contain-123,rosetta-raku__prime-numbers-which-contain-123,rosetta-raku,10,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0
+778,prime-numbers-which-contain-123,rosetta-raku__prime-numbers-which-contain-123,rosetta-raku,10,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0
 779,prime-numbers-whose-neighboring-pairs-are-tetraprimes,rosetta-raku__prime-numbers-whose-neighboring-pairs-are-tetraprimes,rosetta-raku,73,0,0,131072,4096,300,,,1,0,1,0,1,0,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,1,1,0
 780,prime-reciprocal-sum,rosetta-raku__prime-reciprocal-sum,rosetta-raku,10,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0
 781,prime-triplets-1,rosetta-raku__prime-triplets-1,rosetta-raku,1,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 782,prime-triplets-2,rosetta-raku__prime-triplets-2,rosetta-raku,5,0,0,131072,4096,300,,,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
-783,primes---allocate-descendants-to-their-ancestors,rosetta-raku__primes---allocate-descendants-to-their-ancestors,rosetta-raku,45,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,1,1,1,1,0,0,0,1,1,0
+783,primes---allocate-descendants-to-their-ancestors,rosetta-raku__primes---allocate-descendants-to-their-ancestors,rosetta-raku,45,0,0,131072,4096,2786,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,1,1,1,1,0,0,0,1,1,0
 784,primes-which-contain-only-one-odd-digit,rosetta-raku__primes-which-contain-only-one-odd-digit,rosetta-raku,6,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
 785,primes-whose-first-and-last-number-is-3,rosetta-raku__primes-whose-first-and-last-number-is-3,rosetta-raku,11,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0
 786,primes-whose-sum-of-digits-is-25,rosetta-raku__primes-whose-sum-of-digits-is-25,rosetta-raku,3,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
@@ -930,7 +930,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 929,solve-a-holy-knights-tour,rosetta-raku__solve-a-holy-knights-tour,rosetta-raku,102,0,0,131072,4096,300,,,1,0,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0
 930,solve-a-hopido-puzzle,rosetta-raku__solve-a-hopido-puzzle,rosetta-raku,98,0,0,131072,4096,300,,,1,0,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0
 931,solve-a-numbrix-puzzle,rosetta-raku__solve-a-numbrix-puzzle,rosetta-raku,116,0,0,131072,4096,300,,,1,0,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0
-932,solve-a-rubiks-cube,rosetta-raku__solve-a-rubiks-cube,rosetta-raku,58,0,0,131072,4096,3600,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,1,1,1,0
+932,solve-a-rubiks-cube,rosetta-raku__solve-a-rubiks-cube,rosetta-raku,58,0,0,131072,4096,468,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,1,1,1,0
 933,solve-equations-with-substitution-method,rosetta-raku__solve-equations-with-substitution-method,rosetta-raku,9,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 934,solve-hanging-lantern-problem-1,rosetta-raku__solve-hanging-lantern-problem-1,rosetta-raku,5,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
 935,solve-hanging-lantern-problem-2,rosetta-raku__solve-hanging-lantern-problem-2,rosetta-raku,16,0,0,131072,4096,300,,,1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
@@ -1084,7 +1084,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 1083,trigonometric-functions,rosetta-raku__trigonometric-functions,rosetta-raku,16,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 1084,tropical-algebra-overloading,rosetta-raku__tropical-algebra-overloading,rosetta-raku,14,0,0,131072,4096,300,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 1085,truncatable-primes,rosetta-raku__truncatable-primes,rosetta-raku,14,0,0,131072,4096,300,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
-1086,tuppers-self-referential-formula,rosetta-raku__tuppers-self-referential-formula,rosetta-raku,7,0,0,131072,4096,3600,,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,1,0
+1086,tuppers-self-referential-formula,rosetta-raku__tuppers-self-referential-formula,rosetta-raku,7,0,0,131072,4096,300,,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,1,0
 1087,twelve-statements,rosetta-raku__twelve-statements,rosetta-raku,35,0,0,131072,4096,300,,,1,0,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,0
 1088,two-identical-strings,rosetta-raku__two-identical-strings,rosetta-raku,3,0,0,131072,4096,300,,,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0
 1089,two-sum-1,rosetta-raku__two-sum-1,rosetta-raku,16,0,0,131072,4096,300,,,1,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0
