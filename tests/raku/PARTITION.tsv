@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=1716 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=74 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,70
+# shape: entries=1717 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=74 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,71
 entry	part	cluster	shells
 emitter_refusal__unicode_e_is_the_constant_e	chunk:17	family:emitter_refusal	
 ladder__rung00_hello	chunk:01	family:ladder	
@@ -576,7 +576,7 @@ say_44	chunk:12	feat:regex	regex say
 say_45	chunk:12	feat:regex	regex say
 say_46	chunk:12	feat:regex	regex say
 say_47	chunk:12	feat:regex	regex say
-say_48	chunk:12	feat:regex	regex say
+say_48	chunk:13	feat:regex	regex say
 say_49	chunk:13	feat:regex	regex say
 say_50	chunk:13	feat:regex	regex say
 say_try_1	chunk:09	feat:try	say try
@@ -797,6 +797,7 @@ class_method_2	chunk:14	feat:return	method return
 curry__a_smartmatch_chain_with_a_star_curries_as_one	chunk:10	feat:smartmatch	say smartmatch string_concat
 emitter_refusal__a_sub_inside_a_closure_argument_reads_its_lexical	chunk:08	feat:sub	sub
 exceptions__a_qualified_private_call_without_trust_throws_permission	chunk:09	feat:try	method try
+exceptions__k8	chunk:09	feat:try	try
 hash_15	chunk:09	feat:sigil_hash	sigil_hash
 join_array_1	chunk:10	feat:join	join sigil_array
 join_array_10	chunk:10	feat:join	join sigil_array
@@ -809,7 +810,7 @@ join_array_2	chunk:10	feat:join	join sigil_array
 join_array_3	chunk:10	feat:join	join sigil_array
 join_array_7	chunk:10	feat:join	join sigil_array
 join_array_8	chunk:10	feat:join	join sigil_array
-join_array_9	chunk:10	feat:join	join sigil_array
+join_array_9	chunk:11	feat:join	join sigil_array
 join_hash_1	chunk:11	feat:join	join sigil_hash
 join_hash_2	chunk:11	feat:join	join sigil_hash
 join_hash_3	chunk:11	feat:join	join sigil_hash
@@ -996,7 +997,7 @@ ladder__rung09_regex_the_subst_method_with_x_zero_replaces_nothing	chunk:13	feat
 ladder__rung10_given_when_when_with_range	chunk:16	feat:when	given range_op when
 ladder__rung12_exceptions_fail	chunk:08	feat:sub	sub
 ladder__rung13_classes_semicolon_between_members	chunk:06	feat:has	has method
-mixin__but_with_a_named_role_answers_the_roles_method	chunk:11	feat:method	method
+mixin__but_with_a_named_role_answers_the_roles_method	chunk:12	feat:method	method
 mixin__does_mixes_a_role_into_a_variables_value	chunk:12	feat:method	method
 rx_group__the_longest_literal_arm_is_tried_first	chunk:10	feat:smartmatch	regex smartmatch string_concat
 strand__a_repeat_of_two_to_the_27_bytes_is_a_strand	chunk:05	feat:say	say
@@ -1105,7 +1106,7 @@ ladder__rung19_block_a_grep_block_that_is_a_bare_regex_matches_each_element	chun
 ladder__rung19_block_the_grep_method_takes_a_regex_as_its_matcher	chunk:15	feat:grep	grep join sigil_array
 loop_2	chunk:15	feat:loop	if loop
 loop_3	chunk:15	feat:loop	if loop
-parser__try_nested	chunk:09	feat:try	if try
+parser__try_nested	chunk:10	feat:try	if try
 roast_causes__rc12_batch_of_zero_is_out_of_range	chunk:14	feat:map	join map say try
 say_89	chunk:13	feat:string_concat	say string_concat
 say_replace_18	chunk:06	feat:has	has say
@@ -1132,7 +1133,7 @@ sub_hash_1	chunk:09	feat:sigil_hash	sigil_hash string_concat sub
 sub_hash_3	chunk:09	feat:sigil_hash	sigil_hash string_concat sub
 sub_hash_4	chunk:09	feat:sigil_hash	sigil_hash string_concat sub
 sub_say_12	chunk:13	feat:string_concat	say string_concat sub
-sub_say_7	chunk:13	feat:string_concat	say string_concat sub
+sub_say_7	chunk:14	feat:string_concat	say string_concat sub
 sub_say_8	chunk:08	feat:sub	say sub
 test_if_basic	chunk:11	feat:if	if say
 test_if_cmp_eq	chunk:11	feat:if	if say
@@ -1274,7 +1275,7 @@ ladder__rung08_for_loop_for_over_array	chunk:07	feat:for_with_say	for for_with_s
 ladder__rung08_for_loop_for_with_index	chunk:07	feat:for_with_say	for for_with_say sigil_array
 ladder__rung08_for_redo_with_a_label_from_an_inner_loop_restarts_the_outer_loop	chunk:14	feat:while	if string_concat while
 ladder__rung08_for_redo_with_a_label_restarts_a_c_style_loop_body	chunk:15	feat:loop	if loop string_concat
-ladder__rung08_for_redo_with_a_label_restarts_a_repeat_body	chunk:14	feat:while	if string_concat while
+ladder__rung08_for_redo_with_a_label_restarts_a_repeat_body	chunk:15	feat:while	if string_concat while
 ladder__rung09_a_quantified_captures_list_responds_to_builtin_list_methods	chunk:10	feat:smartmatch	regex smartmatch string_concat
 ladder__rung09_a_quantified_named_bracket_group_stays_a_single_match	chunk:10	feat:smartmatch	regex smartmatch string_concat
 ladder__rung09_named_bracket_group_binds_to_the_whole_group	chunk:10	feat:smartmatch	regex smartmatch string_concat
@@ -1319,7 +1320,7 @@ sub_11	chunk:13	feat:sub_with_return	return sub sub_with_return
 sub_say_6	chunk:14	feat:string_concat	say string_concat sub
 builtin_table__bt03_raku_loop	chunk:07	feat:for_with_say	for for_with_say range_op
 c_site__a_routine_named_through_a_run_time_package	chunk:16	feat:our	our sub
-c_site__an_our_routine_named_through_its_class	chunk:16	feat:our	method our string_concat sub
+c_site__an_our_routine_named_through_its_class	chunk:17	feat:our	method our string_concat sub
 class_method_replace_12	chunk:06	feat:has	has method
 class_method_replace_13	chunk:14	feat:return	method return
 class_method_replace_15	chunk:06	feat:has	has method
@@ -1404,7 +1405,7 @@ ladder__rung02_arithmetic_rat_smartmatch_truthiness_function_forms_and_type_chec
 ladder__rung07_subs_a_sub_declared_in_a_module_is_called_and_referenced_by_its_qualified_name_and_through_our	chunk:17	feat:our	our string_concat sub
 ladder__rung14_roles_a_role_body_lexical_and_a_type_capture_as_the_target_of_new_are_read_by_its_methods	chunk:12	feat:method	method string_concat
 sub_range_say_replace_1	chunk:15	feat:range_op	range_op say sub
-ladder__rung12_exceptions_a_die_in_the_condition_of_if_or_unless_aborts_the_statement	chunk:15	feat:unless	if try unless
+ladder__rung12_exceptions_a_die_in_the_condition_of_if_or_unless_aborts_the_statement	chunk:16	feat:unless	if try unless
 benchmark_rc-dragon-curve	chunk:07	feat:for_with_say	for for_with_say range_op
 ladder__rung07_subs_a_multi_family_constrained_by_subsets_and_where_clauses_dispatches	chunk:12	feat:multi	multi say sub try
 sub_array_say_replace_1	chunk:09	feat:sub	say sigil_array sub
