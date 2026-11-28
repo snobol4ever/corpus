@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=1705 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=73 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,59
+# shape: entries=1706 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=73 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,60
 entry	part	cluster	shells
 emitter_refusal__unicode_e_is_the_constant_e	chunk:17	family:emitter_refusal	
 ladder__rung00_hello	chunk:01	family:ladder	
@@ -441,7 +441,7 @@ simple_assign_69	chunk:03	family:smoke
 simple_assign_89	chunk:03	family:smoke	
 simple_assign_98	chunk:03	family:smoke	
 simple_assign_99	chunk:03	family:smoke	
-split_say_1	chunk:16	feat:split	say split
+split_say_1	chunk:17	feat:split	say split
 test_colon_call	chunk:17	family:test_raku_colon_call	
 test_kebab_ident	chunk:17	family:test_raku_kebab_ident	
 test_our_decl	chunk:16	feat:our	our
@@ -785,12 +785,12 @@ say_79	chunk:04	feat:say	say
 simple_assign_127	chunk:13	feat:string_concat	string_concat
 simple_assign_27	chunk:13	feat:return	return
 sub_6	chunk:08	feat:sub	sub
-test_seq_op	chunk:14	feat:range_op	range_op sigil_array
+test_seq_op	chunk:15	feat:range_op	range_op sigil_array
 where__a_multi_reads_its_parameter_in_its_where_block	chunk:12	feat:multi	multi sub
 array_37	chunk:13	feat:string_concat	sigil_array string_concat
 array_45	chunk:11	feat:if	if sigil_array
 array_say_9	chunk:05	feat:sigil_array	say sigil_array
-class_method_2	chunk:13	feat:return	method return
+class_method_2	chunk:14	feat:return	method return
 curry__a_smartmatch_chain_with_a_star_curries_as_one	chunk:09	feat:smartmatch	say smartmatch string_concat
 emitter_refusal__a_sub_inside_a_closure_argument_reads_its_lexical	chunk:08	feat:sub	sub
 hash_15	chunk:09	feat:sigil_hash	sigil_hash
@@ -1139,12 +1139,13 @@ c_site__a_builtin_named_at_run_time_is_called	chunk:07	feat:for_with_say	for for
 c_site__smartmatch_calls_a_routine_on_its_right	chunk:09	feat:smartmatch	smartmatch string_concat sub
 class_method_replace_10	chunk:11	feat:method	method
 class_method_replace_11	chunk:11	feat:method	method
-class_method_replace_14	chunk:11	feat:method	method
+class_method_replace_14	chunk:12	feat:method	method
 class_method_replace_6	chunk:12	feat:method	method
 class_method_replace_7	chunk:12	feat:method	method
 class_replace_1	chunk:06	feat:has	has
 class_replace_2	chunk:06	feat:has	has
 class_say_replace_23	chunk:05	feat:say	say
+exceptions__a_compile_error_takes_rakudos_class_by_its_message	chunk:11	feat:try	regex smartmatch string_concat try
 given_2	chunk:16	feat:given	given string_concat
 join_array_13	chunk:10	feat:join	join sigil_array
 join_range_array_1	chunk:10	feat:join	join range_op sigil_array
@@ -1248,7 +1249,7 @@ class_say_replace_9	chunk:06	feat:has	has say
 emitter_refusal__a_method_of_a_class_inside_a_closure_argument_reads_its_lexical	chunk:12	feat:method	method sub
 for_range_10	chunk:07	feat:for_with_say	for for_with_say range_op
 for_range_say_5	chunk:07	feat:for_with_say	for for_with_say range_op say
-junction_say_5	chunk:15	feat:junction	if junction say
+junction_say_5	chunk:16	feat:junction	if junction say
 ladder__rung06_control_a_parenthesized_if_or_unless_is_the_value_of_the_branch_taken_or_empty	chunk:15	feat:unless	if say sigil_array unless
 ladder__rung06_control_a_placeholder_block_with_a_statement_modifier_gets_the_condition_value	chunk:15	feat:unless	given if unless
 ladder__rung06_control_a_ternary_branch_that_is_a_block_ending_in_return_leaves_the_sub	chunk:13	feat:sub_with_return	return sub sub_with_return
@@ -1289,7 +1290,7 @@ method_lexical__a_method_writes_and_the_variable_outlives_the_return	chunk:12	fe
 method_lexical__the_routine_writes_after_the_class_is_declared	chunk:12	feat:method	method sub
 method_say_replace_1	chunk:14	feat:return	method return say
 multi_sub_array_3	chunk:12	feat:multi	multi sigil_array string_concat sub
-multi_sub_array_4	chunk:12	feat:multi	multi sigil_array string_concat sub
+multi_sub_array_4	chunk:13	feat:multi	multi sigil_array string_concat sub
 say_replace_10	chunk:12	feat:regex	if regex say
 say_replace_11	chunk:12	feat:regex	if regex say
 say_replace_12	chunk:12	feat:regex	if regex say

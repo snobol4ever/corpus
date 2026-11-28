@@ -11932,6 +11932,22 @@ True
 True
 ```
 
+## exceptions__a_compile_error_takes_rakudos_class_by_its_message
+
+```Raku
+use MONKEY-SEE-NO-EVAL;
+try EVAL ｢"\o"｣; say $!.^name; try EVAL ｢1 ?? 2 : 3｣; say $!.^name; try EVAL ｢1 ?? 2,3 !! 4｣; say $!.^name;
+try EVAL ｢"aa!" ~~ /!/｣; say $!.^name; try EVAL ｢whenever 1 { }｣; say $!.^name;
+```
+
+```stdout
+X::Backslash::UnrecognizedSequence
+X::Syntax::ConditionalOperator::SecondPartInvalid
+X::Syntax::ConditionalOperator::PrecedenceTooLoose
+X::Syntax::Regex::UnrecognizedMetachar
+X::Comp::WheneverOutOfScope
+```
+
 ## given_2
 
 ```Raku
