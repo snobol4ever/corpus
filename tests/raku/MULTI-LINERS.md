@@ -7397,6 +7397,17 @@ t { my $x = 42; say $x; sub f { $x }; say f(); }
 42
 ```
 
+## exceptions__a_qualified_private_call_without_trust_throws_permission
+
+```Raku
+class T { method !p { 1 } }
+use MONKEY-SEE-NO-EVAL; try EVAL ｢T.new!T::p｣; say $!.^name;
+```
+
+```stdout
+X::Method::Private::Permission
+```
+
 ## hash_15
 
 ```Raku
@@ -15995,6 +16006,35 @@ X::Parameter::RW
 X::Parameter::RW
 2
 end
+```
+
+## exceptions__a_qualified_private_call_with_trust_reaches_the_method
+
+```Raku
+class Trustee { ... }
+class Truster {
+    trusts Trustee;
+    has $.x;
+    method !get-x-priv { $!x }
+}
+class ChildTruster is Truster { }
+class Trustee {
+    method x($t) { $t!Truster::get-x-priv() }
+}
+say Trustee.x(Truster.new(x => 5));
+say Trustee.x(ChildTruster.new(x => 6));
+class Own {
+    has $.v = 7;
+    method !q { $!v }
+    method m { self!Own::q() }
+}
+say Own.new.m;
+```
+
+```stdout
+5
+6
+7
 ```
 
 ## ladder__rung02_arithmetic_rat_smartmatch_truthiness_function_forms_and_type_checks
