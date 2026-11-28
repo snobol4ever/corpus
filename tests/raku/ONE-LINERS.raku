@@ -228,6 +228,7 @@ my $n = 4; my @c = "yo" xx $n; say @c.elems;
  my @a = "a b c".words; say(elems(@a)); 
  my @a = (10, 20, 30); say(@a.elems); 
  my @a = (1, 2, 3); say(@a.join); 
+class C { has &!x; method f { &!x //= { "ook!" }; &!x() } }; say C.new.f;
 sub g(&b) { b() }; my $c = 5; g({ say $c });
 { "a b" ~~ /(\w) \s (\w)/; say $١ }
 my %h; %h<k> = 5; my @w = <a b c>; say %h<k>;
