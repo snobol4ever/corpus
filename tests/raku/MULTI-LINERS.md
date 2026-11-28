@@ -13773,6 +13773,17 @@ t { my $msg = "hello"; my class Foo { method Str { $msg } }; say Foo.new.Str; }
 hello
 ```
 
+## exceptions__k11
+
+```Raku
+class Foo { multi method baz($a) { 1 } }
+try Foo.new.baz(1, 2); say $!.^name;
+```
+
+```stdout
+X::Multi::NoMatch
+```
+
 ## for_range_10
 
 ```Raku
