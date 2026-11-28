@@ -13908,6 +13908,21 @@ my $y = (3 if 0); say @x.raku, " ", @y.raku, " ", $y.raku, " ", (7 unless 1).rak
 [41, 43] [41, 42, 43] Empty Empty
 ```
 
+## ladder__rung06_control_once_runs_once_for_the_life_of_its_block
+
+```Raku
+for 1..3 { once say "once"; say $_ }
+sub f { once say "o" }; f(); f()
+```
+
+```stdout
+once
+1
+2
+3
+o
+```
+
 ## ladder__rung07_subs_a_nested_sub_shadows_a_top_level_sub_of_the_same_name_inside_its_enclosing_sub
 
 ```Raku
