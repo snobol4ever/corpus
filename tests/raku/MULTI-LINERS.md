@@ -7982,6 +7982,18 @@ say @w.sort({ $^a.chars <=> $^b.chars });
 (b aa ccc)
 ```
 
+## meth_hyper_range_named_adverbs__hyper-on-a-range-with-named-adverbs
+
+```Raku
+say (1..3).hyper(:batch(2)).sum;
+say (1..6).race(:degree(2), :batch(1)).map(* * 2).sort;
+```
+
+```stdout
+6
+(2 4 6 8 10 12)
+```
+
 ## mixin__but_with_an_anonymous_role
 
 ```Raku
