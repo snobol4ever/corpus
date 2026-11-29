@@ -12105,6 +12105,19 @@ True
 True
 ```
 
+## colon_arglist__a_methods_colon_argument_list_passes_its_named_arguments
+
+```Raku
+class A { has $.x; method m(:$x, :$y) { "$x-$y" }; method mk($v) { self.bless: :x($v) } }
+say A.new.m: :y(1), x => 2;
+say A.mk(3).x;
+```
+
+```stdout
+2-1
+3
+```
+
 ## exceptions__a_compile_error_takes_rakudos_class_by_its_message
 
 ```Raku
