@@ -7455,6 +7455,18 @@ use MONKEY-SEE-NO-EVAL; try EVAL ｢T.new!T::p｣; say $!.^name;
 X::Method::Private::Permission
 ```
 
+## exceptions__k12
+
+```Raku
+class C { method m(C:D:) { 1 } }; try C.m; say $!.^name;
+try Supply.skip; say $!.^name;
+```
+
+```stdout
+X::Parameter::InvalidConcreteness
+X::Parameter::InvalidConcreteness
+```
+
 ## exceptions__k8
 
 ```Raku
