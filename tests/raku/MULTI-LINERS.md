@@ -6128,6 +6128,20 @@ Hello World  |  Hello World|cde|2|5
 (65 66)|HeLlo
 ```
 
+## emitter_refusal__also_does_in_a_class_body_composes_the_role
+
+```Raku
+{
+    role Foo2 { method x { 42 } }
+    class Bar2 { also does Foo2; }
+    say Bar2.new.x;
+}
+```
+
+```stdout
+42
+```
+
 ## ladder__rung023_kw_nil_nil_hash_element_reset
 
 ```Raku
