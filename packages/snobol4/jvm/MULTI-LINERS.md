@@ -23525,7 +23525,7 @@ COUNT_END
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 16:59:34 2026
+x86-64  Sun Nov 29 10:26:10 2026
 
 
 
@@ -23596,7 +23596,7 @@ t_gimpel__gimpel_crack_string_to_array.sno(31,22) : ERROR 221 -- syntax error: m
         	       !
 t_gimpel__gimpel_crack_string_to_array.sno(32,9) : ERROR 221 -- syntax error: missing operand
 
-12      	PAT  =  BREAK(B) . *CRACK<I>  LEN(1)
+12      	PAT  =  BREAK(B) . *CRACK[I]  LEN(1)
         	     !
 t_gimpel__gimpel_crack_string_to_array.sno(33,7) : ERROR 221 -- syntax error: missing operand
 
@@ -23612,7 +23612,7 @@ t_gimpel__gimpel_crack_string_to_array.sno(35,11) : ERROR 221 -- syntax error: m
 
 t_gimpel__gimpel_crack_string_to_array.sno(36) : ERROR 214 -- bad label or misplaced continuation line
 
-16      	PAT  =  LEN(1) . *CRACK<I>		:(CRACK_2)
+16      	PAT  =  LEN(1) . *CRACK[I]		:(CRACK_2)
         	     !
 t_gimpel__gimpel_crack_string_to_array.sno(37,7) : ERROR 221 -- syntax error: missing operand
 
@@ -23628,15 +23628,15 @@ t_gimpel__gimpel_crack_string_to_array.sno(39,2) : ERROR 233 -- syntax error: in
                   !
 t_gimpel__gimpel_crack_string_to_array.sno(40,11) : ERROR 221 -- syntax error: missing operand
 
-19              E1 = A<1>
+19              E1 = A[1]
                    !
 t_gimpel__gimpel_crack_string_to_array.sno(41,12) : ERROR 221 -- syntax error: missing operand
 
-20              E2 = A<2>
+20              E2 = A[2]
                    !
 t_gimpel__gimpel_crack_string_to_array.sno(42,12) : ERROR 221 -- syntax error: missing operand
 
-21              E3 = A<3>
+21              E3 = A[3]
                    !
 t_gimpel__gimpel_crack_string_to_array.sno(43,12) : ERROR 221 -- syntax error: missing operand
 
@@ -63516,8 +63516,7 @@ ntinuation line
 ## test_spitbol_rules_1118__a-carriage-return-is-a-character-of-its-line__4
 
 ```SNOBOL4
-        X = 'a
-b'
+        X = 'ab'
         OUTPUT = SIZE(X)
 END
 ```
