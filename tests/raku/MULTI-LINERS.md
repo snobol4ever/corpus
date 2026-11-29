@@ -9525,6 +9525,19 @@ post
 i
 ```
 
+## ladder__rung07_proto_named_reaches_its_candidate
+
+```Raku
+proto h($x, :$k) { "<" ~ {*} ~ ">" }
+multi h(Int $x, :$k) { "i" ~ $k }
+multi h(Str $x, :$k) { "s" ~ $k }
+say h(1, :k(5));
+```
+
+```stdout
+<i5>
+```
+
 ## ladder__rung07_proto_redispatches_args_as_passed
 
 ```Raku
@@ -10138,6 +10151,25 @@ b c d e a
 c d e a b
 ```
 
+## ladder__rung07_proto_an_unpassed_named_between_two_passed
+
+```Raku
+proto r($x, :$a, :$b, :$c) { "<" ~ {*} ~ ">" }
+multi r(Int $x, :$a = "A", :$b = "B", :$c = "C") { "i" ~ $a ~ $b ~ $c }
+multi r(Str $x) { "s" }
+say r(1, :a("x"), :c("z"));
+say r(1, :c("z"), :a("x"));
+say r(1, :b("y"));
+say r("q");
+```
+
+```stdout
+<ixBz>
+<ixBz>
+<iAyC>
+<s>
+```
+
 ## promise__await_returns_the_result_or_rethrows_the_cause
 
 ```Raku
@@ -10412,6 +10444,29 @@ main();
 a-b-c
 456
 3,2,1
+```
+
+## ladder__rung07_proto_forwards_only_the_nameds_passed
+
+```Raku
+proto g($x, :$k) { "<" ~ {*} ~ ">" }
+multi g(Int $x, :$k = 7) { "i" ~ $k }
+multi g(Str $x) { "s" }
+say g(1);
+say g(1, :k(5));
+say g("a");
+proto p($x, :$k, :$j) { "[" ~ {*} ~ "]" }
+multi p(Int $x, :$j = "J", :$k = "K") { "i" ~ $k ~ $j }
+say p(2, :j<y>);
+say p(2, :j<y>, :k<x>);
+```
+
+```stdout
+<i7>
+<i5>
+<s>
+[iKy]
+[ixy]
 ```
 
 ## ladder__rung09_string_methods_sub_forms_and_chomp_crlf
@@ -15147,6 +15202,20 @@ say @a[$lo..$hi].join(",");
 
 ```stdout
 2,3,4
+```
+
+## ladder__rung07_proto_passed_named_a_candidate_lacks_finds_none
+
+```Raku
+proto q($x, :$k) { "<" ~ {*} ~ ">" }
+multi q(Int $x) { "int" }
+say q(1);
+say (try { q(1, :k(2)) } // "nomatch");
+```
+
+```stdout
+<int>
+nomatch
 ```
 
 ## ladder__rung07_subs_multi_dispatch
