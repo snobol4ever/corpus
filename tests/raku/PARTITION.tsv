@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=1728 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=75 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,82
+# shape: entries=1729 features=38 ubiquitous=2(my sigil_scalar) distinctive=36 core=46 clusters=75 chunks=17 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,83
 entry	part	cluster	shells
 emitter_refusal__unicode_e_is_the_constant_e	chunk:17	family:emitter_refusal	
 ladder__rung00_hello	chunk:01	family:ladder	
@@ -566,7 +566,7 @@ say_34	chunk:12	feat:regex	regex say
 say_35	chunk:12	feat:regex	regex say
 say_36	chunk:12	feat:regex	regex say
 say_37	chunk:12	feat:regex	regex say
-say_38	chunk:12	feat:regex	regex say
+say_38	chunk:13	feat:regex	regex say
 say_39	chunk:13	feat:regex	regex say
 say_40	chunk:13	feat:regex	regex say
 say_41	chunk:13	feat:regex	regex say
@@ -700,10 +700,11 @@ sub_sig__a_typed_anonymous_parameter_destructures	chunk:08	feat:sub	sub
 user_op__an_operator_is_one_name_however_its_symbol_is_quoted	chunk:11	feat:multi	multi
 channel__closed_is_a_promise_kept_at_close	chunk:17	family:channel	
 core__rc03_string_subs	chunk:17	family:core	
+emitter_refusal__also_does_in_a_class_body_composes_the_role	chunk:12	feat:method	method
 ladder__rung023_kw_nil_nil_hash_element_reset	chunk:09	feat:sigil_hash	sigil_hash
 ladder__rung03_strings_a_heredoc_terminator_indent_counts_tab_stops_of_eight_columns	chunk:02	family:ladder	
 ladder__rung04_arrays_push_pop	chunk:05	feat:sigil_array	sigil_array
-ladder__rung10_given_when_multiple_when	chunk:16	feat:when	given when
+ladder__rung10_given_when_multiple_when	chunk:17	feat:when	given when
 ladder__rung11_junctions	chunk:16	feat:junction	if junction
 ladder__rung11_junctions_all	chunk:16	feat:junction	if junction
 ladder__rung11_junctions_none	chunk:16	feat:junction	if junction
@@ -827,7 +828,7 @@ ladder__rung04_arrays_an_itemized_array_is_one_element_of_a_slurpy_a_join_and_a_
 ladder__rung04_arrays_slice	chunk:15	feat:range_op	range_op sigil_array
 ladder__rung06_control_a_while_bodys_own_my_variable_is_not_the_enclosing_variable	chunk:14	feat:while	while
 ladder__rung06_control_an_if_statement_in_parentheses_gives_its_value	chunk:11	feat:if	if
-ladder__rung06_control_unless	chunk:15	feat:unless	unless
+ladder__rung06_control_unless	chunk:16	feat:unless	unless
 ladder__rung07_subs_a_hash_parameter_with_a_subsignature_unpacks_its_named_items	chunk:09	feat:sigil_hash	sigil_hash sub
 ladder__rung07_subs_a_multi_candidate_typed_array_hash_callable_or_positional_is_chosen_by_the_argument	chunk:12	feat:multi	multi range_op
 ladder__rung07_subs_a_subs_own_my_variable_is_not_the_file_variable_another_sub_reads	chunk:08	feat:sub	sub
@@ -1044,7 +1045,7 @@ scrip_test_rk_stdio39	core	core	print say sub
 complex__a_complex_power_equality_and_text_in_more_forms	chunk:05	feat:say	say
 ladder__rung04_arrays_a_collection_type_object_called_with_one_argument_coerces_it	chunk:15	feat:range_op	range_op
 benchmark_string-escape	chunk:13	feat:string_concat	string_concat
-ladder__rung023_kw_nil_fresh_scalar_numeric	chunk:13	feat:string_concat	string_concat
+ladder__rung023_kw_nil_fresh_scalar_numeric	chunk:14	feat:string_concat	string_concat
 ladder__rung03_strings_the_method_assign_form_with_no_space_stores_the_result_back_in_the_variable	chunk:06	feat:sigil_array	sigil_array
 ladder__rung02_arithmetic_modulo_and_div_of_a_big_integer_are_exact_and_floored	chunk:05	feat:say	say
 simple_assign_24	chunk:14	feat:string_concat	string_concat
@@ -1145,7 +1146,7 @@ test_if_basic	chunk:11	feat:if	if say
 test_if_cmp_eq	chunk:11	feat:if	if say
 test_if_else	chunk:11	feat:if	if say
 test_while_basic	chunk:14	feat:while	say while
-while_1	chunk:14	feat:while	if while
+while_1	chunk:15	feat:while	if while
 while_2	chunk:15	feat:while	if while
 while_3	chunk:15	feat:while	if while
 c_site__a_builtin_named_at_run_time_is_called	chunk:07	feat:for_with_say	for for_with_say
