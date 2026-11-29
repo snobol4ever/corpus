@@ -6633,6 +6633,31 @@ ok 4 - an Int, unlike
 ok 5 - a Rat
 ```
 
+## date__date_and_datetime_are_classes_of_the_setting
+
+```Raku
+say 1;
+my $d = Date.new(2024, 1, 31);
+say $d.year, " ", $d.month, " ", $d.day, " ", $d.day-of-week;
+say $d;
+say $d.later(:1month);
+say Date.new("2024-03-01") - Date.new("2024-02-01");
+say DateTime.new(0);
+say DateTime.new(:2024year, :2month, :29day).Date;
+say 2;
+```
+
+```stdout
+1
+2024 1 31 3
+2024-01-31
+2024-02-29
+29
+1970-01-01T00:00:00Z
+2024-02-29
+2
+```
+
 ## ladder__rung023_kw_nil_fresh_scalar_is_any
 
 ```Raku
@@ -12744,6 +12769,27 @@ X::Numeric::CannotConvert
 Cannot convert Inf to Int
 ```
 
+## colon_arglist__a_named_argument_after_a_positional_reaches_a_user_new_and_a_type_objects_method
+
+```Raku
+class C {
+    has $.v;
+    method new($a?, :$b, :$c) { say "{$a // 0} {$b // 0} {$c // 0}"; self.bless(v => 1) }
+    method k(:$month) { say "k {$month // 0}" }
+}
+C.new(5, :b(6));
+C.new(:b(7), :c(8));
+C.new(9);
+C.k(:month(3));
+```
+
+```stdout
+5 6 0
+0 7 8
+9 0 0
+k 3
+```
+
 ## ladder__rung13_classes_public_attribute
 
 ```Raku
@@ -17395,6 +17441,24 @@ sub f($v) { $v * 2 }; say f($y);
 5
 [4 1 6]
 2
+```
+
+## colon_arglist__a_digit_colon_pair_is_a_named_argument
+
+```Raku
+sub f(*%n) { say %n.sort.map({ "{.key}={.value}" }).join(" ") }
+f(:1month);
+f(:2024year, :2month);
+class C { method m(*%n) { say %n.sort.map({ "{.key}={.value}" }).join(" ") } }
+C.m(:1month);
+C.new.m(:2year);
+```
+
+```stdout
+month=1
+month=2 year=2024
+month=1
+year=2
 ```
 
 ## ladder__rung07_subs_a_core_routine_written_without_arguments_is_a_call
