@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=524 features=42 ubiquitous=1(package) distinctive=41 core=25 clusters=91 chunks=1 sizes=499
+# shape: entries=529 features=42 ubiquitous=1(package) distinctive=41 core=25 clusters=95 chunks=1 sizes=504
 entry	part	cluster	shells
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__deep	core	core	ARBNO DUPL FENCE POS RPOS SIZE SPAN alternation arbno_with_alt deferred_eval fence_guarded_fail goto_fail
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__gcdeep	chunk:01	feat:DUPL	DEFINE DUPL SIZE arith goto_success
@@ -526,3 +526,8 @@ test_gate_snobol4_list_listing_matches_sbl__p_chain	chunk:01	feat:arith	arith
 test_gate_snobol4_list_listing_matches_sbl__p_print	chunk:01	feat:arith	arith
 test_gate_snobol4_list_listing_matches_sbl__p_title	chunk:01	feat:arith	arith
 test_gate_snobol4_noexecute_matches_sbl__noex_list	chunk:01	feat:want_rc	want_rc
+test_gate_builder_mines_a_snobol4_collection_by_spitbol__input	chunk:01	family:test_gate_builder_mines_a_snobol_collection_by_spitbol__input	
+test_gate_capture_stdin_and_red_exit__ambig	chunk:01	family:test_gate_capture_stdin_and_red_exit__ambig	
+test_gate_capture_stdin_and_red_exit__echo_line	chunk:01	family:test_gate_capture_stdin_and_red_exit__echo_line	
+test_gate_demos_suite_grades_each_demo_in_both_modes__echo	chunk:01	feat:goto_success	goto_success
+test_gate_harness_road_lib_reads_the_per_process_verdict__echo	chunk:01	family:test_gate_harness_road_lib_reads_the_per_process_verdict__echo	

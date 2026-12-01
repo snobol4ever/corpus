@@ -6964,3 +6964,18 @@ END
         X = 1
         OUTPUT = X
 END
+*------------ 538 test_gate_builder_mines_a_snobol4_collection_by_spitbol__input
+ OUTPUT = INPUT
+END
+*------------------------------- 539 test_gate_capture_stdin_and_red_exit__ambig
+	OUTPUT = INPUT
+END
+*--------------------------- 540 test_gate_capture_stdin_and_red_exit__echo_line
+	OUTPUT = INPUT
+END
+*---------------- 541 test_gate_demos_suite_grades_each_demo_in_both_modes__echo
+LOOP	OUTPUT = INPUT	:S(LOOP)
+END
+*------------ 542 test_gate_harness_road_lib_reads_the_per_process_verdict__echo
+        OUTPUT = INPUT
+END
