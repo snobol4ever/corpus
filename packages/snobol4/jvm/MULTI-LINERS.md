@@ -24388,7 +24388,8 @@ END
 dump of natural variables
 
 AGT_TT = ' 	
- !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklm
+
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklm
 nopqrstuvwxyz{|}~������������������������������������������������������������������������������������������������������
 ��������������������������'
 LOWERS_ = 'abcdefghijklmnopqrstuvwxyz'
@@ -39921,10 +39922,10 @@ memory left (bytes)  1037296
  OUTPUT = a[1,2]['k']
  t2 = TABLE()
  t2['x'] = ARRAY(3)
- t2['x']<2> = 'arr'
- OUTPUT = t2['x']<2>
- t2['x']<3> = t2['x']<2> '!'
- OUTPUT = t2['x']<3>
+ t2['x'][2] = 'arr'
+ OUTPUT = t2['x'][2]
+ t2['x'][3] = t2['x'][2] '!'
+ OUTPUT = t2['x'][3]
  OUTPUT = IDENT(.tt['blue']['green'],.tt['blue']['green']) 'same'
 END
 ```
@@ -63516,7 +63517,8 @@ ntinuation line
 ## test_spitbol_rules_1118__a-carriage-return-is-a-character-of-its-line__4
 
 ```SNOBOL4
-        X = 'ab'
+        X = 'a
+b'
         OUTPUT = SIZE(X)
 END
 ```
