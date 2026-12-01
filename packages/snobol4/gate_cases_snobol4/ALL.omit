@@ -9,16 +9,11 @@ test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assume
 test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_harness_road_lib_reads_the_per_process_verdict__hang: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_one_runner_admits_a_port_engine_by_lang_at_engine_and_keys_its_rows__ALL: EXCLUDED.tsv UNGRADABLE: the program text carries the container format's own banner line or is named after a container file (ONE-LINERS, MULTI-LINERS, ALL), so absorbing it breaks the container parse (util_build_package_suite.py self-check, measured 2026-11-12)
 test_gate_oracle_args_sidecar_is_declared_and_reaches_the_oracle__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_package_runners_read_each_units_declared_compile_args__ALL: EXCLUDED.tsv UNGRADABLE: the program text carries the container format's own banner line or is named after a container file (ONE-LINERS, MULTI-LINERS, ALL), so absorbing it breaks the container parse (util_build_package_suite.py self-check, measured 2026-11-12)
 test_gate_probe_suite_grading_path__zzz_gate_suite: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_progress_records_the_configuration_it_exercised__ALL: EXCLUDED.tsv UNGRADABLE: the program text carries the container format's own banner line or is named after a container file (ONE-LINERS, MULTI-LINERS, ALL), so absorbing it breaks the container parse (util_build_package_suite.py self-check, measured 2026-11-12)
 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__ONE-LINERS: EXCLUDED.tsv UNGRADABLE: the program text carries the container format's own banner line or is named after a container file (ONE-LINERS, MULTI-LINERS, ALL), so absorbing it breaks the container parse (util_build_package_suite.py self-check, measured 2026-11-12)
 test_gate_scrip_sizes_the_heap_with_d_and_i__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_scrip_switches_are_spitbols__c: multi-program file: 2 top-level END statements -- not a single valid program (SCRIP correctly refuses a duplicate 'END' label; the oracle instead silently continues past it, so neither engine's output is a meaningful single-program comparison)
 test_gate_scrip_switches_are_spitbols__r: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snc_two_nreturn_functions_link_in_m4__t: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_backtrack__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -69,3 +64,5 @@ test_gate_snobol4_noexecute_matches_sbl__noex_chain: oracle produced EMPTY outpu
 test_gate_snobol4_noexecute_matches_sbl__noex_first: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_noexecute_matches_sbl__noex_last: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_noexecute_matches_sbl__noex_late: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_one_runner_admits_a_port_engine_by_lang_at_engine_and_keys_its_rows__gate_engine_e1: EXCLUDED.tsv FAKEABLE_NO_OBSERVABLE: sbl -bf prints nothing on two runs (rc 0, no OUTPUT): an empty answer with no fixture; the retired gate gave its program no stdin or file (it was a driver for the runner), so FAKEABLE_NO_OBSERVABLE (developer_19 2026-12-01)
+test_gate_one_runner_admits_a_port_engine_by_lang_at_engine_and_keys_its_rows__gate_engine_e2: EXCLUDED.tsv FAKEABLE_NO_OBSERVABLE: sbl -bf prints nothing on two runs (rc 0, no OUTPUT): an empty answer with no fixture; the retired gate gave its program no stdin or file (it was a driver for the runner), so FAKEABLE_NO_OBSERVABLE (developer_19 2026-12-01)

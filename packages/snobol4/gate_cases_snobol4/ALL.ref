@@ -53260,3 +53260,38 @@ one
 two
 *------------ 542 test_gate_harness_road_lib_reads_the_per_process_verdict__echo
 abc
+*----- 543 test_gate_package_runners_read_each_units_declared_compile_args__decl
+count=3
+*--- 544 test_gate_package_runners_read_each_units_declared_compile_args__nodecl
+count=3
+*----------------- 545 test_gate_progress_records_the_configuration_it_exercised
+alive
+*- 546 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_hello
+hello
+*- 547 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_seex
+unset
+*- 548 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_setx
+set
+*---------------------------------- 549 test_gate_scrip_switches_are_spitbols__c
+
+
+
+test_gate_scrip_switches_are_spitbols__c.sno(1) : ERROR 116 -- inappropriate file specification for input
+
+
+
+
+
+in file              test_gate_scrip_switches_are_spitbols__c.sno
+in line              1
+in statement         1
+stmts executed       1
+execution time msec  1
+stmt / microsec      0
+stmt / millisec      1
+stmt / second        1000
+REGENERATIONS        0
+memory used (bytes)  11416
+memory left (bytes)  1037152
+*--------------------------------- 550 test_gate_scrip_switches_are_spitbols__c2
+channel 1 did not open
