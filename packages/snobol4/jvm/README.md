@@ -12,7 +12,7 @@ The SNOBOL4 programs of snobol4jvm's own test suite (`lein test` in the snobol4j
 
 ## Counts
 
-- entries: 1930 (0 one-liners, 1930 multi-liners), 1239 graded by their dump
+- entries: 1932 (0 one-liners, 1932 multi-liners), 1239 graded by their dump
 - excluded: 4 (EXCLUDED.tsv)
 - already in the corpus, so no entry: 128 (DUPLICATES.tsv)
 
@@ -54,6 +54,7 @@ The SNOBOL4 programs of snobol4jvm's own test suite (`lein test` in the snobol4j
 - `test_runtime`: 5
 - `test_spitbol_rules_1118`: 69
 - `test_spitbol_rules_1119`: 9
+- `test_spitbol_rules_1130`: 2 (seat jvm 2026-11-30: witnesses of two snobol4jvm cures, each cut from sbl -bf twice as above)
 - `test_sprint11`: 11
 - `test_sprint11_array`: 13
 - `test_sprint12`: 44
