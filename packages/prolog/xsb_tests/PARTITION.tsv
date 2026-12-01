@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=540 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,7
+# shape: entries=538 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,5
 entry	part	cluster	shells
 ai_tests_cs_o	chunk:01	feat:stage	stage unify
 ai_tests_cs_r	chunk:01	feat:stage	stage unify
@@ -25,7 +25,7 @@ attv_tests_trie_assert_attv	chunk:05	feat:nonvar	assert nonvar unify
 attv_tests_trie_intern_attv	chunk:05	feat:nonvar	nonvar unify
 basic_tests_ensure_loaded_tst	chunk:02	feat:stage	stage
 basic_tests_gpp_test	chunk:05	family:basic_tests_gpp_test	
-basic_tests_interp	chunk:04	feat:writeq	cut unify writeq
+basic_tests_interp	chunk:03	feat:writeq	cut unify writeq
 basic_tests_tcyl11	chunk:05	family:basic_tests_tcyl	
 basic_tests_tcyl12	chunk:05	family:basic_tests_tcyl	
 basic_tests_testsg	chunk:05	family:basic_tests_testsg	
@@ -33,22 +33,22 @@ basic_tests_thstr13	chunk:05	family:basic_tests_thstr
 basic_tests_thstr23	chunk:04	feat:call	call
 basic_tests_thstr43	chunk:05	family:basic_tests_thstr	
 basic_tests_tsing1	chunk:05	family:basic_tests_tsing	
-basic_tests_tsstr13	chunk:04	feat:writeq	unify writeq
-basic_tests_tsstr23	chunk:04	feat:writeq	unify writeq
+basic_tests_tsstr13	chunk:03	feat:writeq	unify writeq
+basic_tests_tsstr23	chunk:03	feat:writeq	unify writeq
 basic_tests_tsstr33	chunk:04	feat:findall_with_var_goal	call findall_with_var_goal
-basic_tests_tstr11	chunk:04	feat:writeq	unify writeq
-basic_tests_tstr12	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr11	chunk:03	feat:writeq	unify writeq
+basic_tests_tstr12	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr13	chunk:05	family:basic_tests_tstr	
-basic_tests_tstr21	chunk:04	feat:writeq	unify writeq
-basic_tests_tstr22	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr21	chunk:03	feat:writeq	unify writeq
+basic_tests_tstr22	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr23	chunk:05	family:basic_tests_tstr	
-basic_tests_tstr31	chunk:04	feat:writeq	unify writeq
-basic_tests_tstr32	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr31	chunk:03	feat:writeq	unify writeq
+basic_tests_tstr32	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr33	chunk:05	family:basic_tests_tstr	
-basic_tests_tstr51	chunk:04	feat:writeq	unify writeq
-basic_tests_tstr52	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr51	chunk:03	feat:writeq	unify writeq
+basic_tests_tstr52	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr53	chunk:05	family:basic_tests_tstr	
-basic_tests_tstr61	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr61	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr62	chunk:04	feat:writeq	unify writeq
 basic_tests_tstr63	chunk:05	family:basic_tests_tstr	
 cdf_tests_checks	chunk:02	feat:stage	stage unify
@@ -158,30 +158,28 @@ float_tests_roots	chunk:04	feat:unify	unify
 float_tests_roots_int_comp	chunk:04	feat:unify	unify
 float_tests_vac	chunk:04	feat:cut	cut if_then_else unify
 incremental_tests_inc_abol	chunk:03	feat:assert	assert
-incremental_tests_inc_atc	chunk:03	feat:assert_then_retract	assert_then_retract unify
+incremental_tests_inc_atc	chunk:04	feat:assert_then_retract	assert_then_retract unify
 incremental_tests_inc_atc_gc	chunk:05	family:incremental_tests_inc_atc_gc	
 incremental_tests_inc_atc_gc_tricky	chunk:03	feat:assert	assert
 incremental_tests_inc_trie_alt	chunk:02	feat:stage	stage
-incremental_tests_inc_trie_dyn	chunk:03	feat:assert_then_retract	assert assert_then_retract
+incremental_tests_inc_trie_dyn	chunk:04	feat:assert_then_retract	assert assert_then_retract
 incremental_tests_incr_scc	core	core	functor if_then_else negation unify write_canonical
-incremental_tests_incr_test_romero	chunk:03	feat:assert_then_retract	assert assert_then_retract cut unify
-incremental_tests_incremental	chunk:03	feat:assert_then_retract	assert_then_retract
+incremental_tests_incremental	chunk:04	feat:assert_then_retract	assert_then_retract
 incremental_tests_incremental1	chunk:02	feat:stage	stage
-incremental_tests_incremental_rule	chunk:03	feat:assert_then_retract	assert_then_retract
-incremental_tests_incremental_rule_alt	chunk:03	feat:assert_then_retract	assert_then_retract
+incremental_tests_incremental_rule	chunk:04	feat:assert_then_retract	assert_then_retract
+incremental_tests_incremental_rule_alt	chunk:04	feat:assert_then_retract	assert_then_retract
 incremental_tests_incremental_trie	chunk:02	feat:stage	stage
 incremental_tests_s_inc_abol	chunk:03	feat:assert	assert
-incremental_tests_s_inc_atc	chunk:03	feat:assert_then_retract	assert_then_retract unify
+incremental_tests_s_inc_atc	chunk:04	feat:assert_then_retract	assert_then_retract unify
 incremental_tests_s_inc_atc_gc	chunk:05	family:incremental_tests_s_inc_atc_gc	
 incremental_tests_s_inc_atc_gc_tricky	chunk:03	feat:assert	assert
 incremental_tests_s_inc_trie_alt	chunk:02	feat:stage	stage
-incremental_tests_s_inc_trie_dyn	chunk:03	feat:assert_then_retract	assert assert_then_retract
+incremental_tests_s_inc_trie_dyn	chunk:04	feat:assert_then_retract	assert assert_then_retract
 incremental_tests_s_incr_scc	core	core	functor if_then_else negation unify write_canonical
-incremental_tests_s_incr_test_romero	chunk:03	feat:assert_then_retract	assert assert_then_retract cut unify
-incremental_tests_s_incremental	chunk:03	feat:assert_then_retract	assert_then_retract
+incremental_tests_s_incremental	chunk:04	feat:assert_then_retract	assert_then_retract
 incremental_tests_s_incremental1	chunk:02	feat:stage	stage
-incremental_tests_s_incremental_rule	chunk:03	feat:assert_then_retract	assert_then_retract
-incremental_tests_s_incremental_rule_alt	chunk:03	feat:assert_then_retract	assert_then_retract
+incremental_tests_s_incremental_rule	chunk:04	feat:assert_then_retract	assert_then_retract
+incremental_tests_s_incremental_rule_alt	chunk:04	feat:assert_then_retract	assert_then_retract
 incremental_tests_s_incremental_trie	chunk:02	feat:stage	stage
 incremental_tests_s_test_abolish_incremental_call_single	chunk:05	family:incremental_tests_s_test_abolish_incremental_call_single	
 incremental_tests_s_test_abolish_nonincremental	chunk:05	feat:arg	arg functor
@@ -338,8 +336,8 @@ retract_tests_load_backsuite	chunk:02	feat:stage	stage
 retract_tests_test_retr_gc_fancy	chunk:04	feat:retract	assert assert_then_retract retract unify
 retract_tests_test_retr_gc_noind	chunk:04	feat:retract	assert assert_then_retract retract
 retract_tests_test_retra_gc	core	core	abolish assert assert_then_retract retract
-retract_tests_test_retra_gc_fancy	chunk:05	feat:retract	assert assert_then_retract retract
-retract_tests_test_retra_gc_noind	chunk:05	feat:retract	assert assert_then_retract retract
+retract_tests_test_retra_gc_fancy	chunk:04	feat:retract	assert assert_then_retract retract
+retract_tests_test_retra_gc_noind	chunk:04	feat:retract	assert assert_then_retract retract
 retract_tests_test_retra_gc_nongen_fancy	chunk:03	feat:assert	assert
 retract_tests_test_retract_gc	chunk:05	feat:retract	assert assert_then_retract retract
 retract_tests_testretract	chunk:04	feat:cut	cut stage
@@ -458,12 +456,12 @@ table_tests_test_td_incomp	chunk:04	feat:cut	cut if_then_else
 table_tests_test_tda	chunk:04	feat:findall_with_var_goal	findall findall_with_var_goal if_then_else setof unify
 table_tests_test_tda_i	chunk:04	feat:findall_with_var_goal	findall findall_with_var_goal if_then_else setof unify
 table_tests_test_trans_bug	chunk:05	family:table_tests_test_trans_bug	
-table_tests_test_trie_property	chunk:06	family:table_tests_test_trie_property	
+table_tests_test_trie_property	chunk:05	family:table_tests_test_trie_property	
 table_tests_test_trievars	chunk:05	feat:arg	arg assert functor
 table_tests_test_unknown	chunk:03	feat:assert	assert
 table_tests_test_wcs_1	chunk:06	feat:copy_term	copy_term functor
 table_tests_test_wcs_simpl	core	core	copy_term findall findall_with_var_goal if_then_else unify
-table_tests_test_wcs_wfs	chunk:06	family:table_tests_test_wcs_wfs	
+table_tests_test_wcs_wfs	chunk:05	family:table_tests_test_wcs_wfs	
 table_tests_testdyntable	chunk:06	family:table_tests_testdyntable	
 table_tests_testh	chunk:04	feat:unify	unify
 table_tests_tfinda	chunk:01	feat:if_then_else	if_then_else
