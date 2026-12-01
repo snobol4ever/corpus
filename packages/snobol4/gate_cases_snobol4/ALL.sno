@@ -6979,3 +6979,22 @@ END
 *------------ 542 test_gate_harness_road_lib_reads_the_per_process_verdict__echo
         OUTPUT = INPUT
 END
+*----- 543 test_gate_package_runners_read_each_units_declared_compile_args__decl
+ X = 1; Y = 2; OUTPUT = 'count=' &STCOUNT;END;* decl
+*--- 544 test_gate_package_runners_read_each_units_declared_compile_args__nodecl
+ X = 1; Y = 2; OUTPUT = 'count=' &STCOUNT;END;* nodecl
+*----------------- 545 test_gate_progress_records_the_configuration_it_exercised
+ OUTPUT = 'alive';END;* gate_alive
+*- 546 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_hello
+ OUTPUT = 'hello';END;* one_hello
+*- 547 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_seex
+ OUTPUT = IDENT(X) 'unset';END;* one_seex
+*- 548 test_gate_scrip_runs_one_liners_and_multi_liners_from_the_container_files__one_setx
+ X = 'set'; OUTPUT = X;END;* one_setx
+*---------------------------------- 549 test_gate_scrip_switches_are_spitbols__c
+        INPUT(.IN, 1)                          :F(ERR)
+        OUTPUT = 'read: ' IN
+END
+*--------------------------------- 550 test_gate_scrip_switches_are_spitbols__c2
+ERR     OUTPUT = 'channel 1 did not open'
+END
