@@ -78416,3 +78416,36 @@ dump of keyword values
 
 ```
 
+## test_spitbol_rules_1130__output-to-the-file-dash-writes-standard-error
+
+```SNOBOL4
+	OUTPUT(.E, 9, '-')
+	E = 'to standard error'
+	OUTPUT = 'to standard output'
+	ENDFILE(9)
+	INPUT(.R, 10, './-')	:S(MADE)
+	OUTPUT = 'no file named - was made'	:(END)
+MADE	OUTPUT = 'a file named - was made: ' R
+END
+```
+
+```stdout
+to standard output
+no file named - was made
+```
+
+## test_spitbol_rules_1130__datatype-with-no-argument-is-string
+
+```SNOBOL4
+	OUTPUT = '[' DATATYPE() ']'
+	OUTPUT = DATATYPE(.X)
+	OUTPUT = DATATYPE('')
+END
+```
+
+```stdout
+[STRING]
+NAME
+STRING
+```
+
