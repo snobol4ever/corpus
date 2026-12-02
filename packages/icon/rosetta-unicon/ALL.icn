@@ -1766,13 +1766,13 @@ procedure showroot(a,n)
 end
 
 procedure root(a,n,p) #: finds the n-th root of the number a to precision p
-   if n < 0 | type(n) !== "integer" then runerr(101,n)
-   if a < 0 then runerr(205,a)
-   /p := 1e-14                  # precision
-   xn := a / real(n)            # initial guess
+   if n < 0 | type(n) !== "integer" then runerr(101,n);
+   if a < 0 then runerr(205,a);
+   /p := 1e-14;                  # precision
+   xn := a / real(n);            # initial guess
    while abs(a - xn^n) > p do
-      xn := ((n - 1) * (xi := xn) + a / (xi ^ (n-1))) / real(n)
-   return xn
+      xn := ((n - 1) * (xi := xn) + a / (xi ^ (n-1))) / real(n);
+   return xn;
 end
 
 link printf
