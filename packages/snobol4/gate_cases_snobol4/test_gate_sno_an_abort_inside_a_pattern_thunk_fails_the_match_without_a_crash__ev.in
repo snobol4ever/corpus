@@ -1,0 +1,9 @@
+'1' ? *ABORT
+'1' ? *((ABORT))
+'1' ? LEN(1) *ABORT
+'1' ? BAL *ABORT
+'1' ? ARB *ABORT
+'12' ? (LEN(1) $ X *ABORT) | '1'
+'abc' ? *(LEN(1) ABORT) | 'b'
+']' ? *((ABORT)) &INPUT
+'12' ? '1' | *ABORT
