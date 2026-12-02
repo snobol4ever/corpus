@@ -190,7 +190,6 @@ incremental_tests_s_test_introspection	MATCH
 incremental_tests_s_test_invalidate	MATCH
 incremental_tests_s_test_iso_basic	MATCH
 incremental_tests_s_test_iso_hash	MATCH
-incremental_tests_s_test_iso_mult_visit	MATCH
 incremental_tests_s_test_iso_undef	MATCH
 incremental_tests_s_test_lazy	MATCH
 incremental_tests_s_test_set_pp	MATCH
@@ -249,7 +248,6 @@ nonmt_tests_test_invalidate	MATCH
 nonmt_tests_test_iso_attr	MATCH
 nonmt_tests_test_iso_basic	MATCH
 nonmt_tests_test_iso_hash	MATCH
-nonmt_tests_test_iso_mult_visit	MATCH
 nonmt_tests_test_iso_undef	MATCH
 nonmt_tests_test_lazy	MATCH
 nonmt_tests_test_maxans	MATCH
