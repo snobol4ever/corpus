@@ -1,11 +1,11 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=209 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,87
+# shape: entries=210 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,88
 entry	part	cluster	shells
 coexpr/co	chunk:01	feat:create	coexpr_activate create global image limitation
 coexpr/cobench	chunk:01	feat:create	aug_assign coexpr_activate create element_gen every gen_with_alternation local stop while writes
 coexpr/moveco	chunk:02	feat:move	create limitation move return scan stop while
-coexpr/stressCo	chunk:01	feat:list	aug_assign coexpr_activate create element_gen every gen_with_alternation global integer limitation list local put return static stop table writes
+coexpr/stressCo	chunk:02	feat:list	aug_assign coexpr_activate create element_gen every gen_with_alternation global integer limitation list local put return static stop table writes
 coexpr/stressCollectCo	chunk:02	feat:list	aug_assign coexpr_activate create element_gen every gen_with_alternation global integer limitation list local put return static stop table writes
 general/augment	chunk:02	feat:record	aug_assign global image record
 general/btrees	core	core	bal every every_with_suspend gen_with_alternation limitation local move read record return scan scan_with_tab suspend tab upto while
@@ -211,3 +211,4 @@ pattern/pclass	chunk:02	feat:scan	scan
 udb/printme	chunk:02	feat:set	create global record return scan set table
 graphics/gpxtest	core	core	any aug_assign break case coexpr_activate create delete element_gen every every_with_suspend fail find gen_with_alternation get global image insert integer limitation list local many map member move next pop pos push put read reads record repeat return scan scan_with_tab section seq set sort static stop suspend swap tab table type until upto while writes
 special/mem02	chunk:02	feat:push	every gen_with_alternation image limitation push
+unicon/FxPtTest_OVLD	chunk:01	feat:want_rc	stop want_rc
