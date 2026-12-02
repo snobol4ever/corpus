@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=none
-# shape: entries=1924 features=41 ubiquitous=1(dump) distinctive=40 core=29 clusters=66 chunks=32 sizes=60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,35
+# shape: entries=1923 features=41 ubiquitous=1(dump) distinctive=40 core=29 clusters=66 chunks=32 sizes=60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,34
 entry	part	cluster	shells
 t_code__code_sets_outer_env	chunk:22	feat:CODE	CODE
 t_code__code_is_not_a_label	chunk:22	feat:CODE	CODE
@@ -189,7 +189,7 @@ t_arith__worm_sub_5_3	chunk:01	feat:arith	arith
 t_arith__worm_div_7_4	chunk:01	feat:arith	arith
 t_arith__worm_remdr_3_1	chunk:18	family:t_arith	
 t_arith__worm_remdr_5_3	chunk:18	family:t_arith	
-t_arith__worm_remdr_2_5	chunk:19	family:t_arith	
+t_arith__worm_remdr_2_5	chunk:18	family:t_arith	
 t_arith__worm_add_5_5	chunk:01	feat:arith	arith
 t_arith__worm_add_1_4	chunk:01	feat:arith	arith
 t_arith__worm_div_5_5	chunk:01	feat:arith	arith
@@ -357,7 +357,7 @@ t_assign__worm_str_lit_digits	chunk:15	family:t_assign
 t_assign__worm_int_lit_7	chunk:15	family:t_assign	
 t_assign__worm_int_lit_20	chunk:15	family:t_assign	
 t_assign__worm_int_lit_18	chunk:15	family:t_assign	
-t_assign__worm_real_lit_0p0	chunk:16	family:t_assign	
+t_assign__worm_real_lit_0p0	chunk:15	family:t_assign	
 t_assign__worm_int_lit_5	chunk:16	family:t_assign	
 t_assign__worm_real_lit_100p0	chunk:16	family:t_assign	
 t_assign__worm_real_lit_neg_1p0	chunk:16	family:t_assign	
@@ -613,7 +613,7 @@ t_patterns_prim__worm_rem_after_ab_on_abcde	chunk:29	feat:REM	REM cond_assign
 t_patterns_prim__worm_litpat_hell_in_HELLO	chunk:06	feat:goto_success	goto_success
 t_patterns_prim__worm_tab_2_on_abcde	chunk:25	feat:TAB	TAB cond_assign goto_success
 t_patterns_prim__worm_notany_aeiou_on_hello	chunk:27	feat:NOTANY	NOTANY cond_assign goto_success
-t_patterns_prim__worm_len_2_on_abcde	chunk:22	feat:POS	LEN POS cond_assign goto_success
+t_patterns_prim__worm_len_2_on_abcde	chunk:21	feat:POS	LEN POS cond_assign goto_success
 t_patterns_prim__worm_len_6_on_abcde	chunk:22	feat:POS	LEN POS goto_success
 t_patterns_prim__worm_litpat_empty_in_hello	chunk:06	feat:goto_success	goto_success
 t_patterns_prim__worm_pos_1_on_abc	chunk:22	feat:POS	LEN POS cond_assign goto_success
@@ -863,7 +863,6 @@ core_test__a-pattern-is-compared-by-identity	core	core	ARB ARRAY CODE EVAL FENCE
 core_test__assigning-a-keyword-sets-it	chunk:25	feat:TRIM	TRIM keyword_ref
 core_test__assigning-a-keyword-sets-it__2	chunk:13	feat:keyword_ref	keyword_ref
 core_test__assigning-a-keyword-sets-it__3	chunk:13	feat:keyword_ref	keyword_ref
-core_test__assigning-a-keyword-sets-it__4	chunk:13	feat:keyword_ref	keyword_ref
 core_test__a-subscript-may-follow-a-subscript	chunk:12	feat:TABLE	ARRAY TABLE
 core_test__a-failing-subscript-of-the-target-fails-the-statement	chunk:12	feat:TABLE	TABLE arith goto_fail goto_success
 core_test__an-element-trace-fires-named-by-its-holder	chunk:12	feat:TABLE	ARRAY DEFINE TABLE keyword_ref
@@ -994,7 +993,7 @@ core_test__anchor-keyword-anchors-the-match	chunk:16	feat:goto_fail	goto_fail go
 core_test__case-keyword-folds-nothing-eval-and-code-read	chunk:26	feat:EVAL	CODE EVAL keyword_ref
 core_test__a-channel-may-be-a-string-or-a-name	chunk:13	feat:keyword_ref	goto_success keyword_ref
 core_test__a-capture-target-is-called-after-the-pattern-operands-before-it	chunk:22	feat:LEN	DEFINE LEN cond_assign goto_fail keyword_ref
-core_test__a-capture-target-is-called-after-the-pattern-operands-before-it__2	chunk:28	feat:imm_assign	DEFINE LEN goto_fail imm_assign keyword_ref
+core_test__a-capture-target-is-called-after-the-pattern-operands-before-it__2	chunk:27	feat:imm_assign	DEFINE LEN goto_fail imm_assign keyword_ref
 core_test__a-capture-target-is-called-after-the-pattern-operands-before-it__3	chunk:22	feat:LEN	DEFINE LEN cond_assign goto_fail keyword_ref
 core_test__a-capture-target-is-called-after-the-pattern-operands-before-it__4	chunk:28	feat:imm_assign	DEFINE LEN goto_fail imm_assign keyword_ref
 core_test__a-label-already-defined-is-217	chunk:10	family:core_test	
@@ -1018,7 +1017,7 @@ core_test__integer-is-a-predicate__4	chunk:16	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__5	chunk:16	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__6	chunk:16	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__7	chunk:16	feat:goto_fail	goto_fail
-core_test__integer-is-a-predicate__8	chunk:17	feat:goto_fail	goto_fail
+core_test__integer-is-a-predicate__8	chunk:16	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__9	chunk:17	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__10	chunk:17	feat:goto_fail	goto_fail
 core_test__integer-is-a-predicate__11	chunk:17	feat:goto_fail	goto_fail
@@ -1071,7 +1070,7 @@ core_test__host-zero-and-an-unknown-host-selector	chunk:13	feat:keyword_ref	keyw
 core_test__the-name-of-an-element-is-the-element	chunk:12	feat:TABLE	TABLE
 core_test__prototype-of-no-array-or-table-is-164	chunk:13	feat:keyword_ref	goto_success keyword_ref
 core_test__prototype-of-no-array-or-table-is-164__2	chunk:13	feat:keyword_ref	goto_success keyword_ref
-core_test__prototype-of-no-array-or-table-is-164__3	chunk:23	feat:LEN	LEN goto_success keyword_ref
+core_test__prototype-of-no-array-or-table-is-164__3	chunk:22	feat:LEN	LEN goto_success keyword_ref
 core_test__prototype-of-no-array-or-table-is-164__4	chunk:12	feat:TABLE	TABLE goto_success keyword_ref
 core_test__prototype-of-no-array-or-table-is-164__5	chunk:14	feat:ARRAY	ARRAY goto_success keyword_ref
 core_test__the-keywords-start-as-spitbol-has-them	chunk:13	feat:keyword_ref	keyword_ref
@@ -1090,11 +1089,11 @@ core_test__compilation-ends-at-end	chunk:10	family:core_test
 core_test__dupl-repeats-a-pattern-or-an-expression	chunk:24	feat:DUPL	DATATYPE DUPL LEN capture_plus_defer cond_assign deferred_eval
 core_test__statement-limit-ends-the-run-with-sbls-report	chunk:13	feat:keyword_ref	keyword_ref
 core_test__collect-counts-the-storage-a-program-lets-go-of	chunk:24	feat:DUPL	ARRAY DATATYPE DUPL
-core_test__a-handler-looping-back-to-its-statement-continues-at-the-innermost-failure-point	chunk:26	feat:indirect_ref	DEFINE arith goto_success indirect_ref keyword_ref
+core_test__a-handler-looping-back-to-its-statement-continues-at-the-innermost-failure-point	chunk:25	feat:indirect_ref	DEFINE arith goto_success indirect_ref keyword_ref
 core_test__a-goto-to-an-undefined-label-is-error-38-and-is-trapped	chunk:26	feat:indirect_ref	goto_success indirect_ref keyword_ref
 core_test__a-goto-may-name-its-label-by-an-expression	chunk:26	feat:indirect_ref	DEFINE goto_success indirect_ref
 core_test__rewind-starts-a-file-again-and-an-unopened-unit-is-error-174	chunk:13	feat:keyword_ref	keyword_ref
-core_test__stlimit-zero-is-no-limit	chunk:14	feat:keyword_ref	arith goto_success keyword_ref
+core_test__stlimit-zero-is-no-limit	chunk:13	feat:keyword_ref	arith goto_success keyword_ref
 core_test__a-replacement-inside-the-replacement	chunk:26	feat:EVAL	CODE EVAL alternation goto_success keyword_ref
 core_test__the-compiler-folds-constant-names-and-patterns	core	core	ARB CODE FENCE LEN SIZE alternation capture_plus_defer cond_assign deferred_eval fence_guarded_fail goto_fail indirect_ref keyword_ref
 core_test__a-name-spitbol-has-no-function-for-is-no-function	core	core	APPLY ARB BAL BREAK REM cond_assign goto_fail goto_success keyword_ref
@@ -1181,7 +1180,7 @@ core_test__a-goto-to-abort-outside-a-handler-ends-with-the-last-error-or-036__4	
 core_test__a-goto-to-abort-outside-a-handler-ends-with-the-last-error-or-036__5	chunk:29	feat:ABORT	ABORT goto_success keyword_ref
 core_test__a-replacement-is-evaluated-after-the-match	chunk:26	feat:RTAB	ANY BREAK LEN REM RTAB cond_assign goto_success imm_assign
 core_test__a-label-trace-fires-on-a-goto-to-the-label	chunk:14	feat:keyword_ref	arith goto_success keyword_ref
-core_test__an-array-subscript-out-of-bounds-fails-an-assignment	chunk:15	feat:ARRAY	ARRAY goto_fail goto_success
+core_test__an-array-subscript-out-of-bounds-fails-an-assignment	chunk:14	feat:ARRAY	ARRAY goto_fail goto_success
 core_test__sort-and-rsort-are-stable-on-a-column-and-tables-keep-their-order	chunk:13	feat:TABLE	ARRAY CONVERT TABLE arith goto_fail
 core_test__lpad-and-rpad-take-omitted-arguments-as-null	chunk:11	family:core_test	
 core_test__the-math-functions-errors-read-as-sbl-writes-them	chunk:14	feat:keyword_ref	keyword_ref
@@ -1203,7 +1202,7 @@ core_test__a-program-ends-at-the-function-level-it-ends-in__4	chunk:26	feat:EVAL
 core_test__fence-of-p-bypasses-p-and-keeps-its-assignments-undoable	chunk:26	feat:FENCE	ARB FENCE alternation cond_assign goto_success
 core_test__a-cursor-assignment-alone-reads-the-start	chunk:17	feat:goto_fail	cond_assign goto_fail goto_success keyword_ref
 core_test__a-code-block-ends-in-a-statement-of-its-own	chunk:22	feat:CODE	CODE DATATYPE keyword_ref
-core_test__a-bare-fence-alone-matches-the-null-string	chunk:27	feat:FENCE	FENCE SIZE cond_assign goto_success
+core_test__a-bare-fence-alone-matches-the-null-string	chunk:26	feat:FENCE	FENCE SIZE cond_assign goto_success
 core_test__a-dump-writes-a-compound-expression-as-expression	chunk:31	feat:deferred_eval	deferred_eval keyword_ref
 core_test__a-null-entry-label-is-the-function-name	chunk:09	feat:DEFINE	DEFINE
 core_test__a-function-name-may-be-a-name	core	core	APPLY DEFINE OPSYN SIZE TRIM goto_fail goto_success
@@ -1280,7 +1279,7 @@ core_test__the-unused-binary-operators-are-opsyns-to-define__4	chunk:19	feat:OPS
 core_test__the-unused-binary-operators-are-opsyns-to-define__5	chunk:11	family:core_test	
 core_test__the-unused-binary-operators-are-opsyns-to-define__6	chunk:19	feat:OPSYN	DEFINE OPSYN
 core_test__the-unused-binary-operators-are-opsyns-to-define__7	chunk:11	family:core_test	
-core_test__the-unused-binary-operators-are-opsyns-to-define__8	chunk:20	feat:OPSYN	DEFINE OPSYN
+core_test__the-unused-binary-operators-are-opsyns-to-define__8	chunk:19	feat:OPSYN	DEFINE OPSYN
 core_test__the-unused-binary-operators-are-opsyns-to-define__9	chunk:11	family:core_test	
 core_test__the-unused-binary-operators-are-opsyns-to-define__10	chunk:20	feat:OPSYN	DEFINE OPSYN
 core_test__the-mathematical-functions-are-evaluated-as-the-statement-is-compiled	chunk:22	feat:CODE	CODE goto_success keyword_ref
@@ -1359,7 +1358,7 @@ test_bootstrap__band5-dupl-function	chunk:24	feat:DUPL	DUPL
 test_bootstrap__edge-nested-parens-expr	chunk:04	feat:arith	arith
 test_bootstrap__band2-concat-with-var	chunk:23	family:test_bootstrap	
 test_bootstrap__band3-goto-unconditional	chunk:23	family:test_bootstrap	
-test_bootstrap__band6-datatype-pattern	chunk:21	feat:ANY	ANY DATATYPE
+test_bootstrap__band6-datatype-pattern	chunk:20	feat:ANY	ANY DATATYPE
 test_bootstrap__band4-arb-basic	chunk:29	feat:ARB	ARB cond_assign
 test_bootstrap__band1-assign-string-with-spaces	chunk:23	family:test_bootstrap	
 test_bootstrap__band4-span-full	chunk:18	feat:SPAN	SPAN cond_assign
@@ -1387,7 +1386,7 @@ test_bootstrap__band4-alternation	chunk:27	feat:alternation	alternation cond_ass
 test_bootstrap__band4-literal-match-success	chunk:07	feat:goto_success	goto_success
 test_bootstrap__band6-data-pdd	chunk:23	family:test_bootstrap	
 test_bootstrap__band2-differ-false	chunk:07	feat:goto_success	goto_success
-test_bootstrap__band4-break-empty	chunk:24	feat:BREAK	BREAK cond_assign goto_success
+test_bootstrap__band4-break-empty	chunk:23	feat:BREAK	BREAK cond_assign goto_success
 test_bootstrap__band4-breakx-vs-break	chunk:30	feat:cond_assign	cond_assign goto_success
 test_bootstrap__edge-empty-pattern-match-subject	chunk:23	feat:LEN	LEN cond_assign goto_success
 test_bootstrap__band5-trim-function	chunk:25	feat:TRIM	TRIM
@@ -1604,7 +1603,7 @@ test_spitbol_rules_1118__a-bad-label-ends-the-scan-of-its-line-unless-it-is-a-br
 test_spitbol_rules_1118__a-bad-label-ends-the-scan-of-its-line-unless-it-is-a-bracket__2	chunk:24	family:test_spitbol_rules_1118	
 test_spitbol_rules_1118__a-bad-label-ends-the-scan-of-its-line-unless-it-is-a-bracket__3	chunk:24	family:test_spitbol_rules_1118	
 test_spitbol_rules_1118__a-bad-label-ends-the-scan-of-its-line-unless-it-is-a-bracket__4	chunk:24	family:test_spitbol_rules_1118	
-test_spitbol_rules_1118__a-later-errors-empty-line-is-no-line-of-the-page	chunk:25	family:test_spitbol_rules_1118	
+test_spitbol_rules_1118__a-later-errors-empty-line-is-no-line-of-the-page	chunk:24	family:test_spitbol_rules_1118	
 test_spitbol_rules_1118__a-trace-function-leaves-line-two-and-keeps-trace-zero-at-an-error	chunk:09	feat:DEFINE	DEFINE arith keyword_ref
 test_spitbol_rules_1118__an-include-ending-in-a-semicolon-leaves-its-name-as-file	chunk:25	family:test_spitbol_rules_1118	
 test_spitbol_rules_1119__a-wrong-count-of-subscripts-is-236	chunk:15	feat:ARRAY	ARRAY LEN cond_assign goto_fail keyword_ref
@@ -1688,7 +1687,7 @@ test_sprint13__apply-failure-path	chunk:30	feat:APPLY	APPLY
 test_sprint13__return-simple	chunk:09	feat:DEFINE	DEFINE arith
 test_sprint13__locals-saved-and-restored	chunk:09	feat:DEFINE	DEFINE arith
 test_sprint13__freturn-success-path	chunk:29	feat:REM	DEFINE LEN REM capture_plus_defer cond_assign deferred_eval goto_fail
-test_sprint13__apply-single-arg	chunk:31	feat:APPLY	APPLY
+test_sprint13__apply-single-arg	chunk:30	feat:APPLY	APPLY
 test_sprint13__freturn-triggers-failure-branch	chunk:29	feat:REM	DEFINE LEN REM capture_plus_defer cond_assign deferred_eval goto_fail goto_success
 test_sprint13__apply-user-defined-fn	chunk:31	feat:APPLY	APPLY DEFINE arith
 test_sprint13__return-explicit-entry-label	chunk:09	feat:DEFINE	DEFINE arith
@@ -1699,7 +1698,7 @@ test_sprint13__goto-end-halts	chunk:32	family:test_sprint13
 test_sprint13__params-restored-after-call	chunk:09	feat:DEFINE	DEFINE arith
 test_sprint13__fibonacci-recursive	chunk:09	feat:DEFINE	DEFINE arith goto_success
 test_syntax__an-open-list-at-the-end-is-named-at-its-last-token	chunk:31	family:test_syntax	
-test_syntax__an-open-list-at-the-end-is-named-at-its-last-token__2	chunk:32	family:test_syntax	
+test_syntax__an-open-list-at-the-end-is-named-at-its-last-token__2	chunk:31	family:test_syntax	
 test_syntax__an-open-list-at-the-end-is-named-at-its-last-token__3	chunk:32	family:test_syntax	
 test_syntax__an-open-list-at-the-end-is-named-at-its-last-token__4	chunk:32	family:test_syntax	
 test_syntax__an-open-list-at-the-end-is-named-at-its-last-token__5	chunk:32	family:test_syntax	
@@ -1770,7 +1769,7 @@ test_worm_micro__micro_t4_loop_string_build	chunk:04	feat:arith	arith goto_succe
 test_worm_micro__micro_t1_concat_empty_right	chunk:20	family:test_worm_micro	
 test_worm_micro__micro_t5_overwrite_chain	chunk:20	family:test_worm_micro	
 test_worm_micro__micro_t3_len_all	chunk:23	feat:LEN	LEN cond_assign
-test_worm_micro__micro_t3_rpos_2	chunk:29	feat:RPOS	LEN RPOS cond_assign
+test_worm_micro__micro_t3_rpos_2	chunk:28	feat:RPOS	LEN RPOS cond_assign
 test_worm_micro__micro_t3_any_miss	chunk:21	feat:ANY	ANY goto_success
 test_worm_micro__micro_t2_end_label_terminates	chunk:20	family:test_worm_micro	
 test_worm_micro__micro_t1_reverse_single	chunk:20	family:test_worm_micro	
@@ -1828,7 +1827,7 @@ test_worm_micro__micro_t3_any_hit	chunk:21	feat:ANY	ANY cond_assign
 test_worm_micro__micro_t2_goto_success_branch	chunk:07	feat:goto_success	goto_success
 test_worm_micro__micro_t1_dupl_zero	chunk:24	feat:DUPL	DUPL
 test_worm_micro__micro_t2_goto_sf_both	chunk:07	feat:goto_success	goto_success
-test_worm_micro__micro_t3_rem_all	chunk:30	feat:REM	REM cond_assign
+test_worm_micro__micro_t3_rem_all	chunk:29	feat:REM	REM cond_assign
 test_worm_micro__micro_t3_rtab_2	chunk:26	feat:RTAB	RTAB cond_assign
 test_worm_micro__micro_t1_size_var	chunk:21	feat:SIZE	SIZE
 test_worm_micro__micro_t3_pos_fails_when_past_end	chunk:22	feat:POS	POS goto_success
@@ -1872,7 +1871,7 @@ test_worm_micro__micro_t1_datatype_str	chunk:17	feat:DATATYPE	DATATYPE
 test_worm_micro__micro_t3_dot_not_assigned_on_fail	chunk:30	feat:cond_assign	cond_assign
 test_worm_micro__micro_t1_ord_char_roundtrip	chunk:20	family:test_worm_micro	
 test_worm_micro__micro_t1_assign_string_spaces	chunk:20	family:test_worm_micro	
-test_worm_micro__micro_t1_datatype_real	chunk:18	feat:DATATYPE	DATATYPE
+test_worm_micro__micro_t1_datatype_real	chunk:17	feat:DATATYPE	DATATYPE
 test_worm_micro__micro_t1_concat_two_lits	chunk:20	family:test_worm_micro	
 test_worm_micro__micro_t4_define_string_fn	chunk:09	feat:DEFINE	DEFINE
 test_worm_micro__micro_t3_literal_empty_subject	chunk:07	feat:goto_success	goto_success
