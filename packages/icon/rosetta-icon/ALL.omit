@@ -51,6 +51,7 @@ ethiopian-multiplication-2: oracle produced EMPTY output -- refusing to mint a v
 evaluate-binomial-coefficients-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
 even-or-odd: oracle produced EMPTY output -- refusing to mint a vacuous ref
 execute-a-markov-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
+execute-snusp: oracle produced EMPTY output -- refusing to mint a vacuous ref
 factorial-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 factorial-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
 fibonacci-n-step-number-sequences-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
