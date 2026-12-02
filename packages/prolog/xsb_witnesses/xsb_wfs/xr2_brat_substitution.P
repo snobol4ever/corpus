@@ -1,0 +1,12 @@
+% xr2_brat_substitution (officer_04 2026-12-02): the size is read on the answer SUBSTITUTION, never the whole answer: m(1,Y) abstracts
+% Y = g(1,f(f(a))) at size 2 (a term at depth 4 of the binding), and an answer built from an abstracted l/1 answer keeps that delay.
+:- import numbervars/1 from num_vars.
+:- set_prolog_flag(max_table_answer_size_action, bounded_rationality).
+:- set_prolog_flag(max_table_answer_size, 2).
+:- table l/1, m/2.
+l(a).
+l(f(X)) :- l(X).
+m(N, g(N, X)) :- l(X).
+test :- m(1, Y), get_residual(m(1, Y), R), copy_term(m(1, Y)-R, A), numbervars(A), writeln(A), fail.
+test :- l(X), get_residual(l(X), R), copy_term(l(X)-R, A), numbervars(A), writeln(A), fail.
+test.
