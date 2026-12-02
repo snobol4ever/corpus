@@ -54,7 +54,7 @@ procedure readinput(name,phase,ct2)
 	line ? {
 	    tab(many(white));
 	    if ="class" then {
-		decl := class();
+		decl := klass();
 		(__self1 := decl).__methods.read(__self1.__state,line,phase);
 		if phase=1 then {
 		    (__self1 := decl).__methods.writemethods(__self1.__state);
@@ -63,7 +63,7 @@ procedure readinput(name,phase,ct2)
 	    }
 	    else if ="procedure" then {
 		if comp = 0 then comp := 1;
-		decl := method("");
+		decl := methud("");
 		(__self1 := decl).__methods.read(__self1.__state,line,phase);
 		(__self1 := decl).__methods.write(__self1.__state,fout,"")
 		}
@@ -453,14 +453,14 @@ procedure class_read(self,line,phase)
 
 	    return
 	} else if ="method" then {
-	    decl := method(self.name);
+	    decl := methud(self.name);
 	    (__self1 := decl).__methods.read(__self1.__state,line,phase);
 	    (__self1 := self.methods).__methods.insert(__self1.__state,decl,(__self2 := decl).__methods.name(__self2.__state))
 	} else if ="end" then {
 
 	    return
 	} else if ="procedure" then {
-	    decl := method("");
+	    decl := methud("");
 	    (__self1 := decl).__methods.read(__self1.__state,line,phase);
 	    /self.glob := [];
 	    put(self.glob,decl)
@@ -530,7 +530,7 @@ procedure class_writedecl(self,f,s)
     if *rv > 0 then rv ||:= ",";
     if s~=="class" & *(\self.ifields)>0 then	{
       every l := !self.ifields do rv ||:= l.ident || ",";
-      if /(superclass := (__self1 := classes).__methods.lookup(__self1.__state,l.class)) then
+      if /(superclass := (__self1 := classes).__methods.lookup(__self1.__state,l.klass)) then
 	  halt("class/resolve: couldn't find superclass ",sc);
       if (__self1 := superclass).__methods.isvarg(__self1.__state,l.ident) then rv := rv[1:-1]||"[],"
     };
@@ -644,7 +644,7 @@ procedure class_write(self)
 		write(f,"    every i := 2 to *self do clone[i] := self[i]\n",
 			"    ",super,"initially(clone)");
 		every l := !self.ifields do {
-		    if l.class == super then
+		    if l.klass == super then
 			write(f,"    self.",l.ident," := clone.",l.ident)
 		}
 	    }
@@ -675,7 +675,7 @@ procedure class_write(self)
     };
     every l := !self.imethods do {
       if *rv>1 then rv ||:= ",";
-      rv ||:= l.class||"_"||l.ident
+      rv ||:= l.klass||"_"||l.ident
     };
     write(f,rv,")\n","end");
 
@@ -738,7 +738,7 @@ procedure class_resolve(self)
 	    }
 	};
 	every public := (!ipublics) do {
-	    if public.class == sc then
+	    if public.klass == sc then
 		put (self.imethods, classident(sc,public.ident))
 	}
     };
@@ -746,11 +746,11 @@ procedure class_resolve(self)
 #
 # globals declared within the class
 #
-record classident(class,ident)
+record classident(klass,ident)
 record class__state(__state,__methods,supers,methods,text,imethods,ifields,glob,name,fields,tag)
 record class__methods(read,has_initially,ispublic,foreachmethod,foreachsuper,foreachfield,isvarg,transitive_closure,writedecl,writespec,writemethods,write,resolve,String,name,declaration)
 global class__oprec, declaration__oprec
-procedure class(supers,methods,text,imethods,ifields,glob,name,fields,tag)
+procedure klass(supers,methods,text,imethods,ifields,glob,name,fields,tag)
 local self,clone;
 initial {
   if /class__oprec then classinitialize();
@@ -787,8 +787,8 @@ procedure method_writedecl(self,f,s)
     if s == "method" then decl[1:upto(white,decl)] := "method"
     else {
 	decl[1:upto(white,decl)] := "procedure";
-	if *(self.class)>0 then {
-	    decl[upto(white,decl)] ||:= self.class||"_";
+	if *(self.klass)>0 then {
+	    decl[upto(white,decl)] ||:= self.klass||"_";
 	    i := find("(",decl);
 	    decl[i] ||:= "self" || (((decl[i+1] ~== ")"), ",") | "")
 	}
@@ -802,17 +802,17 @@ procedure method_write(self,f)
     (__self1 := self.text).__methods.write(__self1.__state,f);
     self.text := &null;
   end
-record method__state(__state,__methods,class,text,name,fields,tag)
+record method__state(__state,__methods,klass,text,name,fields,tag)
 record method__methods(read,writedecl,write,String,name,declaration)
 global method__oprec, declaration__oprec
-procedure method(class,text,name,fields,tag)
+procedure methud(klass,text,name,fields,tag)
 local self,clone;
 initial {
   if /method__oprec then methodinitialize();
   if /declaration__oprec then declarationinitialize();
   method__oprec.declaration := declaration__oprec
   };
-  self := method__state(&null,method__oprec,class,text,name,fields,tag);
+  self := method__state(&null,method__oprec,klass,text,name,fields,tag);
   self.__state := self;
   clone := method__state();
   clone.__state := clone;
