@@ -7332,3 +7332,47 @@ END
 -INCLUDE 'inc_e.sno'
  OUTPUT = 1
 END
+*- 587 test_gate_sno_a_nul_in_a_string_arm_of_an_alternation_is_matched_whole_in_both_modes__b
+loop    line = INPUT                    :F(END)
+        x = EVAL(line)                  :S(ok)
+        OUTPUT = 'FAIL'                 :(loop)
+ok      OUTPUT = DATATYPE(x) ' ' SIZE(x) :(loop)
+END
+*- 588 test_gate_sno_a_pattern_builtin_numeric_argument_out_of_range_or_not_integer_raises_spitbols_error__e
+        &TRIM = 1
+L       LINE = INPUT                                     :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('H')
+        R = EVAL(LINE)                                   :S(OK)
+        OUTPUT = 'FAIL'                                  :(L)
+OK      OUTPUT = DATATYPE(R)                             :(L)
+H       OUTPUT = 'ERROR ' &ERRTYPE                       :(L)
+END
+*- 589 test_gate_sno_a_setexit_trap_enters_its_handler_on_the_statements_failure_path_without_nesting__many
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = 'OK ' r                                        :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END
+*- 590 test_gate_sno_an_abort_inside_a_pattern_thunk_fails_the_match_without_a_crash__ev
+        &TRIM = 1
+loop    line = INPUT                                    :F(END)
+        r = EVAL(line)                                  :S(ok)
+        OUTPUT = 'FAIL'                                 :(loop)
+ok      OUTPUT = DATATYPE(r) ' [' r ']'                 :(loop)
+END
+*- 591 test_gate_sno_an_argument_evaluated_before_a_match_in_a_later_argument_reads_its_own_slot__e
+        &TRIM = 1
+L       LINE = INPUT                                     :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('H')
+        R = EVAL(LINE)                                   :S(OK)
+        OUTPUT = 'FAIL'                                  :(L)
+OK      OUTPUT = IDENT(DATATYPE(R), 'STRING') 'STRING ' R :S(L)
+        OUTPUT = DATATYPE(R)                             :(L)
+H       OUTPUT = 'ERROR ' &ERRTYPE                       :(L)
+END
