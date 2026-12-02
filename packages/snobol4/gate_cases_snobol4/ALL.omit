@@ -15,10 +15,6 @@ test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle pr
 test_gate_scrip_sizes_the_heap_with_d_and_i__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_scrip_switches_are_spitbols__r: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snc_two_nreturn_functions_link_in_m4__t: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_backtrack__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_a_bare_fence_in_a_pattern_thunk_releases_the_cells_to_its_left__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_a_builtin_called_short_or_over_its_arity_pads_with_null_and_drops_extras__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_a_call_saves_binds_and_restores_an_io_associated_name_without_io__outlocal: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_capture_over_an_alternation_whose_arms_each_capture_reads_its_own_save_cell__hdr: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_nul_in_a_string_arm_of_an_alternation_is_matched_whole_in_both_modes__b: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_pattern_builtin_numeric_argument_out_of_range_or_not_integer_raises_spitbols_error__e: oracle produced EMPTY output -- refusing to mint a vacuous ref

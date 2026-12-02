@@ -7231,3 +7231,44 @@ loop    line = INPUT                                    :F(END)
         OUTPUT = 'FAIL'                                 :(loop)
 ok      OUTPUT = DATATYPE(r) ' [' r ']'                 :(loop)
 END
+*- 574 test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_backtrack__ev
+        &TRIM = 1
+loop    line = INPUT                                    :F(END)
+        r = EVAL(line)                                  :S(ok)
+        OUTPUT = 'FAIL'                                 :(loop)
+ok      OUTPUT = DATATYPE(r) ' [' r ']'                 :(loop)
+END
+*- 575 test_gate_sno_a_bare_fence_in_a_pattern_thunk_releases_the_cells_to_its_left__ev
+        &TRIM = 1
+loop    line = INPUT                                    :F(END)
+        r = EVAL(line)                                  :S(ok)
+        OUTPUT = 'FAIL'                                 :(loop)
+ok      OUTPUT = DATATYPE(r) ' [' r ']'                 :(loop)
+END
+*- 576 test_gate_sno_a_builtin_called_short_or_over_its_arity_pads_with_null_and_drops_extras__ev
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = DATATYPE(r) ' ' r                              :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END
+*- 577 test_gate_sno_a_call_saves_binds_and_restores_an_io_associated_name_without_io__outlocal
+        OUTPUT(.V, 7, 'out.txt')
+        V = 'first'
+        DEFINE('F()V')                          :(F_END)
+F       V = 'inside'                            :(RETURN)
+F_END
+        F()
+        V = 'last'
+        ENDFILE(7)
+        INPUT(.L, 8, 'out.txt')                 :F(DONE)
+        OUTPUT = 'out.txt: ' L
+        INPUT(.L, 8)                           :F(DONE)
+        OUTPUT = 'out.txt: ' L
+        INPUT(.L, 8)                           :F(DONE)
+        OUTPUT = 'out.txt: ' L
+DONE
+END

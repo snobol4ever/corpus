@@ -53597,3 +53597,39 @@ STRING [1]
 FAIL
 REAL [1.5]
 FAIL
+*- 574 test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_backtrack__ev
+STRING []
+STRING [z]
+STRING [a]
+FAIL
+FAIL
+STRING []
+STRING []
+STRING [z]
+*- 575 test_gate_sno_a_bare_fence_in_a_pattern_thunk_releases_the_cells_to_its_left__ev
+FAIL
+FAIL
+FAIL
+FAIL
+STRING [a1]
+FAIL
+FAIL
+FAIL
+FAIL
+FAIL
+*- 576 test_gate_sno_a_builtin_called_short_or_over_its_arity_pads_with_null_and_drops_extras__ev
+INTEGER 0
+INTEGER 0
+STRING 
+STRING 
+STRING 
+STRING a
+STRING a
+STRING 
+STRING 
+STRING 
+ERROR 74
+*- 577 test_gate_sno_a_call_saves_binds_and_restores_an_io_associated_name_without_io__outlocal
+out.txt: first
+out.txt: inside
+out.txt: last
