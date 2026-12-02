@@ -56,7 +56,7 @@ json-1	chunk:01	family:json
 largest-number-divisible-by-its-digits	core	core	aug_assign element_gen every_with_suspend fail gen_with_alternation limitation suspend while
 map-range-1	chunk:01	feat:fail	fail gen_with_alternation record
 matrix-exponentiation-operator	chunk:01	feat:fail	element_gen fail integer want_rc writes
-maze-generation	core	core	aug_assign case coexpr_activate element_gen gen_with_alternation integer keyword_ref limitation list next record scan static stop swap until want_rc
+maze-generation	core	core	aug_assign case coexpr_activate element_gen gen_with_alternation integer keyword_ref limitation list next record scan static stop swap until
 md5-implementation	core	core	aug_assign break case element_gen gen_with_alternation image integer limitation local move put scan section static swap while
 nth-root	core	core	limitation type want_rc while
 pathological-floating-point-problems	chunk:01	feat:integer	element_gen gen_with_alternation integer limitation local put
