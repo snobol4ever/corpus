@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=623 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=7 sizes=60,64,62,96,142,149,33
+# shape: entries=624 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=7 sizes=60,64,62,92,127,140,62
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:05	feat:list	aug_assign element_gen image list
@@ -40,7 +40,7 @@ gprocs/ifg_driver	chunk:02	feat:image	image
 gprocs/imagedim_driver	chunk:01	feat:type	image record stop type
 gprocs/imageseq_driver	chunk:07	feat:next	image next return table
 gprocs/imrutils_driver	chunk:07	feat:move	image move record return scan while writes
-gprocs/imscanon_driver	chunk:05	feat:case	case
+gprocs/imscanon_driver	chunk:06	feat:case	case
 gprocs/imscolor_driver	chunk:04	feat:want_rc	case image repl stop want_rc
 gprocs/imsutils_driver	chunk:05	feat:repl	element_gen image limitation next put repl section set stop type writes
 gprocs/imutils_driver	chunk:04	feat:want_rc	element_gen image want_rc writes
@@ -62,7 +62,7 @@ gprocs/pattread_driver	chunk:02	feat:stop	image read stop
 gprocs/patutils_driver	chunk:05	feat:repl	element_gen image limitation record repl return stop type writes
 gprocs/patxform_driver	chunk:01	feat:writes	element_gen return writes
 gprocs/psrecord_driver	chunk:02	feat:fail	fail global image limitation while
-gprocs/putpixel_driver	chunk:04	feat:global	aug_assign element_gen global image writes
+gprocs/putpixel_driver	chunk:05	feat:global	aug_assign element_gen global image writes
 gprocs/randarea_driver	chunk:05	feat:integer	aug_assign image integer limitation stop type
 gprocs/randfigs_driver	chunk:01	feat:type	aug_assign image limitation type
 gprocs/rpolys_driver	chunk:06	feat:return	aug_assign return
@@ -101,14 +101,14 @@ gprocs/wifisd_driver	chunk:05	feat:sort	element_gen image sort stop writes
 gprocs/win_driver	chunk:02	feat:stop	image stop writes
 gprocs/window_driver	chunk:03	feat:set	case element_gen image return set sort stop table writes
 gprocs/wopen_driver	chunk:04	feat:want_rc	image integer reads stop type want_rc writes
-gprocs/xbfont_driver	chunk:04	feat:global	element_gen global image limitation writes
+gprocs/xbfont_driver	chunk:05	feat:global	element_gen global image limitation writes
 gprocs/xcolor_driver	chunk:02	feat:fail	case fail image
 gprocs/xcompat_driver	chunk:05	feat:until	image until
 gprocs/xform_driver	chunk:04	feat:every_with_suspend	aug_assign coexpr_activate create every_with_suspend fail limitation record return suspend while
 gprocs/xgtrace_driver	chunk:02	feat:fail	fail image return
 gprocs/xio_driver	chunk:01	feat:type	element_gen image sort stop table type writes
 gprocs/xputpixl_driver	chunk:03	feat:set	aug_assign element_gen image limitation set sort
-gprocs/xqueue_driver	chunk:06	feat:repeat	break image repeat return
+gprocs/xqueue_driver	chunk:07	feat:repeat	break image repeat return
 gprogs/blp2rows	chunk:05	feat:read	element_gen read
 gprogs/cquilts	chunk:04	feat:create	aug_assign create global integer limitation repeat
 gprogs/dd2draft	chunk:05	feat:repl	aug_assign create element_gen get put read record repl return scan sort stop table upto while writes
@@ -123,9 +123,9 @@ gprogs/lindcomp	chunk:06	feat:find	case element_gen find global integer limitati
 gprogs/rows2blp	chunk:06	feat:put	put read while
 gprogs/rows2isd	chunk:05	feat:repl	aug_assign element_gen list put read repl return scan section stop table upto while
 gprogs/uix	chunk:05	feat:match	aug_assign break case create element_gen fail get image limitation match move next put read record return scan section stop table while writes
-gprogs/unitgenr	chunk:06	feat:repeat	break element_gen fail global next put read repeat return section while
+gprogs/unitgenr	chunk:07	feat:repeat	break element_gen fail global next put read repeat return section while
 gprogs/webimage	chunk:02	feat:fail	element_gen fail image limitation next record return
-gprogs/wif2isd	chunk:04	feat:global	global limitation
+gprogs/wif2isd	chunk:05	feat:global	global limitation
 procs/abkform_driver	chunk:03	feat:record	image record
 procs/adjuncts_driver	chunk:06	feat:case	case image
 procs/adlutils_driver	chunk:03	feat:limitation	element_gen image limitation
@@ -144,7 +144,7 @@ procs/bitint_driver	chunk:02	feat:image	image
 procs/bitstr_driver	chunk:01	feat:writes	element_gen image limitation writes
 procs/bitstrm_driver	chunk:02	feat:fail	aug_assign element_gen fail global image limitation return writes
 procs/bkutil_driver	chunk:03	feat:limitation	element_gen image limitation
-procs/bold_driver	chunk:06	feat:section	image section
+procs/bold_driver	chunk:07	feat:section	image section
 procs/boolops_driver	chunk:01	feat:writes	element_gen writes
 procs/bufread_driver	chunk:01	feat:type	image stop type
 procs/calendar_driver	chunk:02	feat:image	image
@@ -172,7 +172,7 @@ procs/digitcnt_driver	chunk:01	feat:writes	element_gen writes
 procs/dijkstra_driver	chunk:05	feat:until	aug_assign global return static until writes
 procs/divide_driver	chunk:07	feat:break	break image
 procs/ebcdic_driver	chunk:03	feat:coexpr_activate	coexpr_activate image limitation return section type writes
-procs/echo_driver	chunk:04	feat:global	global image scan
+procs/echo_driver	chunk:05	feat:global	global image scan
 procs/empgsup_driver	chunk:01	feat:type	type
 procs/emptygen_driver	chunk:07	feat:suspend	fail return suspend
 procs/equiv_driver	chunk:05	feat:until	put record set table type until
@@ -186,7 +186,7 @@ procs/expander_driver	chunk:02	feat:image	image
 procs/exprfile_driver	chunk:05	feat:global	element_gen global image limitation writes
 procs/factors_driver	chunk:01	feat:writes	element_gen image limitation writes
 procs/fastfncs_driver	chunk:01	feat:writes	writes
-procs/feval_driver	chunk:05	feat:repl	find image map repl return type upto
+procs/feval_driver	chunk:06	feat:repl	find image map repl return type upto
 procs/filedim_driver	chunk:06	feat:case	case record stop type
 procs/filenseq_driver	chunk:07	feat:next	next
 procs/filesize_driver	chunk:02	feat:image	image
@@ -204,19 +204,19 @@ procs/geodat_driver	chunk:05	feat:integer	aug_assign element_gen image integer r
 procs/getkeys_driver	chunk:02	feat:stop	aug_assign image stop
 procs/getmail_driver	chunk:04	feat:coexpr_activate	aug_assign coexpr_activate element_gen image scan scan_with_tab stop tab
 procs/getpaths_driver	chunk:03	feat:limitation	image limitation
-procs/gettext_driver	chunk:06	feat:repeat	image next repeat stop
+procs/gettext_driver	chunk:07	feat:repeat	image next repeat stop
 procs/gobject_driver	chunk:01	feat:type	element_gen image type writes
 procs/graphpak_driver	chunk:06	feat:insert	element_gen insert list put record return set sort table writes
 procs/hetero_driver	chunk:03	feat:set	element_gen record set stop table type writes
 procs/hexcvt_driver	chunk:02	feat:image	image
-procs/hostname_driver	chunk:06	feat:static	static
+procs/hostname_driver	chunk:07	feat:static	static
 procs/html_driver	chunk:02	feat:stop	aug_assign image stop writes
-procs/ibench_driver	chunk:06	feat:static	global image static
+procs/ibench_driver	chunk:07	feat:static	global image static
 procs/ichartp	core	core	aug_assign break case coexpr_activate create element_gen every_with_suspend insert limitation list many map match member move next pos put read record repeat return scan scan_with_tab section set static stop suspend tab table type until upto want_rc while writes
 procs/identgen_driver	chunk:04	dir:procs	
 procs/identity_driver	chunk:01	feat:type	image type
 procs/ifncs_driver	chunk:05	feat:sort	element_gen limitation put record scan sort writes
-procs/iftrace_driver	chunk:05	feat:repl	find global image repl writes
+procs/iftrace_driver	chunk:06	feat:repl	find global image repl writes
 procs/image_driver	chunk:06	feat:push	push record set static table
 procs/inbits_driver	chunk:02	feat:stop	limitation stop writes
 procs/indices_driver	chunk:01	feat:writes	element_gen image writes
@@ -244,7 +244,7 @@ procs/list2tab_driver	chunk:03	feat:limitation	limitation
 procs/lists_driver	chunk:03	feat:set	element_gen image set sort table writes
 procs/longstr_driver	chunk:03	feat:set	fail image scan scan_with_tab set tab
 procs/lrgapprx_driver	chunk:04	dir:procs	
-procs/lstfncs_driver	chunk:06	feat:seq	aug_assign element_gen return seq
+procs/lstfncs_driver	chunk:07	feat:seq	aug_assign element_gen return seq
 procs/lterps_driver	chunk:01	feat:writes	writes
 procs/lu_driver	chunk:05	feat:list	aug_assign element_gen list return
 procs/makelsys_driver	chunk:03	feat:record	image record
@@ -272,20 +272,20 @@ procs/options_driver	chunk:04	feat:coexpr_activate	coexpr_activate element_gen i
 procs/outbits_driver	chunk:06	feat:put	element_gen image put writes
 procs/packunpk_driver	chunk:02	feat:writes	element_gen image writes
 procs/parscond_driver	chunk:01	feat:type	image record type
-procs/partit_driver	chunk:05	feat:trim	aug_assign element_gen image return stop trim writes
+procs/partit_driver	chunk:06	feat:trim	aug_assign element_gen image return stop trim writes
 procs/pascal_driver	chunk:04	dir:procs	
-procs/pascltri_driver	chunk:05	feat:trim	aug_assign element_gen image return static trim
+procs/pascltri_driver	chunk:06	feat:trim	aug_assign element_gen image return static trim
 procs/patch_driver	chunk:03	feat:record	record writes
 procs/patterns_driver	chunk:04	feat:every_with_suspend	every_with_suspend image limitation move scan scan_with_tab suspend tab writes
 procs/patword_driver	chunk:02	feat:stop	image stop
 procs/pbkform_driver	chunk:03	feat:record	image limitation record stop writes
-procs/pdco_driver	chunk:06	feat:seq	element_gen fail limitation return seq stop writes
+procs/pdco_driver	chunk:07	feat:seq	element_gen fail limitation return seq stop writes
 procs/periodic_driver	chunk:02	feat:writes	image return writes
-procs/permutat_driver	chunk:05	feat:trim	aug_assign element_gen put repeat return sort trim
+procs/permutat_driver	chunk:06	feat:trim	aug_assign element_gen put repeat return sort trim
 procs/phoname_driver	chunk:06	feat:aug_assign	aug_assign image limitation
 procs/plural_driver	chunk:02	feat:image	image
 procs/polynom_driver	chunk:05	feat:sort	element_gen image sort writes
-procs/polyseq_driver	chunk:06	feat:seq	aug_assign element_gen image limitation scan seq sort
+procs/polyseq_driver	chunk:07	feat:seq	aug_assign element_gen image limitation scan seq sort
 procs/polystuf_driver	chunk:02	feat:image	image
 procs/popen_driver	chunk:01	feat:type	aug_assign image limitation stop type writes
 procs/pqueue_driver	chunk:03	feat:set	element_gen image set type while writes
@@ -310,17 +310,17 @@ procs/reduce_driver	chunk:02	feat:stop	image return stop
 procs/regexp_driver	chunk:04	feat:coexpr_activate	aug_assign case coexpr_activate create image limitation return scan scan_with_tab tab while
 procs/repetit_driver	chunk:02	feat:image	image
 procs/revadd_driver	chunk:01	feat:type	image limitation stop type writes
-procs/rewrap_driver	chunk:06	feat:static	break element_gen image scan static
+procs/rewrap_driver	chunk:07	feat:static	break element_gen image scan static
 procs/rng_driver	chunk:02	feat:writes	aug_assign limitation writes
 procs/sandgen_driver	chunk:04	dir:procs	
-procs/scan_driver	chunk:06	feat:bal	aug_assign bal coexpr_activate create fail limitation move return scan scan_with_tab tab upto while
+procs/scan_driver	chunk:07	feat:bal	aug_assign bal coexpr_activate create fail limitation move return scan scan_with_tab tab upto while
 procs/scanmodl_driver	chunk:07	feat:move	image move scan scan_with_tab tab type upto
 procs/scanset_driver	chunk:04	feat:every_with_suspend	any every_with_suspend fail image many move pos scan scan_with_tab suspend tab upto
 procs/segment_driver	chunk:02	feat:writes	element_gen image writes
 procs/senten1_driver	chunk:02	feat:stop	aug_assign image limitation read stop
-procs/sentence_driver	chunk:05	feat:trim	aug_assign element_gen image limitation stop trim while
+procs/sentence_driver	chunk:06	feat:trim	aug_assign element_gen image limitation stop trim while
 procs/seqfncs_driver	chunk:02	feat:writes	limitation writes
-procs/seqimage_driver	chunk:06	feat:seq	fail seq
+procs/seqimage_driver	chunk:07	feat:seq	fail seq
 procs/seqops_driver	chunk:05	feat:until	element_gen fail global image limitation return until
 procs/serial_driver	chunk:04	feat:create	create record set table
 procs/sername_driver	chunk:04	dir:procs	
@@ -358,7 +358,7 @@ procs/verncnt_driver	chunk:04	dir:procs
 procs/version_driver	chunk:06	feat:pos	many pos scan scan_with_tab tab
 procs/vrml1lib_driver	chunk:01	feat:type	image record type writes
 procs/vrml2lib_driver	chunk:01	feat:type	image record type writes
-procs/vrml_driver	chunk:06	feat:section	section
+procs/vrml_driver	chunk:07	feat:section	section
 procs/wdiag_driver	chunk:05	feat:global	aug_assign global
 procs/weavgenr_driver	chunk:05	feat:sort	element_gen image sort writes
 procs/weaving_driver	chunk:06	feat:return	image return
@@ -380,8 +380,8 @@ progs/adlfiltr	chunk:07	feat:move	limitation move scan upto while
 progs/adlfirst	chunk:06	feat:any	any break next read scan upto while
 progs/adllist	chunk:06	feat:case	case limitation table while
 progs/adlsort	chunk:05	feat:get	case element_gen get limitation put sort table while
-progs/animal	chunk:05	feat:trim	any aug_assign case element_gen fail global limitation map move put read record repl return scan scan_with_tab section sort static tab table trim type upto while writes
-progs/based	chunk:05	feat:trim	aug_assign break case coexpr_activate element_gen find global integer limitation list many map next put read repeat return scan scan_with_tab section stop tab trim upto while writes
+progs/animal	chunk:06	feat:trim	any aug_assign case element_gen fail global limitation map move put read record repl return scan scan_with_tab section sort static tab table trim type upto while writes
+progs/based	chunk:06	feat:trim	aug_assign break case coexpr_activate element_gen find global integer limitation list many map next put read repeat return scan scan_with_tab section stop tab trim upto while writes
 progs/blnk2tab	chunk:06	feat:find	find limitation many read scan scan_with_tab tab while writes
 progs/c2icn	chunk:05	feat:until	any aug_assign break case find limitation move read repeat return scan scan_with_tab section stop tab trim until upto while
 progs/chars	chunk:05	feat:read	aug_assign element_gen image read while
@@ -409,7 +409,7 @@ progs/fileprep	chunk:04	feat:fixtures	find fixtures next read scan scan_with_tab
 progs/filexref	chunk:06	feat:member	aug_assign coexpr_activate create element_gen insert integer limitation map member put read repl scan scan_with_tab section set sort stop tab table trim upto while writes
 progs/filtskel	chunk:02	feat:stop	element_gen limitation read scan stop while
 progs/fnctab	chunk:06	feat:delete	aug_assign break delete insert many member read scan scan_with_tab set sort static stop tab table trim upto while
-progs/fnctmpl	chunk:06	feat:bal	bal element_gen find limitation map move next pos read return scan scan_with_tab stop suspend tab trim upto while
+progs/fnctmpl	chunk:07	feat:bal	bal element_gen find limitation map move next pos read return scan scan_with_tab stop suspend tab trim upto while
 progs/format	chunk:06	feat:delete	any aug_assign break delete element_gen integer limitation many match pos put read repeat repl return scan scan_with_tab section set static stop tab trim while
 progs/former	chunk:06	feat:pos	integer move pos read scan scan_with_tab stop tab while
 progs/fract	chunk:05	feat:list	integer limitation list scan
@@ -425,16 +425,16 @@ progs/headicon	chunk:04	feat:want_rc	aug_assign image read scan scan_with_tab se
 progs/hr	core	core	aug_assign break case element_gen global integer limitation list many map next put read repeat repl return scan scan_with_tab section sort static stop tab table trim upto want_rc while writes
 progs/htprep	core	core	any aug_assign bal coexpr_activate element_gen fail get global limitation many map move next pop push put read record return scan scan_with_tab section static stop tab table trim upto while writes
 progs/hufftab	chunk:06	feat:pos	aug_assign element_gen global integer limitation list many next pos put read return scan scan_with_tab section tab type while writes
-progs/ibar	chunk:05	feat:repl	read repl scan upto while
+progs/ibar	chunk:06	feat:repl	read repl scan upto while
 progs/ibrow	core	core	any aug_assign break case element_gen find fixtures global insert integer limitation many member next pos put read record repeat return scan scan_with_tab section set sort stop tab table until upto while writes
-progs/icalc	chunk:06	feat:bal	any aug_assign bal break case element_gen every_with_suspend fail global limitation many move pos put read record repeat return scan scan_with_tab static suspend tab table trim type until upto while
+progs/icalc	chunk:07	feat:bal	any aug_assign bal break case element_gen every_with_suspend fail global limitation many move pos put read record repeat return scan scan_with_tab static suspend tab table trim type until upto while
 progs/icalls	chunk:06	feat:find	aug_assign find get move scan scan_with_tab sort tab table upto while
 progs/icn2c	chunk:05	feat:until	any aug_assign break case coexpr_activate find limitation many move pos read repeat return scan scan_with_tab section stop tab trim until upto while
-progs/icontent	chunk:06	feat:section	aug_assign element_gen limitation many put read record scan scan_with_tab section stop tab while
+progs/icontent	chunk:07	feat:section	aug_assign element_gen limitation many put read record scan scan_with_tab section stop tab while
 progs/idepth	chunk:06	feat:find	aug_assign find scan scan_with_tab tab upto
 progs/idxtext	chunk:06	feat:pop	aug_assign element_gen find global limitation next pop read return scan scan_with_tab sort stop tab table trim while writes
 progs/ifncsgen	chunk:04	feat:every_with_suspend	aug_assign element_gen every_with_suspend image map move return scan scan_with_tab section static suspend tab
-progs/iheader	chunk:05	feat:repl	break element_gen global limitation next read repl while
+progs/iheader	chunk:06	feat:repl	break element_gen global limitation next read repl while
 progs/iidecode	chunk:05	feat:match	aug_assign break case coexpr_activate element_gen global limitation many map match move read return scan scan_with_tab tab upto while writes
 progs/ilnkxref	chunk:05	feat:match	create element_gen find fixtures get limitation many match pos put read repl return scan scan_with_tab section sort stop tab table until upto while
 progs/ilump	chunk:06	feat:member	any break element_gen fail get global insert limitation many member pos put read repeat return scan scan_with_tab set static tab upto while
@@ -447,7 +447,7 @@ progs/ipldoc	chunk:06	feat:insert	break element_gen image insert limitation many
 progs/iplindex	chunk:06	feat:member	any element_gen every_with_suspend find get global insert limitation many map member move put record return scan scan_with_tab set sort static suspend tab table until upto while
 progs/iplkwic	chunk:06	feat:member	any element_gen every_with_suspend find get global insert limitation many map member move put record repl return scan scan_with_tab section set sort static suspend tab table upto while
 progs/iplweb	chunk:04	feat:want_rc	case element_gen limitation many pos read return scan scan_with_tab section stop tab upto want_rc while
-progs/ipower	chunk:06	feat:seq	limitation seq
+progs/ipower	chunk:07	feat:seq	limitation seq
 progs/ipp	core	core	any aug_assign bal break case delete element_gen every_with_suspend find global image insert integer limitation many map match member move next pop pos push put read record repeat return scan scan_with_tab section set sort static stop suspend tab table type until upto while writes
 progs/iprofl	chunk:05	feat:list	aug_assign element_gen fail get global integer limitation list many map put read record return scan scan_with_tab stop tab table upto while
 progs/ipsort	chunk:05	feat:get	break element_gen get global limitation many next put read record scan scan_with_tab sort stop tab table upto while
@@ -455,14 +455,14 @@ progs/ipsplit	chunk:05	feat:get	break element_gen get global limitation many nex
 progs/ipxref	chunk:06	feat:push	any aug_assign break case element_gen every_with_suspend fail get global limitation many next push put read record repeat return section sort static suspend table until upto while
 progs/irsort	chunk:05	feat:get	break element_gen get global limitation many next put read record scan scan_with_tab sort stop tab table upto while
 progs/irunerr	chunk:07	dir:progs	
-progs/iseq	chunk:06	feat:seq	limitation seq
+progs/iseq	chunk:07	feat:seq	limitation seq
 progs/isrcline	chunk:06	feat:pos	aug_assign limitation many pos read scan scan_with_tab tab while
-progs/istrip	chunk:06	feat:section	limitation many read section stop tab while
+progs/istrip	chunk:07	feat:section	limitation many read section stop tab while
 progs/itab	chunk:06	feat:any	any aug_assign case element_gen fail global limitation map read return section static stop while
 progs/itags	chunk:04	feat:create	aug_assign create element_gen find global limitation many read record return scan scan_with_tab section sort stop tab table while
 progs/itrbksum	chunk:07	feat:break	aug_assign break limitation read while
 progs/itrcfltr	chunk:06	feat:member	break coexpr_activate limitation many member move scan scan_with_tab set tab upto
-progs/itrcsum	chunk:06	feat:bal	aug_assign bal break element_gen every_with_suspend fail get limitation many move next pos put return scan scan_with_tab sort suspend tab table trim upto while
+progs/itrcsum	chunk:07	feat:bal	aug_assign bal break element_gen every_with_suspend fail get limitation many move next pos put return scan scan_with_tab sort suspend tab table trim upto while
 progs/iversion	chunk:05	feat:reads	any limitation next read reads scan scan_with_tab tab upto while writes
 progs/iwriter	chunk:05	feat:read	image read while
 progs/kross	chunk:07	feat:upto	read upto while
@@ -474,7 +474,7 @@ progs/latexidx	chunk:05	feat:match	aug_assign case create get integer limitation
 progs/lc	chunk:05	feat:reads	aug_assign limitation reads scan upto while
 progs/lcn	chunk:06	feat:map	element_gen map
 progs/limitf	chunk:03	feat:limitation	limitation
-progs/lindcode	chunk:06	feat:repeat	aug_assign break case element_gen image integer limitation move read repeat scan scan_with_tab tab table upto while
+progs/lindcode	chunk:07	feat:repeat	aug_assign break case element_gen image integer limitation move read repeat scan scan_with_tab tab table upto while
 progs/lindsys	chunk:06	feat:put	element_gen limitation put read stop while writes
 progs/link2url	chunk:06	feat:find	find read scan scan_with_tab tab upto while
 progs/lisp	core	core	any aug_assign bal break case delete element_gen every_with_suspend fail global image insert limitation many map member move next pop pos put read record repeat return scan scan_with_tab section set sort static stop suspend tab table type until while writes
@@ -489,14 +489,14 @@ progs/maccvt	chunk:06	feat:map	limitation map read while
 progs/makepuzz	chunk:06	feat:pop	aug_assign break case element_gen every_with_suspend fail find get global insert limitation list map next pop put return scan section sort stop suspend table trim until upto while writes
 progs/miu	chunk:04	feat:every_with_suspend	case element_gen every_with_suspend find image insert integer move next return scan scan_with_tab set sort suspend tab
 progs/mkpasswd	chunk:05	feat:integer	integer return scan
-progs/monkeys	chunk:06	feat:section	aug_assign limitation move scan scan_with_tab section tab table while writes
+progs/monkeys	chunk:07	feat:section	aug_assign limitation move scan scan_with_tab section tab table while writes
 progs/morse	chunk:05	feat:until	any aug_assign break element_gen find limitation many map next pos put return scan scan_with_tab section static tab trim until upto
 progs/nim	chunk:06	feat:any	any aug_assign element_gen global limitation list next put read repeat return scan table type while writes
 progs/nocr	chunk:06	feat:pop	aug_assign break find limitation map next pop read repl return scan scan_with_tab static stop tab while
 progs/normalize	chunk:06	feat:put	element_gen limitation put read scan scan_with_tab tab upto while
-progs/paginate	chunk:05	feat:trim	break limitation list read trim while
+progs/paginate	chunk:06	feat:trim	break limitation list read trim while
 progs/parens	chunk:05	feat:global	aug_assign global limitation return scan while
-progs/pargen	chunk:06	feat:bal	bal break case global image limitation many move pos read record repeat return scan scan_with_tab stop suspend tab upto while writes
+progs/pargen	chunk:07	feat:bal	bal break case global image limitation many move pos read record repeat return scan scan_with_tab stop suspend tab upto while writes
 progs/parse	chunk:04	feat:coexpr_activate	any case coexpr_activate create fail global many move next pos record repeat scan scan_with_tab stop suspend tab while
 progs/parsex	chunk:05	feat:match	any aug_assign break limitation many match move read repeat return scan scan_with_tab tab upto while writes
 progs/pdecomp	chunk:05	feat:read	element_gen read while
@@ -507,26 +507,26 @@ progs/pt	core	core	aug_assign break case create delete element_gen fail get glob
 progs/puzz	chunk:06	feat:pop	aug_assign break case create element_gen fail global integer limitation many map next pop put read repeat return scan scan_with_tab static stop tab table upto while writes
 progs/qei	core	core	aug_assign break case coexpr_activate create element_gen find get global image limitation many move next push put read repeat return scan scan_with_tab section seq stop swap tab trim type upto while writes
 progs/qt	chunk:06	feat:pop	element_gen pop put
-progs/queens	chunk:05	feat:repl	aug_assign element_gen global limitation list next record repl static stop
+progs/queens	chunk:06	feat:repl	aug_assign element_gen global limitation list next record repl static stop
 progs/recgen	chunk:07	feat:suspend	break case global image many move pos read repeat return scan scan_with_tab stop suspend tab upto while writes
 progs/repro	chunk:05	feat:global	global image limitation
 progs/revfile	chunk:06	feat:push	element_gen push
 progs/revsort	chunk:05	feat:get	get put read sort while
 progs/roffcmds	chunk:06	feat:any	any aug_assign case find get limitation move read scan scan_with_tab section sort tab table upto while
 progs/rsg	core	core	aug_assign break case coexpr_activate element_gen fail find get global integer limitation many move next pop pos push put read record repeat return scan scan_with_tab section sort static tab table type upto while writes
-progs/ruler	chunk:06	feat:section	limitation section writes
+progs/ruler	chunk:07	feat:section	limitation section writes
 progs/sample	chunk:05	feat:integer	integer read while
 progs/scale	chunk:07	feat:upto	limitation read scan scan_with_tab tab upto while
-progs/scramble	chunk:06	feat:static	aug_assign global many next put read return scan scan_with_tab static tab table upto while writes
+progs/scramble	chunk:07	feat:static	aug_assign global many next put read return scan scan_with_tab static tab table upto while writes
 progs/shar	chunk:04	feat:fixtures	aug_assign create element_gen fixtures limitation read stop while
 progs/shortest	chunk:05	feat:read	aug_assign limitation read
 progs/shuffile	chunk:06	feat:put	element_gen limitation put
 progs/shuffle	chunk:06	feat:put	element_gen put read stop while
-progs/sing	chunk:06	feat:static	case element_gen return section static tab
+progs/sing	chunk:07	feat:static	case element_gen return section static tab
 progs/slice	chunk:06	feat:pos	integer move pos read scan scan_with_tab stop tab while
 progs/solit	core	core	aug_assign break case coexpr_activate element_gen fail get global insert integer limitation many map move next push put read repeat return scan scan_with_tab section set static stop swap tab until while writes
 progs/sortname	chunk:06	feat:insert	element_gen get insert read set sort table while
-progs/splitlit	chunk:05	feat:repl	case create image limitation move read repl scan scan_with_tab section tab while writes
+progs/splitlit	chunk:06	feat:repl	case create image limitation move read repl scan scan_with_tab section tab while writes
 progs/spread	chunk:05	feat:integer	aug_assign element_gen integer limitation move next put read record scan scan_with_tab stop tab upto while writes
 progs/strimlen	chunk:05	feat:read	read while
 progs/tabexten	chunk:05	feat:get	aug_assign get move next read scan scan_with_tab sort tab table upto while
@@ -534,10 +534,10 @@ progs/tablc	chunk:05	feat:reads	aug_assign get image limitation reads sort table
 progs/tablw	chunk:04	feat:every_with_suspend	any aug_assign case every_with_suspend get global limitation many map read scan scan_with_tab sort suspend tab table upto while
 progs/tabulate	chunk:05	feat:get	aug_assign get read sort table while
 progs/textcnt	chunk:07	feat:many	aug_assign many read scan scan_with_tab tab upto while
-progs/toktab	chunk:05	feat:trim	any aug_assign break element_gen fail global limitation many next pos put read return scan scan_with_tab stop tab table trim upto while
-progs/trim	chunk:05	feat:trim	integer limitation read section trim while
+progs/toktab	chunk:06	feat:trim	any aug_assign break element_gen fail global limitation many next pos put read return scan scan_with_tab stop tab table trim upto while
+progs/trim	chunk:06	feat:trim	integer limitation read section trim while
 progs/ttt	chunk:06	feat:member	aug_assign break element_gen global insert integer limitation map member next read repeat repl return scan set stop table trim want_rc while writes
-progs/turing	chunk:05	feat:trim	any aug_assign global integer limitation list many map move next pos put read record repl return scan scan_with_tab section stop tab trim while writes
+progs/turing	chunk:06	feat:trim	any aug_assign global integer limitation list many map move next pos put read record repl return scan scan_with_tab section stop tab trim while writes
 progs/unclog	chunk:06	feat:find	aug_assign break element_gen fail find get limitation next put read return scan scan_with_tab section sort stop tab table upto while
 progs/unique	chunk:07	dir:progs	
 progs/unpack	chunk:02	feat:stop	limitation read stop while
@@ -549,7 +549,7 @@ progs/what	chunk:05	feat:match	aug_assign coexpr_activate limitation match move 
 progs/wshfdemo	chunk:05	feat:list	break element_gen integer limitation list put read repeat scan writes
 progs/xtable	chunk:05	feat:match	any aug_assign case coexpr_activate create element_gen fail global image integer limitation match next put repl return section while
 progs/yescr	chunk:06	feat:pop	aug_assign break element_gen find limitation map move next pop reads repl return scan scan_with_tab static stop tab while writes
-progs/zipsort	chunk:06	feat:repeat	aug_assign break case get integer limitation many read repeat scan scan_with_tab sort tab table upto while writes
+progs/zipsort	chunk:07	feat:repeat	aug_assign break case get integer limitation many read repeat scan scan_with_tab sort tab table upto while writes
 gprogs/autotile	chunk:04	feat:fixtures	aug_assign fixtures global limitation list put repl stop
 gprogs/dd2wif	chunk:04	feat:want_rc	aug_assign coexpr_activate element_gen limitation list put repl return scan section stop table upto want_rc
 gprogs/painterc	chunk:06	feat:pos	element_gen find limitation many map next pos read scan scan_with_tab tab upto while writes
@@ -558,7 +558,7 @@ gprogs/pextract	chunk:06	feat:insert	break element_gen fixtures insert integer l
 gprogs/pgmtoims	core	core	any aug_assign fixtures image limitation many map move pos reads return scan scan_with_tab section seq stop tab upto while
 gprogs/xbm2pat	chunk:04	feat:fixtures	fixtures put stop
 progs/applyfnc	chunk:02	feat:stop	element_gen read stop while
-progs/bfd	chunk:05	feat:trim	aug_assign element_gen get global integer limitation many next put read record return scan scan_with_tab stop tab trim while
+progs/bfd	chunk:06	feat:trim	aug_assign element_gen get global integer limitation many next put read record return scan scan_with_tab stop tab trim while
 progs/bj	chunk:07	dir:progs	
 progs/calc	chunk:03	feat:fail	aug_assign case element_gen fail global image put read return scan section while
 progs/catlines	chunk:05	feat:read	aug_assign read while
@@ -569,7 +569,7 @@ progs/colm	chunk:04	feat:create	break create get limitation put read repeat stop
 progs/compare	chunk:04	feat:fixtures	element_gen fixtures get image integer many move put read scan scan_with_tab sort stop tab table while
 progs/conman	chunk:06	feat:push	aug_assign case element_gen fail find global limitation many map move next pop push read return scan scan_with_tab section sort tab table until upto while
 progs/cstrings	chunk:06	feat:find	aug_assign break case element_gen find move read scan scan_with_tab stop tab upto while
-progs/datmerge	chunk:06	feat:repeat	break case element_gen fail get put read repeat return sort stop while writes
+progs/datmerge	chunk:07	feat:repeat	break case element_gen fail get put read repeat return sort stop while writes
 progs/ddfdump	chunk:04	feat:fixtures	element_gen fixtures get image limitation map record return section static stop type while writes
 progs/delam	chunk:06	feat:any	any aug_assign create element_gen integer limitation move read return scan scan_with_tab section stop tab upto while
 progs/delamc	chunk:05	feat:match	aug_assign limitation match move pop read return scan scan_with_tab section stop tab upto while
@@ -579,7 +579,7 @@ progs/diffu	chunk:06	feat:aug_assign	aug_assign element_gen
 progs/digcol	chunk:05	feat:integer	integer many read scan scan_with_tab stop tab upto while
 progs/diskpack	chunk:06	feat:delete	aug_assign break delete element_gen integer limitation many next put scan scan_with_tab sort stop tab table upto while
 progs/duplfile	chunk:04	feat:fixtures	element_gen fixtures get image limitation next put read return scan scan_with_tab sort tab table while
-progs/envelope	chunk:05	feat:trim	aug_assign break coexpr_activate element_gen global limitation many map next put return scan scan_with_tab section stop tab trim upto while writes
+progs/envelope	chunk:06	feat:trim	aug_assign break coexpr_activate element_gen global limitation many map next put return scan scan_with_tab section stop tab trim upto while writes
 progs/evaluate	chunk:05	feat:read	limitation read while
 progs/farb2	chunk:05	feat:reads	aug_assign break fixtures read reads repeat scan stop writes
 progs/filecnvt	chunk:05	feat:reads	case find fixtures limitation move next reads return scan scan_with_tab stop tab while writes
@@ -621,6 +621,7 @@ progs/press	chunk:06	feat:delete	aug_assign break create delete element_gen fail
 progs/psrsplit	core	core	aug_assign break read scan scan_with_tab seq stop tab upto while
 progs/rcat	chunk:06	feat:push	element_gen get limitation pos push reads scan scan_with_tab stop tab upto while writes
 progs/setmerge	chunk:06	feat:delete	any case delete element_gen fixtures insert member set sort stop
+progs/snake	chunk:07	dir:progs	
 progs/streamer	chunk:07	feat:break	aug_assign break limitation read while writes
 progs/strpsgml	chunk:06	feat:pop	get limitation pop stop want_rc while
 progs/textcvt	chunk:05	feat:match	aug_assign element_gen global limitation match move next reads return scan scan_with_tab stop tab upto while writes
