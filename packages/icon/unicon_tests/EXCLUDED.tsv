@@ -32,7 +32,6 @@ posix/bang.icn	NO_ORACLE_ANSWER	CEO-1696: the oracle prints nothing (an empty re
 pattern/tab.icn	NO_ORACLE_ANSWER	CEO-1696: the oracle crashes (signal 11) on this program under unicon 13.3 d784f58
 special/keyboard.icn	NO_ORACLE_ANSWER	CEO-1696: the oracle hangs past the timeout (an interactive keyboard test reading the terminal)
 special/mem01.icn	NO_ORACLE_ANSWER	CEO-1696: the oracle runs past the timeout (a memory stress test). RE-MEASURED 2026-12-02 by developer_09: two oracle runs (unicon -s, then ./mem01 < /dev/null), each through util_mem_scope.py enter at S4E_MEM_CAP_MB=2048: rc 2, the cap killed one process (oom_kill=1, peak 2048 MB, 6 s); the 299 bytes printed before the kill were identical both times; the oracle needs more than 2 GB
-special/mem02.icn	NO_ORACLE_ANSWER	CEO-1696: the oracle answers differently on two runs (addresses and sizes in its output)
 udb/foo.icn	NOT_A_UNIT_TEST	a package source the udb tests import: it has no main procedure (run-time error 117 in startup code)
 udb/scopepkg.icn	NOT_A_UNIT_TEST	a package source the udb tests import: it has no main procedure (run-time error 117 in startup code)
 thread/threadh.icn	NOT_A_UNIT_TEST	CTO-544 U4: the $include sibling of thread/channel and thread/tcom, vendored verbatim from /home/packages/icon/unicon/uni/lib/threadh.icn so SCRIP finds it beside them (the oracle reads it from its own library path); a header of $define lines, not a program

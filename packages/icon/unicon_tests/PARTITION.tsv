@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=208 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,86
+# shape: entries=209 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,87
 entry	part	cluster	shells
 coexpr/co	chunk:01	feat:create	coexpr_activate create global image limitation
 coexpr/cobench	chunk:01	feat:create	aug_assign coexpr_activate create element_gen every gen_with_alternation local stop while writes
@@ -142,7 +142,7 @@ samples/xcommand	chunk:01	feat:want_rc	coexpr_activate local stop want_rc while
 special/1to10	chunk:02	feat:every	every
 special/audio	chunk:01	feat:want_rc	image stop want_rc
 thread/channel	chunk:02	feat:until	aug_assign coexpr_activate create every gen_with_alternation stop until
-thread/critter	chunk:02	feat:push	aug_assign break element_gen every every_with_suspend fail global limitation local next push put repeat return stop suspend table type
+thread/critter	chunk:02	feat:repeat	aug_assign break element_gen every every_with_suspend fail global limitation local next push put repeat return stop suspend table type
 thread/error	chunk:01	feat:want_rc	element_gen every put stop want_rc
 thread/gc	chunk:02	feat:insert	aug_assign create element_gen every gen_with_alternation global insert integer local move put scan scan_with_tab set static stop tab table upto writes
 thread/hellothr	chunk:01	feat:coexpr_activate	coexpr_activate stop
@@ -210,3 +210,4 @@ ipl/tbold	chunk:01	feat:read	read while
 pattern/pclass	chunk:02	feat:scan	scan
 udb/printme	chunk:02	feat:set	create global record return scan set table
 graphics/gpxtest	core	core	any aug_assign break case coexpr_activate create delete element_gen every every_with_suspend fail find gen_with_alternation get global image insert integer limitation list local many map member move next pop pos push put read reads record repeat return scan scan_with_tab section seq set sort static stop suspend swap tab table type until upto while writes
+special/mem02	chunk:02	feat:push	every gen_with_alternation image limitation push
