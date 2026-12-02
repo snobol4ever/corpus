@@ -6,4 +6,11 @@ F_END
         F()
         V = 'last'
         ENDFILE(7)
+        INPUT(.L, 8, 'out.txt')                 :F(DONE)
+        OUTPUT = 'out.txt: ' L
+        INPUT(.L, 8)                           :F(DONE)
+        OUTPUT = 'out.txt: ' L
+        INPUT(.L, 8)                           :F(DONE)
+        OUTPUT = 'out.txt: ' L
+DONE
 END
