@@ -7294,3 +7294,41 @@ END
 END
 first line after end
 second line after end
+*------------------------- 581 test_gate_snobol4_list_listing_matches_sbl__inc_a
+* top of a
+-EJECT
+ A = 'a'
+-INCLUDE 'inc_b.sno'
+ C = A +
++  1
+-TITLE in a
+ D = 1
+
+ E = 2
+*------------------------- 582 test_gate_snobol4_list_listing_matches_sbl__inc_e
+* before nested
+-INCLUDE 'inc_d.sno'
+*------------------------- 583 test_gate_snobol4_list_listing_matches_sbl__p_inc
+-LIST
+ X = 1
+-INCLUDE 'inc1.sno'
+ OUTPUT = X + Y + Z
+END
+*------------------------ 584 test_gate_snobol4_list_listing_matches_sbl__p_inc2
+-LIST
+ X = 1
+-INCLUDE 'inc_a.sno'
+ OUTPUT = X
+ OUTPUT = B
+END
+*------------------------ 585 test_gate_snobol4_list_listing_matches_sbl__p_inc3
+-LIST
+-INCLUDE 'inc_c.sno'
+ OUTPUT = 1
+END
+*------------------------ 586 test_gate_snobol4_list_listing_matches_sbl__p_inc4
+* before include
+-LIST
+-INCLUDE 'inc_e.sno'
+ OUTPUT = 1
+END
