@@ -59,7 +59,7 @@ md5-implementation	unchanged
 map-range-1	unchanged
 matrix-exponentiation-operator	unchanged
 maze-generation	unchanged
-nth-root	unchanged
+nth-root	same-code
 pathological-floating-point-problems	same-code
 perfect-shuffle	unchanged
 polymorphic-copy	same-code

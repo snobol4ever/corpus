@@ -311,14 +311,7 @@ Traceback:
    main()
    {Matrix_1 ^ 0} from line 7 in matrix-exponentiation-operator.icn
 #------------------------------------------------------------ 55 maze-generation
-
-Run-time error 121
-File maze-generation.icn; Line 79
-function not supported
-Traceback:
-   main(list_1 = [])
-   DisplayMaze(list_2 = [list_3(16),list_4(16),list_5(16),...,list_12(16),list_13(16),list_14(16)]) from line 6 in maze-generation.icn
-   Fg("black") from line 79 in maze-generation.icn
+screen 1024x768 md5 596b9e147e827c2ec9ab14afd9727d8a
 #--------------------------------------------------------- 56 md5-implementation
 Message(length=43) = "The quick brown fox jumps over the lazy dog"
 Digest = 9E107D9D372BB6826BD81D3542A419D6 matches reference hash
