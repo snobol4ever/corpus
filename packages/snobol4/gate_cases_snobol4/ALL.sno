@@ -7272,3 +7272,19 @@ F_END
         OUTPUT = 'out.txt: ' L
 DONE
 END
+*- 578 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b
+loop    line = INPUT                    :F(END)
+        x = EVAL(line)                  :S(ok)
+        OUTPUT = 'FAIL'                 :(loop)
+ok      OUTPUT = DATATYPE(x)            :(loop)
+END
+*----------- 579 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = DATATYPE(r)                                    :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END

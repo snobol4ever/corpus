@@ -249,3 +249,21 @@ REVERSE()
 INTEGER()
 INTEGER(5, 6)
 CONVERT('1')
+*- 578 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b
+'' **REM
+'' *'abc'
+'a' *'abc'
+'' ARB
+'' 1
+*----------- 579 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev
+REM ^1
+POS(1) ^2
+&CASE /&BAL
+1.1 ^&INPUT
+0 ^0
+'' ^0
+^1
+2 ^3
+'a' ^'b'
+2 ^ 3
+!1

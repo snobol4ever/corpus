@@ -53633,3 +53633,21 @@ ERROR 74
 out.txt: first
 out.txt: inside
 out.txt: last
+*- 578 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b
+EXPRESSION
+EXPRESSION
+PATTERN
+PATTERN
+INTEGER
+*----------- 579 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+ERROR 29
+INTEGER
+ERROR 29
