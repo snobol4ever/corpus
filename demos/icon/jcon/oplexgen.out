@@ -355,116 +355,17 @@ procedure do_ops()
 	  }
 	  else { return lex_AT }
 	}
-	if ="-" then { # -
-	  if ="-" then { # --
-	    if =":=" then { # --:=
-	      { return lex_AUGDIFF }
-	    }
-	    else { return lex_DIFF }
+	if ="?" then { # ?
+	  if =":=" then { # ?:=
+	    { return lex_AUGQMARK }
 	  }
-	  if =":" then { # -:
-	    if ="=" then { # -:=
-	      { return lex_AUGMINUS }
-	    }
-	    else { return lex_MCOLON }
-	  }
-	  else { return lex_MINUS }
+	  else { return lex_QMARK }
 	}
-	if ="=" then { # =
-	  if ="=" then { # ==
-	    if ="=" then { # ===
-	      if =":=" then { # ===:=
-	        { return lex_AUGEQUIV }
-	      }
-	      else { return lex_EQUIV }
-	    }
-	    if =":=" then { # ==:=
-	      { return lex_AUGSEQ }
-	    }
-	    else { return lex_SEQ }
+	if ="/" then { # /
+	  if =":=" then { # /:=
+	    { return lex_AUGSLASH }
 	  }
-	  if =":=" then { # =:=
-	    { return lex_AUGNMEQ }
-	  }
-	  else { return lex_NMEQ }
-	}
-	if ="]" then { # ]
-	  { return lex_RBRACK }
-	}
-	if ="}" then { # }
-	  { return lex_RBRACE }
-	}
-	if ="*" then { # *
-	  if ="*" then { # **
-	    if =":=" then { # **:=
-	      { return lex_AUGINTER }
-	    }
-	    else { return lex_INTER }
-	  }
-	  if =":=" then { # *:=
-	    { return lex_AUGSTAR }
-	  }
-	  else { return lex_STAR }
-	}
-	if =":" then { # :
-	  if ="=" then { # :=
-	    if =":" then { # :=:
-	      { return lex_SWAP }
-	    }
-	    else { return lex_ASSIGN }
-	  }
-	  else { return lex_COLON }
-	}
-	if ="$" then { # $
-	  if =">" then { # $>
-	    { return lex_RBRACK }
-	  }
-	  if ="(" then { # $(
-	    { return lex_LBRACE }
-	  }
-	  if ="<" then { # $<
-	    { return lex_LBRACK }
-	  }
-	  if =")" then { # $)
-	    { return lex_RBRACE }
-	  }
-	  else { return lex_RHSARG }
-	}
-	if ="!" then { # !
-	  { return lex_BANG }
-	}
-	if ="." then { # .
-	  { return lex_DOT }
-	}
-	if =">" then { # >
-	  if ="=" then { # >=
-	    if =":=" then { # >=:=
-	      { return lex_AUGNMGE }
-	    }
-	    else { return lex_NMGE }
-	  }
-	  if =">" then { # >>
-	    if ="=" then { # >>=
-	      if =":=" then { # >>=:=
-	        { return lex_AUGSGE }
-	      }
-	      else { return lex_SGE }
-	    }
-	    if =":=" then { # >>:=
-	      { return lex_AUGSGT }
-	    }
-	    else { return lex_SGT }
-	  }
-	  if =":=" then { # >:=
-	    { return lex_AUGNMGT }
-	  }
-	  else { return lex_NMGT }
-	}
-	if ="^" then { # ^
-	  if =":=" then { # ^:=
-	    { return lex_AUGCARET }
-	  }
-	  else { return lex_CARET }
+	  else { return lex_SLASH }
 	}
 	if ="~" then { # ~
 	  if ="=" then { # ~=
@@ -487,81 +388,108 @@ procedure do_ops()
 	  }
 	  else { return lex_TILDE }
 	}
-	if ="+" then { # +
-	  if =":" then { # +:
-	    if ="=" then { # +:=
-	      { return lex_AUGPLUS }
+	if ="^" then { # ^
+	  if =":=" then { # ^:=
+	    { return lex_AUGCARET }
+	  }
+	  else { return lex_CARET }
+	}
+	if =">" then { # >
+	  if =">" then { # >>
+	    if ="=" then { # >>=
+	      if =":=" then { # >>=:=
+	        { return lex_AUGSGE }
+	      }
+	      else { return lex_SGE }
 	    }
-	    else { return lex_PCOLON }
-	  }
-	  if ="+" then { # ++
-	    if =":=" then { # ++:=
-	      { return lex_AUGUNION }
+	    if =":=" then { # >>:=
+	      { return lex_AUGSGT }
 	    }
-	    else { return lex_UNION }
+	    else { return lex_SGT }
 	  }
-	  else { return lex_PLUS }
+	  if ="=" then { # >=
+	    if =":=" then { # >=:=
+	      { return lex_AUGNMGE }
+	    }
+	    else { return lex_NMGE }
+	  }
+	  if =":=" then { # >:=
+	    { return lex_AUGNMGT }
+	  }
+	  else { return lex_NMGT }
 	}
-	if =";" then { # ;
-	  { return lex_SEMICOL }
+	if ="." then { # .
+	  { return lex_DOT }
 	}
-	if ="[" then { # [
-	  { return lex_LBRACK }
+	if ="}" then { # }
+	  { return lex_RBRACE }
 	}
-	if ="{" then { # {
-	  { return lex_LBRACE }
+	if ="]" then { # ]
+	  { return lex_RBRACK }
 	}
-	if ="(" then { # (
-	  { return lex_LPAREN }
+	if ="=" then { # =
+	  if ="=" then { # ==
+	    if ="=" then { # ===
+	      if =":=" then { # ===:=
+	        { return lex_AUGEQUIV }
+	      }
+	      else { return lex_EQUIV }
+	    }
+	    if =":=" then { # ==:=
+	      { return lex_AUGSEQ }
+	    }
+	    else { return lex_SEQ }
+	  }
+	  if =":=" then { # =:=
+	    { return lex_AUGNMEQ }
+	  }
+	  else { return lex_NMEQ }
 	}
-	if ="%" then { # %
-	  if ="}" then { # %}
-	    { return lex_ENDGLOB }
+	if ="-" then { # -
+	  if ="-" then { # --
+	    if =":=" then { # --:=
+	      { return lex_AUGDIFF }
+	    }
+	    else { return lex_DIFF }
 	  }
-	  if ="$)" then { # %$)
-	    { return lex_ENDGLOB }
+	  if =":" then { # -:
+	    if ="=" then { # -:=
+	      { return lex_AUGMINUS }
+	    }
+	    else { return lex_MCOLON }
 	  }
-	  if ="{" then { # %{
-	    { return lex_BEGGLOB }
-	  }
-	  if ="%" then { # %%
-	    { return lex_NEWSECT }
-	  }
-	  if =":=" then { # %:=
-	    { return lex_AUGMOD }
-	  }
-	  if ="$(" then { # %$(
-	    { return lex_BEGGLOB }
-	  }
-	  else { return lex_MOD }
+	  else { return lex_MINUS }
 	}
-	if ="/" then { # /
-	  if =":=" then { # /:=
-	    { return lex_AUGSLASH }
+	if ="|" then { # |
+	  if ="|" then { # ||
+	    if ="|" then { # |||
+	      if =":=" then { # |||:=
+	        { return lex_AUGLCONCAT }
+	      }
+	      else { return lex_LCONCAT }
+	    }
+	    if =":=" then { # ||:=
+	      { return lex_AUGCONCAT }
+	    }
+	    else { return lex_CONCAT }
 	  }
-	  else { return lex_SLASH }
+	  else { return lex_BAR }
 	}
-	if ="?" then { # ?
-	  if =":=" then { # ?:=
-	    { return lex_AUGQMARK }
-	  }
-	  else { return lex_QMARK }
-	}
-	if ="," then { # ,
-	  { return lex_COMMA }
+	if ="\\" then { # \
+	  { return lex_BACKSLASH }
 	}
 	if ="<" then { # <
-	  if ="-" then { # <-
-	    if =">" then { # <->
-	      { return lex_REVSWAP }
-	    }
-	    else { return lex_REVASSIGN }
-	  }
 	  if ="=" then { # <=
 	    if =":=" then { # <=:=
 	      { return lex_AUGNMLE }
 	    }
 	    else { return lex_NMLE }
+	  }
+	  if ="-" then { # <-
+	    if =">" then { # <->
+	      { return lex_REVSWAP }
+	    }
+	    else { return lex_REVASSIGN }
 	  }
 	  if ="<" then { # <<
 	    if ="=" then { # <<=
@@ -580,32 +508,104 @@ procedure do_ops()
 	  }
 	  else { return lex_NMLT }
 	}
-	if ="\\" then { # \
-	  { return lex_BACKSLASH }
+	if ="," then { # ,
+	  { return lex_COMMA }
 	}
-	if ="|" then { # |
-	  if ="|" then { # ||
-	    if ="|" then { # |||
-	      if =":=" then { # |||:=
-	        { return lex_AUGLCONCAT }
-	      }
-	      else { return lex_LCONCAT }
+	if ="{" then { # {
+	  { return lex_LBRACE }
+	}
+	if ="[" then { # [
+	  { return lex_LBRACK }
+	}
+	if =";" then { # ;
+	  { return lex_SEMICOL }
+	}
+	if ="+" then { # +
+	  if ="+" then { # ++
+	    if =":=" then { # ++:=
+	      { return lex_AUGUNION }
 	    }
-	    if =":=" then { # ||:=
-	      { return lex_AUGCONCAT }
-	    }
-	    else { return lex_CONCAT }
+	    else { return lex_UNION }
 	  }
-	  else { return lex_BAR }
+	  if =":" then { # +:
+	    if ="=" then { # +:=
+	      { return lex_AUGPLUS }
+	    }
+	    else { return lex_PCOLON }
+	  }
+	  else { return lex_PLUS }
+	}
+	if =":" then { # :
+	  if ="=" then { # :=
+	    if =":" then { # :=:
+	      { return lex_SWAP }
+	    }
+	    else { return lex_ASSIGN }
+	  }
+	  else { return lex_COLON }
+	}
+	if ="*" then { # *
+	  if ="*" then { # **
+	    if =":=" then { # **:=
+	      { return lex_AUGINTER }
+	    }
+	    else { return lex_INTER }
+	  }
+	  if =":=" then { # *:=
+	    { return lex_AUGSTAR }
+	  }
+	  else { return lex_STAR }
 	}
 	if =")" then { # )
 	  { return lex_RPAREN }
+	}
+	if ="(" then { # (
+	  { return lex_LPAREN }
 	}
 	if ="&" then { # &
 	  if =":=" then { # &:=
 	    { return lex_AUGAND }
 	  }
 	  else { return lex_AND }
+	}
+	if ="%" then { # %
+	  if ="}" then { # %}
+	    { return lex_ENDGLOB }
+	  }
+	  if ="$(" then { # %$(
+	    { return lex_BEGGLOB }
+	  }
+	  if ="$)" then { # %$)
+	    { return lex_ENDGLOB }
+	  }
+	  if ="{" then { # %{
+	    { return lex_BEGGLOB }
+	  }
+	  if =":=" then { # %:=
+	    { return lex_AUGMOD }
+	  }
+	  if ="%" then { # %%
+	    { return lex_NEWSECT }
+	  }
+	  else { return lex_MOD }
+	}
+	if ="$" then { # $
+	  if =">" then { # $>
+	    { return lex_RBRACK }
+	  }
+	  if ="<" then { # $<
+	    { return lex_LBRACK }
+	  }
+	  if =")" then { # $)
+	    { return lex_RBRACE }
+	  }
+	  if ="(" then { # $(
+	    { return lex_LBRACE }
+	  }
+	  else { return lex_RHSARG }
+	}
+	if ="!" then { # !
+	  { return lex_BANG }
 	}
 	fail
 end
