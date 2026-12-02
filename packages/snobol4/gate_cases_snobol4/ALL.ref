@@ -53461,3 +53461,48 @@ memory left (bytes)  1036976
 yes
 abcdq
 yes2
+*----------------------------------------- 564 test_gate_emit_dwarf_loc__gatewit
+BAI1I2
+*- 565 test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur
+Fatal error:  In DEXTERN, could not open library index: spitlib.idx
+*- 566 test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur2
+Fatal error:  In DEXTERN, could not open library index: spitlib.idx
+*- 567 test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__fncall
+driver start
+
+
+
+fn.inc(3) : ERROR 014 -- division caused integer overflow
+
+
+
+
+
+in file              fn.inc
+in line              3
+in statement         4
+stmts executed       6
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  12048
+memory left (bytes)  1036520
+*- 568 test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__incl
+driver start
+in inc
+
+
+
+inc.inc(3) : ERROR 014 -- division caused integer overflow
+
+
+
+
+
+in file              inc.inc
+in line              3
+in statement         4
+stmts executed       4
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  11920
+memory left (bytes)  1036648

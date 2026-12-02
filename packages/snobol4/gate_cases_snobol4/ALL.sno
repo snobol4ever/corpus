@@ -7119,3 +7119,32 @@ T2      X = 'ab' @ 'cd' 'q'
 Y2      OUTPUT = 'yes2'                         :(END)
 N2      OUTPUT = 'no2'
 END
+*----------------------------------------- 564 test_gate_emit_dwarf_loc__gatewit
+* comment
+        before = 'B'
+-INCLUDE 'gatehelper.inc'
+        after = 'A'
+        OUTPUT = before after incval1 incval2
+END
+*- 565 test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur
+-INCLUDE "SPITCORE.sno"
+ A = READ('(X Y)')
+ X = UNREAD(A)
+ OUTPUT = DATATYPE(X) ' ' X
+END
+*- 566 test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur2
+-INCLUDE "SPITCORE.sno"
+ A = READ('(A (B C) D)')
+ OUTPUT = DATATYPE(UNREAD(A)) ' ' UNREAD(A)
+END
+*- 567 test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__fncall
+        OUTPUT = "driver start"
+-INCLUDE "fn.inc"
+        BAD()
+        OUTPUT = "driver end"
+END
+*- 568 test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__incl
+        OUTPUT = "driver start"
+-INCLUDE "inc.inc"
+        OUTPUT = "driver end"
+END
