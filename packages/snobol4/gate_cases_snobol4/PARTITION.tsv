@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=550 features=43 ubiquitous=1(package) distinctive=42 core=26 clusters=101 chunks=1 sizes=524
+# shape: entries=555 features=43 ubiquitous=1(package) distinctive=42 core=28 clusters=102 chunks=1 sizes=527
 entry	part	cluster	shells
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__deep	core	core	ARBNO DUPL FENCE POS RPOS SIZE SPAN alternation arbno_with_alt deferred_eval fence_guarded_fail goto_fail
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__gcdeep	chunk:01	feat:DUPL	DEFINE DUPL SIZE arith goto_success
@@ -552,3 +552,8 @@ test_gate_sno_captured_substring_compares_by_its_own_length__s	core	core	fixture
 subject_alternation_rule_order	chunk:01	feat:alternation	alternation arith goto_fail goto_success
 subject_amp_undefined_029	chunk:01	feat:goto_success	goto_success
 subject_at_binary	chunk:01	feat:OPSYN	DEFINE OPSYN arith goto_success
+test_gate_emit_dwarf_loc__gatewit	chunk:01	feat:fixtures	fixtures
+test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur	core	core	DATATYPE fixtures
+test_gate_sno_a_dynamic_function_called_from_a_code_built_function_returns_its_value__ur2	core	core	DATATYPE fixtures
+test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__fncall	chunk:01	feat:fixtures	fixtures
+test_gate_sno_a_runtime_error_names_the_source_file_the_line_and_the_statement_of_the_failing_statement__incl	chunk:01	feat:fixtures	fixtures
