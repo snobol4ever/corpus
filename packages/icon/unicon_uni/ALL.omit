@@ -106,48 +106,48 @@ gui/toolbar.icn: a library graded through its driver toolbar_driver, which is th
 gui/tree.icn: a library graded through its driver tree_driver, which is the entry gui/tree_driver
 gui/treetable.icn: a library graded through its driver treetable_driver, which is the entry gui/treetable_driver
 gui/yesnodialog.icn: a library graded through its driver yesnodialog_driver, which is the entry gui/yesnodialog_driver
-ide/about.icn: LIBRARY: no procedure main
-ide/buffertabitem.icn: LIBRARY: no procedure main
-ide/buffertabset.icn: LIBRARY: no procedure main
-ide/buffertextlist.icn: LIBRARY: no procedure main
-ide/classbrowser.icn: LIBRARY: no procedure main
-ide/configopt.icn: LIBRARY: no procedure main
-ide/definitions.icn: LIBRARY: no procedure main
-ide/funclookup.icn: LIBRARY: no procedure main
-ide/hfiledialog.icn: LIBRARY: no procedure main
-ide/ide.icn: LIBRARY: no procedure main
-ide/imgs.icn: LIBRARY: no procedure main
-ide/is_binary.icn: LIBRARY: no procedure main
-ide/ivib/attribtab.icn: LIBRARY: no procedure main
-ide/ivib/basiccanvascomponentui.icn: LIBRARY: no procedure main
-ide/ivib/buttongroupset.icn: LIBRARY: no procedure main
-ide/ivib/canvas.icn: LIBRARY: no procedure main
-ide/ivib/canvasborder.icn: LIBRARY: no procedure main
-ide/ivib/canvasborderdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvasborderui.icn: LIBRARY: no procedure main
-ide/ivib/canvasbutton.icn: LIBRARY: no procedure main
-ide/ivib/canvasbuttondialog.icn: LIBRARY: no procedure main
-ide/ivib/canvasbuttongroup.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckbox.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckboxdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckboxgroup.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckboxmenuedit.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckboxmenuitem.icn: LIBRARY: no procedure main
-ide/ivib/canvascheckboxui.icn: LIBRARY: no procedure main
-ide/ivib/canvascomponent.icn: LIBRARY: no procedure main
-ide/ivib/canvascomponentdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvascomponentui.icn: LIBRARY: no procedure main
-ide/ivib/canvascustom.icn: LIBRARY: no procedure main
-ide/ivib/canvascustomdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvascustomui.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditabletextlist.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditabletextlistdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditabletextlistui.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditlist.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditlistdialog.icn: LIBRARY: no procedure main
-ide/ivib/canvaseditlistui.icn: LIBRARY: no procedure main
-ide/ivib/canvashlineui.icn: LIBRARY: no procedure main
-ide/ivib/canvashscrollbarui.icn: LIBRARY: no procedure main
+ide/about.icn: a library graded through its driver about_driver, which is the entry ide/about_driver
+ide/buffertabitem.icn: a library graded through its driver buffertabitem_driver, which is the entry ide/buffertabitem_driver
+ide/buffertabset.icn: a library graded through its driver buffertabset_driver, which is the entry ide/buffertabset_driver
+ide/buffertextlist.icn: a library graded through its driver buffertextlist_driver, which is the entry ide/buffertextlist_driver
+ide/classbrowser.icn: a library graded through its driver classbrowser_driver, which is the entry ide/classbrowser_driver
+ide/configopt.icn: a library graded through its driver configopt_driver, which is the entry ide/configopt_driver
+ide/definitions.icn: a library graded through its driver definitions_driver, which is the entry ide/definitions_driver
+ide/funclookup.icn: a library graded through its driver funclookup_driver, which is the entry ide/funclookup_driver
+ide/hfiledialog.icn: a library graded through its driver hfiledialog_driver, which is the entry ide/hfiledialog_driver
+ide/ide.icn: a library graded through its driver ide_driver, which is the entry ide/ide_driver
+ide/imgs.icn: a library graded through its driver imgs_driver, which is the entry ide/imgs_driver
+ide/is_binary.icn: a library graded through its driver is_binary_driver, which is the entry ide/is_binary_driver
+ide/ivib/attribtab.icn: a library graded through its driver attribtab_driver, which is the entry ide/ivib/attribtab_driver
+ide/ivib/basiccanvascomponentui.icn: a library graded through its driver basiccanvascomponentui_driver, which is the entry ide/ivib/basiccanvascomponentui_driver
+ide/ivib/buttongroupset.icn: a library graded through its driver buttongroupset_driver, which is the entry ide/ivib/buttongroupset_driver
+ide/ivib/canvas.icn: a library graded through its driver canvas_driver, which is the entry ide/ivib/canvas_driver
+ide/ivib/canvasborder.icn: a library graded through its driver canvasborder_driver, which is the entry ide/ivib/canvasborder_driver
+ide/ivib/canvasborderdialog.icn: a library graded through its driver canvasborderdialog_driver, which is the entry ide/ivib/canvasborderdialog_driver
+ide/ivib/canvasborderui.icn: a library graded through its driver canvasborderui_driver, which is the entry ide/ivib/canvasborderui_driver
+ide/ivib/canvasbutton.icn: a library graded through its driver canvasbutton_driver, which is the entry ide/ivib/canvasbutton_driver
+ide/ivib/canvasbuttondialog.icn: a library graded through its driver canvasbuttondialog_driver, which is the entry ide/ivib/canvasbuttondialog_driver
+ide/ivib/canvasbuttongroup.icn: a library graded through its driver canvasbuttongroup_driver, which is the entry ide/ivib/canvasbuttongroup_driver
+ide/ivib/canvascheckbox.icn: a library graded through its driver canvascheckbox_driver, which is the entry ide/ivib/canvascheckbox_driver
+ide/ivib/canvascheckboxdialog.icn: a library graded through its driver canvascheckboxdialog_driver, which is the entry ide/ivib/canvascheckboxdialog_driver
+ide/ivib/canvascheckboxgroup.icn: a library graded through its driver canvascheckboxgroup_driver, which is the entry ide/ivib/canvascheckboxgroup_driver
+ide/ivib/canvascheckboxmenuedit.icn: a library graded through its driver canvascheckboxmenuedit_driver, which is the entry ide/ivib/canvascheckboxmenuedit_driver
+ide/ivib/canvascheckboxmenuitem.icn: a library graded through its driver canvascheckboxmenuitem_driver, which is the entry ide/ivib/canvascheckboxmenuitem_driver
+ide/ivib/canvascheckboxui.icn: a library graded through its driver canvascheckboxui_driver, which is the entry ide/ivib/canvascheckboxui_driver
+ide/ivib/canvascomponent.icn: a library graded through its driver canvascomponent_driver, which is the entry ide/ivib/canvascomponent_driver
+ide/ivib/canvascomponentdialog.icn: a library graded through its driver canvascomponentdialog_driver, which is the entry ide/ivib/canvascomponentdialog_driver
+ide/ivib/canvascomponentui.icn: a library graded through its driver canvascomponentui_driver, which is the entry ide/ivib/canvascomponentui_driver
+ide/ivib/canvascustom.icn: a library graded through its driver canvascustom_driver, which is the entry ide/ivib/canvascustom_driver
+ide/ivib/canvascustomdialog.icn: a library graded through its driver canvascustomdialog_driver, which is the entry ide/ivib/canvascustomdialog_driver
+ide/ivib/canvascustomui.icn: a library graded through its driver canvascustomui_driver, which is the entry ide/ivib/canvascustomui_driver
+ide/ivib/canvaseditabletextlist.icn: a library graded through its driver canvaseditabletextlist_driver, which is the entry ide/ivib/canvaseditabletextlist_driver
+ide/ivib/canvaseditabletextlistdialog.icn: a library graded through its driver canvaseditabletextlistdialog_driver, which is the entry ide/ivib/canvaseditabletextlistdialog_driver
+ide/ivib/canvaseditabletextlistui.icn: a library graded through its driver canvaseditabletextlistui_driver, which is the entry ide/ivib/canvaseditabletextlistui_driver
+ide/ivib/canvaseditlist.icn: a library graded through its driver canvaseditlist_driver, which is the entry ide/ivib/canvaseditlist_driver
+ide/ivib/canvaseditlistdialog.icn: a library graded through its driver canvaseditlistdialog_driver, which is the entry ide/ivib/canvaseditlistdialog_driver
+ide/ivib/canvaseditlistui.icn: a library graded through its driver canvaseditlistui_driver, which is the entry ide/ivib/canvaseditlistui_driver
+ide/ivib/canvashlineui.icn: a library graded through its driver canvashlineui_driver, which is the entry ide/ivib/canvashlineui_driver
+ide/ivib/canvashscrollbarui.icn: a library graded through its driver canvashscrollbarui_driver, which is the entry ide/ivib/canvashscrollbarui_driver
 ide/ivib/canvashsizerui.icn: LIBRARY: no procedure main
 ide/ivib/canvashsliderui.icn: LIBRARY: no procedure main
 ide/ivib/canvasicon.icn: LIBRARY: no procedure main
@@ -250,19 +250,19 @@ ide/ivib/savechangesdialog.icn: LIBRARY: no procedure main
 ide/ivib/utils.icn: LIBRARY: no procedure main
 ide/ivib/vcomponentsort.icn: LIBRARY: no procedure main
 ide/ivib/version.icn: LIBRARY: no procedure main
-ide/mainbar.icn: LIBRARY: no procedure main
-ide/matchparen.icn: LIBRARY: no procedure main
-ide/modified.icn: LIBRARY: no procedure main
-ide/online.icn: LIBRARY: no procedure main
-ide/preferences.icn: LIBRARY: no procedure main
-ide/ptyDispatcher.icn: LIBRARY: no procedure main
-ide/qu_replace.icn: LIBRARY: no procedure main
-ide/shelletl.icn: LIBRARY: no procedure main
-ide/templates.icn: LIBRARY: no procedure main
+ide/mainbar.icn: a library graded through its driver mainbar_driver, which is the entry ide/mainbar_driver
+ide/matchparen.icn: a library graded through its driver matchparen_driver, which is the entry ide/matchparen_driver
+ide/modified.icn: a library graded through its driver modified_driver, which is the entry ide/modified_driver
+ide/online.icn: a library graded through its driver online_driver, which is the entry ide/online_driver
+ide/preferences.icn: a library graded through its driver preferences_driver, which is the entry ide/preferences_driver
+ide/ptyDispatcher.icn: a library graded through its driver ptyDispatcher_driver, which is the entry ide/ptyDispatcher_driver
+ide/qu_replace.icn: a library graded through its driver qu_replace_driver, which is the entry ide/qu_replace_driver
+ide/shelletl.icn: a library graded through its driver shelletl_driver, which is the entry ide/shelletl_driver
+ide/templates.icn: a library graded through its driver templates_driver, which is the entry ide/templates_driver
 ide/ui.icn: OWED: the IDE, built by its Makefile from the 26 files of ide (10,152 lines) and ivib's (alone, the oracle cannot resolve idol.u); the graphics unicon builds it only from its units given separately (unicon -s -o prog with each file named), and the harness's one road for several units, NAME.chain, concatenates them, which the oracle refuses in either order (MEASURED on u3dviewer with world.icn and subwin3d.icn: fatal: can't read spec for class Dialog; built from the three files it holds a still picture twice, fe46efba); owed to a road that builds an entry from several units, the grader's (the cqo's ruling 2026-11-16 19:1x CST; officer_12)
-ide/uproject.icn: LIBRARY: no procedure main
-ide/utags.icn: NEEDS-DISPLAY: the source names import gui
-ide/verifymake.icn: LIBRARY: no procedure main
+ide/uproject.icn: a library graded through its driver uproject_driver, which is the entry ide/uproject_driver
+ide/utags.icn: a library graded through its driver utags_driver, which is the entry ide/utags_driver (the builder's own run of the file alone read: NEEDS-DISPLAY: the source names import gui)
+ide/verifymake.icn: a library graded through its driver verifymake_driver, which is the entry ide/verifymake_driver
 lib/FxPt.icn: LIBRARY: no procedure main; graded through its driver lib/FxPt_driver.icn
 lib/_button.icn: LIBRARY: no procedure main; graded through its driver lib/_button_driver.icn
 lib/_menu.icn: LIBRARY: no procedure main; graded through its driver lib/_menu_driver.icn
@@ -420,26 +420,26 @@ lib/utf8.icn: LIBRARY: no procedure main
 lib/utilities.icn: LIBRARY: no procedure main
 lib/vgamem.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
 lib/webup.icn: LIBRARY: no procedure main
-parser/classinfo.icn: LIBRARY: no procedure main
-parser/databaseinfo.icn: LIBRARY: no procedure main
-parser/packageinfo.icn: LIBRARY: no procedure main
-parser/parsedclass.icn: LIBRARY: no procedure main
-parser/parsedfunction.icn: LIBRARY: no procedure main
-parser/parsedinitiallymethod.icn: LIBRARY: no procedure main
-parser/parsedmethod.icn: LIBRARY: no procedure main
-parser/parsedobject.icn: LIBRARY: no procedure main
-parser/parsedprocedure.icn: LIBRARY: no procedure main
-parser/parsedprogram.icn: LIBRARY: no procedure main
-parser/parsedrecord.icn: LIBRARY: no procedure main
-parser/parser.icn: LIBRARY: no procedure main
-parser/preproce.icn: LIBRARY: no procedure main
+parser/classinfo.icn: a library graded through its driver classinfo_driver, which is the entry parser/classinfo_driver
+parser/databaseinfo.icn: a library graded through its driver databaseinfo_driver, which is the entry parser/databaseinfo_driver
+parser/packageinfo.icn: a library graded through its driver packageinfo_driver, which is the entry parser/packageinfo_driver
+parser/parsedclass.icn: a library graded through its driver parsedclass_driver, which is the entry parser/parsedclass_driver
+parser/parsedfunction.icn: a library graded through its driver parsedfunction_driver, which is the entry parser/parsedfunction_driver
+parser/parsedinitiallymethod.icn: a library graded through its driver parsedinitiallymethod_driver, which is the entry parser/parsedinitiallymethod_driver
+parser/parsedmethod.icn: a library graded through its driver parsedmethod_driver, which is the entry parser/parsedmethod_driver
+parser/parsedobject.icn: a library graded through its driver parsedobject_driver, which is the entry parser/parsedobject_driver
+parser/parsedprocedure.icn: a library graded through its driver parsedprocedure_driver, which is the entry parser/parsedprocedure_driver
+parser/parsedprogram.icn: a library graded through its driver parsedprogram_driver, which is the entry parser/parsedprogram_driver
+parser/parsedrecord.icn: a library graded through its driver parsedrecord_driver, which is the entry parser/parsedrecord_driver
+parser/parser.icn: a library graded through its driver parser_driver, which is the entry parser/parser_driver
+parser/preproce.icn: a library graded through its driver preproce_driver, which is the entry parser/preproce_driver
 parser/showdb.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 124
 parser/unigram.action.icn: LIBRARY: no procedure main
-parser/unigram.icn: LIBRARY: no procedure main
+parser/unigram.icn: a library graded through its driver unigram_driver, which is the entry parser/unigram_driver
 parser/unigram.prefix.icn: LIBRARY: no procedure main
 parser/unigram.suffix.icn: LIBRARY: no procedure main
-parser/unilex.icn: LIBRARY: no procedure main
-parser/ytab_h.icn: LIBRARY: no procedure main
+parser/unilex.icn: a library graded through its driver unilex_driver, which is the entry parser/unilex_driver
+parser/ytab_h.icn: a library graded through its driver ytab_h_driver, which is the entry parser/ytab_h_driver
 progs/bored.icn: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 538 and 538 bytes
 progs/deen.icn: NEEDS-NETWORK: a graded run starts with no de-en.txt, so its first act is open(URL, "m"), an HTTP GET of a 7.8 MB dictionary from ftp.tu-chemnitz.de
 progs/env.icn: READS-THE-ENVIRONMENT: its answer holds TMPDIR of the process that runs it
@@ -451,76 +451,76 @@ progs/uprof.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine wo
 progs/ussh.icn: NEEDS-NETWORK: the source names import net
 shell/dist/Stream.icn: LIBRARY: no procedure main
 shell/dist/ush.icn: EXCLUDED.tsv NOT_A_UNIT_TEST: CTO-513 (measured by the cto 2026-11-18, verified on upstream by developer_12: the whole ref, shell/dist/ush.out, is the one line "ush: load shell failed", which is ush.icn lines 66 and 67, load("shell", ...) failing and stop; upstream uni/shell/dist/Makefile lines 39 to 54 build shell into bin before ush and grade ush by its script test_queue.ush against ush.comparison; the cut ran ush with no shell icode beside it, so the ref is the oracle's staging, not the program's work, and SCRIP could equal it only by faking load; waits on the event monitors, step M2, when its seat cuts ush again on unicon 13.3 with shell built beside it and test_queue.ush as its input)
-udb/adapter.icn: LIBRARY: no procedure main
-udb/agent.icn: LIBRARY: no procedure main
-udb/breakpoint.icn: LIBRARY: no procedure main
-udb/coexp.icn: LIBRARY: no procedure main
-udb/console.icn: LIBRARY: no procedure main
-udb/dap_message.icn: LIBRARY: no procedure main
+udb/adapter.icn: a library graded through its driver adapter_driver, which is the entry udb/adapter_driver
+udb/agent.icn: a library graded through its driver agent_driver, which is the entry udb/agent_driver
+udb/breakpoint.icn: a library graded through its driver breakpoint_driver, which is the entry udb/breakpoint_driver
+udb/coexp.icn: a library graded through its driver coexp_driver, which is the entry udb/coexp_driver
+udb/console.icn: a library graded through its driver console_driver, which is the entry udb/console_driver
+udb/dap_message.icn: a library graded through its driver dap_message_driver, which is the entry udb/dap_message_driver
 udb/data.icn: LIBRARY: no procedure main
-udb/defaults.icn: LIBRARY: no procedure main
+udb/defaults.icn: a library graded through its driver defaults_driver, which is the entry udb/defaults_driver
 udb/dta/atomic_agent.icn: LIBRARY: no procedure main
 udb/dta/temporals.icn: LIBRARY: no procedure main
-udb/evaluator.icn: LIBRARY: no procedure main
+udb/evaluator.icn: a library graded through its driver evaluator_driver, which is the entry udb/evaluator_driver
 udb/exparser.icn: LIBRARY: no procedure main
-udb/externals.icn: LIBRARY: no procedure main
-udb/help.icn: LIBRARY: no procedure main
-udb/icode.icn: LIBRARY: no procedure main
-udb/internals.icn: LIBRARY: no procedure main
-udb/lib/counter_deref.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/counter_line.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/counter_pcall.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/counter_syntax.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/deadvar.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/failedloop.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/failedsubscript.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/listener.icn: LIBRARY: no procedure main
-udb/lib/looptime.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/memory.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/procprofile.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/proctime.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/structaliases.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/structusage.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/typechange.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/lib/varprofile.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
-udb/session.icn: LIBRARY: no procedure main
-udb/srcfile.icn: LIBRARY: no procedure main
-udb/stack.icn: LIBRARY: no procedure main
-udb/state.icn: LIBRARY: no procedure main
-udb/stepping.icn: LIBRARY: no procedure main
-udb/symtab.icn: LIBRARY: no procedure main
-udb/system.icn: LIBRARY: no procedure main
-udb/trace.icn: LIBRARY: no procedure main
+udb/externals.icn: a library graded through its driver externals_driver, which is the entry udb/externals_driver
+udb/help.icn: a library graded through its driver help_driver, which is the entry udb/help_driver
+udb/icode.icn: a library graded through its driver icode_driver, which is the entry udb/icode_driver
+udb/internals.icn: a library graded through its driver internals_driver, which is the entry udb/internals_driver
+udb/lib/counter_deref.icn: a library graded through its driver counter_deref_driver, which is the entry udb/lib/counter_deref_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/counter_line.icn: a library graded through its driver counter_line_driver, which is the entry udb/lib/counter_line_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/counter_pcall.icn: a library graded through its driver counter_pcall_driver, which is the entry udb/lib/counter_pcall_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/counter_syntax.icn: a library graded through its driver counter_syntax_driver, which is the entry udb/lib/counter_syntax_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/deadvar.icn: a library graded through its driver deadvar_driver, which is the entry udb/lib/deadvar_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/failedloop.icn: a library graded through its driver failedloop_driver, which is the entry udb/lib/failedloop_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/failedsubscript.icn: a library graded through its driver failedsubscript_driver, which is the entry udb/lib/failedsubscript_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/listener.icn: a library graded through its driver listener_driver, which is the entry udb/lib/listener_driver
+udb/lib/looptime.icn: a library graded through its driver looptime_driver, which is the entry udb/lib/looptime_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/memory.icn: a library graded through its driver memory_driver, which is the entry udb/lib/memory_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/procprofile.icn: a library graded through its driver procprofile_driver, which is the entry udb/lib/procprofile_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/proctime.icn: a library graded through its driver proctime_driver, which is the entry udb/lib/proctime_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/structaliases.icn: a library graded through its driver structaliases_driver, which is the entry udb/lib/structaliases_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/structusage.icn: a library graded through its driver structusage_driver, which is the entry udb/lib/structusage_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/typechange.icn: a library graded through its driver typechange_driver, which is the entry udb/lib/typechange_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/lib/varprofile.icn: a library graded through its driver varprofile_driver, which is the entry udb/lib/varprofile_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
+udb/session.icn: a library graded through its driver session_driver, which is the entry udb/session_driver
+udb/srcfile.icn: a library graded through its driver srcfile_driver, which is the entry udb/srcfile_driver
+udb/stack.icn: a library graded through its driver stack_driver, which is the entry udb/stack_driver
+udb/state.icn: a library graded through its driver state_driver, which is the entry udb/state_driver
+udb/stepping.icn: a library graded through its driver stepping_driver, which is the entry udb/stepping_driver
+udb/symtab.icn: a library graded through its driver symtab_driver, which is the entry udb/symtab_driver
+udb/system.icn: a library graded through its driver system_driver, which is the entry udb/system_driver
+udb/trace.icn: a library graded through its driver trace_driver, which is the entry udb/trace_driver
 udb/udb.icn: NEEDS-NETWORK: the source names open(port, "n"
-udb/watchpoint.icn: LIBRARY: no procedure main
-uflex/automata.icn: LIBRARY: no procedure main
-uflex/automatadfa.icn: LIBRARY: no procedure main
-uflex/convert.icn: LIBRARY: no procedure main
-uflex/dfadebug.icn: LIBRARY: no procedure main
-uflex/flexgram.icn: LIBRARY: no procedure main
-uflex/flexgram_tab.icn: LIBRARY: no procedure main
+udb/watchpoint.icn: a library graded through its driver watchpoint_driver, which is the entry udb/watchpoint_driver
+uflex/automata.icn: a library graded through its driver automata_driver, which is the entry uflex/automata_driver
+uflex/automatadfa.icn: a library graded through its driver automatadfa_driver, which is the entry uflex/automatadfa_driver
+uflex/convert.icn: a library graded through its driver convert_driver, which is the entry uflex/convert_driver
+uflex/dfadebug.icn: a library graded through its driver dfadebug_driver, which is the entry uflex/dfadebug_driver
+uflex/flexgram.icn: a library graded through its driver flexgram_driver, which is the entry uflex/flexgram_driver
+uflex/flexgram_tab.icn: a library graded through its driver flexgram_tab_driver, which is the entry uflex/flexgram_tab_driver
 uflex/nfa2dfa.icn: OWED: no NFA input in the tree. nfa2dfa reads one line per NFA state (labels A..Z, a..z, # $ ! @ % * +, its words the edges), and nothing in the tree writes or ships that file (automatadfa does the same in-process). MEASURED 2026-12-02: calcscan.l gives run-time error 103 at nfa2dfa.icn line 383 (string expected); the output of uflex -automaton gives error 114 at line 412 (invalid type to subscript). Owed until an NFA input exists.
-uflex/test/cgram.tab.icn: LIBRARY: no procedure main
+uflex/test/cgram.tab.icn: a library graded through its driver cgram.tab_driver, which is the entry uflex/test/cgram.tab_driver
 uflex/test/cmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: ucc filename
 uflex/test/foo.icn: LIBRARY: no procedure main
-uflex/test/go.tab.icn: LIBRARY: no procedure main
+uflex/test/go.tab.icn: a library graded through its driver go.tab_driver, which is the entry uflex/test/go.tab_driver
 uflex/test/gomain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: g0 filename
 uflex/test/j0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: j0 filename
 uflex/test/k0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: k0 filename
-uflex/test/k0tok.icn: LIBRARY: no procedure main
+uflex/test/k0tok.icn: a library graded through its driver k0tok_driver, which is the entry uflex/test/k0tok_driver
 uflex/test/nummain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 106
-uflex/test/punygram.tab.icn: LIBRARY: no procedure main
-uflex/test/rustgram.tab.icn: LIBRARY: no procedure main
+uflex/test/punygram.tab.icn: a library graded through its driver punygram.tab_driver, which is the entry uflex/test/punygram.tab_driver
+uflex/test/rustgram.tab.icn: a library graded through its driver rustgram.tab_driver, which is the entry uflex/test/rustgram.tab_driver
 uflex/test/rustmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: fec filename
 uflex/test/timetst2.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: can't open no file given
 uflex/test/timetst3.icn: ORACLE-REFUSES: unicon does not translate it: File timetst3.icn; Line 2 # $include: cannot open "../../unicon/ytab_h.icn"
 uflex/test/toymain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: toy file.p
-uflex/test/y_tab.icn: LIBRARY: no procedure main
-uflex/tree.icn: LIBRARY: no procedure main
-uflex/uflex-lex.icn: LIBRARY: no procedure main
-uflex/uflexskel.icn: LIBRARY: no procedure main
-uflex/ulexskel.icn: LIBRARY: no procedure main
-uflex/ulpp.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
+uflex/test/y_tab.icn: a library graded through its driver y_tab_driver, which is the entry uflex/test/y_tab_driver
+uflex/tree.icn: a library graded through its driver tree_driver, which is the entry uflex/tree_driver
+uflex/uflex-lex.icn: a library graded through its driver uflex-lex_driver, which is the entry uflex/uflex-lex_driver
+uflex/uflexskel.icn: a library graded through its driver uflexskel_driver, which is the entry uflex/uflexskel_driver
+uflex/ulexskel.icn: a library graded through its driver ulexskel_driver, which is the entry uflex/ulexskel_driver
+uflex/ulpp.icn: a library graded through its driver ulpp_driver, which is the entry uflex/ulpp_driver (the builder's own run of the file alone read: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code)
 ulsp/completion.icn: LIBRARY: no procedure main
 ulsp/database.icn: LIBRARY: no procedure main
 ulsp/definition.icn: LIBRARY: no procedure main
@@ -551,16 +551,16 @@ unicon/unilex.icn: LIBRARY: no procedure main
 unicon/unix.icn: LIBRARY: no procedure main
 unicon/ytab_h.icn: LIBRARY: no procedure main
 unicon/yyerror.icn: LIBRARY: no procedure main
-unidep/filearg.icn: LIBRARY: no procedure main
-unidep/fileargclass.icn: LIBRARY: no procedure main
-unidep/symbolinfo.icn: LIBRARY: no procedure main
-unidep/symboltable.icn: LIBRARY: no procedure main
-unidep/util.icn: LIBRARY: no procedure main
-unidoc/UniAll.icn: LIBRARY: no procedure main
-unidoc/UniFile.icn: LIBRARY: no procedure main
-unidoc/UniForm.icn: LIBRARY: no procedure main
-unidoc/UniHTML.icn: LIBRARY: no procedure main
-unidoc/UniToken.icn: LIBRARY: no procedure main
+unidep/filearg.icn: a library graded through its driver filearg_driver, which is the entry unidep/filearg_driver
+unidep/fileargclass.icn: a library graded through its driver fileargclass_driver, which is the entry unidep/fileargclass_driver
+unidep/symbolinfo.icn: a library graded through its driver symbolinfo_driver, which is the entry unidep/symbolinfo_driver
+unidep/symboltable.icn: a library graded through its driver symboltable_driver, which is the entry unidep/symboltable_driver
+unidep/util.icn: a library graded through its driver util_driver, which is the entry unidep/util_driver
+unidoc/UniAll.icn: a library graded through its driver UniAll_driver, which is the entry unidoc/UniAll_driver
+unidoc/UniFile.icn: a library graded through its driver UniFile_driver, which is the entry unidoc/UniFile_driver
+unidoc/UniForm.icn: a library graded through its driver UniForm_driver, which is the entry unidoc/UniForm_driver
+unidoc/UniHTML.icn: a library graded through its driver UniHTML_driver, which is the entry unidoc/UniHTML_driver
+unidoc/UniToken.icn: a library graded through its driver UniToken_driver, which is the entry unidoc/UniToken_driver
 unidoc/parlett/class.icn: LIBRARY: no procedure main
 unidoc/parlett/classvar.icn: LIBRARY: no procedure main
 unidoc/parlett/comment.icn: LIBRARY: no procedure main
@@ -574,50 +574,50 @@ unidoc/parlett/method.icn: LIBRARY: no procedure main
 unidoc/parlett/other.icn: LIBRARY: no procedure main
 unidoc/parlett/package.icn: LIBRARY: no procedure main
 unidoc/parlett/packageset.icn: LIBRARY: no procedure main
-uscribe/bib.icn: LIBRARY: no procedure main
-uscribe/config.icn: LIBRARY: no procedure main
-uscribe/directive.icn: LIBRARY: no procedure main
-uscribe/inline.icn: LIBRARY: no procedure main
-uscribe/labeltable.icn: LIBRARY: no procedure main
+uscribe/bib.icn: a library graded through its driver bib_driver, which is the entry uscribe/bib_driver
+uscribe/config.icn: a library graded through its driver config_driver, which is the entry uscribe/config_driver
+uscribe/directive.icn: a library graded through its driver directive_driver, which is the entry uscribe/directive_driver
+uscribe/inline.icn: a library graded through its driver inline_driver, which is the entry uscribe/inline_driver
+uscribe/labeltable.icn: a library graded through its driver labeltable_driver, which is the entry uscribe/labeltable_driver
 uscribe/latexout.icn: LIBRARY: no procedure main
-uscribe/manifest.icn: LIBRARY: no procedure main
-uscribe/node.icn: LIBRARY: no procedure main
-uscribe/outputter.icn: LIBRARY: no procedure main
-uscribe/parser.icn: LIBRARY: no procedure main
-uscribe/scan.icn: LIBRARY: no procedure main
-xml/attlist.icn: LIBRARY: no procedure main
-xml/attributedef.icn: LIBRARY: no procedure main
-xml/canonicalxmlformatter.icn: LIBRARY: no procedure main
-xml/cdata.icn: LIBRARY: no procedure main
-xml/comment.icn: LIBRARY: no procedure main
-xml/contentspec.icn: LIBRARY: no procedure main
-xml/defaulterrorhandler.icn: LIBRARY: no procedure main
-xml/defaultresolver.icn: LIBRARY: no procedure main
-xml/doctype.icn: LIBRARY: no procedure main
-xml/document.icn: LIBRARY: no procedure main
-xml/element.icn: LIBRARY: no procedure main
-xml/elementdecl.icn: LIBRARY: no procedure main
-xml/entitydef.icn: LIBRARY: no procedure main
-xml/errorhandler.icn: LIBRARY: no procedure main
-xml/externalid.icn: LIBRARY: no procedure main
-xml/formatter.icn: LIBRARY: no procedure main
-xml/globalname.icn: LIBRARY: no procedure main
-xml/htmldocument.icn: LIBRARY: no procedure main
-xml/htmlelement.icn: LIBRARY: no procedure main
-xml/htmlformatter.icn: LIBRARY: no procedure main
-xml/htmlparser.icn: LIBRARY: no procedure main
-xml/node.icn: LIBRARY: no procedure main
-xml/notationdecl.icn: LIBRARY: no procedure main
-xml/parser.icn: LIBRARY: no procedure main
-xml/processinginstruction.icn: LIBRARY: no procedure main
-xml/resolver.icn: LIBRARY: no procedure main
+uscribe/manifest.icn: a library graded through its driver manifest_driver, which is the entry uscribe/manifest_driver
+uscribe/node.icn: a library graded through its driver node_driver, which is the entry uscribe/node_driver
+uscribe/outputter.icn: a library graded through its driver outputter_driver, which is the entry uscribe/outputter_driver
+uscribe/parser.icn: a library graded through its driver parser_driver, which is the entry uscribe/parser_driver
+uscribe/scan.icn: a library graded through its driver scan_driver, which is the entry uscribe/scan_driver
+xml/attlist.icn: a library graded through its driver attlist_driver, which is the entry xml/attlist_driver
+xml/attributedef.icn: a library graded through its driver attributedef_driver, which is the entry xml/attributedef_driver
+xml/canonicalxmlformatter.icn: a library graded through its driver canonicalxmlformatter_driver, which is the entry xml/canonicalxmlformatter_driver
+xml/cdata.icn: a library graded through its driver cdata_driver, which is the entry xml/cdata_driver
+xml/comment.icn: a library graded through its driver comment_driver, which is the entry xml/comment_driver
+xml/contentspec.icn: a library graded through its driver contentspec_driver, which is the entry xml/contentspec_driver
+xml/defaulterrorhandler.icn: a library graded through its driver defaulterrorhandler_driver, which is the entry xml/defaulterrorhandler_driver
+xml/defaultresolver.icn: a library graded through its driver defaultresolver_driver, which is the entry xml/defaultresolver_driver
+xml/doctype.icn: a library graded through its driver doctype_driver, which is the entry xml/doctype_driver
+xml/document.icn: a library graded through its driver document_driver, which is the entry xml/document_driver
+xml/element.icn: a library graded through its driver element_driver, which is the entry xml/element_driver
+xml/elementdecl.icn: a library graded through its driver elementdecl_driver, which is the entry xml/elementdecl_driver
+xml/entitydef.icn: a library graded through its driver entitydef_driver, which is the entry xml/entitydef_driver
+xml/errorhandler.icn: a library graded through its driver errorhandler_driver, which is the entry xml/errorhandler_driver
+xml/externalid.icn: a library graded through its driver externalid_driver, which is the entry xml/externalid_driver
+xml/formatter.icn: a library graded through its driver formatter_driver, which is the entry xml/formatter_driver
+xml/globalname.icn: a library graded through its driver globalname_driver, which is the entry xml/globalname_driver
+xml/htmldocument.icn: a library graded through its driver htmldocument_driver, which is the entry xml/htmldocument_driver
+xml/htmlelement.icn: a library graded through its driver htmlelement_driver, which is the entry xml/htmlelement_driver
+xml/htmlformatter.icn: a library graded through its driver htmlformatter_driver, which is the entry xml/htmlformatter_driver
+xml/htmlparser.icn: a library graded through its driver htmlparser_driver, which is the entry xml/htmlparser_driver
+xml/node.icn: a library graded through its driver node_driver, which is the entry xml/node_driver
+xml/notationdecl.icn: a library graded through its driver notationdecl_driver, which is the entry xml/notationdecl_driver
+xml/parser.icn: a library graded through its driver parser_driver, which is the entry xml/parser_driver
+xml/processinginstruction.icn: a library graded through its driver processinginstruction_driver, which is the entry xml/processinginstruction_driver
+xml/resolver.icn: a library graded through its driver resolver_driver, which is the entry xml/resolver_driver
 xml/testhtml.icn: NEEDS-NETWORK: the source names open(e, "m"
 xml/testinvalid.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testcase source [output]
 xml/testnotwf.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testnotwf source
 xml/testvalid.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testcase source [output]
-xml/webscraper.icn: LIBRARY: no procedure main
-xml/xmldecl.icn: LIBRARY: no procedure main
-xml/xmldocument.icn: LIBRARY: no procedure main
-xml/xmlelement.icn: LIBRARY: no procedure main
-xml/xmlformatter.icn: LIBRARY: no procedure main
-xml/xmlparser.icn: LIBRARY: no procedure main
+xml/webscraper.icn: a library graded through its driver webscraper_driver, which is the entry xml/webscraper_driver
+xml/xmldecl.icn: a library graded through its driver xmldecl_driver, which is the entry xml/xmldecl_driver
+xml/xmldocument.icn: a library graded through its driver xmldocument_driver, which is the entry xml/xmldocument_driver
+xml/xmlelement.icn: a library graded through its driver xmlelement_driver, which is the entry xml/xmlelement_driver
+xml/xmlformatter.icn: a library graded through its driver xmlformatter_driver, which is the entry xml/xmlformatter_driver
+xml/xmlparser.icn: a library graded through its driver xmlparser_driver, which is the entry xml/xmlparser_driver
