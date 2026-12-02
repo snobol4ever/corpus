@@ -1,0 +1,17 @@
+1
+20000
+20000
+20000
+4000
+4000
+a
+abc
+atomic - yes
+f(a,[1,2])
+ground - yes
+keep_all - yes
+keep_equal - yes
+nonground - yes
+same - yes
+still_var
+unify - yes
