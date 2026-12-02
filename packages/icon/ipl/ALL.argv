@@ -82,3 +82,4 @@ progs/pbkdump	phone.pbk
 progs/ddfdump	ddfdump.ddf
 progs/genfile	genf_expr.txt
 progs/huffstuf	-o	fixture.txt
+progs/ranstars	-m	5	-t	8	-s	+
