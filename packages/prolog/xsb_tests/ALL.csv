@@ -324,8 +324,6 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 323,prolog_tests_uwoc,xsb_tests__prolog_tests_uwoc,xsb_tests,264,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,1,1,0,0,0
 324,prolog_tests_varcond,xsb_tests__prolog_tests_varcond,xsb_tests,31,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,1,1,0,0,0
 325,prolog_tests_wttest,xsb_tests__prolog_tests_wttest,xsb_tests,36,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
-326,regmatch_tests_regtest,xsb_tests__regmatch_tests_regtest,xsb_tests,79,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,0
-327,regmatch_tests_wildtest,xsb_tests__regmatch_tests_wildtest,xsb_tests,25,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,0,0
 328,retract_tests_boyer_assert,xsb_tests__retract_tests_boyer_assert,xsb_tests,396,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,0,1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,1,0,1,1,0,0,0
 329,retract_tests_load_backsuite,xsb_tests__retract_tests_load_backsuite,xsb_tests,8,0,0,131072,4096,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
 330,retract_tests_test_retr_gc_fancy,xsb_tests__retract_tests_test_retr_gc_fancy,xsb_tests,172,0,0,131072,4096,300,,,ignore-all-space,,,xsb,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,1

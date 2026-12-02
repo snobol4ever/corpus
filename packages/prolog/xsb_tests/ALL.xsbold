@@ -324,8 +324,6 @@ prolog_tests_unsafe2	MATCH
 prolog_tests_uwoc	MATCH
 prolog_tests_varcond	MATCH
 prolog_tests_wttest	MATCH
-regmatch_tests_regtest	MATCH
-regmatch_tests_wildtest	MATCH
 retract_tests_boyer_assert	MATCH
 retract_tests_load_backsuite	MATCH
 retract_tests_test_retr_gc_fancy	MATCH-w

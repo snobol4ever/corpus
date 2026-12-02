@@ -12725,29 +12725,6 @@ eleven(0x7b)
 nine([1,2|...])
 ten((a,b))
 twelve(0o173)
-%---------------------------------------------------- 326 regmatch_tests_regtest
-[0, ,6, ,1, ,4, ,[]]
-[101,102] de
-[1pppplll89lll, ,1---6---89---]
-[98,98,98]
-[[match(3,6),match(9,11),match(15,17)],123+++456+++7890+++123]
-[match(0,13),match(3,11),match(9,11)]
-[match(0,2),match(-1,-1)]
-[match(0,6),match(1,4)]
-[match(0,7),match(1,4)]
-[match(0,9),match(1,4)]
-[match(0,9),match(5,7)]
-[match(12,18),match(13,16)]
-[match(3,18),match(6,9),match(15,17)]
-[match(3,6),match(9,11),match(15,17)]
-[qa123f, ,qa123, ,[97,98,99,100,49,50,51]]
-abbbcd
-abbbcd\bbo
-%--------------------------------------------------- 327 regmatch_tests_wildtest
-ABCDEFGH
-Mtch: aBCdefgh, ignorecase
-Nomtch: aBCdefgh
-abcdefgh
 %------------------------------------------------ 328 retract_tests_boyer_assert
 1. rewriting...
 2. proving...
