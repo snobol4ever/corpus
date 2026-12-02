@@ -14400,6 +14400,38 @@ listening(0)
 context_ok
 ```
 
+## xsb_globalvar__globalvar_step1
+
+```Prolog
+:- import globalvar/2 from globalvar.
+:- import pconset/2, pconget/2, pconinc/1, pconinc/2 from globalvar.
+t1 :- globalvar(a, X), X = 1, globalvar(a, Y), write(share(Y)), nl.
+t2 :- globalvar(q, X), (X = 1, fail ; true), globalvar(q, Y), (var(Y) -> write(q_unbound) ; write(q(Y))), nl.
+t3 :- pconset(c, 7), pconinc(c), pconinc(c, 3), pconget(c, V), write(inc(V)), nl.
+t5 :- pconget(zz, V), (var(V) -> write(zz_unbound) ; write(zz(V))), nl.
+t6 :- pconset(e, 1), (pconset(e, 9), fail ; true), pconget(e, V), write(e(V)), nl.
+t7 :- pconset(f, 2), pconinc(f, 0.5), pconget(f, V), write(f(V)), nl.
+t4 :- catch((pconinc(d), write(d_ok), nl), error(instantiation_error, _), (write(d_instantiation), nl)).
+:- t1 ; true.
+:- t2 ; true.
+:- t3 ; true.
+:- t5 ; true.
+:- t6 ; true.
+:- t7 ; true.
+:- t4 ; true.
+:- halt.
+```
+
+```stdout
+share(1)
+q_unbound
+inc(11)
+zz_unbound
+e(9)
+f(2.5)
+d_instantiation
+```
+
 ## findall_cut_ite_replace_1
 
 ```Prolog
