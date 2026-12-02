@@ -1,0 +1,5 @@
+* SPITCORE_driver: the SNOLISPIST core, included; a function it defines by DEXTERN is loaded from the library at its call, and the answer is printed.
+-INCLUDE "SPITCORE.sno"
+ OUTPUT = ABS(-7)
+ OUTPUT = ABS(3.5)
+END
