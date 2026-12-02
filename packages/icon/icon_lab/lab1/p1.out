@@ -1,21 +1,41 @@
 hello
-Icon Version 9.5.25a, September 7, 2025
-13:46:29
-3.141592654
-2026/11/17
-Tuesday, November 17, 2026  1:46 pm
-0
+Unicon Version 13.3.  September 06, 2026
+02:28:33
+3.141592653589793
+2026/12/02
+Wednesday, December 2, 2026  2:28 am
+13
 socrates
 world
 UNIX
+POSIX
+DBM
 ASCII
 co-expressions
+native coswitch
+concurrent threads
 dynamic loading
 environment variables
-external values
+event monitoring
+external functions
 keyboard functions
 large integers
+multiple programs
+pattern type
 pipes
+pseudo terminals
 system function
+messaging
 graphics
+3D graphics
 X Windows
+libz file compression
+JPEG images
+PNG images
+secure sockets layer encryption
+CCompiler gcc 13.3.0
+Physical memory: 32215998464 bytes
+Revision 1_d784f58
+Arch x86_64
+CPU cores 16
+Binaries at /home/resources/oracles-graphics/unicon/bin/
