@@ -114,4 +114,13 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 116,preload4,preload4.sno,csnobol4_suite__preload4,csnobol4_suite,1,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 74,punch,punch.sno,csnobol4_suite__punch,csnobol4_suite,2,0,131072,4096,300,--stlimit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 76,setexit2,setexit2.sno,csnobol4_suite__setexit2,csnobol4_suite,12,0,131072,4096,300,--stlimit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+117,aa/aa_driver,aa/aa_driver.sno,csnobol4_suite__aa/aa_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+118,aa_driver,aa_driver.sno,csnobol4_suite__aa_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+119,basename_driver,basename_driver.sno,csnobol4_suite__basename_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+120,bb/bb_driver,bb/bb_driver.sno,csnobol4_suite__bb/bb_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+121,bb_driver,bb_driver.sno,csnobol4_suite__bb_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+122,host_driver,host_driver.sno,csnobol4_suite__host_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+123,line2_driver,line2_driver.sno,csnobol4_suite__line2_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+124,utf_driver,utf_driver.sno,csnobol4_suite__utf_driver,csnobol4_suite,3,0,131072,4096,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+125,json,json.sno,csnobol4_suite__json,csnobol4_suite,339,0,131072,4096,,,0,1,1,1,0,1,0,0,1,1,1,0,0,1,0,1,0,1,1,0,0,0,1,1,0,0,1,0,1,0,1,1,1,1,1,1,1,1,0,
 89,bench,bench.sno,csnobol4_suite__bench,csnobol4_suite,1837,0,131072,4096,300,--stlimit,0,0,0,1,1,1,0,0,1,1,1,0,1,0,0,1,0,1,1,0,1,0,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,0,0,
