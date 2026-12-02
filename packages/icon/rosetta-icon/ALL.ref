@@ -56726,14 +56726,7 @@ File truncate-a-file.icn; Line 1 # "truncate": invalid declaration
 #--------------------------------------------------------- 604 variable-size-set
 File variable-size-set.icn; Line 1 # "L": invalid declaration
 #----------------------------------------------------------- 605 voronoi-diagram
-
-Run-time error 106
-File voronoi-diagram.icn; Line 10
-procedure or integer expected
-offending value: &null
-Traceback:
-main(list_1 = [])
-&null("canvas=hidden") from line 10 in voronoi-diagram.icn
+screen 1024x768 md5 3c0284b957d6c1cb4073ac66e7f376a8
 #------------------------------------------ 606 walk-a-directory-non-recursively
 
 Run-time error 106

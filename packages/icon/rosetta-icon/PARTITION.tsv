@@ -604,7 +604,7 @@ top-rank-per-group	chunk:05	feat:insert	element_gen insert integer put record re
 truncatable-primes	chunk:05	feat:member	break find gen_with_alternation integer limitation local member return section sort to_by until want_rc writes
 truncate-a-file	chunk:01	feat:want_rc	want_rc
 variable-size-set	chunk:03	feat:list	list want_rc
-voronoi-diagram	chunk:04	feat:get	case element_gen gen_with_alternation get integer keyword_ref limitation next put record return scan stop to_by want_rc while
+voronoi-diagram	chunk:04	feat:get	case element_gen gen_with_alternation get integer keyword_ref limitation next put record return scan stop to_by while
 walk-a-directory-non-recursively	chunk:03	feat:read	every_with_suspend find local read return suspend want_rc while
 wordle-comparison	chunk:05	feat:find	element_gen find gen_with_alternation keyword_ref limitation local return section static to_by want_rc writes
 zero-to-the-zero-power	chunk:01	feat:want_rc	want_rc
