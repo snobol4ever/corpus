@@ -15392,3 +15392,5 @@ procedure GFormat(text)                    #: 5 letter group formatting helper
    text ?  (s := "", until pos(0) do s ||:= " " || move(5)|tab(0));
    return s[2:0];
 end
+#------------------------------------------------------------ 676 include-a-file
+$include "filename.icn"
