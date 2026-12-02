@@ -9421,6 +9421,24 @@ load_dyn(File) :- ld_path(File, Path), setup_call_cleanup(open(Path, read, S), l
 :- initialization((catch(load_dyn('/nonexistent'), _, true), halt)).
 ```
 
+## op__op_module_qualified
+
+```Prolog
+:- module(s2, []).
+:- initialization(main, main).
+main :- op(100, xf, mm:(*)),
+  ( current_op(P, xf, mm:(*)) -> write(mm_op(P)) ; write(mm_none) ), nl,
+  ( current_op(Q, xf, *) -> write(user_op(Q)) ; write(user_none) ), nl,
+  op(200, xfy, mm:(^^)), op(0, xfy, mm:(^^)),
+  ( current_op(R, xfy, mm:(^^)) -> write(mm_op(R)) ; write(mm_none) ), nl.
+```
+
+```stdout
+mm_op(100)
+user_none
+mm_none
+```
+
 ## univ_3
 
 ```Prolog
