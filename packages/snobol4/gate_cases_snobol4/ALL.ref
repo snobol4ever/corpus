@@ -53295,3 +53295,66 @@ memory used (bytes)  11416
 memory left (bytes)  1037152
 *--------------------------------- 550 test_gate_scrip_switches_are_spitbols__c2
 channel 1 did not open
+*- 551 test_gate_sno_a_capture_over_succeed_or_a_bare_fence_reads_its_own_saved_cursor__ev
+STRING []
+STRING []
+STRING [a]
+STRING []
+FAIL
+STRING [ab]
+FAIL
+STRING [a]
+STRING [ab]
+*- 552 test_gate_sno_a_deferred_cset_argument_that_evaluates_to_null_or_a_pattern_raises_spitbols_error__e
+ERROR 43
+ERROR 49
+ERROR 56
+ERROR 44
+ERROR 45
+ERROR 56
+ERROR 43
+ERROR 49
+ERROR 43
+FAIL
+STRING
+*- 553 test_gate_sno_a_failed_unary_minus_or_plus_takes_its_boxs_failure_exit__ev
+ERROR 10
+ERROR 4
+ERROR 10
+ERROR 4
+ERROR 10
+ERROR 10
+ERROR 10
+ERROR 4
+ERROR 10
+FAIL
+INTEGER -12
+*- 554 test_gate_sno_a_fence_inside_a_match_keeps_its_state_in_the_match_frame__ev
+STRING 0
+FAIL
+STRING 0
+STRING 1
+FAIL
+STRING 3
+STRING 1
+STRING 2
+*- 555 test_gate_sno_a_match_inside_eval_that_fails_after_a_backtrack_point_returns_from_its_chain__ev
+FAIL
+FAIL
+FAIL
+STRING 0
+FAIL
+FAIL
+FAIL
+FAIL
+FAIL
+FAIL
+FAIL
+FAIL
+STRING 0
+FAIL
+FAIL
+FAIL
+FAIL
+STRING 0
+FAIL

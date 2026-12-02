@@ -1,0 +1,11 @@
+'abc' ? -ARB ABORT
+'abc' ? +ARB ABORT
+-ARB
++ARB
+'abc' ? (-ARB) LEN(1)
+'abc' ? FENCE(-ARB)
+-'abc'
++'abc'
+'abc' ? -&ARB
+'abc' ? ARB ABORT
+-'12'
