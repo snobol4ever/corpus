@@ -53431,3 +53431,5 @@ world
 *------------------ 559 test_gate_sno_terminal_read_fails_without_a_tty__w_input
 a
 b
+*------------ 560 test_gate_sno_captured_substring_compares_by_its_own_length__s
+ONE THOUSAND AND NINE HUNDRED AND SEVENTY-SIX

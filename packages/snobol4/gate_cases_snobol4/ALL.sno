@@ -7072,3 +7072,7 @@ END
 L	X = INPUT	:F(END)
 	OUTPUT = X	:(L)
 END
+*------------ 560 test_gate_sno_captured_substring_compares_by_its_own_length__s
+-INCLUDE "SPELL.INC"
+	OUTPUT = SPELL(1976)
+END
