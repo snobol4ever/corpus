@@ -8,3 +8,4 @@ ipath	../unicon_ipl/gprocs	Unicon's own graphics procedures, ahead of Arizona's 
 lpath	../ipl/gincl	the graphics $include files, in the sibling ipl
 lpath	../ipl/incl	the basic $include files, in the sibling ipl
 graphics_oracle	progs/isd2wif	the plain unicon has no window facility and stops at ColorValue("black") with run-time error 121 (MEASURED 2026-11-18, two runs, 50 lines, md5 35c7f11c), where the graphics unicon has it: the entry is cut from the graphics unicon as ipl_gprogs cuts the same program (row unicon-every-no-oracle-answer-exclusion-is-measured-again-and-cut-or-says-why)
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)

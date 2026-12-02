@@ -1,3 +1,4 @@
 oracle	unicon	the answers are cut from the Unicon translator through unicon_bin() (skill unicon R2): uflex built by unicon from the original sources, as the distribution's Makefile builds it
 unmarked_compile_args	--dialect=unicon	CTO-473: uflex is a Unicon program
 ipath	.	the modules every run_NAME.icn links (flexgram, main, uflex-lex, ulexskel, uflexskel, automata, tree, convert, automatadfa, ulpp) sit beside the drivers
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)

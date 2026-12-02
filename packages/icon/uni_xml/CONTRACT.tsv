@@ -2,3 +2,4 @@ oracle	unicon	the answers are cut from the Unicon translator through unicon_bin(
 unmarked_compile_args	--dialect=unicon	CTO-473: the xml package and canon.icn are Unicon
 ipath	lib	the xml package that canon.icn imports (package xml), its 32 files semicoloned and proved (CONVERSION-PROOF.tsv)
 ipath	../unicon_uni/lib	the util and lang packages the xml package imports, vendored semicolon-ready in the sibling unicon_uni (its ulsp closure)
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)

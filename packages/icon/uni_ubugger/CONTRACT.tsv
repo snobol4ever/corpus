@@ -3,3 +3,4 @@ oracle	unicon	the answer is cut from the Unicon translator through unicon_bin() 
 unmarked_compile_args	--dialect=unicon	CTO-473: ubugger is a Unicon program (the source says unicon/icon, and the oracle is unicon)
 ipath	../ipl/procs	ubugger links strings of the Icon program library (replace), semicolon-ready in the sibling ipl (an ipath is relative to this folder)
 stderr	merged	the answer was cut with stderr merged into stdout
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)
