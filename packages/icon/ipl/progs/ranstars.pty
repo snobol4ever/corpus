@@ -1,0 +1,1 @@
+ranstars draws on a cursor-addressed terminal (clear, cm, so) and needs the pseudo-terminal of 24 by 80

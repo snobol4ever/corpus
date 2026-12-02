@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=624 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=7 sizes=60,64,62,92,127,140,62
+# shape: entries=625 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=7 sizes=60,64,62,92,127,140,63
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:05	feat:list	aug_assign element_gen image list
@@ -619,6 +619,7 @@ progs/patchu	chunk:04	feat:every_with_suspend	element_gen every_with_suspend fai
 progs/pbkdump	chunk:04	feat:fixtures	element_gen fixtures record stop while
 progs/press	chunk:06	feat:delete	aug_assign break create delete element_gen fail find fixtures global image limitation list move next put reads return scan scan_with_tab section set sort static stop tab table type upto while writes
 progs/psrsplit	core	core	aug_assign break read scan scan_with_tab seq stop tab upto while
+progs/ranstars	chunk:07	dir:progs	
 progs/rcat	chunk:06	feat:push	element_gen get limitation pos push reads scan scan_with_tab stop tab upto while writes
 progs/setmerge	chunk:06	feat:delete	any case delete element_gen fixtures insert member set sort stop
 progs/snake	chunk:07	dir:progs	
