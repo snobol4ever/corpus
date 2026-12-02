@@ -1,0 +1,199 @@
+.HEAD ClassInfo "\f[HR]parser__DatabaseInfo \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/classinfo.icn\f[R]"
+This class represents an entry in the class database for a single class.
+.FUNC_START "get_file()"
+Get the file name
+.FUNC_END
+.FUNC_START "get_methods()"
+Get the list of method names
+.FUNC_END
+.FUNC_START "get_supers()"
+Get the list of superclass names; again in the form pack__name
+.FUNC_END
+.FUNC_START "get_variables()"
+Get the list of variable names
+.FUNC_END
+.FUNC_START "init(s)"
+Initialize from the given string in the db format; fail
+on unsuccessful parse.
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "file"
+.FUNC_END
+.FUNC_START "methods"
+.FUNC_END
+.FUNC_START "supers"
+.FUNC_END
+.FUNC_START "variables"
+.FUNC_END
+.HEAD DatabaseInfo "(none)" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/databaseinfo.icn\f[R]"
+.FUNC_START "get_directory()"
+Get the directory of the uniclass db where the entry was found, including
+a trailing /
+.FUNC_END
+.FUNC_START "get_name()"
+Return the name of the entry
+.FUNC_END
+.FUNC_START "init(s)"
+Initialize from the given string in the db format; fail
+on unsuccessful parse.
+.FUNC_END
+.FUNC_START "directory"
+.FUNC_END
+.FUNC_START "name"
+.FUNC_END
+.HEAD PackageInfo "\f[HR]parser__DatabaseInfo \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/packageinfo.icn\f[R]"
+.FUNC_START "get_classes()"
+Return the symbols which are classes in the package.
+.FUNC_END
+.FUNC_START "get_files()"
+Return the list of files in the package
+.FUNC_END
+.FUNC_START "get_symbols()"
+Return the list of symbols in the package
+.FUNC_END
+.FUNC_START "init(s)"
+Initialize from the given string in the db format; fail
+on unsuccessful parse.
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "classes"
+.FUNC_END
+.FUNC_START "files"
+.FUNC_END
+.FUNC_START "symbols"
+.FUNC_END
+.HEAD ParsedClass "\f[HR]parser__ParsedObject \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedclass.icn\f[R]"
+.FUNC_START "add_method(n)"
+.FUNC_END
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "initially_method"
+.FUNC_END
+.FUNC_START "methods"
+.FUNC_END
+.FUNC_START "superclasses"
+.FUNC_END
+.FUNC_START "superclasses_nodes"
+.FUNC_END
+.FUNC_START "variables"
+.FUNC_END
+.HEAD ParsedFunction "\f[HR]parser__ParsedObject \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedfunction.icn\f[R]"
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string_impl()"
+.FUNC_END
+.FUNC_START "args"
+.FUNC_END
+.FUNC_START "body_node"
+.FUNC_END
+.FUNC_START "initial_node"
+.FUNC_END
+.FUNC_START "locals"
+.FUNC_END
+.FUNC_START "statics"
+.FUNC_END
+.HEAD ParsedInitiallyMethod "\f[HR]parser__ParsedFunction \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedinitiallymethod.icn\f[R]"
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.HEAD ParsedMethod "\f[HR]parser__ParsedFunction \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedmethod.icn\f[R]"
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "abstract_flag"
+.FUNC_END
+.HEAD ParsedObject "(none)" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedobject.icn\f[R]"
+.FUNC_START "get_name()"
+.FUNC_END
+.FUNC_START "get_parent()"
+.FUNC_END
+.FUNC_START "get_source_node()"
+.FUNC_END
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "set_parent(x)"
+.FUNC_END
+.FUNC_START "set_source_node(n)"
+.FUNC_END
+.FUNC_START "name"
+.FUNC_END
+.FUNC_START "parent"
+.FUNC_END
+.FUNC_START "source_node"
+.FUNC_END
+.HEAD ParsedProcedure "\f[HR]parser__ParsedFunction \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedprocedure.icn\f[R]"
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.HEAD ParsedProgram "\f[HR]parser__ParsedObject \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedprogram.icn\f[R]"
+.FUNC_START "add_class(n)"
+.FUNC_END
+.FUNC_START "add_global(n)"
+Still to be done and tested
+.FUNC_END
+.FUNC_START "add_import(n)"
+.FUNC_END
+.FUNC_START "add_invocable(n)"
+.FUNC_END
+.FUNC_START "add_link(n)"
+.FUNC_END
+.FUNC_START "add_proc(n)"
+.FUNC_END
+.FUNC_START "add_record(n)"
+.FUNC_END
+.FUNC_START "do_list(start, l)"
+.FUNC_END
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "list_common(n, l)"
+.FUNC_END
+.FUNC_START "set_package_from_node(n)"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "classes"
+.FUNC_END
+.FUNC_START "globals"
+.FUNC_END
+.FUNC_START "imports"
+.FUNC_END
+.FUNC_START "invocables"
+.FUNC_END
+.FUNC_START "links"
+.FUNC_END
+.FUNC_START "package_name"
+.FUNC_END
+.FUNC_START "procedures"
+.FUNC_END
+.FUNC_START "records"
+.FUNC_END
+.HEAD ParsedRecord "\f[HR]parser__ParsedObject \f[R]" "\f[HR]parser\f[R]" "\f[HR]/tmp/s4e/designer_06/gs_pl/packages/icon/unicon_uni/parser/parsedrecord.icn\f[R]"
+.FUNC_START "init(n)"
+.FUNC_END
+.FUNC_START "initially()"
+.FUNC_END
+.FUNC_START "to_string()"
+.FUNC_END
+.FUNC_START "fields"
+.FUNC_END

@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=471 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=23 chunks=5 sizes=100,100,100,100,65
+# shape: entries=472 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=24 chunks=5 sizes=100,100,100,100,66
 entry	part	cluster	shells
 gprogs/kaleid	chunk:05	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:03	dir:gui/guidemos	
@@ -474,3 +474,4 @@ progs/heap_demo	chunk:03	feat:want_rc	want_rc
 unicon/merr	chunk:03	feat:want_rc	want_rc
 uflex/test/nummain	chunk:05	dir:uflex/test	
 gprogs/qmazer	chunk:05	dir:gprogs	
+unidoc/parlett/main	chunk:05	dir:unidoc/parlett	
