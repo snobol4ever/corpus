@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=567 features=43 ubiquitous=1(package) distinctive=42 core=28 clusters=103 chunks=3 sizes=247,1,291
+# shape: entries=573 features=43 ubiquitous=1(package) distinctive=42 core=28 clusters=103 chunks=3 sizes=247,1,297
 entry	part	cluster	shells
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__deep	core	core	ARBNO DUPL FENCE POS RPOS SIZE SPAN alternation arbno_with_alt deferred_eval fence_guarded_fail goto_fail
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__gcdeep	chunk:01	feat:DUPL	DEFINE DUPL SIZE arith goto_success
@@ -521,7 +521,7 @@ test_gate_sno_a_statement_level_query_takes_a_concatenated_subject_and_chains_le
 test_gate_sno_a_statement_level_query_takes_a_concatenated_subject_and_chains_left_to_right__refuse2	chunk:03	feat:want_rc	want_rc
 test_gate_sno_an_error_inside_eval_of_a_string_fails_the_eval_and_counts_against_errlimit__1	core	core	DEFINE EVAL arith goto_success indirect_ref keyword_ref want_rc
 test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__c1	chunk:03	feat:want_rc	SPAN want_rc
-test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__c2	chunk:03	feat:want_rc	LEN NOTANY want_rc
+test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__c2	chunk:03	feat:NOTANY	LEN NOTANY want_rc
 test_gate_snobol4_list_listing_matches_sbl__p_chain	chunk:01	feat:arith	arith
 test_gate_snobol4_list_listing_matches_sbl__p_print	chunk:01	feat:arith	arith
 test_gate_snobol4_list_listing_matches_sbl__p_title	chunk:01	feat:arith	arith
@@ -548,7 +548,7 @@ test_gate_sno_eval_of_text_that_does_not_compile_raises_spitbols_syntax_error__e
 test_gate_sno_one_parser_one_dialect_refuses_what_sbl_refuses__ev	chunk:03	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
 test_gate_sno_rewind_on_an_unopened_unit_raises_174__d	chunk:03	family:test_gate_sno_rewind_on_an_unopened_unit_raises___d	
 test_gate_sno_terminal_read_fails_without_a_tty__w_input	chunk:03	feat:goto_fail	goto_fail
-test_gate_sno_captured_substring_compares_by_its_own_length__s	core	core	fixtures
+test_gate_sno_captured_substring_compares_by_its_own_length__s	chunk:03	feat:fixtures	fixtures
 subject_alternation_rule_order	chunk:03	feat:alternation	alternation arith goto_fail goto_success
 subject_amp_undefined_029	chunk:01	feat:goto_success	goto_success
 subject_at_binary	chunk:03	feat:OPSYN	DEFINE OPSYN arith goto_success
@@ -569,3 +569,9 @@ test_gate_sno_a_call_saves_binds_and_restores_an_io_associated_name_without_io__
 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b	chunk:03	feat:DATATYPE	DATATYPE EVAL goto_fail goto_success
 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev	chunk:03	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
 test_gate_scrip_switches_are_spitbols__r	chunk:03	family:test_gate_scrip_switches_are_spitbols__r	
+test_gate_snobol4_list_listing_matches_sbl__inc_a	core	core	fixtures want_rc
+test_gate_snobol4_list_listing_matches_sbl__inc_e	chunk:03	feat:want_rc	fixtures want_rc
+test_gate_snobol4_list_listing_matches_sbl__p_inc	chunk:03	feat:fixtures	arith fixtures
+test_gate_snobol4_list_listing_matches_sbl__p_inc2	chunk:03	feat:fixtures	fixtures
+test_gate_snobol4_list_listing_matches_sbl__p_inc3	chunk:03	feat:fixtures	fixtures
+test_gate_snobol4_list_listing_matches_sbl__p_inc4	chunk:03	feat:fixtures	fixtures
