@@ -558,7 +558,6 @@ unicon/ytab_h.icn: LIBRARY: no procedure main
 unicon/yyerror.icn: LIBRARY: no procedure main
 unidep/filearg.icn: LIBRARY: no procedure main
 unidep/fileargclass.icn: LIBRARY: no procedure main
-unidep/main.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 106
 unidep/symbolinfo.icn: LIBRARY: no procedure main
 unidep/symboltable.icn: LIBRARY: no procedure main
 unidep/util.icn: LIBRARY: no procedure main
