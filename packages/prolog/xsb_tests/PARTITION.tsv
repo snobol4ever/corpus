@@ -393,7 +393,7 @@ table_tests_aggregs_test	core	core	call cut findall findall_with_var_goal if_the
 table_tests_aggregs_test_2	chunk:04	feat:cut	cut if_then_else unify
 table_tests_atc_test	chunk:03	feat:assert	assert
 table_tests_bulk_trie_test	chunk:04	feat:cut	cut
-table_tests_concomp	chunk:04	feat:negation	assert if_then_else negation unify
+table_tests_concomp	chunk:04	feat:negation	assert if_then_else negation stage unify
 table_tests_dipti	chunk:04	feat:unify	unify
 table_tests_empty_answer	chunk:01	feat:if_then_else	if_then_else unify
 table_tests_float	chunk:02	feat:stage	stage
