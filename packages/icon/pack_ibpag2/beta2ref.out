@@ -14,9 +14,9 @@ global betavals,blev
 
 
 
-$define INTVAL	257
-$define STRVAL	258
 $define LINE	259
+$define STRVAL	258
+$define INTVAL	257
 procedure _3_(arg1,arg2,arg3,arg4,arg5)
 
 $line 33 "beta2ref.ibp"
