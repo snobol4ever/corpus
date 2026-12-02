@@ -3,3 +3,10 @@ uflex/dfa2auto	ulexskel.icn
 unidep/main	filearg.icn	fileargclass.icn	symbolinfo.icn	symboltable.icn	util.icn
 unidoc/parlett/main	comment.icn	class.icn	classvar.icn	method.icn	other.icn	package.icn	packageset.icn	file.icn	filepos.icn	groffoutputter.icn	htmloutputter.icn
 uflex/test/nummain	numbers.icn
+uflex/test/j0	javalex.icn
+uflex/test/k0	k0lex.icn
+uflex/test/gomain	go.icn
+uflex/test/rustmain	rustlex.icn
+uflex/test/toymain	toy.icn
+uflex/test/cmain	clex.icn
+uflex/test/timetst2	uniflex.icn
