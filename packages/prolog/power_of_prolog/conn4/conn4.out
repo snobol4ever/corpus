@@ -1,0 +1,43 @@
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:31:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:31:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:35:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:35:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:36:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:36:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:37:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:37:
+Warning:    Goal (directive) failed: user:use_module(library(reif))
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:38:
+Warning:    import/1: system:get_single_char/1 is not exported (still imported into user)
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:66:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:71:49: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:131:15: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:189:13: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:207:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:217:17: Syntax error: Operator expected
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:243:
+Warning:    Local definition of user:last/2 overrides weak import from lists
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:297:48: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:298:40: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:299:38: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:300:52: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:301:33: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:302:75: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:303:42: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:304:10: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:305:39: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:306:64: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:307:59: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:308:67: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:309:75: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:310:10: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:311:60: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:312:56: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_qct9obcl/f/conn4.pl:313:62: Deprecated ... \<newline><white>*.  Use \c

@@ -1,7 +1,46 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=3 features=1 ubiquitous=1(package) distinctive=0 core=1 clusters=1 chunks=1 sizes=2
+# shape: entries=42 features=1 ubiquitous=1(package) distinctive=0 core=4 clusters=16 chunks=2 sizes=25,13
 entry	part	cluster	shells
-prolog/animal_client	core	core	
+alzint/alzint	core	core	
+bitcoinolog/bitcoinolog	core	core	
+bitcoinolog/ecclog	chunk:02	dir:bitcoinolog	
+clpb/benchmarks/bench	core	core	
+clpb/benchmarks/langford	chunk:01	dir:clpb/benchmarks	
+clpb/benchmarks/pigeon	chunk:01	dir:clpb/benchmarks	
+clpb/benchmarks/queens	chunk:01	dir:clpb/benchmarks	
+clpb/benchmarks/schur	chunk:01	dir:clpb/benchmarks	
+clpb/benchmarks/triominoes	chunk:01	dir:clpb/benchmarks	
+clpb/clpb	core	core	
+clpb/edges	chunk:01	dir:clpb	
+clpb/independent	chunk:01	dir:clpb	
+clpb/kernels	chunk:01	dir:clpb	
+clpb/matchsticks	chunk:01	dir:clpb	
+conn4/conn4	chunk:02	dir:conn4	
+knight/knight	chunk:02	dir:knight	
+lisprolog/lisprolog	chunk:02	dir:lisprolog	
+presprover/presprover	chunk:01	dir:presprover	
+presprover/testing	chunk:02	dir:presprover	
+prolog/acomip	chunk:01	dir:prolog	
+prolog/animals	chunk:01	dir:prolog	
+prolog/hailstone	chunk:01	dir:prolog	
+prolog/length	chunk:01	dir:prolog	
+prolog/mapcolor	chunk:01	dir:prolog	
+prolog/minatotask	chunk:01	dir:prolog	
+prolog/pet_tree	chunk:01	dir:prolog	
+prolog/poly1305aes	chunk:01	dir:prolog	
+prolog/reif	chunk:01	dir:prolog	
+prolog/sea	chunk:01	dir:prolog	
+prolog/searching	chunk:01	dir:prolog	
 prolog/showcases/gallery	chunk:01	dir:prolog/showcases	
 prolog/showcases/menu	chunk:01	dir:prolog/showcases	
+prolog/showcases/turing	chunk:01	dir:prolog/showcases	
+prolog/videos/videos	chunk:02	dir:prolog/videos	
+prolog/zebra	chunk:01	dir:prolog	
+queens/queens	chunk:02	dir:queens	
+server	chunk:02	family:server	
+sudoku/sudoku	chunk:02	dir:sudoku	
+tist/interp	chunk:02	dir:tist	
+tist/jugs	chunk:02	dir:tist	
+trs/trs	chunk:02	dir:trs	
+zurg/zurg	chunk:02	dir:zurg	

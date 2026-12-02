@@ -1,0 +1,10 @@
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:2:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(reif))
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:7:20: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/hailstone.pl:14:9: Syntax error: Operator expected
