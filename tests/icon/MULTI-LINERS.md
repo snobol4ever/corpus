@@ -4851,8 +4851,8 @@ File l1.icn; Line 4
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 4 in l1.icn
+   main()
+   {"x" . field} from line 4 in l1.icn
 ```
 
 ## error_line_in_a_continued_call__l2
