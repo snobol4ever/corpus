@@ -567,7 +567,6 @@ unidoc/parlett/filepos.icn: LIBRARY: no procedure main
 unidoc/parlett/groffoutputter.icn: LIBRARY: no procedure main
 unidoc/parlett/htmloutputter.icn: LIBRARY: no procedure main
 unidoc/parlett/linkfiles.icn: LIBRARY: no procedure main
-unidoc/parlett/main.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 106
 unidoc/parlett/method.icn: LIBRARY: no procedure main
 unidoc/parlett/other.icn: LIBRARY: no procedure main
 unidoc/parlett/package.icn: LIBRARY: no procedure main

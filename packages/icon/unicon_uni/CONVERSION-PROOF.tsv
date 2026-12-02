@@ -459,3 +459,8 @@ progs/idxGen.icn	same-code
 uscribe/main.icn	same-code
 uflex/test/nummain.icn	same-code
 uflex/test/numbers.icn	same-code
+unidoc/parlett/main.icn	same-code
+unidoc/parlett/class.icn	same-code
+unidoc/parlett/classvar.icn	same-code
+unidoc/parlett/method.icn	same-code
+unidoc/parlett/other.icn	same-code

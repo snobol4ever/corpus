@@ -9,3 +9,4 @@ uflex/main	test/calcscan.l
 uflex/dfa2auto	test/calcscan.l
 unidep/main	-r	symbolinfo.icn
 progs/idxGen	idxdemo.tex
+unidoc/parlett/main	parser
