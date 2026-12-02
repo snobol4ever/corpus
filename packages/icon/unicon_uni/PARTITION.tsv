@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=467 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=23 chunks=5 sizes=100,100,100,100,61
+# shape: entries=470 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=23 chunks=5 sizes=100,100,100,100,64
 entry	part	cluster	shells
 gprogs/kaleid	chunk:05	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:03	dir:gui/guidemos	
@@ -11,9 +11,9 @@ gui/guidemos/editlisttest	core	core	fixtures
 gui/guidemos/editor	chunk:03	dir:gui/guidemos	
 gui/guidemos/fillpanel	chunk:03	dir:gui/guidemos	
 gui/guidemos/getweb	chunk:02	feat:want_rc	want_rc
-gui/guidemos/imageview	chunk:03	dir:gui/guidemos	
-gui/guidemos/leak	chunk:03	dir:gui/guidemos	
-gui/guidemos/lines	chunk:03	dir:gui/guidemos	
+gui/guidemos/imageview	chunk:04	dir:gui/guidemos	
+gui/guidemos/leak	chunk:04	dir:gui/guidemos	
+gui/guidemos/lines	chunk:04	dir:gui/guidemos	
 gui/guidemos/listtest	chunk:04	dir:gui/guidemos	
 gui/guidemos/menudemo	chunk:04	dir:gui/guidemos	
 gui/guidemos/palette	chunk:04	dir:gui/guidemos	
@@ -130,7 +130,7 @@ lib/label_driver	chunk:01	dir:lib
 lib/langprocs_driver	chunk:01	dir:lib	
 lib/listener_driver	chunk:01	dir:lib	
 parser/showtree	chunk:02	feat:want_rc	want_rc
-progs/cleanup	chunk:04	dir:progs	
+progs/cleanup	chunk:05	dir:progs	
 progs/complex_ex	chunk:02	feat:want_rc	want_rc
 progs/csv	chunk:05	dir:progs	
 progs/exception_demo	chunk:05	dir:progs	
@@ -244,8 +244,8 @@ parser/parsedrecord_driver	chunk:04	dir:parser
 parser/parser_driver	chunk:04	dir:parser	
 parser/preproce_driver	chunk:04	dir:parser	
 parser/unigram_driver	chunk:04	dir:parser	
-parser/unilex_driver	chunk:04	dir:parser	
-parser/ytab_h_driver	chunk:04	dir:parser	
+parser/unilex_driver	chunk:05	dir:parser	
+parser/ytab_h_driver	chunk:05	dir:parser	
 uflex/automata_driver	chunk:02	feat:want_rc	want_rc
 uflex/convert_driver	chunk:05	dir:uflex	
 uflex/dfadebug_driver	chunk:05	dir:uflex	
@@ -469,3 +469,6 @@ unidep/main	chunk:05	dir:unidep
 uscribe/main	chunk:05	dir:uscribe	
 progs/idxGen	chunk:05	dir:progs	
 gprogs/abook	chunk:05	dir:gprogs	
+monvis/tvs	chunk:03	feat:want_rc	want_rc
+progs/heap_demo	chunk:03	feat:want_rc	want_rc
+unicon/merr	chunk:03	feat:want_rc	want_rc

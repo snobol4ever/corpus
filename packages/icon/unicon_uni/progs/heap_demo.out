@@ -2,3 +2,16 @@
 Triplets, sorted by 2nd coordinate
 ==============
 Inserted:
+
+Run-time error 106
+File __faux.icn; Line 90
+procedure or integer expected
+offending value: &null
+Traceback:
+   main()
+   HeapDemo() from line 79 in heap_demo.icn
+   HeapDemo_initially(HeapDemo_1) from line 12 in __faux.icn
+   HeapDemo_processTriples(HeapDemo_1,collection__Heap_1) from line 57 in heap_demo.icn
+   collection__Heap_add(collection__Heap_1,list_8 = [1,0.2113248653363085,1]) from line 28 in heap_demo.icn
+   lang__invokeFcn(lang__Closure_1,list_9 = [list_8(3)]) from line 97 in heap.icn
+   &null((variable = lang__Closure_1)) from line 90 in __faux.icn
