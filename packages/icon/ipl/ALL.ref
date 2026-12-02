@@ -20210,7 +20210,115 @@ windup
 #------------------------------------------------------------ 579 progs/diskpack
 wc: '*.lzh': No such file or directory
 #------------------------------------------------------------ 580 progs/envelope
-lpr: Error - No default destination.
+%! Postscript
+/adline { 10 y moveto show /y y 13 sub def } def
+/barcode {
+  /y y 13 sub 0.72 div def
+  0.72 dup scale 2 setlinewidth
+  /x 100 def
+  /next { x y moveto /x x 5 add def } def
+  /S { next 0 5 rlineto stroke } def
+  /L { next 0 12 rlineto stroke } def } def
+/newenvelope {
+  /y 80 def
+  200 400 translate 90 rotate
+  /Palatino-Bold findfont 12 scalefont setfont } def
+newenvelope
+(Grace Hopper) adline
+(1600 Pennsylvania Avenue NW) adline
+(Washington, DC 20500) adline
+barcode
+L
+S
+S
+L
+S
+L
+L
+L
+S
+S
+S
+S
+L
+S
+L
+S
+L
+L
+S
+S
+S
+L
+L
+S
+S
+S
+S
+S
+L
+L
+S
+L
+showpage
+newenvelope
+(Donald Knuth) adline
+(353 Jane Stanford Way) adline
+(Stanford, CA 94305-9025) adline
+barcode
+L
+L
+S
+L
+S
+S
+S
+L
+S
+S
+L
+S
+S
+L
+L
+S
+L
+L
+S
+S
+S
+S
+L
+S
+L
+S
+L
+S
+L
+S
+S
+L
+L
+S
+S
+S
+S
+S
+L
+S
+L
+S
+L
+S
+L
+S
+S
+S
+L
+L
+S
+L
+showpage
 #------------------------------------------------------------ 581 progs/evaluate
 *** syntax error
 *** syntax error
