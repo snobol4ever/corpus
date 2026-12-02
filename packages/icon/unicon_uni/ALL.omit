@@ -420,7 +420,6 @@ lib/utf8.icn: LIBRARY: no procedure main
 lib/utilities.icn: LIBRARY: no procedure main
 lib/vgamem.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
 lib/webup.icn: LIBRARY: no procedure main
-monvis/tvs.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: no EvInit
 parser/classinfo.icn: LIBRARY: no procedure main
 parser/databaseinfo.icn: LIBRARY: no procedure main
 parser/packageinfo.icn: LIBRARY: no procedure main
@@ -444,7 +443,6 @@ parser/ytab_h.icn: LIBRARY: no procedure main
 progs/bored.icn: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 538 and 538 bytes
 progs/deen.icn: NEEDS-NETWORK: a graded run starts with no de-en.txt, so its first act is open(URL, "m"), an HTTP GET of a 7.8 MB dictionary from ftp.tu-chemnitz.de
 progs/env.icn: READS-THE-ENVIRONMENT: its answer holds TMPDIR of the process that runs it
-progs/heap_demo.icn: ORACLE-DEFECT: unicon's installed lang::invokeFcn calls a null isClass, Run-time error 106 inside the oracle's own library
 progs/mapStrings.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Usage: mapStrings [oldString=newString]... <infile >outfile
 progs/uigmp.icn: NEEDS-NETWORK: the source names import net
 progs/umake.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
@@ -540,7 +538,6 @@ unicon/ca.icn: LIBRARY: no procedure main
 unicon/cfy.icn: LIBRARY: no procedure main
 unicon/idol.icn: LIBRARY: no procedure main
 unicon/main.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 106
-unicon/merr.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: merr [-yYBG] [-W writefn] [-F filenm] [-s make] [-o msgfl]compiler [target] [-N MaxIterations] [-phase1] [-phase2]
 unicon/nocc.icn: LIBRARY: no procedure main
 unicon/parserr.icn: LIBRARY: no procedure main
 unicon/preproce.icn: LIBRARY: no procedure main
