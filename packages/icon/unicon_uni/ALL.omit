@@ -507,7 +507,6 @@ uflex/test/gomain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead eng
 uflex/test/j0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: j0 filename
 uflex/test/k0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: k0 filename
 uflex/test/k0tok.icn: a library graded through its driver k0tok_driver, which is the entry uflex/test/k0tok_driver
-uflex/test/nummain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 106
 uflex/test/punygram.tab.icn: a library graded through its driver punygram.tab_driver, which is the entry uflex/test/punygram.tab_driver
 uflex/test/rustgram.tab.icn: a library graded through its driver rustgram.tab_driver, which is the entry uflex/test/rustgram.tab_driver
 uflex/test/rustmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: fec filename
