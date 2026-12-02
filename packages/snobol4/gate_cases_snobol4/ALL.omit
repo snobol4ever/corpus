@@ -33,7 +33,6 @@ test_gate_sno_an_argument_evaluated_before_a_match_in_a_later_argument_reads_its
 test_gate_sno_an_array_or_table_as_a_pattern_operand_raises_the_operand_errors_of_spitbol_in_both_modes__b: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_an_operand_pushed_before_a_match_is_read_after_its_frame_is_whacked__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_captured_substring_compares_by_its_own_length__s: missing corpus dependency: -INCLUDE 'SPELL.INC' resolves in none of /tmp/s4e/coo/wt-gate-cases/corpus/packages/snobol4/gate_cases, /tmp/s4e/coo/wt-gate-cases/corpus/include (searched exactly those dirs -- this reason names its own search, so a file that IS vendored elsewhere under another path reads as what it is)
 test_gate_sno_code_of_text_that_does_not_compile_raises_spitbols_compile_error__cd: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_convert_takes_its_datatype_name_exactly_as_spitbol_does__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_eval_of_a_string_opens_its_chain_from_the_box_and_lands_with_no_c_frame__s1: oracle timed out -- non-terminating or too slow for the grading timeout
