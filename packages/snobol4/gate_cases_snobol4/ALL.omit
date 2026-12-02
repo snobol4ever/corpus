@@ -64,5 +64,3 @@ test_gate_snobol4_noexecute_matches_sbl__noex_chain: oracle produced EMPTY outpu
 test_gate_snobol4_noexecute_matches_sbl__noex_first: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_noexecute_matches_sbl__noex_last: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_noexecute_matches_sbl__noex_late: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_one_runner_admits_a_port_engine_by_lang_at_engine_and_keys_its_rows__gate_engine_e1: EXCLUDED.tsv FAKEABLE_NO_OBSERVABLE: sbl -bf prints nothing on two runs (rc 0, no OUTPUT): an empty answer with no fixture; the retired gate gave its program no stdin or file (it was a driver for the runner), so FAKEABLE_NO_OBSERVABLE (developer_19 2026-12-01)
-test_gate_one_runner_admits_a_port_engine_by_lang_at_engine_and_keys_its_rows__gate_engine_e2: EXCLUDED.tsv FAKEABLE_NO_OBSERVABLE: sbl -bf prints nothing on two runs (rc 0, no OUTPUT): an empty answer with no fixture; the retired gate gave its program no stdin or file (it was a driver for the runner), so FAKEABLE_NO_OBSERVABLE (developer_19 2026-12-01)
