@@ -1,0 +1,8 @@
+ans(t3,t3(a),[t3(a),t3(a)])
+ans(t4,t4(a),[t4(a),tnot t4(a)])
+ans(t5,t5(a),[t5(a),tnot t5(a),t5(a)])
+ans(t7,t7(A),[t7(A),t7(A),t7(A)])
+done(t3)
+done(t4)
+done(t5)
+done(t7)

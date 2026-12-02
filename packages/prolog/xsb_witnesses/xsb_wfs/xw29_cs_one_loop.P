@@ -1,0 +1,19 @@
+% xw29_cs_one_loop (officer_04 2026-12-02; compl_semantics step 1): one compl_semantics table, a positive loop on itself with no support,
+% alone and beside a supported clause (XSB's manual, tables.tex 2612: simple_loop). Under WFS the loop is false; under the completion
+% semantics its call is delayed positively and the answer is undefined, its residual the call. Ref cut from XSB 5.0.0, twice, the same.
+:- import numbervars/1 from num_vars.
+:- import member/2 from basics.
+:- table t/1, s/1 as compl_semantics.
+:- table w/1.
+t(X) :- t(X).
+s(X) :- s(X).
+s(X) :- p(X).
+w(X) :- w(X).
+p(a).
+show(N,G) :- findall(A, (G, get_residual(G,R), copy_term(ans(N,G,R),A), numbervars(A)), L), sort(L,S), member(X,S), writeln(X), fail.
+show(N,_) :- writeln(done(N)).
+test :- show(t_a,t(a)), fail.
+test :- show(t_v,t(_)), fail.
+test :- show(s,s(_)), fail.
+test :- show(w,w(_)), fail.
+test.
