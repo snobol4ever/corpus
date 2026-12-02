@@ -44,7 +44,6 @@ hello-world-line-printer: oracle produced EMPTY output -- refusing to mint a vac
 http-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 identity-matrix: oracle produced EMPTY output -- refusing to mint a vacuous ref
 image-noise: the oracle answers differently on two runs: its noise is drawn at random; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its seeded form is rosetta-unicon image-noise-seeded)
-include-a-file: the oracle's translator refused it: File include-a-file.icn; Line 1 # "filename.icn": cannot open
 input-loop: oracle produced EMPTY output -- refusing to mint a vacuous ref
 integer-comparison: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 integer-sequence: oracle timed out -- non-terminating or too slow for the grading timeout
