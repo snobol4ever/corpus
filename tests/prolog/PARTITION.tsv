@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=757 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,19
+# shape: entries=759 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,21
 entry	part	cluster	shells
 runtime_consult__a_directive_of_a_file_consulted_at_run_time_runs_as_at_compile_time	chunk:08	family:runtime_consult	
 write_family_writeln_1	chunk:01	family:ladder	
@@ -58,7 +58,7 @@ directive_29	chunk:07	family:rung21_char_type
 directive_39	chunk:07	family:rung23_arith_ext	
 directive_40	chunk:07	family:rung23_arith_ext	
 directive_41	chunk:07	family:rung23_arith_ext	
-directive_43	chunk:06	family:rung24	
+directive_43	chunk:07	family:rung24	
 directive_44	chunk:07	family:rung24	
 directive_45	chunk:07	family:rung24	
 directive_46	chunk:07	family:rung24	
@@ -120,8 +120,8 @@ directive_30	chunk:07	family:rung21_char_type
 directive_31	chunk:07	family:rung21_char_type	
 directive_66	chunk:07	family:rung26_copy_concat	
 directive_83	chunk:01	family:ladder	
-directive_88	chunk:07	family:cut_in_a_disjunction_arm_then_a_fresh_local_bound_after_it	
-directive_89	chunk:07	family:cut_in_a_disjunction_arm_then_is_on_the_head_argument	
+directive_88	chunk:08	family:cut_in_a_disjunction_arm_then_a_fresh_local_bound_after_it	
+directive_89	chunk:08	family:cut_in_a_disjunction_arm_then_is_on_the_head_argument	
 directive_90	chunk:08	family:cut_in_a_disjunction_arm_with_no_alternative_left	
 disjunction_both_branches_1	chunk:01	family:ladder	
 disjunction_in_rule_body_1	chunk:01	family:ladder	
@@ -185,7 +185,7 @@ directive_1	chunk:08	family:hello
 directive_14	chunk:07	family:probe_plz	
 directive_33	chunk:06	family:rung23	
 directive_34	chunk:06	family:rung23	
-directive_37	chunk:06	family:rung23	
+directive_37	chunk:07	family:rung23	
 directive_48	chunk:07	family:rung24_string_io	
 directive_50	chunk:07	family:rung24_string_io	
 directive_59	chunk:07	family:rung25_term_string	
@@ -528,7 +528,7 @@ swi_modclause__mc03_clause_info_module_clause	chunk:05	feat:clause	clause if_the
 xpce__l_read_at	chunk:06	feat:forall	forall if_then_else unify
 cut_directive_8	chunk:03	feat:cut	cut unify
 dcg_ite_directive_1	chunk:06	feat:dcg	dcg if_then_else
-lifo__lifo_repeat_read_loop_in_setup_call_cleanup	chunk:05	feat:assertz	assertz catch cut if_then_else
+lifo__lifo_repeat_read_loop_in_setup_call_cleanup	chunk:06	feat:assertz	assertz catch cut if_then_else
 univ_3	chunk:07	feat:univ	unify univ
 xsb_update_view__immediate	chunk:06	feat:assertz	assertz findall
 benchmark_witness_depth_nrev8	chunk:03	feat:list_cons	cut list_cons
@@ -536,7 +536,7 @@ catch_ite_directive_1	chunk:04	feat:catch	catch if_then_else
 frames__retained_iteration_euler24_loop	chunk:03	feat:list_cons	list_cons unify
 ite_directive_replace_3	chunk:02	feat:unify	if_then_else unify
 call_directive_replace_1	chunk:04	feat:call	call unify
-call_directive_replace_2	chunk:05	feat:call	call unify
+call_directive_replace_2	chunk:04	feat:call	call unify
 catch_directive_replace_1	chunk:04	feat:catch	catch unify
 catch_directive_replace_2	chunk:04	feat:catch	catch unify
 forall_ite_directive_2	chunk:06	feat:forall	forall if_then_else
@@ -627,7 +627,7 @@ findall_directive_replace_1	chunk:06	feat:findall_with_var_goal	findall findall_
 call_directive_replace_3	core	core	call succ unify
 catch_assertz_abolish_2	chunk:06	feat:abolish	abolish assertz catch
 catch_ite_directive_replace_1	chunk:04	feat:catch	catch if_then_else unify
-catch_throw_1	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
+catch_throw_1	chunk:05	feat:catch_with_throw	catch catch_with_throw throw
 findall_directive_replace_3	chunk:06	feat:findall_with_var_goal	findall findall_with_var_goal unify
 findall_directive_replace_5	chunk:06	feat:findall_with_var_goal	findall findall_with_var_goal unify
 module_import_table__mit_meta_call	chunk:04	feat:call	call findall unify writeq
@@ -715,6 +715,7 @@ catch_ite_directive_replace_2	chunk:06	feat:var	catch if_then_else unify var
 catch_throw_directive_replace_1	chunk:05	feat:catch_with_throw	catch catch_with_throw throw unify
 ladder__rung01_rule_ssu_head_matching	chunk:03	feat:list_cons	catch if_then_else list_cons unify
 xpce__l_broadcast	chunk:06	feat:assertz	assertz findall if_then_else unify
+xsb_globalvar__globalvar_step1	chunk:06	feat:var	catch if_then_else unify var
 findall_cut_ite_replace_1	chunk:03	feat:cut	cut findall if_then_else unify
 clause_source_record__csr_clause_info	chunk:05	feat:clause	clause findall if_then_else unify
 lifo__lifo_catch_findall	chunk:05	feat:catch_with_throw	catch catch_with_throw findall negation throw
