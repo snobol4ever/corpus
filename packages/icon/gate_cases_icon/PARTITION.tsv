@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=392 features=63 ubiquitous=4(package write procedure assign) distinctive=59 core=50 clusters=66 chunks=4 sizes=100,100,100,42
+# shape: entries=392 features=64 ubiquitous=4(package write procedure assign) distinctive=60 core=51 clusters=65 chunks=4 sizes=100,100,100,41
 entry	part	cluster	shells
 test_gate_a_stack_overflow_exit_flushes_stdout__so	chunk:01	feat:to_by	every local return to_by want_rc
 test_gate_builder_mines_an_icon_collection_by_unicon__input	chunk:03	feat:read	alternation read
@@ -336,7 +336,7 @@ test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__K	ch
 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e	chunk:04	family:test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e	
 test_gate_tree_type_is_a_static_record_not_parsed_at_start_up__e	chunk:04	family:test_gate_tree_type_is_a_static_record_not_parsed_at_start_up__e	
 test_gate_builder_mines_an_icon_collection_by_unicon__refused	chunk:01	feat:want_rc	want_rc
-test_gate_gc_differential_configs_agree__broken	chunk:04	feat:coexpr_activate	coexpr_activate local want_rc
+test_gate_gc_differential_configs_agree__broken	core	core	coexpr_activate compare local want_rc
 test_gate_icn_alternation_beyond_32_arms__a	chunk:02	feat:create	alternation aug_assign coexpr_activate create every gen_with_alternation image local to_by
 test_gate_icn_local_no_nv__global	chunk:02	feat:global	global want_rc
 test_gate_icn_monitor_icx_links_what_scrip_links__gate_icx_lib2	chunk:01	feat:return	return want_rc

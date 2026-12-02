@@ -56048,7 +56048,7 @@ Traceback:
 main()
 &null(list_1 = ["iced","jam","plain"],2) from line 10 in combinations-with-repetitions-2.icn
 #------------------------------------------------------------------ 448 comments
-File comments.icn; unexpected end of file
+comments.icn:4: # "" missing semicolon
 #----------------------------------------------- 449 compare-a-list-of-strings-3
 File compare-a-list-of-strings-3.icn; Line 1 # "writes": invalid declaration
 #----------------------------------------------- 450 compare-a-list-of-strings-4
@@ -56132,11 +56132,11 @@ Traceback:
 main(list_1 = [])
 open(":54321","na") from line 2 in determine-if-only-one-instance-is-running.icn
 #------------------------------------------------------------- 474 documentation
-File documentation.icn; unexpected end of file
+documentation.icn:26: # "" missing semicolon
 #-------------------------------------------------------------- 475 empty-string
 File empty-string.icn; Line 1 # "s": invalid declaration
 #----------------------------------------------------- 476 enforced-immutability
-File enforced-immutability.icn; Line 1 # $define: missing name
+File enforced-immutability.icn; Line 1 # $define: syntax error
 #-------------------------------------------------------------- 477 enumerations
 File enumerations.icn; Line 1 # "fruits": invalid declaration
 #----------------------------------------------------- 478 environment-variables
@@ -56168,7 +56168,7 @@ File execute-snusp.icn; Line 139 # "write": missing semicolon or operator
 #--------------------------------------------------- 484 factors-of-an-integer-2
 File factors-of-an-integer-2.icn; Line 1 # "(": invalid declaration
 #------------------------------------------------------ 485 fibonacci-sequence-1
-File fibonacci-sequence-1.icn; Line 3 # "end": missing right parenthesis
+fibonacci-sequence-1.icn:3: # ";" unclosed parenthesis
 #---------------------------------------------------- 486 file-modification-time
 File file-modification-time.icn; Line 1 # "every": invalid declaration
 #----------------------------------------------------------------- 487 file-size
@@ -56344,7 +56344,7 @@ File last-friday-of-each-month.icn; Line 13 # "z": missing right brace
 #----------------------------------------------------- 524 list-comprehensions-1
 File list-comprehensions-1.icn; Line 1 # "|": invalid declaration
 #----------------------------------------------------- 525 list-comprehensions-2
-File list-comprehensions-2.icn; Line 3 # "end": missing right parenthesis
+list-comprehensions-2.icn:3: # ";" unclosed parenthesis
 #----------------------------------------------------- 526 list-comprehensions-4
 File list-comprehensions-4.icn; Line 3 # "s": missing semicolon or operator
 #-------------------------------------------------------- 527 literals-integer-2
@@ -56450,10 +56450,8 @@ main(list_1 = [])
 #--------------------------------------- 552 one-dimensional-cellular-automata-3
 File one-dimensional-cellular-automata-3.icn; Line 1 # "(": invalid declaration
 #------------------------------------------------------- 553 optional-parameters
-File optional-parameters.icn; Line 2 # ")": missing right bracket
-File optional-parameters.icn; Line 4 # ")": missing right bracket
-File optional-parameters.icn; Line 7 # ")": missing right bracket
-File optional-parameters.icn; Line 19 # ")": missing right bracket
+optional-parameters.icn:2: # ")" syntax error (209;365)
+(use -M for assistance with this error)
 #------------------------------------------------- 554 order-two-numerical-lists
 
 Run-time error 106
