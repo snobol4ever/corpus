@@ -7288,3 +7288,9 @@ loop    line = INPUT                                            :F(END)
 ok      OUTPUT = DATATYPE(r)                                    :(loop)
 errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
 END
+*---------------------------------- 580 test_gate_scrip_switches_are_spitbols__r
+        OUTPUT = INPUT
+        OUTPUT = INPUT
+END
+first line after end
+second line after end
