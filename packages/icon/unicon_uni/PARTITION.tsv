@@ -465,5 +465,6 @@ gui/yesnodialog_driver	chunk:02	dir:gui
 3d/xparse_driver	chunk:04	dir:3d	
 uflex/dfa2auto	chunk:05	dir:uflex	
 uflex/main	chunk:05	dir:uflex	
+unidep/main	chunk:05	dir:unidep	
 uscribe/main	chunk:05	dir:uscribe	
 progs/idxGen	chunk:05	dir:progs	
