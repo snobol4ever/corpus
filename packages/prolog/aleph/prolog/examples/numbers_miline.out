@@ -1,0 +1,53 @@
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:14:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:14:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:18:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:18:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:21:
+ERROR:    catch/3: Unknown procedure: mode/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:21:
+Warning:    Goal (directive) failed: user:mode(1,p(+bag,+indep,+dep))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:22:41: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:24:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:24:
+Warning:    Goal (directive) failed: user:determination(p/3,lin_regress1/6)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:26:
+ERROR:    catch/3: Unknown procedure: lazy_evaluate/1
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:26:
+Warning:    Goal (directive) failed: user:lazy_evaluate(lin_regress1/6)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:30:
+ERROR:    catch/3: Unknown procedure: positive_only/1
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:30:
+Warning:    Goal (directive) failed: user:positive_only(lin_regress1/6)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:32:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:32:
+Warning:    Goal (directive) failed: user:aleph_set(portray_literals,true)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:46:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:46:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:137:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:137:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:138:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:138:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:145:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:145:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:146:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:146:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:151:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/numbers_miline.pl:151:
+Warning:    Goal (directive) failed: user:end_in_neg
