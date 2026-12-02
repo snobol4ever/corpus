@@ -7076,3 +7076,46 @@ END
 -INCLUDE "SPELL.INC"
 	OUTPUT = SPELL(1976)
 END
+*-------------------------------------------- 561 subject_alternation_rule_order
+        X = 'b'
+        N = 3
+        X 'a' | 'b'                             :S(Y1)F(N1)
+Y1      OUTPUT = 'y1'                           :(T2)
+N1      OUTPUT = 'n1'
+T2
+L2      X 'a' | 'b'                             :S(Y2)F(N2)
+Y2      OUTPUT = 'y2'                           :(T3)
+N2      OUTPUT = 'n2'
+T3
+L3      N + 1 'a' | '4'                         :S(Y3)F(N3)
+Y3      OUTPUT = 'y3'                           :(T4)
+N3      OUTPUT = 'n3'
+T4
+L4      X 'q' | 'a' | 'b'                       :S(Y4)F(N4)
+Y4      OUTPUT = 'y4'                           :(T5)
+N4      OUTPUT = 'n4'
+T5      Y = 'cab'
+L5      Y 'a' | 'z' = 'Q'                       :F(N5)
+        OUTPUT = Y                              :(END)
+N5      OUTPUT = 'n5'
+END
+*------------------------------------------------- 562 subject_amp_undefined_029
+        X = 'b'
+L1      X 'a' & 'b'                             :S(Y1)F(N1)
+Y1      OUTPUT = 'y1'                           :(END)
+N1      OUTPUT = 'n1'
+END
+*--------------------------------------------------------- 563 subject_at_binary
+        DEFINE('F(A,B)')                       :(FE)
+F       F = A B                                 :(RETURN)
+FE      OPSYN('@','F',2)
+        'ab' @ 'cd' 'bc'                        :S(Y)F(N)
+Y       OUTPUT = 'yes'                          :(T2)
+N       OUTPUT = 'no'
+T2      X = 'ab' @ 'cd' 'q'
+        OUTPUT = X
+        N = 3
+        N * 2 '6'                               :S(Y2)F(N2)
+Y2      OUTPUT = 'yes2'                         :(END)
+N2      OUTPUT = 'no2'
+END

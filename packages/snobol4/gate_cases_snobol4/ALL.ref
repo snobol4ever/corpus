@@ -53433,3 +53433,31 @@ a
 b
 *------------ 560 test_gate_sno_captured_substring_compares_by_its_own_length__s
 ONE THOUSAND AND NINE HUNDRED AND SEVENTY-SIX
+*-------------------------------------------- 561 subject_alternation_rule_order
+y1
+y2
+y3
+y4
+cQb
+*------------------------------------------------- 562 subject_amp_undefined_029
+
+
+
+subject_amp_undefined_029.sno(2) : ERROR 029 -- undefined operator referenced
+
+
+
+
+
+in file              subject_amp_undefined_029.sno
+in line              2
+in statement         2
+stmts executed       2
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  11592
+memory left (bytes)  1036976
+*--------------------------------------------------------- 563 subject_at_binary
+yes
+abcdq
+yes2
