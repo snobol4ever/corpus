@@ -7,9 +7,10 @@ cd ..
 Class import/export:
 Generating code:
 cd idolcode.env
-icont -Sr500 -SF30 -Si1000  -c declarat vardecl constant constdcl body class method Table taque idTaque argList classFie
+icont -Sr500 -SF30 -Si1000  -c declarat vardecl constant constdcl body klass methud Table taque idTaque argList classFie
 cd ..
 icont -Sr500 -SF30 -Si1000 idol
+Idol exits after errors creating executable
 class argList : idTaque(public varg)
 method insert(s)
 method isvarg(s)
@@ -128,21 +129,7 @@ end
 procedure bodyinitialize()
   initial body__oprec := body__methods(body_read,body_write,body_delete,body_size,body_foreach)
 end
-class class : declaration(supers,methods,text,imethods,ifields,glob)
-method read(line,phase)
-method has_initially()
-method ispublic(fieldname)
-method foreachmethod()
-method foreachsuper()
-method foreachfield()
-method isvarg(s)
-method transitive_closure()
-method writedecl(f,s)
-method writespec(f)
-method writemethods()
-method write()
-method resolve()
-end
+<<out_files: idolcode.env\class was not written>>
 class classFields : argList(publics)
 method String(s)
 method foreachpublic()
@@ -213,344 +200,7 @@ procedure classFieldsinitially(self)
 #line 679 "idol.iol"
   self.punc := ","
 end
-procedure class_read(self,line,phase)
-#line 214 "idol.iol"
-    (__self1 := self).__methods.declaration.read(__self1.__state,line)
-    self.supers := idTaque(":")
-    (__self1 := self.supers).__methods.parse(__self1.__state,line[find(":",line)+1:find("(",line)] | "")
-    self.methods:= taque()
-    self.text   := body()
-    while line  := readln("wrap") do {
-      line ? {
-	tab(many(white))
-	if ="initially" then {
-	    (__self1 := self.text).__methods.read(__self1.__state)
-	    if phase=2 then return
-	    (__self1 := self.text).__methods.delete(__self1.__state)
-
-	    return
-	} else if ="method" then {
-	    decl := method(self.name)
-	    (__self1 := decl).__methods.read(__self1.__state,line,phase)
-	    (__self1 := self.methods).__methods.insert(__self1.__state,decl,(__self2 := decl).__methods.name(__self2.__state))
-	} else if ="end" then {
-
-	    return
-	} else if ="procedure" then {
-	    decl := method("")
-	    (__self1 := decl).__methods.read(__self1.__state,line,phase)
-	    /self.glob := []
-	    put(self.glob,decl)
-	} else if ="global" then {
-	    /self.glob := []
-	    put(self.glob,vardecl(line))
-	} else if ="record" then {
-	    /self.glob := []
-	    put(self.glob,declaration(line))
-	} else if upto(nonwhite) then {
-	    halt("class/read expected declaration on: ",line)
-	}
-      }
-    }
-    halt("class/read syntax error: eof inside a class definition")
-  end
-procedure class_has_initially(self)
-#line 258 "idol.iol"
-    return (__self1 := self.text).__methods.size(__self1.__state) > 0 
-  end
-procedure class_ispublic(self,fieldname)
-#line 261 "idol.iol"
-    if (__self1 := self.fields).__methods.ispublic(__self1.__state,fieldname) then return fieldname
-  end
-procedure class_foreachmethod(self)
-#line 264 "idol.iol"
-    suspend (__self1 := self.methods).__methods.foreach(__self1.__state) 
-  end
-procedure class_foreachsuper(self)
-#line 267 "idol.iol"
-    suspend (__self1 := self.supers).__methods.foreach(__self1.__state) 
-  end
-procedure class_foreachfield(self)
-#line 270 "idol.iol"
-    suspend (__self1 := self.fields).__methods.foreach(__self1.__state) 
-  end
-procedure class_isvarg(self,s)
-#line 273 "idol.iol"
-    if (__self1 := self.fields).__methods.isvarg(__self1.__state,s) then return s
-  end
-procedure class_transitive_closure(self)
-#line 276 "idol.iol"
-    count := (__self1 := self.supers).__methods.size(__self1.__state) 
-    while count > 0 do {
-	added := taque()
-	every sc := (__self1 := self.supers).__methods.foreach(__self1.__state) do { 
-	  if /(super := (__self1 := classes).__methods.lookup(__self1.__state,sc)) then
-	    halt("class/transitive_closure: couldn't find superclass ",sc)
-	  every supersuper := (__self1 := super).__methods.foreachsuper(__self1.__state) do {
-	    if / (__self1 := self.supers).__methods.lookup(__self1.__state,supersuper) &
-		 /(__self1 := added).__methods.lookup(__self1.__state,supersuper) then {
-	      (__self1 := added).__methods.insert(__self1.__state,supersuper)
-	    }
-	  }
-	}
-	count := (__self1 := added).__methods.size(__self1.__state) 
-	every (__self1 := self.supers).__methods.insert(__self1.__state,(__self2 := added).__methods.foreach(__self2.__state)) 
-    }
-  end
-procedure class_writedecl(self,f,s)
-#line 298 "idol.iol"
-    writes(f, s," ",self.name)
-    if s=="class" & ( *(supers := (__self1 := self.supers).__methods.String(__self1.__state)) > 0 ) then
-	    writes(f," : ",supers)
-    writes(f,"(")
-    rv := (__self1 := self.fields).__methods.String(__self1.__state,s)
-    if *rv > 0 then rv ||:= ","
-    if s~=="class" & *(\self.ifields)>0 then	{
-      every l := !self.ifields do rv ||:= l.ident || ","
-      if /(superclass := (__self1 := classes).__methods.lookup(__self1.__state,l.class)) then
-	  halt("class/resolve: couldn't find superclass ",sc)
-      if (__self1 := superclass).__methods.isvarg(__self1.__state,l.ident) then rv := rv[1:-1]||"[],"
-    }
-    writes(f,rv[1:-1])
-    write(f,,")")
-  end
-procedure class_writespec(self,f)
-#line 314 "idol.iol"
-    f := envopen(filename(self.name),"w")
-    (__self1 := self).__methods.writedecl(__self1.__state,f,"class")
-    every (__self2 := ((__self1 := self.methods).__methods.foreach(__self1.__state))).__methods.writedecl(__self2.__state,f,"method") 
-    if (__self1 := self).__methods.has_initially(__self1.__state) then write(f,"initially")
-    write(f,"end")
-    close(f)
-  end
-procedure class_writemethods(self)
-#line 327 "idol.iol"
-    f:= envopen(filename(self.name,".icn"),"w")
-    every (__self2 := ((__self1 := self.methods).__methods.foreach(__self1.__state))).__methods.write(__self2.__state,f,self.name) 
-
-    if \self.glob & *self.glob>0 then {
-	write(f,"#\n# globals declared within the class\n#")
-	every i := 1 to *self.glob do (__self1 := (self.glob[i])).__methods.write(__self1.__state,f,"")
-    }
-    close(f)
-  end
-procedure class_write(self)
-#line 341 "idol.iol"
-    f:= envopen(filename(self.name,".icn"),"a")
-
-
-
-    if /self.ifields then (__self1 := self).__methods.resolve(__self1.__state)
-
-
-
-
-    writes(f,"record ",self.name,"__state(__state,__methods")
-    rv := ","
-    rv ||:= (__self1 := self.fields).__methods.idTaque.String(__self1.__state)
-    if rv[-1] ~== "," then rv ||:= ","
-    every s := (!self.ifields).ident do rv ||:= s || ","
-    write(f,rv[1:-1],")")
-
-
-
-
-    writes(f,"record ",self.name,"__methods(")
-    rv := ""
-
-    every s := (((__self2 := ((__self1 := self.methods).__methods.foreach(__self1.__state))).__methods.name(__self2.__state))	| 
-		(__self1 := self.fields).__methods.foreachpublic(__self1.__state)	|
-		(!self.imethods).ident		|
-		(__self1 := self.supers).__methods.foreach(__self1.__state)) 
-	do rv ||:= s || ","
-
-    if *rv>0 then rv[-1] := ""
-    write(f,rv,")")
-
-
-
-
-
-    writes(f,"global ",self.name,"__oprec")
-    every writes(f,", ", (__self1 := self.supers).__methods.foreach(__self1.__state),"__oprec") 
-    write(f)
-
-
-
-
-
-    (__self1 := self).__methods.writedecl(__self1.__state,f,"procedure")
-    write(f,"local self,clone")
-
-
-
-
-    write(f,"initial {\n",
-	    "  if /",self.name,"__oprec then ",self.name,"initialize()")
-    if (__self1 := self.supers).__methods.size(__self1.__state) > 0 then 
-	every (super <- (__self1 := self.supers).__methods.foreach(__self1.__state)) ~== self.name do 
-	    write(f,"  if /",super,"__oprec then ",super,"initialize()\n",
-		    "  ",self.name,"__oprec.",super," := ", super,"__oprec")
-    write(f,"  }")
-
-
-
-
-    writes(f,"  self := ",self.name,"__state(&null,",self.name,"__oprec")
-    every writes(f,",",(__self1 := self.fields).__methods.foreach(__self1.__state)) 
-    if \self.ifields then every writes(f,",",(!self.ifields).ident)
-    write(f,")\n  self.__state := self")
-
-
-
-
-    if (__self1 := self.text).__methods.size(__self1.__state) > 0 then write(f,"  ",self.name,"initially(self)") 
-
-
-
-
-    if (__self1 := self.supers).__methods.size(__self1.__state) > 0 then { 
-	every (super <- (__self1 := self.supers).__methods.foreach(__self1.__state)) ~== self.name do { 
-	    if (__self2 := ((__self1 := classes).__methods.lookup(__self1.__state,super))).__methods.has_initially(__self2.__state) then {
-		if /madeclone := 1 then {
-		    write(f,"  clone := ",self.name,"__state()\n",
-			"  clone.__state := clone\n",
-			"  clone.__methods := ",self.name,"__oprec")
-		}
-		write(f,"  # inherited initialization from class ",super)
-		write(f,"    every i := 2 to *self do clone[i] := self[i]\n",
-			"    ",super,"initially(clone)")
-		every l := !self.ifields do {
-		    if l.class == super then
-			write(f,"    self.",l.ident," := clone.",l.ident)
-		}
-	    }
-	}
-    }
-
-
-
-
-
-
-    write(f,"  return idol_object(self,",self.name,"__oprec)\n",
-	    "end\n")
-
-
-
-
-    write(f,"procedure ",self.name,"initialize()")
-    writes(f,"  initial ",self.name,"__oprec := ",self.name,"__methods")
-    rv := "("
-    every s := (__self2 := ((__self1 := self.methods).__methods.foreach(__self1.__state))).__methods.name(__self2.__state) do { 
-      if *rv>1 then rv ||:= ","
-      rv ||:= self.name||"_"||s
-    }
-    every me := (__self1 := self.fields).__methods.foreachpublic(__self1.__state) do {
-      if *rv>1 then rv ||:= ","
-      rv ||:= self.name||"_"||me
-    }
-    every l := !self.imethods do {
-      if *rv>1 then rv ||:= ","
-      rv ||:= l.class||"_"||l.ident
-    }
-    write(f,rv,")\n","end")
-
-
-
-    if (__self1 := self).__methods.has_initially(__self1.__state) then {
-	write(f,"procedure ",self.name,"initially(self)")
-	(__self1 := self.text).__methods.write(__self1.__state,f)
-	write(f,"end")
-    }
-
-
-
-
-    every me := (__self1 := self.fields).__methods.foreachpublic(__self1.__state) do {
-      write(f,"procedure ",self.name,"_",me,"(self)")
-      if \strict then {
-	write(f,"  if type(self.",me,") == ",
-		"(\"list\"|\"table\"|\"set\"|\"record\") then\n",
-		"    runerr(501,\"idol: scalar type expected\")")
-	}
-      write(f,"  return .(self.",me,")")
-      write(f,"end")
-      write(f)
-    }
-
-    close(f)
-
-  end
-procedure class_resolve(self)
-#line 492 "idol.iol"
-
-
-
-    self.imethods := []
-    self.ifields := []
-    ipublics := []
-    addedfields := table()
-    addedmethods := table()
-    every sc := (__self1 := self.supers).__methods.foreach(__self1.__state) do { 
-	if /(superclass := (__self1 := classes).__methods.lookup(__self1.__state,sc)) then
-	    halt("class/resolve: couldn't find superclass ",sc)
-	every superclassfield := (__self1 := superclass).__methods.foreachfield(__self1.__state) do {
-	    if /(__self1 := self.fields).__methods.lookup(__self1.__state,superclassfield) &
-	       /addedfields[superclassfield] then {
-		addedfields[superclassfield] := superclassfield
-		put ( self.ifields , classident(sc,superclassfield) )
-		if (__self1 := superclass).__methods.ispublic(__self1.__state,superclassfield) then
-		    put( ipublics, classident(sc,superclassfield) )
-	    } else if \strict then {
-		warn("class/resolve: '",sc,"' field '",superclassfield,
-		     "' is redeclared in subclass ",self.name)
-	    }
-	}
-	every superclassmethod := (__self2 := ((__self1 := superclass).__methods.foreachmethod(__self1.__state))).__methods.name(__self2.__state) do {
-	    if /(__self1 := self.methods).__methods.lookup(__self1.__state,superclassmethod) &
-	       /addedmethods[superclassmethod] then {
-		addedmethods[superclassmethod] := superclassmethod
-		put ( self.imethods, classident(sc,superclassmethod) )
-	    }
-	}
-	every public := (!ipublics) do {
-	    if public.class == sc then
-		put (self.imethods, classident(sc,public.ident))
-	}
-    }
-  end
-#
-# globals declared within the class
-#
-record classident(class,ident)
-record class__state(__state,__methods,supers,methods,text,imethods,ifields,glob,name,fields,tag)
-record class__methods(read,has_initially,ispublic,foreachmethod,foreachsuper,foreachfield,isvarg,transitive_closure,writedecl,writespec,writemethods,write,resolve,String,name,declaration)
-global class__oprec, declaration__oprec
-procedure class(supers,methods,text,imethods,ifields,glob,name,fields,tag)
-local self,clone
-initial {
-  if /class__oprec then classinitialize()
-  if /declaration__oprec then declarationinitialize()
-  class__oprec.declaration := declaration__oprec
-  }
-  self := class__state(&null,class__oprec,supers,methods,text,imethods,ifields,glob,name,fields,tag)
-  self.__state := self
-  clone := class__state()
-  clone.__state := clone
-  clone.__methods := class__oprec
-  # inherited initialization from class declaration
-    every i := 2 to *self do clone[i] := self[i]
-    declarationinitially(clone)
-    self.name := clone.name
-    self.fields := clone.fields
-    self.tag := clone.tag
-  return idol_object(self,class__oprec)
-end
-
-procedure classinitialize()
-  initial class__oprec := class__methods(class_read,class_has_initially,class_ispublic,class_foreachmethod,class_foreachsuper,class_foreachfield,class_isvarg,class_transitive_closure,class_writedecl,class_writespec,class_writemethods,class_write,class_resolve,declaration_String,declaration_name)
-end
+<<out_files: idolcode.env\class.icn was not written>>
 class constant(t)
 method expand(s)
 method foreach()
@@ -753,66 +403,8 @@ procedure idTaqueinitialize()
   initial idTaque__oprec := idTaque__methods(idTaque_parse,idTaque_String,taque_insert,taque_foreach,taque_insert_t,taque_foreach_t,Table_size,Table_lookup)
 end
 record idol_object(__state,__methods)
-class method : declaration(class,text)
-method read(line,phase)
-method writedecl(f,s)
-method write(f)
-end
-procedure method_read(self,line,phase)
-#line 535 "idol.iol"
-    (__self1 := self).__methods.declaration.read(__self1.__state,line)
-    self.text := body()
-    if phase = 1 then
-      (__self1 := self.text).__methods.read(__self1.__state)
-  end
-procedure method_writedecl(self,f,s)
-#line 541 "idol.iol"
-    decl := (__self1 := self).__methods.String(__self1.__state)
-    if s == "method" then decl[1:upto(white,decl)] := "method"
-    else {
-	decl[1:upto(white,decl)] := "procedure"
-	if *(self.class)>0 then {
-	    decl[upto(white,decl)] ||:= self.class||"_"
-	    i := find("(",decl)
-	    decl[i] ||:= "self" || (((decl[i+1] ~== ")"), ",") | "")
-	}
-    }
-    write(f,decl)
-  end
-procedure method_write(self,f)
-#line 554 "idol.iol"
-    if self.name ~== "initially" then
-	(__self1 := self).__methods.writedecl(__self1.__state,f,"procedure")
-    (__self1 := self.text).__methods.write(__self1.__state,f)
-    self.text := &null
-  end
-record method__state(__state,__methods,class,text,name,fields,tag)
-record method__methods(read,writedecl,write,String,name,declaration)
-global method__oprec, declaration__oprec
-procedure method(class,text,name,fields,tag)
-local self,clone
-initial {
-  if /method__oprec then methodinitialize()
-  if /declaration__oprec then declarationinitialize()
-  method__oprec.declaration := declaration__oprec
-  }
-  self := method__state(&null,method__oprec,class,text,name,fields,tag)
-  self.__state := self
-  clone := method__state()
-  clone.__state := clone
-  clone.__methods := method__oprec
-  # inherited initialization from class declaration
-    every i := 2 to *self do clone[i] := self[i]
-    declarationinitially(clone)
-    self.name := clone.name
-    self.fields := clone.fields
-    self.tag := clone.tag
-  return idol_object(self,method__oprec)
-end
-
-procedure methodinitialize()
-  initial method__oprec := method__methods(method_read,method_writedecl,method_write,declaration_String,declaration_name)
-end
+<<out_files: idolcode.env\method was not written>>
+<<out_files: idolcode.env\method.icn was not written>>
 class Table(t)
 method size()
 method insert(x,key)
@@ -974,7 +566,7 @@ procedure readinput(name,phase,ct2)
 	line ? {
 	    tab(many(white))
 	    if ="class" then {
-		decl := class()
+		decl := klass()
 		(__self1 := decl).__methods.read(__self1.__state,line,phase)
 		if phase=1 then {
 		    (__self1 := decl).__methods.writemethods(__self1.__state)
@@ -983,7 +575,7 @@ procedure readinput(name,phase,ct2)
 	    }
 	    else if ="procedure" then {
 		if comp = 0 then comp := 1
-		decl := method("")
+		decl := methud("")
 		(__self1 := decl).__methods.read(__self1.__state,line,phase)
 		(__self1 := decl).__methods.write(__self1.__state,fout,"")
 		}
@@ -1145,8 +737,8 @@ link "idolcode.env\\vardecl"
 link "idolcode.env\\constant"
 link "idolcode.env\\constdcl"
 link "idolcode.env\\body"
-link "idolcode.env\\class"
-link "idolcode.env\\method"
+link "idolcode.env\\klass"
+link "idolcode.env\\methud"
 link "idolcode.env\\Table"
 link "idolcode.env\\taque"
 link "idolcode.env\\idTaque"
@@ -1157,6 +749,6 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c i_object
 cd ..
 cd idolcode.env
-icont -Sr500 -SF30 -Si1000  -c declarat vardecl constant constdcl body class method Table taque idTaque argList classFie
+icont -Sr500 -SF30 -Si1000  -c declarat vardecl constant constdcl body klass methud Table taque idTaque argList classFie
 cd ..
 icont -Sr500 -SF30 -Si1000 idol

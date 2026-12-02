@@ -7,6 +7,7 @@ cd ..
 Class import/export:
 Generating code:
 icont -Sr500 -SF30 -Si1000 main
+Idol exits after errors creating executable
 record idol_object(__state,__methods)
 mkdir idolcode.env
 cd idolcode.env
@@ -24,4 +25,3 @@ procedure main()
   write("getting ",(__self1 := mydeque).__methods.get(__self1.__state)," popping ",(__self2 := mydeque).__methods.pop(__self2.__state))
 end
 link "idolcode.env\\i_object"
-

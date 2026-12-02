@@ -6,6 +6,7 @@ cd ..
 	sinvktst.iol
 Class import/export:
 	idolcode.env\strinvok
+"idolcode.env\strinvok", line 0: Idol/Couldn't open file idolcode.env\strinvok for mode r
 record idol_object(__state,__methods)
 class sinvbuffer : strinvokable()
 method forward_char()

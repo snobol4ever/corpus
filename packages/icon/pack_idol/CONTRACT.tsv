@@ -1,1 +1,3 @@
 ipath	.	the Idol translator idolboot.icn and the MS-DOS system file msdos.icn, which every run_NAME.icn links, sit beside the drivers at the package root
+oracle	unicon	the witness cuts under unicon: the refs of this pack are cut from the Unicon translator (skill unicon, one oracle)
+unmarked_compile_args	--dialect=unicon	the pack's Idol programs carry no Unicon marker and are Unicon by their contract (skill unicon, CTO-473)

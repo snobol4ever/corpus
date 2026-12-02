@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c ictester
 cd ..
 icont -Sr500 -SF30 -Si1000 ictest
+Idol exits after errors creating executable
 procedure main()
 #line 7 "ictest.iol"
   x := ictester()

@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c autotest
 cd ..
 icont -Sr500 -SF30 -Si1000 autoparn
+Idol exits after errors creating executable
 procedure main()
 #line 12 "autoparn.iol"
   x := autotest()

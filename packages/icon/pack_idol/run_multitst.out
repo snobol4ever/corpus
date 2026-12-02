@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c multitst
 cd ..
 icont -Sr500 -SF30 -Si1000 multitst
+Idol exits after errors creating executable
 record idol_object(__state,__methods)
 class multitst(a,b,c,d,e,f,g,h 		,i,j,k)
 method writemsg(x,y,z)

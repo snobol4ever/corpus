@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c Sequence
 cd ..
 icont -Sr500 -SF30 -Si1000 sequence
+Idol exits after errors creating executable
 record idol_object(__state,__methods)
 class Sequence(bounds,indices)
 method max(i)
