@@ -204,3 +204,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 203,variables,variables.sno,rosetta-snobol4__variables,rosetta-snobol4,4,1,131072,4096,60,,
 204,variables_driver,variables_driver.sno,rosetta-snobol4__variables_driver,rosetta-snobol4,4,0,131072,4096,60,,1
 205,zero-to-the-zero-power,zero-to-the-zero-power.sno,rosetta-snobol4__zero-to-the-zero-power,rosetta-snobol4,2,231,131072,4096,60,,
+206,execute-a-markov-algorithm,execute-a-markov-algorithm.sno,rosetta-snobol4__execute-a-markov-algorithm,rosetta-snobol4,128,0,131072,4096,60,,

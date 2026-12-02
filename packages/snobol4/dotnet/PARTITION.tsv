@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=2875 features=43 ubiquitous=1(package) distinctive=42 core=30 clusters=191 chunks=29 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,45
+# shape: entries=2875 features=43 ubiquitous=1(package) distinctive=42 core=30 clusters=192 chunks=29 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,45
 entry	part	cluster	shells
 1brc	chunk:23	feat:REM	CONVERT DEFINE LEN REM SIZE TABLE TRIM arith cond_assign keyword_ref
 SourceLines001	chunk:28	family:SourceLines	
@@ -718,7 +718,6 @@ CorpusRef_Csnobol4Suite__TEST_Csnobol4_atn	core	core	ARBNO ARRAY BREAK CODE CONV
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_case1	chunk:15	feat:DEFINE	DEFINE keyword_ref
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_conv2	chunk:18	feat:CONVERT	CONVERT
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_crlf	chunk:01	feat:want_rc	want_rc
-CorpusRef_Csnobol4Suite__TEST_Csnobol4_diag1	chunk:23	feat:capture_plus_defer	alternation arith capture_plus_defer cond_assign deferred_eval
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_hide	chunk:15	feat:keyword_ref	keyword_ref
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_labelcode	chunk:28	family:CorpusRef_CsnobolSuite__TEST_Csnobol_labelcode	
 CorpusRef_Csnobol4Suite__TEST_Csnobol4_lexcmp	chunk:26	feat:APPLY	APPLY DATATYPE DEFINE goto_fail goto_success
@@ -1232,7 +1231,7 @@ ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__28	chunk:24	feat:deferred_eval	deferred_eval keyword_ref
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__29	chunk:24	feat:deferred_eval	deferred_eval keyword_ref
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__3	chunk:11	feat:ARRAY	ARRAY keyword_ref
-ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__30	chunk:25	feat:deferred_eval	deferred_eval keyword_ref
+ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__30	chunk:24	feat:deferred_eval	deferred_eval keyword_ref
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__4	chunk:11	feat:ARRAY	ARRAY keyword_ref
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__5	chunk:11	feat:ARRAY	ARRAY keyword_ref
 ExitFunction__TEST_ExitFunction_a_second_argument_that_is_no_string_is_error_288__6	chunk:11	feat:ARRAY	ARRAY keyword_ref
@@ -1292,7 +1291,7 @@ Fence__TEST_Abort_004	chunk:25	feat:FENCE	FENCE dump goto_success
 Fence__TEST_Abort_005	chunk:25	feat:FENCE	FENCE dump goto_success
 Fence__TEST_Abort_006	chunk:25	feat:FENCE	FENCE dump goto_success
 Fence__TEST_Fence_007_nullary_blocks_backtrack	chunk:25	feat:FENCE	FENCE dump goto_success keyword_ref
-Fence__TEST_Fence_008_unary_inner_match	chunk:26	feat:FENCE	FENCE cond_assign dump goto_success keyword_ref
+Fence__TEST_Fence_008_unary_inner_match	chunk:25	feat:FENCE	FENCE cond_assign dump goto_success keyword_ref
 Fence__TEST_Fence_function_backup_passes_through_and_the_scan_goes_on	chunk:26	feat:FENCE	FENCE RPOS alternation dump goto_success
 Fence__TEST_Fence_function_backup_passes_through_and_the_scan_goes_on__2	chunk:26	feat:FENCE	FENCE LEN RPOS alternation dump goto_success
 Fence__TEST_Fence_function_backup_passes_through_and_the_scan_goes_on__3	chunk:26	feat:FENCE	FENCE LEN RPOS alternation dump goto_success keyword_ref
@@ -1345,7 +1344,7 @@ GtnumEdges__TEST_GtnumEdges_a_real_that_truncates_to_2_to_the_31_fails	chunk:18	
 GtnumEdges__TEST_GtnumEdges_digits_and_a_nul_are_no_integer	chunk:18	feat:CONVERT	CONVERT arith keyword_ref
 HostIdentity__TEST_HostIdentity_has_three_fields_none_empty	chunk:08	feat:dump	dump
 HostStorageAndEnvironment__TEST_HostStorageAndEnvironment_host_4_of_the_null_string_is_error_254	chunk:16	feat:keyword_ref	dump keyword_ref
-HostStorageAndEnvironment__TEST_HostStorageAndEnvironment_the_heap_base_is_positive_and_below_its_top	chunk:29	family:HostStorageAndEnvironment__TEST_HostStorageAndEnvironment_the_heap_base_is_positive_and_below_its_top	
+HostStorageAndEnvironment__TEST_HostStorageAndEnvironment_the_heap_base_is_positive_and_below_its_top	chunk:28	family:HostStorageAndEnvironment__TEST_HostStorageAndEnvironment_the_heap_base_is_positive_and_below_its_top	
 Ident__TEST_Ident_AnyPattern	chunk:19	feat:ANY	ANY dump goto_success
 Ident__TEST_Ident_ArbNoPattern	chunk:26	feat:ARBNO	ANY ARBNO dump goto_success
 Ident__TEST_Ident_Array_Array	chunk:11	feat:ARRAY	ARRAY dump goto_success
@@ -1800,7 +1799,7 @@ NoEndLast__TEST_NoEndLast_an_error_found_at_the_end_of_the_last_card_is_not_repo
 NoEndLast__TEST_NoEndLast_the_missing_end_is_reported_after_the_errors	chunk:02	feat:want_rc	want_rc
 NoExecute__TEST_NoExecute_control_compiles_and_does_not_run	chunk:02	feat:want_rc	want_rc
 NoExecute__TEST_NoExecute_control_compiles_and_does_not_run__2	chunk:02	feat:want_rc	want_rc
-NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins	chunk:28	family:NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins	
+NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins	chunk:27	family:NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins	
 NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins__2	chunk:28	family:NoExecute__TEST_NoExecute_the_last_of_execute_and_noexecute_wins	
 NonStringValues__TEST_NonStringValues_data_in_string_contexts	core	core	ANY APPLY ARRAY BREAK DUPL LEN REPLACE SIZE SPAN TAB TABLE TRIM deferred_eval goto_success keyword_ref
 NotAny__TEST_NotAny_001	chunk:26	feat:NOTANY	NOTANY cond_assign dump goto_success keyword_ref
@@ -1975,7 +1974,7 @@ RemoveLine__Numbers001	chunk:23	feat:SPAN	SPAN alternation cond_assign dump
 RemoveLine__RemoveLine001	chunk:25	feat:BREAK	BREAK LEN cond_assign dump goto_fail
 RemoveLine__RemoveLine002	chunk:23	feat:REM	BREAK LEN REM alternation cond_assign dump goto_fail
 RemoveLine__Word001	chunk:23	feat:SPAN	SPAN cond_assign dump goto_fail
-RemoveLine__Word002	chunk:24	feat:SPAN	BREAK SPAN cond_assign dump goto_fail
+RemoveLine__Word002	chunk:23	feat:SPAN	BREAK SPAN cond_assign dump goto_fail
 RemoveLine__Word003	chunk:24	feat:SPAN	BREAK SPAN alternation cond_assign dump goto_fail
 RemoveLine__Word004	chunk:24	feat:SPAN	BREAK SPAN alternation cond_assign dump goto_fail
 ReplaceIntoOutput__TEST_ReplaceIntoOutput_a_match_that_fails_writes_nothing_and_output_goes_on	chunk:29	family:ReplaceIntoOutput__TEST_ReplaceIntoOutput_a_match_that_fails_writes_nothing_and_output_goes_on	
@@ -2317,7 +2316,7 @@ StringAcrossContinuation__TEST_StringAcrossContinuation_a_double_quote_is_the_sa
 StringAcrossContinuation__TEST_StringAcrossContinuation_a_string_closed_on_its_line_goes_on	chunk:29	family:StringAcrossContinuation__TEST_StringAcrossContinuation_a_string_closed_on_its_line_goes_on	
 StringAcrossContinuation__TEST_StringAcrossContinuation_a_string_open_at_the_end_of_a_line_is_232	chunk:02	feat:want_rc	want_rc
 StringAcrossContinuation__TEST_StringAcrossContinuation_the_quote_in_the_second_line_is_232_at_its_own_column	chunk:02	feat:want_rc	want_rc
-SubjectOfALowOperator__TEST_A_blank_after_a_period_ends_the_subject	chunk:27	feat:cond_assign	cond_assign
+SubjectOfALowOperator__TEST_A_blank_after_a_period_ends_the_subject	chunk:26	feat:cond_assign	cond_assign
 SubjectOfALowOperator__TEST_A_blank_after_a_pipe_is_a_concatenation	chunk:21	feat:OPSYN	DEFINE OPSYN alternation dump goto_success
 SubjectOfALowOperator__TEST_A_blank_after_an_ampersand_is_a_concatenation	chunk:21	feat:OPSYN	DEFINE OPSYN dump goto_success
 SubjectOfALowOperator__TEST_A_blank_before_a_pipe_ends_the_subject	chunk:21	feat:OPSYN	DEFINE OPSYN alternation dump goto_success
@@ -2877,3 +2876,4 @@ PatternHistory__TEST_PatternHistory_an_arbno_of_conditional_assignments_past_the
 PatternHistory__TEST_PatternHistory_an_arbno_of_conditional_assignments_within_the_stack_matches	chunk:26	feat:ARBNO	ARBNO DUPL LEN POS RPOS SIZE cond_assign goto_fail
 PatternHistory__TEST_PatternHistory_an_arbno_with_no_conditional_assignment_keeps_no_history	core	core	ARBNO DUPL FENCE LEN POS RPOS SIZE fence_guarded_fail goto_fail
 PatternHistory__TEST_PatternHistory_arb_with_a_conditional_assignment_past_the_stack_is_246	chunk:25	feat:ARB	ARB ARBNO DUPL POS RPOS SIZE cond_assign goto_fail
+chap7	chunk:29	family:chap	
