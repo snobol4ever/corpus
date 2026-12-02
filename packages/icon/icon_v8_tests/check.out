@@ -86,10 +86,10 @@ f := open("foo.baz","w") ----> file(foo.baz)
 write(f,"hello world") ----> "hello world"
 close(f) ----> file(foo.baz)
 &ascii
-"14:10:35"
+"01:48:12"
 &cset
-"2026/11/17"
-"Tuesday, November 17, 2026  2:10 pm"
+"2026/12/02"
+"Wednesday, December 2, 2026  1:48 am"
 &errout
 failed
 "socrates"
@@ -101,14 +101,14 @@ failed
 1
 0
 ""
-0
+8
 &ucase
-"Icon Version 9.5.25a, September 7, 2025"
+"Unicon Version 13.3.  September 06, 2026"
 System("rm foo.baz") ----> 0
 1
 0
 8 check.icn
 0
-256
+1
 hello world
 0
