@@ -64980,7 +64980,6 @@ END
 ```
 
 ```stdout
-f307b f307b
 
 
 
@@ -64994,11 +64993,11 @@ ced real overflow
 in file              test_spitbol_rules_1119__a-failed-compile-in-a-function-leaves-a-functions-errors-failing.sno
 in line              4
 in statement         4
-stmts executed       12
+stmts executed       6
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  17240
-memory left (bytes)  1031328
+memory used (bytes)  12568
+memory left (bytes)  1036000
 
 ```
 

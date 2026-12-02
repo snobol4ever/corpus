@@ -1,6 +1,24 @@
 
 
 
+LOG.lss(29) : ERROR 307 -- ln produced real overflow
+
+
+
+
+
+in file              LOG.lss
+in line              29
+in statement         28
+stmts executed       33
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  29552
+memory left (bytes)  1019016
+
+
+
+
 dump of natural variables
 
 BAL = PATTERN
@@ -19,21 +37,21 @@ dump of keyword values
 &ERRTEXT = 'ln produced real overflow'
 &ERRTYPE = 307
 &FILE = 'LOG.lss'
-&FNCLEVEL = 0
+&FNCLEVEL = 1
 &FTRACE = 0
 &FULLSCAN = 1
 &INPUT = 1
 &LASTFILE = 'LOG.lss'
-&LASTLINE = 25
-&LASTNO = 23
-&LINE = 27
+&LASTLINE = 24
+&LASTNO = 22
+&LINE = 29
 &MAXLNGTH = 16777216
 &OUTPUT = 1
 &PROFILE = 0
 &RTNTYPE = 'RETURN'
-&STCOUNT = 38
+&STCOUNT = 33
 &STLIMIT = 2147483647
-&STNO = 25
+&STNO = 28
 &TRACE = 0
 &TRIM = 1
 
