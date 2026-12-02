@@ -7,6 +7,7 @@ cd ..
 Class import/export:
 Generating code:
 icont -Sr500 -SF30 -Si1000 lbltest
+Idol exits after errors creating executable
 record idol_object(__state,__methods)
 mkdir idolcode.env
 cd idolcode.env
@@ -19,4 +20,3 @@ procedure main()
   every i := 1 to 10 do write((__self1 := label).__methods.activate(__self1.__state)) 
 end
 link "idolcode.env\\i_object"
-

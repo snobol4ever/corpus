@@ -7,6 +7,7 @@ cd ..
 Class import/export:
 Generating code:
 icont -Sr500 -SF30 -Si1000 globtest
+Idol exits after errors creating executable
 global here, 	are, 	some, 	globals
 procedure main()
 #line 6 "globtest.iol"

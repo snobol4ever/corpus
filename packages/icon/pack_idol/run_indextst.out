@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c indextst
 cd ..
 icont -Sr500 -SF30 -Si1000 indextst
+Idol exits after errors creating executable
 class indextst()
 method index(y)
 end

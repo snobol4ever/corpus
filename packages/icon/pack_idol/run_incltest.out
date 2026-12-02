@@ -8,6 +8,7 @@ cd ..
 Class import/export:
 Generating code:
 icont -Sr500 -SF30 -Si1000 incltest
+Idol exits after errors creating executable
 record idol_object(__state,__methods)
 mkdir idolcode.env
 cd idolcode.env
@@ -19,4 +20,3 @@ procedure main()
   write("E_Tick ",".")
 end
 link "idolcode.env\\i_object"
-

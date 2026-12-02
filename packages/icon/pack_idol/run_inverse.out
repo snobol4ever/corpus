@@ -6,6 +6,7 @@ cd ..
 	inverse.iol
 Class import/export:
 	idolcode.env\fraction
+"idolcode.env\fraction", line 0: Idol/Couldn't open file idolcode.env\fraction for mode r
 class inverse : fraction(d)
 initially
 end

@@ -7,6 +7,7 @@ cd ..
 Class import/export:
 Generating code:
 icont -Sr500 -SF30 -Si1000 buftest
+Idol exits after errors creating executable
 procedure main(args)
 #line 3 "buftest.iol"
   if *args=0 then stop("usage: buftest cp file1 file2")

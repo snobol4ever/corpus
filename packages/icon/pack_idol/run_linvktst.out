@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c abang bbang
 cd ..
 icont -Sr500 -SF30 -Si1000 linvktst
+Idol exits after errors creating executable
 class abang()
 method a(args[])
 end

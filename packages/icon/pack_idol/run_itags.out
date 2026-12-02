@@ -10,6 +10,7 @@ cd idolcode.env
 icont -Sr500 -SF30 -Si1000  -c function proc rec program class_ methods
 cd ..
 icont -Sr500 -SF30 -Si1000 itags
+Idol exits after errors creating executable
 class class_ : functions(public name,lineno,parent,meth,paramtype)
 method myfile()
 method addmethod(methname,lineno)
