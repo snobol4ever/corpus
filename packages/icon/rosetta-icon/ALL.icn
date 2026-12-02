@@ -14366,3 +14366,1029 @@ procedure nextIndices(n, x)
            then if x[2] = n then [x[1]+1, x[2]] else [max(1, x[1]-1), x[2]+1]
            else if x[1] = n then [x[1], x[2]+1] else [x[1]+1, max(1, x[2]-1)];
 end
+#----------------------------------------------------- 610 anonymous-recursion-2
+procedure fib(n)
+   local  source, i;
+   if type(n) == "integer" & n >= 0 then
+      return n @ makeProc {{
+         i := @(source := &source);
+         if i = (0|1) then i@source;
+         ((i-1)@makeProc(^&current) + (i-2)@makeProc(^&current)) @ source
+         }};
+end
+#------------------------------------------------------ 611 arithmetic-complex-2
+link complex                            # for complex number support
+
+procedure SetupComplex()                #: used to setup safe complex
+COMPLEX();				#  replace complex record constructor	
+SetupComplex := 1;                       #  never call here again
+return;
+end
+
+procedure COMPLEX(rpart,ipart)          #: new safe record constructor and coercion
+initial complex :=: COMPLEX;             # get in front of record constructor
+return if /ipart & (type(rpart) == "complex")
+   then rpart                           #                  already complex
+   else COMPLEX( real(\rpart | 0.0), real(\ipart|0) );    # create a new complex number
+end
+
+procedure cpxneg(z)                     #: negate z
+   z := complex(z);                      # coerce
+   return complex( -z.rpart, -z.ipart);
+end
+
+procedure cpxinv(z)                     #: inverse of z
+   local denom;
+   z := complex(z);                      # coerce
+
+   denom := z.rpart ^ 2 + z.ipart ^ 2;
+   return complex(z.rpart / denom, z.ipart / denom);
+end
+#----------------------------------------------------- 612 arithmetic-rational-2
+procedure verifyrat(p,r1,r2)  #: verification tests for rational procedures
+return write("Testing ",p,"( ",rat2str(r1),", ",rat2str(\r2) | &null," ) ==> ","returned " || rat2str(p(r1,r2)) | "failed");
+end
+
+procedure makerat(x)          #: make rational (from integer, real, or strings)
+local n,d;
+static c;
+initial c := &digits++'+-';
+
+   return case type(x) of {
+             "real"    : real2rat(x);
+             "integer" : ratred(rational(x,1,1));
+             "string"  : if x ? ( n := integer(tab(many(c))), ="/", d := integer(tab(many(c))), pos(0)) then
+                            ratred(rational(n,d,1))
+                         else
+                            makerat(numeric(x))
+          };
+end
+
+procedure absrat(r1)          #: abs(rational)
+   r1 := ratred(r1);
+   r1.sign := 1;
+   return r1;
+end
+
+invocable all                 #  for string invocation
+
+procedure xoprat(op,r1,r2)    #: support procedure for binary operations that cross denominators
+   local numer, denom, div;
+
+   r1 := ratred(r1);
+   r2 := ratred(r2);
+
+   return if op(r1.numer * r2.denom,r2.numer * r1.denom) then r2;   # return right argument on success
+end
+
+procedure eqrat(r1,r2)        #: rational r1 = r2
+return xoprat("=",r1,r2);
+end
+
+procedure nerat(r1,r2)        #: rational r1 ~= r2
+return xoprat("~=",r1,r2);
+end
+
+procedure ltrat(r1,r2)        #: rational r1 < r2
+return xoprat("<",r1,r2);
+end
+
+procedure lerat(r1,r2)        #: rational r1 <= r2
+return xoprat("<=",r1,r2);
+end
+
+procedure gerat(r1,r2)        #: rational r1 >= r2
+return xoprat(">=",r1,r2);
+end
+
+procedure gtrat(r1,r2)        #: rational r1 > r2
+return xoprat(">",r1,r2);
+end
+
+link rational
+#---------------------------------------------- 613 averages-pythagorean-means-2
+procedure amean(L[])		#: arithmetic mean
+   local m;
+   if *L = 0 then fail;
+   m := 0.0;
+   every m +:= !L;
+   return m / *L;
+end
+
+procedure gmean(L[])		#: geometric mean
+   local m;
+   if *L = 0 then fail;
+   m := 1.0;
+   every m *:= !L;
+   m := abs(m);
+   if m > 0.0 then
+      return exp (log(m) / *L)
+   else
+      fail;
+end
+
+procedure hmean(L[])		#: harmonic mean
+   local m, r;
+   if *L = 0 then fail;
+   m := 0.0;
+   every r := !L do {
+      if r = 0.0 then fail
+      else m +:= 1.0 / r
+      };
+   return *L / m;
+end
+#----------------------------------------------- 614 averages-root-mean-square-2
+procedure qmean(L[])             #: quadratic mean
+   local m;
+   if *L = 0 then fail;
+   every (m := 0.0) +:= !L^2;
+   return sqrt(m / *L);
+end
+#------------------------------------------------------------ 615 best-shuffle-1
+# every !t :=: ?t    # Uncomment to get a random best shuffling
+#----------------------------------------------------------- 616 binary-search-1
+procedure binsearch(A, target)
+    if *A = 0 then fail;
+    mid := *A/2 + 1;
+    if target > A[mid] then {
+        return mid + binsearch(A[(mid+1):0], target)
+        }
+    else if target < A[mid] then {
+        return binsearch(A[1+:(mid-1)], target)
+        };
+    return mid;
+end
+#---------------------------------------------------------- 617 binary-strings-2
+procedure replace(s1, s2, s3)		#: string replacement
+   local result, i;
+
+   result := "";
+   i := *s2;
+   if i = 0 then fail;			# would loop on empty string
+
+   s1 ? {
+      while result ||:= tab(find(s2)) do {
+         result ||:= s3;
+         move(i)
+         };
+      return result || tab(0)
+      };
+
+end
+#-------------------------------------------------------------------- 618 bitmap
+procedure makebitmap(width,height)
+   return open("bitmap", "g", "canvas=hidden",
+             "size="||width||","||height);
+end
+procedure fillimage(w,color)
+   Fg(w,color);
+   FillRectangle(w);
+end
+procedure setpixel(w,x,y,color)
+   Fg(w,color);
+   DrawPixel(x,y);
+end
+procedure getpixel(w,x,y)
+   return Pixel(w,x,y);
+end
+#----------------------------------------- 619 calendar---for-real-programmers-2
+$define PROCEDURE procedure
+$define END end
+$define WRITE write
+$define WRITES writes
+$define SUSPEND suspend
+$define DO do
+$define TO to
+$define EVERY every
+$define LIST list
+$define WHILE while
+$define MAIN main
+$define PUT put
+$define TAB tab
+$define MOVE move
+$define CHAR move
+$define CENTER center
+$define RIGHT right
+$define FIND find
+$define STATIC static
+$define INITIAL initial
+$define CREATE create
+$define LINK link
+$define IF if
+$define THEN then
+$define BY by
+$define DATETIME datetime
+$define RETURN return
+#----------------------------------------------------- 620 colour-bars-display-2
+procedure SMPTE_TestCard()  #: return structure with 480i(ish) testcard
+   return testcard(,"SMPTE TV Test Card",width := 672,height := 504,
+		   [   band(  1, [ bar(  1, "#c0c0c0"),
+				   bar( 95, "#c0c000"),
+   	    		           bar(191, "#00c0c0"),
+				   bar(288, "#00c000"),
+				   bar(383, "#c000c0"),
+				   bar(480, "#c00000"),
+				   bar(575, "#0000c0"),
+				   bar(width) ] ),
+		       band(335, [ bar(  1, "#0000c0"),
+				   bar( 95, "#131313"),
+				   bar(191, "#c000c0"),
+				   bar(288, "#131313"),
+				   bar(383, "#00c0c0"),
+				   bar(480, "#131313"),
+				   bar(575, "#c0c0c0"),
+			           bar(width) ] ),
+		       band(378, [ bar(  1, "#00214c"),
+				   bar(120, "#ffffff"),
+				   bar(240, "#32006a"),
+				   bar(360, "#131313"),
+				   bar(480, "#090909"),
+				   bar(512, "#131313"),
+				   bar(544, "#1d1d1d"),
+				   bar(576, "#131313"),
+				   bar(width) ] ),
+			band(height) ]);
+end
+#------------------------------------------------------------ 621 combinations-2
+procedure lcomb(L,i)			#: list combinations
+   local j;
+
+   if i < 1 then fail;
+   suspend if i = 1 then [!L]
+      else [L[j := 1 to *L - i + 1]] ||| lcomb(L[j + 1:0],i - 1);
+
+end
+#------------------------------------------- 622 combinations-with-repetitions-1
+# generate all combinations of length n from list L,
+# including repetitions
+procedure combinations_repetitions (L, n)
+  if n = 0
+    then suspend [] # if reach 0, then return an empty list
+    else if *L > 0
+      then {
+        # keep the first element
+        item := L[1];
+        # get all of length n in remaining list
+        every suspend (combinations_repetitions (L[2:0], n));
+        # get all of length n-1 in remaining list
+        # and add kept element to make list of size n
+        every i := combinations_repetitions (L, n-1) do
+          suspend [item] ||| i
+      };
+end
+#----------------------------------------------- 623 compare-a-list-of-strings-2
+# test for all identical
+procedure allequal(L)
+   if *L >= 2  &  !L ~== L[1] then fail else return;
+end
+
+# test for strictly ascending
+procedure ascending(L)
+   if *L >= 2  &  i := 1 to *L-1  &  L[i] >>= L[i+1] then fail else return;
+end
+#-------------------------------------------------------- 624 compound-data-type
+record Point(x,y)
+#--------------------------------------------------------- 625 count-the-coins-2
+procedure CountCoins(amt,coins)  # very slow, recurse by coin value
+local count;
+static S;
+
+if type(coins) == "list" then {
+   S := sort(set(coins));
+   if *S < 1 then runerr(205,coins);
+   return  CountCoins(amt)
+   }
+else {
+   /coins := 1;
+   if value := S[coins] then {
+      every (count := 0) +:= CountCoins(amt - (0 to amt by value), coins + 1);
+      return count
+      }
+   else
+      return (amt ~= 0) | 1
+   };
+end
+#--------------------------------------------------------- 626 day-of-the-week-2
+procedure dayoweek(day, month, year)	#: day of the week
+   static d_code, c_code, m_code, ml_code, y, C, M, Y;
+
+   initial {
+      d_code := ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+
+      c_code := table();
+      c_code[16] := c_code[20] := 0;
+      c_code[17] := c_code[21] := 6;
+      c_code[18] := c_code[22] := 4;
+      c_code[19] := c_code[23] := 2;
+
+      m_code := table();
+      m_code[1] := m_code["January"] := 1;
+      m_code[2] := m_code["February"] := 4;
+      m_code[3] := m_code["March"] := 4;
+      m_code[4] := m_code["April"] := 0;
+      m_code[5] := m_code["May"] := 2;
+      m_code[6] := m_code["June"] := 5;
+      m_code[7] := m_code["July"] := 0;
+      m_code[8] := m_code["August"] := 3;
+      m_code[9] := m_code["September"] := 6;
+      m_code[10] := m_code["October"] := 1;
+      m_code[11] := m_code["November"] := 4;
+      m_code[12] := m_code["December"] := 6;
+
+      ml_code := copy(m_code);
+      ml_code[1] := ml_code["January"] := 0;
+      ml_code[2] := ml_code["February"] := 3
+      };
+
+   if year < 1600 then stop("*** can't compute day of week that far back");
+   if year > 2299 then stop("*** can't compute day of week that far ahead");
+
+   C := c_code[(year / 100) + 1];
+   y := year % 100;
+   Y := (y / 12) + (y % 12) + ((y % 12) / 4);
+   month := integer(month);
+   M := if (year % 4) = 0 then ml_code[month] else m_code[month];
+
+   return d_code[(C + Y + M + day) % 7 + 1];
+
+end
+#---------------------------------------------------------------- 627 deepcopy-1
+procedure deepcopy(A, cache)  #: return a deepcopy of A
+    local k;
+
+    /cache := table();        # used to handle multireferenced objects
+    if \cache[A] then return cache[A];
+
+    case type(A) of {
+        "table"|"list": {
+            cache[A] := copy(A);
+            every cache[A][k := key(A)] := deepcopy(A[k], cache)
+            };
+        "set": {
+            cache[A] := set();
+            every insert(cache[A], deepcopy(!A, cache))
+            };
+        default: {           # records and objects (encoded as records)
+            cache[A] := copy(A);
+            if match("record ",image(A)) then {
+                every cache[A][k := key(A)] := deepcopy(A[k], cache)
+                }
+            }
+        };
+    return .cache[A];
+end
+#------------------------------------------------ 628 ethiopian-multiplication-2
+procedure ethiopian(i,j)  # iterative tutor
+local p,w;
+w := *j+3;
+write("Ethiopian Multiplication of ",i," * ",j);
+
+p := 0;
+until i = 0 do {
+   writes(right(i,w),right(j,w));
+   if not even(i) then {
+      p +:= j;
+      write(" add")
+      }
+   else write(" discard");
+   i := halve(i);
+   j := double(j)
+   };
+write(right("=",w),right(p,w));
+return p;
+end
+#------------------------------------------ 629 evaluate-binomial-coefficients-2
+procedure binocoef(n, k)	#: binomial coefficient
+
+   k := integer(k) | fail;
+   n := integer(n) | fail;
+
+   if (k = 0) | (n = k) then return 1;
+
+   if 0 <= k <= n then
+      return factorial(n) / (factorial(k) * factorial(n - k))
+   else fail;
+
+end
+
+procedure factorial(n)			#: return n! (n factorial)
+   local i;
+
+   n := integer(n) | runerr(101, n);
+
+   if n < 0 then fail;
+
+   i := 1;
+
+   every i *:= 1 to n;
+
+   return i;
+
+end
+#--------------------------------------------------------------- 630 even-or-odd
+procedure isEven(n)
+    return n%2 = 0;
+end
+#--------------------------------------------------------------- 631 factorial-1
+procedure factorial(n)
+   n := integer(n) | runerr(101, n);
+   if n < 0 then fail;
+   return if n = 0 then 1 else n*factorial(n-1);
+end
+#--------------------------------------------------------------- 632 factorial-2
+procedure factorial(n)			#: return n! (n factorial)
+   local i;
+   n := integer(n) | runerr(101, n);
+   if n < 0 then fail;
+   i := 1;
+   every i *:= 1 to n;
+   return i;
+end
+#--------------------------------------- 633 fibonacci-n-step-number-sequences-2
+procedure fnsGen(cache[])
+    every i := seq() do {
+        if i := (i > *cache, *cache) then {
+             every (sum := 0) +:= !cache;
+             put(cache, sum);              # cache only 'just enough'
+             pop(cache)
+             };
+        suspend cache[i]
+        };
+end
+#---------------------------------------------------------- 634 flatten-a-list-1
+link strings           # for compress,deletec,pretrim
+
+procedure sflatten(s)  # uninteresting string solution
+return pretrim(trim(compress(deletec(s,'[ ]'),',') ,','),',');
+end
+#---------------------------------------------------------- 635 flatten-a-list-2
+procedure flatten(L)   # in the spirt of the problem  a structure
+local l,x;
+
+l := [];
+every x := !L do
+   if type(x) == "list" then l |||:= flatten(x)
+   else put(l,x);
+return l;
+end
+#------------------------------------------------------- 636 function-definition
+procedure multiply(a,b)
+return a * b;
+end
+#--------------------------------------------------- 637 generator-exponential-2
+procedure noncubesquares()  #: filter for squares that aren't cubes
+   cu := create mthpower(3);
+   c := @cu;
+   every s := mthpower(2) do{
+      if s > c then c := @cu;
+      if s == c then next;
+      suspend s
+    };
+end
+#------------------------------------------------- 638 greatest-common-divisor-2
+procedure gcd(i,j)		#: greatest common divisor
+   local r;
+
+   if (i | j) < 1 then runerr(501);
+
+   repeat {
+      r := i % j;
+      if r = 0 then return j;
+      i := j;
+      j := r
+      };
+end
+#------------------------------------------------------ 639 hailstone-sequence-1
+procedure hailstone(n)
+    while n > 1 do {
+        suspend n;
+        n := if n%2 = 0 then n/2 else 3*n+1
+        };
+    suspend 1;
+end
+#------------------------------------------------------ 640 hailstone-sequence-3
+procedure hailstone(n)
+    static cache;
+    initial {
+        cache := table();
+        cache[1] := [1]
+        };
+    /cache[n] := [n] ||| hailstone(if n%2 = 0 then n/2 else 3*n+1);
+    return cache[n];
+end
+#------------------------------------------------ 641 hello-world-standard-error
+procedure main()
+  write(&errout, "Goodbye World" );
+end
+#---------------------------------------------------------- 642 inverted-index-2
+record InvertedIndexRec(simple,full)
+
+procedure FullInvertedIndex(ii,k,words)  #: accumulate a full inverted index
+
+/ii := InvertedIndexRec( table(set()), table() ); # create lookup table and null set
+
+wc := 0;
+every (w := !words, wc +:= 1) do {
+   if *ii.simple[w] = 0 then {
+       ii.simple[w] := set();  # new word, new set
+       ii.full[w] := table()  # also new table
+       };
+   insert(ii.simple[w],k);
+   /ii.full[w,k] := set();
+   insert(ii.full[w,k],wc)
+   };
+
+return ii;
+end
+#---------------------------------- 643 keyboard-input-flush-the-keyboard-buffer
+procedure flushKB()
+    while kbhit() do getch();   # flush input
+end
+#------------------------------------------------------------ 644 knights-tour-2
+procedure DumpBoard(B)  #: Dump Board internals
+write("Board size=",B.N);
+write("Available Moves at start of tour:", ImageMovesTo(B.movesto));
+end
+
+procedure ImageMovesTo(movesto)  #: image of available moves
+every put(K := [],key(movesto));
+every (s := "\n") ||:= (k := !sort(K)) || " : " do
+   every s ||:= " " || (!sort(movesto[k])|"\n");
+return s;
+end
+#----------------------------------------------------------- 645 knuth-shuffle-2
+procedure shuffle(A)
+    every !A :=: ?A;
+end
+#--------------------------------------------------- 646 least-common-multiple-2
+procedure lcm(i, j)		#: least common multiple
+   if (i =  0) | (j = 0) then return 0;	
+   return abs(i * j) / gcd(i, j);
+end
+#--------------------------------------------------------- 647 man-or-boy-test-2
+record defercall(proc,arglist)                                # light weight alternative to co-expr for MoB
+
+procedure eval(ref)                                           # evaluator to distinguish between a simple value and a code reference
+return if type(ref) == "defercall" then ref.proc!ref.arglist else ref;
+end
+
+procedure B(k,x1,x2,x3,x4,x5)                                 # Knuth's B
+k.value -:= 1 ;                                                # diddle A's copy of k
+return A(k.value, defercall(B,[k,x1,x2,x3,x4,x5]),x1,x2,x3,x4);# call A with a new k and 5 x's
+end
+#--------------------------------------------------------------- 648 map-range-2
+procedure remap (range1, range2, n)
+  n *:= 1.0;
+  if n < range2.a | n > range2.b then fail; # n out of given range
+  return range1.a + (n - range2.a) * (range1.b - range1.a) / (range2.b - range2.a);
+end
+#--------------------------------------------------- 649 matrix-multiplication-2
+procedure multiply_matrix (m1, m2)
+  result := []; # to hold the final matrix
+  every row1 := !m1 do { # loop through each row in the first matrix
+    row := [];
+    every colIndex := 1 to *m1 do { # and each column index of the result
+      value := 0;
+      every rowIndex := 1 to *m2 do {
+        value +:= row1[rowIndex] * m2[rowIndex][colIndex]
+      };
+      put (row, value)
+    };
+    put (result, row) # add each row as it is complete
+  };
+  return result;
+end
+#------------------------------------------------------------ 650 maze-solving-2
+procedure Solver(r,c)
+static maze,h,w,rd;
+
+   if type(r) == "list" then { # ------------------- Top Level (r == maze)
+      h := *(maze := r);                              # height
+      w := *maze[1];                                  # width
+      every r := 1 to h & c := 1 to w do             # remove breadcrumbs
+         maze[r,c] := iand(maze[r,c],NORTH+EAST+SOUTH+WEST+START+FINISH);
+      every ((r := 1 | h) & (c := 1 to w)) |         # search perimiter
+            ((r := 1 to h) & (c := 1 | w)) do
+            if iand(maze[r,c],START) > 0 then break;  # until start found
+      Solver(r,c);                                    # recurse through maze
+      return 1(.maze,maze := &null)                  # return maze and reset
+      }
+   else                        # ------------------- Recurse way through maze
+      if iand(x := maze[r,c],SEEN) = 0  then {       # in bounds and not seen?
+         (iand(x,FINISH) > 0, maze[r,c] +:= PATH, return ); # at finish? - done!
+         maze[r,c] +:= SEEN;                          # drop bread crumb
+         (iand(x,NORTH) > 0, Solver(r-1,c), maze[r,c] +:= PATH, return);
+         (iand(x,EAST)  > 0, Solver(r,c+1), maze[r,c] +:= PATH, return);
+         (iand(x,SOUTH) > 0, Solver(r+1,c), maze[r,c] +:= PATH, return);
+         (iand(x,WEST)  > 0, Solver(r,c-1), maze[r,c] +:= PATH, return)
+         };
+end
+
+procedure DisplayMazeSolution(mz)                  #: draw marked PATH
+&window := mz.window;
+maze := mz.maze;
+WAttrib("dx="||(dxy:=BORDER+CELL/2),"dy="||dxy);
+every (r := 1 to *maze) & (c := 1 to *maze[1]) do {
+   if fg ~=== "blue" then Fg(fg := "blue");
+   if iand(maze[r,c],START) > 0 then Fg(fg := "red");
+   if iand(maze[r,c],PATH) > 0 then
+      FillCircle(x := CELL*(c-1),y := CELL*(r-1),rad := CELL/5)
+   };
+return mz;
+end
+#------------------------------------------------------------ 651 mouse-position
+until *Pending() > 0 & Event() == "q" do { # loop until there is something to do
+   px := WAttrib("pointerx")
+   py := WAttrib("pointery")
+   #  do whatever is needed
+   WDelay(5)  # wait and share processor
+   }
+#------------------------------------------------------------ 652 number-names-2
+procedure spell(n)		#: spell out integer (short scale)
+   local m, i;
+   static scale;
+   initial {
+      scale := [ "thousand", "million", "billion", "trillion", "quadrillion", "quintillion", "sextillion","septillion"];
+      every scale[i := 1 to *scale ] := [ integer(repl("999",i + 1)), -3 * i, " "||scale[i] ];
+      push(scale,[999,2," hundred"])
+     };
+
+   n := integer(n) | stop(image(n)," is not an integer");
+   if n < 0 then return "negative " || spell(-n);
+   if n <= 12 then return {
+      "0zero,1one,2two,3three,4four,5five,6six,7seven,8eight,_
+         9nine,10ten,11eleven,12twelve," ? {
+            tab(find(n));
+            move(*n);
+            tab(find(","))
+            }
+      }
+   else if n <= 19 then return {
+      spell(n[2] || "0") ?
+         (if ="for" then "four" else tab(find("ty"))) || "teen"
+      }
+   else if n <= 99 then return {
+      "2twen,3thir,4for,5fif,6six,7seven,8eigh,9nine," ? {
+         tab(find(n[1]));
+         move(1);
+         tab(find(",")) || "ty" ||
+            (if n[2] ~= 0 then "-" || spell(n[2]) else "")
+         }
+      }
+   else if n <= scale[i := 1 to *scale,1] then return {     # generalize based on scale
+      spell(n[1:scale[i,2]]) || scale[i,3] ||
+         (if (m := n[scale[i,2]:0]) ~= 0 then " and " || spell(m) else "")
+      }
+   else fail;                                                # really big
+end
+#---------------------------------------------------- 653 palindrome-detection-2
+procedure palindrome(s)  #: return s if s is a palindrome
+return s == reverse(s);
+end
+#---------------------------------------------------- 654 palindrome-detection-3
+procedure palindrome(x)  #: return x if s is x palindrome
+local i;
+every if x[i := 1 to (*x+ 1)/2] ~== x[-i] then fail;
+return x;
+end
+#--------------------------------------------------------- 655 pangram-checker-1
+procedure panagram(s)     #: return s if s is a panagram and fail otherwise
+if (map(s) ** &lcase) === &lcase then return s;
+end
+#--------------------------------------------------------------- 656 power-set-1
+procedure power_set (s)
+  result := set ();
+  if *s = 0
+    then insert (result, set ()) # empty set
+    else {
+      head := set(?s); # take a random element
+      # and find powerset of remaining part of set
+      tail_pset := power_set (x -- head);
+      result ++:= tail_pset; # add powerset of remainder to results
+      every ps := !tail_pset do # and add head to each powerset from the remainder
+        insert (result, ps ++ head)
+    };
+  return result;
+end
+#----------------------------------------------- 657 primality-by-trial-division
+procedure isprime(n)                            #: return n if prime (using trial division) or fail
+if not n = integer(n) | n < 2 then fail;         # ensure n is an integer greater than 1
+every if 0 = (n % (2 to sqrt(n))) then fail;
+return n;
+end
+#--------------------------------------------------------- 658 repeat-a-string-2
+procedure repl(s, n)
+    every (ns := "") ||:= |s\(0 <= n);
+    return ns;
+end
+#---------------------------------------------------- 659 return-multiple-values
+procedure retList() # returns as ordered list
+return [1,2,3];
+end
+
+procedure retSet()             # returns as un-ordered list
+insert(S := set(),3,1,2);
+return S;
+end
+
+procedure retLazy()            # return as a generator
+suspend 1|2|3;
+end
+
+procedure retTable()           # return as a table
+T := table();
+T["A"] := 1;
+T["B"] := 2;
+T["C"] := 3;
+return T;
+end
+
+record retdata(a,b,c)
+
+procedure retRecord()          # return as a record, least general method
+return retdata(1,2,3);
+end
+#--------------------------------------------------- 660 roman-numerals-decode-2
+procedure unroman(s)		#: convert Roman numeral to integer
+   local nbr,lastVal,val;
+
+   nbr := lastVal := 0;
+   s ? {
+      while val := case map(move(1)) of {
+	 "m": 1000;
+	 "d": 500;
+	 "c": 100;
+	 "l": 50;
+	 "x": 10;
+	 "v": 5;
+	 "i": 1
+	 } do {
+	 nbr +:= if val <= lastVal then val else val - 2 * lastVal;
+	 lastVal := val
+	 }
+      };
+   return nbr;
+end
+#--------------------------------------------------- 661 roman-numerals-encode-2
+procedure roman(n)		#: convert integer to Roman numeral
+   local arabic, result;
+   static equiv;
+
+   initial equiv := ["","I","II","III","IV","V","VI","VII","VIII","IX"];
+
+   integer(n) > 0 | fail;
+   result := "";
+   every arabic := !n do
+      result := map(result,"IVXLCDM","XLCDM**") || equiv[arabic + 1];
+   if find("*",result) then fail else return result;
+end
+#----------------------------------------------------------- 662 scope-modifiers
+global var1    # used outside of procedures
+
+procedure one() # a global procedure (the only kind)
+local  var2;    # used inside of procedures
+static var3;    # also used inside of procedures
+end
+#----------------------------------------------------------- 663 search-a-list-2
+procedure lindex(lst, x)		#: generate indices for items matching x
+   local i;
+
+   every i := 1 to *lst do
+      if lst[i] === x then suspend i;
+
+end
+#------------------------------------------------- 664 self-describing-numbers-2
+procedure is_self_describing (n)
+  ns := string (n); # convert to a string
+  every i := 1 to *ns do {
+      if count (string(i-1), ns) ~= ns[i] then fail
+      };
+  return n; # on success, return the self-described number
+end
+
+procedure self_describing_numbers ()
+  suspend is_self_describing(seq());
+end
+#------------------------------------- 665 singly-linked-list-element-definition
+record Node (value, successor)
+#-------------------------------------- 666 singly-linked-list-element-insertion
+record Node (value, successor)
+
+procedure insert_node (node, newNode)
+  newNode.successor := node.successor;
+  node.successor := newNode;
+end
+#------------------------------------------ 667 sorting-algorithms-bubble-sort-2
+invocable all                # for op
+
+procedure sortop(op,X)                  #: select how to sort
+
+    op := case op of {
+             "string":  "<<";
+             "numeric": "<";
+             &null:     if type(!X) == "string" then "<<" else "<";
+             default:   op
+          };
+return proc(op, 2) | runerr(123, image(op));
+end
+
+procedure cmp(a,b)                    #: example custom comparison procedure
+    return a < b;                      #  Imagine a complex comparison test here!
+end
+
+procedure demosort(sortproc,L,s)      # demonstrate sort on L and s
+
+    write("Sorting Demo using ",image(sortproc));
+    writes("  on list : ");
+    writex(L);
+    displaysort(sortproc,L);           # default string sort
+    displaysort(sortproc,L,"numeric"); # explicit numeric sort
+    displaysort(sortproc,L,"string");  # explicit string sort
+    displaysort(sortproc,L,">>");      # descending string sort
+    displaysort(sortproc,L,">");       # descending numeric sort
+    displaysort(sortproc,L,cmp);       # ascending custom comparison
+    displaysort(sortproc,L,"cmp");     # ascending custom comparison
+
+    writes("  on string : ");
+    writex(s);
+    displaysort(sortproc,s);           # sort characters in a string
+    write();
+    return;
+end
+
+procedure displaysort(sortproc,X,op)  #: helper to show sort behavior
+local t,SX;
+    writes("    with op = ",left(image(op)||":",15));
+    X := copy(X);
+    t := &time;
+    SX := sortproc(X,op);
+    writex(SX,"   (",&time - t," ms)");
+    return;
+end
+
+procedure writex(X,suf[])             #: helper for displaysort
+    if type(X) == "string" then
+        writes(image(X))
+    else {
+        writes("[");
+        every writes(" ",image(!X));
+        writes(" ]")
+        };
+    every writes(!suf);
+    write();
+return;
+end
+#--------------------------------------------------- 668 stair-climbing-puzzle-1
+procedure step_up()
+    return step() | (step_up(),step_up());
+end
+#--------------------------------------------------- 669 stair-climbing-puzzle-2
+procedure step_up()
+    (|not step(), step_up());
+end
+#------------------------------------------------------- 670 state-name-puzzle-2
+procedure getStates()   # return list of state names
+return ["Alabama", "Alaska", "Arizona", "Arkansas",
+       "California", "Colorado", "Connecticut",
+       "Delaware",
+       "Florida", "Georgia", "Hawaii",
+       "Idaho", "Illinois", "Indiana", "Iowa",
+       "Kansas", "Kentucky", "Louisiana",
+       "Maine", "Maryland", "Massachusetts", "Michigan",
+       "Minnesota", "Mississippi", "Missouri", "Montana",
+       "Nebraska", "Nevada", "New Hampshire", "New Jersey",
+       "New Mexico", "New York", "North Carolina", "North Dakota",
+       "Ohio", "Oklahoma", "Oregon",
+       "Pennsylvania", "Rhode Island",
+       "South Carolina", "South Dakota", "Tennessee", "Texas",
+       "Utah", "Vermont", "Virginia",
+       "Washington", "West Virginia", "Wisconsin", "Wyoming"];
+end
+
+procedure getStates2() # return list of state names + fictious states
+return getStates() ||| ["New Kory", "Wen Kory", "York New", "Kory New", "New Kory"];
+end
+#------------------------------------------------------- 671 state-name-puzzle-3
+link factors
+
+procedure GNsolve(S)
+    local min, max;
+    st := &time;
+    equivClasses := table();
+    statePairs := table();
+    /S := getStates();
+    every put(states := [], map(!S)); # Make case insignificant
+    min := proc("min",0);             # Link "factors" loses max/min functions
+    max := proc("max",0);             # ... these statements get them back
+
+    # Build a table of equivalence classes (all state pairs in the
+    #   same equivalence class have the same characters in them)
+    #   Output new pair couples *before* adding each state pair to class.
+
+    every (state1 := |get(states)) & (state2 := !states) do {
+        if state1 ~== state2 then {
+            statePair := min(state1, state2)||":"||max(state1,state2);
+            if /statePairs[statePair] := set(state1, state2) then {
+                signature := getClassSignature(state1, state2);
+                /equivClasses[signature] := set();
+                every *(statePairs[statePair] **   # require 4 distinct states
+                statePairs[pair := !equivClasses[signature]]) == 0 do {
+                    write(statePair, " and ", pair)
+                };
+                insert(equivClasses[signature], statePair)
+            }
+        }
+    };
+
+    write(&errout, "Time: ", (&time-st)/1000.0);
+end
+
+# Build a (Godel) signature identifying the equivalence class for state pair s.
+
+procedure getClassSignature(s1, s2)
+    static G;
+    initial G := table();
+    /G[s1] := gn(s1);
+    /G[s2] := gn(s2);
+    return G[s1]*G[s2];
+end
+
+procedure gn(s)  # Compute the Godel number for a string (letters only)
+    static xlate;
+    local p, i, z;
+    initial {
+        xlate := table(1);
+        p := create prime();
+        every i := 1 to 26 do {
+            xlate[&lcase[i]] := xlate[&ucase[i]] := @p
+        }
+    };
+    z := 1;
+    every z *:= xlate[!s];
+    return z;
+end
+#--------------- 672 strip-control-codes-and-extended-characters-from-a-string-2
+procedure deletec(s, c)			#: delete characters
+   result := "";
+   s ? {
+      while  result ||:= tab(upto(c)) do tab(many(c));
+      return result ||:= tab(0)
+      };
+end
+#--------------------------------------------------------- 673 time-a-function-1
+procedure timef(f)                               #: time a function f
+local gcol,alloc,used,size,runtime,header,x,i;
+
+title := ["","total","static","string","block"];  # headings
+collect();                                        # start with collected memory (before baseline)
+every put(gcol  := [], -&collections) ;           # baseline collections count
+every put(alloc := [], -&allocated) ;             # . total allocated space by region
+every put(used  := [], -&storage) ;               # . currently used space by region - no total
+every put(size  := [], -&regions) ;               # . current size of regions        - no total
+
+write("Performance and Timing measurement for ",image(f),":");
+runtime := &time;                                 # base time
+f();
+write("Execution time=",&time-runtime," ms.");
+
+every (i := 0, x := &collections) do  gcol[i +:= 1] +:= x;
+every (i := 0, x := &allocated  ) do alloc[i +:= 1] +:= x;
+every (i := 0, x := &storage    ) do  used[i +:= 1] +:= x;
+every (i := 0, x := &regions    ) do  size[i +:= 1] +:= x;
+
+push(gcol,"garbage collections:");
+push(alloc,"memory allocated:");
+push(used,"N/A","currently used:");
+push(size,"N/A","current size:");
+
+write("Memory Region and Garbage Collection Summary (delta):");
+every (i := 0) <:= *!(title|gcol|alloc|used|size);
+every x := (title|gcol|alloc|used|size) do {
+   f := left;
+   every writes(f(!x,i + 3)) do f := right;
+   write()
+   };
+write("Note: static region values should be zero and may not be meaningful.");
+return;
+end
+#------------------------------------------------- 674 van-der-corput-sequence-2
+procedure vdc(n, base)
+    s1 := create |((0 < 1(.n, n /:= base)) % base);
+    s2 := create 2(e := 1.0, |(e *:= base));
+    every (result := 0) +:= |s1() / s2();
+    return result;
+end
+#--------------------------------------------------------- 675 vigen-re-cipher-2
+link strings
+
+procedure NormalizeText(ptext,alpha)       #: text/case classical crypto helper
+   /alpha := &ucase;                                              # default
+   if &lcase === (alpha := cset(alpha)) then ptext := map(ptext); # lower
+   if &ucase === alpha  then ptext := map(ptext,&lcase,&ucase);   # upper
+   return deletec(ptext,&cset--alpha) ;                           # only alphas
+end
+
+procedure GFormat(text)                    #: 5 letter group formatting helper
+   text ?  (s := "", until pos(0) do s ||:= " " || move(5)|tab(0));
+   return s[2:0];
+end

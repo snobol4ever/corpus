@@ -56757,3 +56757,263 @@ Traceback:
    main(list_1 = [])
    show(list_2 = [list_3(5),list_4(5),list_5(5),list_6(5),list_7(5)]) from line 5 in zig-zag-matrix.icn
    right(list_3 = [0,1,5,6,14],5,&null) from line 9 in zig-zag-matrix.icn
+#----------------------------------------------------- 610 anonymous-recursion-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------ 611 arithmetic-complex-2
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------- 612 arithmetic-rational-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------- 613 averages-pythagorean-means-2
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------- 614 averages-root-mean-square-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------------ 615 best-shuffle-1
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------------- 616 binary-search-1
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------------- 617 binary-strings-2
+
+Run-time error 117 in startup code
+missing main procedure
+#-------------------------------------------------------------------- 618 bitmap
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------- 619 calendar---for-real-programmers-2
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------- 620 colour-bars-display-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------------ 621 combinations-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------- 622 combinations-with-repetitions-1
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------- 623 compare-a-list-of-strings-2
+
+Run-time error 117 in startup code
+missing main procedure
+#-------------------------------------------------------- 624 compound-data-type
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 625 count-the-coins-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 626 day-of-the-week-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------------------- 627 deepcopy-1
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------ 628 ethiopian-multiplication-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------ 629 evaluate-binomial-coefficients-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------------- 630 even-or-odd
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------------- 631 factorial-1
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------------- 632 factorial-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------- 633 fibonacci-n-step-number-sequences-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------------- 634 flatten-a-list-1
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------------- 635 flatten-a-list-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------- 636 function-definition
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 637 generator-exponential-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------- 638 greatest-common-divisor-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------ 639 hailstone-sequence-1
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------ 640 hailstone-sequence-3
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------ 641 hello-world-standard-error
+Goodbye World
+#---------------------------------------------------------- 642 inverted-index-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------- 643 keyboard-input-flush-the-keyboard-buffer
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------------ 644 knights-tour-2
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------------- 645 knuth-shuffle-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 646 least-common-multiple-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 647 man-or-boy-test-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------------- 648 map-range-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 649 matrix-multiplication-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------------ 650 maze-solving-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------------ 651 mouse-position
+File mouse-position.icn; Line 1 # "until": invalid declaration
+#------------------------------------------------------------ 652 number-names-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------- 653 palindrome-detection-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------- 654 palindrome-detection-3
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 655 pangram-checker-1
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------------- 656 power-set-1
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------- 657 primality-by-trial-division
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 658 repeat-a-string-2
+
+Run-time error 117 in startup code
+missing main procedure
+#---------------------------------------------------- 659 return-multiple-values
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 660 roman-numerals-decode-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 661 roman-numerals-encode-2
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------------- 662 scope-modifiers
+
+Run-time error 117 in startup code
+missing main procedure
+#----------------------------------------------------------- 663 search-a-list-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------- 664 self-describing-numbers-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------- 665 singly-linked-list-element-definition
+
+Run-time error 117 in startup code
+missing main procedure
+#-------------------------------------- 666 singly-linked-list-element-insertion
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------ 667 sorting-algorithms-bubble-sort-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 668 stair-climbing-puzzle-1
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------- 669 stair-climbing-puzzle-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------- 670 state-name-puzzle-2
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------------- 671 state-name-puzzle-3
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------- 672 strip-control-codes-and-extended-characters-from-a-string-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 673 time-a-function-1
+
+Run-time error 117 in startup code
+missing main procedure
+#------------------------------------------------- 674 van-der-corput-sequence-2
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 675 vigen-re-cipher-2
+
+Run-time error 117 in startup code
+missing main procedure
