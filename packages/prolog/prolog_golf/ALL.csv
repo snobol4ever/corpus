@@ -28,7 +28,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 27,A005836/teebee_1361985996,A005836/teebee_1361985996.pl,prolog_golf__A005836/teebee_1361985996,prolog_golf,2,0,131072,4096,30,,swi
 28,ABBA/pooq_1319835319,ABBA/pooq_1319835319.pl,prolog_golf__ABBA/pooq_1319835319,prolog_golf,1,0,131072,4096,30,,swi
 29,ABBA/teebee_1319838029,ABBA/teebee_1319838029.pl,prolog_golf__ABBA/teebee_1319838029,prolog_golf,1,0,131072,4096,30,,swi
-30,ABBA2/pooq_1319851890,ABBA2/pooq_1319851890.pl,prolog_golf__ABBA2/pooq_1319851890,prolog_golf,8,0,131072,4096,30,,swi
 31,ALPHA_ASCII/j2e2xae_1740932940,ALPHA_ASCII/j2e2xae_1740932940.pl,prolog_golf__ALPHA_ASCII/j2e2xae_1740932940,prolog_golf,1,0,131072,4096,30,,swi
 32,ALPHA_ASCII/pooq_1313185910,ALPHA_ASCII/pooq_1313185910.pl,prolog_golf__ALPHA_ASCII/pooq_1313185910,prolog_golf,1,0,131072,4096,30,,swi
 33,ALPHA_ASCII/pooq_1330915791,ALPHA_ASCII/pooq_1330915791.pl,prolog_golf__ALPHA_ASCII/pooq_1330915791,prolog_golf,1,0,131072,4096,30,,swi
@@ -120,7 +119,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 119,MIDI_note_number_to_frequency/teebee_1464157510,MIDI_note_number_to_frequency/teebee_1464157510.pl,prolog_golf__MIDI_note_number_to_frequency/teebee_1464157510,prolog_golf,2,0,131072,4096,30,,swi
 120,MRMCD12_every_other_char/clock_1347134068,MRMCD12_every_other_char/clock_1347134068.pl,prolog_golf__MRMCD12_every_other_char/clock_1347134068,prolog_golf,1,0,131072,4096,30,,swi
 121,MRMCD12_every_other_char/teebee_1347097925,MRMCD12_every_other_char/teebee_1347097925.pl,prolog_golf__MRMCD12_every_other_char/teebee_1347097925,prolog_golf,1,0,131072,4096,30,,swi
-122,Minimal_scheme_interpreter/pooq_1235657082,Minimal_scheme_interpreter/pooq_1235657082.pl,prolog_golf__Minimal_scheme_interpreter/pooq_1235657082,prolog_golf,3,0,131072,4096,30,,swi
 123,Monster_group/pooq_1223694731,Monster_group/pooq_1223694731.pl,prolog_golf__Monster_group/pooq_1223694731,prolog_golf,1,0,131072,4096,30,,swi
 124,Monster_group/pooq_1318735642,Monster_group/pooq_1318735642.pl,prolog_golf__Monster_group/pooq_1318735642,prolog_golf,1,0,131072,4096,30,,swi
 125,Month_Name/pooq_28exec_29_1317008113,Month_Name/pooq_28exec_29_1317008113.pl,prolog_golf__Month_Name/pooq_28exec_29_1317008113,prolog_golf,1,0,131072,4096,30,,swi
