@@ -12,13 +12,13 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 11,day11,day11.pl,aoc2017_prolog__day11,aoc2017_prolog,42,0,131072,16384,120,,swi
 12,day12,day12.pl,aoc2017_prolog__day12,aoc2017_prolog,56,0,131072,4096,120,,swi
 13,day13,day13.pl,aoc2017_prolog__day13,aoc2017_prolog,31,0,131072,4096,120,,swi
-14,day16,day16.pl,aoc2017_prolog__day16,aoc2017_prolog,79,0,131072,4096,120,,swi
+14,day16,day16.pl,aoc2017_prolog__day16,aoc2017_prolog,79,0,131072,16384,120,,swi
 15,day17,day17.pl,aoc2017_prolog__day17,aoc2017_prolog,36,0,131072,4096,120,,swi
-16,day18,day18.pl,aoc2017_prolog__day18,aoc2017_prolog,98,0,131072,4096,120,,swi
-17,day19,day19.pl,aoc2017_prolog__day19,aoc2017_prolog,83,0,131072,4096,120,,swi
+16,day18,day18.pl,aoc2017_prolog__day18,aoc2017_prolog,98,0,262144,131072,120,,swi
+17,day19,day19.pl,aoc2017_prolog__day19,aoc2017_prolog,83,0,131072,65536,120,,swi
 18,day20,day20.pl,aoc2017_prolog__day20,aoc2017_prolog,50,0,131072,4096,120,,swi
 19,day21,day21.pl,aoc2017_prolog__day21,aoc2017_prolog,99,0,131072,4096,120,,swi
-20,day22,day22.pl,aoc2017_prolog__day22,aoc2017_prolog,99,0,131072,4096,120,,swi
+20,day22,day22.pl,aoc2017_prolog__day22,aoc2017_prolog,99,0,524288,4096,120,,swi
 21,day23,day23.pl,aoc2017_prolog__day23,aoc2017_prolog,69,0,131072,4096,120,,swi
 22,day24,day24.pl,aoc2017_prolog__day24,aoc2017_prolog,55,0,131072,4096,120,,swi
 23,day25,day25.pl,aoc2017_prolog__day25,aoc2017_prolog,41,0,131072,4096,120,,swi
