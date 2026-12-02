@@ -1,6 +1,6 @@
 rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,stderr,env,in_files
-1,check,check.icn,icon_v8_tests__check,icon_v8_tests,155,3,131072,4096,60,--no-randomize,merged,,
-2,checkfp,checkfp.icn,icon_v8_tests__checkfp,icon_v8_tests,238,0,131072,4096,60,--no-randomize,merged,,
+1,check,check.icn,icon_v8_tests__check,icon_v8_tests,155,3,131072,4096,60,--dialect=unicon --no-randomize,merged,,
+2,checkfp,checkfp.icn,icon_v8_tests__checkfp,icon_v8_tests,238,0,131072,4096,60,--dialect=unicon --no-randomize,merged,,
 3,endetab1,endetab1.icn,icon_v8_tests__endetab1,icon_v8_tests,101,0,131072,4096,60,--no-randomize,merged,,
 4,key,key.icn,icon_v8_tests__key,icon_v8_tests,5,0,131072,4096,60,--no-randomize,merged,,
 5,model,model.icn,icon_v8_tests__model,icon_v8_tests,38,0,131072,4096,60,--no-randomize,merged,,
