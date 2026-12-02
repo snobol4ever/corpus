@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=542 features=42 ubiquitous=1(package) distinctive=41 core=25 clusters=100 chunks=1 sizes=517
+# shape: entries=546 features=42 ubiquitous=1(package) distinctive=41 core=25 clusters=101 chunks=1 sizes=521
 entry	part	cluster	shells
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__deep	core	core	ARBNO DUPL FENCE POS RPOS SIZE SPAN alternation arbno_with_alt deferred_eval fence_guarded_fail goto_fail
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__gcdeep	chunk:01	feat:DUPL	DEFINE DUPL SIZE arith goto_success
@@ -544,3 +544,7 @@ test_gate_sno_a_deferred_cset_argument_that_evaluates_to_null_or_a_pattern_raise
 test_gate_sno_a_failed_unary_minus_or_plus_takes_its_boxs_failure_exit__ev	chunk:01	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
 test_gate_sno_a_fence_inside_a_match_keeps_its_state_in_the_match_frame__ev	chunk:01	feat:TRIM	DATATYPE EVAL SIZE TRIM goto_fail goto_success keyword_ref
 test_gate_sno_a_match_inside_eval_that_fails_after_a_backtrack_point_returns_from_its_chain__ev	chunk:01	feat:TRIM	DATATYPE EVAL SIZE TRIM goto_fail goto_success keyword_ref
+test_gate_sno_eval_of_text_that_does_not_compile_raises_spitbols_syntax_error__ev	chunk:01	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
+test_gate_sno_one_parser_one_dialect_refuses_what_sbl_refuses__ev	chunk:01	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
+test_gate_sno_rewind_on_an_unopened_unit_raises_174__d	chunk:01	family:test_gate_sno_rewind_on_an_unopened_unit_raises___d	
+test_gate_sno_terminal_read_fails_without_a_tty__w_input	chunk:01	feat:goto_fail	goto_fail

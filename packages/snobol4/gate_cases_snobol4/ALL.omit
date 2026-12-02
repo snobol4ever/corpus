@@ -37,11 +37,7 @@ test_gate_sno_captured_substring_compares_by_its_own_length__s: missing corpus d
 test_gate_sno_code_of_text_that_does_not_compile_raises_spitbols_compile_error__cd: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_convert_takes_its_datatype_name_exactly_as_spitbol_does__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_eval_of_a_string_opens_its_chain_from_the_box_and_lands_with_no_c_frame__s1: oracle timed out -- non-terminating or too slow for the grading timeout
-test_gate_sno_eval_of_text_that_does_not_compile_raises_spitbols_syntax_error__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_one_parser_one_dialect_refuses_what_sbl_refuses__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_parser_refuses_at_compile_time_what_spitbol_refuses__s: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_rewind_on_an_unopened_unit_raises_174__d: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_terminal_read_fails_without_a_tty__w_input: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_terminal_read_fails_without_a_tty__w_loop: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev: oracle produced EMPTY output -- refusing to mint a vacuous ref

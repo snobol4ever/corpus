@@ -53358,3 +53358,76 @@ FAIL
 FAIL
 STRING 0
 FAIL
+*- 556 test_gate_sno_eval_of_text_that_does_not_compile_raises_spitbols_syntax_error__ev
+ERROR 233 syntax error: invalid use of operator
+ERROR 233 syntax error: invalid use of operator
+ERROR 221 syntax error: missing operand
+ERROR 221 syntax error: missing operand
+ERROR 233 syntax error: invalid use of operator
+ERROR 231 syntax error: invalid numeric item
+ERROR 221 syntax error: missing operand
+ERROR 233 syntax error: invalid use of operator
+ERROR 233 syntax error: invalid use of operator
+ERROR 233 syntax error: invalid use of operator
+ERROR 220 syntax error: missing operator
+ERROR 220 syntax error: missing operator
+ERROR 222 syntax error: invalid use of left bracket
+ERROR 226 syntax error: missing right paren
+ERROR 224 syntax error: unbalanced right parenthesis
+ERROR 225 syntax error: unbalanced right bracket
+ERROR 229 syntax error: missing right array bracket
+ERROR 224 syntax error: unbalanced right parenthesis
+ERROR 224 syntax error: unbalanced right parenthesis
+ERROR 226 syntax error: missing right paren
+ERROR 226 syntax error: missing right paren
+ERROR 229 syntax error: missing right array bracket
+ERROR 232 syntax error: unmatched string quote
+ERROR 230 syntax error: illegal character
+ERROR 230 syntax error: illegal character
+ERROR 231 syntax error: invalid numeric item
+ERROR 231 syntax error: invalid numeric item
+STRING 1a
+REAL 100000.
+ERROR 212 syntax error: value used where name is required
+ERROR 212 syntax error: value used where name is required
+ERROR 212 syntax error: value used where name is required
+ERROR 212 syntax error: value used where name is required
+ERROR 233 syntax error: invalid use of operator
+ERROR 233 syntax error: invalid use of operator
+ERROR 221 syntax error: missing operand
+ERROR 221 syntax error: missing operand
+ERROR 221 syntax error: missing operand
+ERROR 221 syntax error: missing operand
+ERROR 232 syntax error: unmatched string quote
+ERROR 224 syntax error: unbalanced right parenthesis
+ERROR 226 syntax error: missing right paren
+ERROR 221 syntax error: missing operand
+ERROR 221 syntax error: missing operand
+STRING 
+STRING 
+STRING 
+INTEGER 1
+INTEGER 1
+*--------- 557 test_gate_sno_one_parser_one_dialect_refuses_what_sbl_refuses__ev
+ERROR 233
+ERROR 233
+ERROR 231
+ERROR 220
+ERROR 223
+ERROR 231
+ERROR 220
+STRING ab
+INTEGER 1
+ERROR 22
+INTEGER 9223372036854775807
+ERROR 231
+ERROR 231
+INTEGER -9223372036854775807
+INTEGER -5
+INTEGER 7
+*-------------------- 558 test_gate_sno_rewind_on_an_unopened_unit_raises_174__d
+hello
+world
+*------------------ 559 test_gate_sno_terminal_read_fails_without_a_tty__w_input
+a
+b
