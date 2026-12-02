@@ -1,13 +1,13 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=110 features=38 ubiquitous=1(package) distinctive=37 core=21 clusters=38 chunks=2 sizes=60,29
+# shape: entries=118 features=38 ubiquitous=1(package) distinctive=37 core=23 clusters=39 chunks=2 sizes=60,35
 entry	part	cluster	shells
 100func	chunk:01	feat:DEFINE	DEFINE
 8bit	core	core	BREAK DEFINE LEN POS TAB cond_assign keyword_ref
 a	chunk:01	feat:keyword_ref	keyword_ref
 alph	chunk:01	feat:SIZE	SIZE keyword_ref
 alt1	core	core	BREAK POS RPOS SPAN TRIM alternation deferred_eval goto_fail imm_assign keyword_ref
-alt2	chunk:01	feat:SPAN	SPAN alternation goto_fail imm_assign
+alt2	chunk:02	feat:SPAN	SPAN alternation goto_fail imm_assign
 any	core	core	ANY NOTANY imm_assign keyword_ref
 bal	core	core	BAL DEFINE capture_plus_defer cond_assign deferred_eval goto_fail keyword_ref
 breakx	core	core	ARBNO BREAK LEN imm_assign keyword_ref
@@ -26,7 +26,7 @@ fact	chunk:01	feat:goto_success	DEFINE goto_success
 factor	chunk:02	feat:TABLE	ARRAY SIZE TABLE deferred_eval goto_fail goto_success
 float	chunk:02	family:float	
 ftrace	chunk:01	feat:DEFINE	DEFINE keyword_ref
-fun1	chunk:01	feat:DATATYPE	DATATYPE DEFINE
+fun1	chunk:02	feat:DATATYPE	DATATYPE DEFINE
 fun2	chunk:01	feat:DEFINE	DEFINE
 hello	chunk:02	family:hello	
 include	chunk:01	feat:keyword_ref	keyword_ref
@@ -37,8 +37,8 @@ lgt	chunk:02	family:lgt
 line	chunk:01	feat:keyword_ref	keyword_ref
 local	chunk:01	feat:DEFINE	DEFINE
 longline	chunk:01	feat:SIZE	SIZE
-match	chunk:01	feat:LEN	LEN cond_assign
-match2	chunk:01	feat:LEN	LEN imm_assign
+match	chunk:02	feat:LEN	LEN cond_assign
+match2	chunk:02	feat:LEN	LEN imm_assign
 match3	chunk:02	family:match	
 match4	chunk:01	feat:goto_success	goto_success
 nqueens	core	core	ARBNO BREAK DEFINE DUPL LEN SIZE alternation arbno_with_alt cond_assign goto_fail goto_success keyword_ref
@@ -56,8 +56,8 @@ trace1	chunk:01	feat:keyword_ref	keyword_ref
 trace2	chunk:01	feat:keyword_ref	keyword_ref
 trfunc	chunk:01	feat:DEFINE	DEFINE keyword_ref
 uneval	chunk:02	feat:deferred_eval	deferred_eval goto_fail keyword_ref
-unsc	chunk:01	feat:SPAN	SPAN deferred_eval imm_assign
-words	chunk:01	feat:TRIM	BREAK SPAN TRIM goto_fail keyword_ref
+unsc	chunk:02	feat:SPAN	SPAN deferred_eval imm_assign
+words	chunk:02	feat:TRIM	BREAK SPAN TRIM goto_fail keyword_ref
 words1	chunk:02	feat:TRIM	BREAK SPAN TRIM goto_fail keyword_ref
 conv2	chunk:01	feat:CONVERT	CONVERT
 diag1	core	core	APPLY ARRAY BAL CONVERT DATATYPE DEFINE DUPL EVAL OPSYN REPLACE SIZE TABLE TRIM alternation capture_plus_defer cond_assign deferred_eval keyword_ref
@@ -112,3 +112,11 @@ host_driver	chunk:01	feat:dump	dump
 line2_driver	chunk:01	feat:dump	dump
 utf_driver	chunk:01	feat:dump	dump
 json	core	core	ANY ARB ARBNO ARRAY BREAK CONVERT DATATYPE DEFINE POS REM REPLACE SPAN TAB TABLE alternation arbno_with_alt capture_plus_defer cond_assign deferred_eval goto_fail goto_success indirect_ref keyword_ref
+aa	core	core	want_rc
+aa/aa	core	core	want_rc
+bb	chunk:01	feat:want_rc	want_rc
+bb/bb	chunk:01	feat:want_rc	want_rc
+basename	chunk:01	feat:want_rc	want_rc
+host	chunk:01	feat:want_rc	want_rc
+line2	chunk:01	feat:want_rc	want_rc
+utf	chunk:01	feat:want_rc	want_rc
