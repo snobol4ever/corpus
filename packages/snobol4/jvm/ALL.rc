@@ -1,5 +1,5 @@
 # ALL.rc -- the exit status of each entry whose correct run (sbl -bf, measured twice) ends nonzero: name<TAB>rc.
-t_include__include_two_file	1
+t_include__include_two_file	231
 t_io__t-io-loop-read-file	1
 t_compare__tilde_eq_failure_negated	1
 t_compare__tilde_lt_success_negated	1

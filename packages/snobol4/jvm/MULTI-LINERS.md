@@ -117,7 +117,7 @@ END
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 16:59:28 2026
+x86-64  Tue Dec  1 18:45:31 2026
 
 
 
@@ -127,21 +127,9 @@ x86-64  Thu Nov 19 16:59:28 2026
          !
 t_include__include_two_file.sno(1,2) : ERROR 233 -- syntax error: invalid use of operator
 
-1               MSG = 'hello from inc'
-                    !
-t_include__include_two_file.sno(2,13) : ERROR 221 -- syntax error: missing operand
-
         -FILE-LEAVE
          !
 t_include__include_two_file.sno(3,2) : ERROR 233 -- syntax error: invalid use of operator
-
-2               OUTPUT = MSG
-                       !
-t_include__include_two_file.sno(4,16) : ERROR 221 -- syntax error: missing operand
-
-3       END
-
-t_include__include_two_file.sno(5) : ERROR 214 -- bad label or misplaced continuation line
 
 ```
 
@@ -23525,7 +23513,7 @@ COUNT_END
 
 
 macro spitbol version 4.0f
-x86-64  Sun Nov 29 10:26:10 2026
+x86-64  Tue Dec  1 18:45:32 2026
 
 
 
@@ -23547,98 +23535,13 @@ t_gimpel__gimpel_crack_string_to_array.sno(9,2) : ERROR 233 -- syntax error: inv
          !
 t_gimpel__gimpel_crack_string_to_array.sno(20,2) : ERROR 233 -- syntax error: invalid use of operator
 
-2       						:(COUNT_END)
-        						           !
-t_gimpel__gimpel_crack_string_to_array.sno(22,18) : ERROR 221 -- syntax error: missing operand
-
-3       COUNT	S2    LEN(1) . FIRST   REM . REST	:F(RETURN)
-
-t_gimpel__gimpel_crack_string_to_array.sno(23) : ERROR 214 -- bad label or misplaced continuation line
-
-4       	P  =  POS(0)  BREAKX(FIRST)  S2
-        	   !
-t_gimpel__gimpel_crack_string_to_array.sno(24,5) : ERROR 221 -- syntax error: missing operand
-
-5       COUNT_1	S1    P  =  REST			:F(RETURN)
-
-t_gimpel__gimpel_crack_string_to_array.sno(25) : ERROR 214 -- bad label or misplaced continuation line
-
-6       	COUNT  =  COUNT + 1			:(COUNT_1)
-        	       !
-t_gimpel__gimpel_crack_string_to_array.sno(26,9) : ERROR 221 -- syntax error: missing operand
-
-7       COUNT_END
-
-t_gimpel__gimpel_crack_string_to_array.sno(27) : ERROR 214 -- bad label or misplaced continuation line
-
         -FILE-LEAVE
          !
 t_gimpel__gimpel_crack_string_to_array.sno(28,2) : ERROR 233 -- syntax error: invalid use of operator
 
-8       	DEFINE('CRACK(S,B)I,PAT')		:(CRACK_END)
-        	                         		           !
-t_gimpel__gimpel_crack_string_to_array.sno(29,40) : ERROR 221 -- syntax error: missing operand
-
-9       CRACK	IDENT(B,NULL)				:S(CRACK_1)
-
-t_gimpel__gimpel_crack_string_to_array.sno(30) : ERROR 214 -- bad label or misplaced continuation line
-
-
-
-
-                                                                                                                page 2
-
-10      	S   RTAB(1) B ABORT | REM . S  =  S B
-        	                    !
-t_gimpel__gimpel_crack_string_to_array.sno(31,22) : ERROR 221 -- syntax error: missing operand
-
-11      	CRACK  =  ARRAY(COUNT(S,B))
-        	       !
-t_gimpel__gimpel_crack_string_to_array.sno(32,9) : ERROR 221 -- syntax error: missing operand
-
-12      	PAT  =  BREAK(B) . *CRACK[I]  LEN(1)
-        	     !
-t_gimpel__gimpel_crack_string_to_array.sno(33,7) : ERROR 221 -- syntax error: missing operand
-
-13      CRACK_2	I  =  I + 1
-
-t_gimpel__gimpel_crack_string_to_array.sno(34) : ERROR 214 -- bad label or misplaced continuation line
-
-14      	S   PAT  =				:S(CRACK_2)F(RETURN)
-        	         !
-t_gimpel__gimpel_crack_string_to_array.sno(35,11) : ERROR 221 -- syntax error: missing operand
-
-15      CRACK_1	CRACK  =  ARRAY(SIZE(S))
-
-t_gimpel__gimpel_crack_string_to_array.sno(36) : ERROR 214 -- bad label or misplaced continuation line
-
-16      	PAT  =  LEN(1) . *CRACK[I]		:(CRACK_2)
-        	     !
-t_gimpel__gimpel_crack_string_to_array.sno(37,7) : ERROR 221 -- syntax error: missing operand
-
-17      CRACK_END
-
-t_gimpel__gimpel_crack_string_to_array.sno(38) : ERROR 214 -- bad label or misplaced continuation line
-
         -FILE-LEAVE
          !
 t_gimpel__gimpel_crack_string_to_array.sno(39,2) : ERROR 233 -- syntax error: invalid use of operator
-
-18              A = CRACK('A,B,C',',')
-                  !
-t_gimpel__gimpel_crack_string_to_array.sno(40,11) : ERROR 221 -- syntax error: missing operand
-
-19              E1 = A[1]
-                   !
-t_gimpel__gimpel_crack_string_to_array.sno(41,12) : ERROR 221 -- syntax error: missing operand
-
-20              E2 = A[2]
-                   !
-t_gimpel__gimpel_crack_string_to_array.sno(42,12) : ERROR 221 -- syntax error: missing operand
-
-21              E3 = A[3]
-                   !
-t_gimpel__gimpel_crack_string_to_array.sno(43,12) : ERROR 221 -- syntax error: missing operand
 
 ```
 
