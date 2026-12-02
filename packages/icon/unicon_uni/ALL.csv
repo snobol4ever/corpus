@@ -472,3 +472,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 471,monvis/tvs,monvis/tvs.icn,unicon_uni__monvis/tvs,unicon_uni,21,1,131072,4096,60,,unicon,,merged,,
 472,progs/heap_demo,progs/heap_demo.icn,unicon_uni__progs/heap_demo,unicon_uni,80,1,131072,4096,60,,unicon,,merged,,
 473,unicon/merr,unicon/merr.icn,unicon_uni__unicon/merr,unicon_uni,536,1,131072,4096,60,,unicon,,merged,,
+474,gprogs/qmazer,gprogs/qmazer.icn,unicon_uni__gprogs/qmazer,unicon_uni,343,0,131072,4096,1800,,unicon,screen.dump,,,
