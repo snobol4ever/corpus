@@ -1618,6 +1618,22 @@ main :- set_prolog_flag(demo_flag10b, changed), current_prolog_flag(demo_flag10b
 changed
 ```
 
+## ladder__rung00_include_takes_a_double_quoted_path
+
+```Prolog
+:- include("include_string_part.pl").
+:- initialization(main, main).
+main :- fact_part(X), write(X), nl.
+```
+
+```file include_string_part.pl
+fact_part(ok).
+```
+
+```stdout
+ok
+```
+
 ## rule_body_two_goals_1
 
 ```Prolog

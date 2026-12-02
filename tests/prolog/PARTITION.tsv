@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=756 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,18
+# shape: entries=757 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,19
 entry	part	cluster	shells
 runtime_consult__a_directive_of_a_file_consulted_at_run_time_runs_as_at_compile_time	chunk:08	family:runtime_consult	
 write_family_writeln_1	chunk:01	family:ladder	
@@ -59,7 +59,7 @@ directive_39	chunk:07	family:rung23_arith_ext
 directive_40	chunk:07	family:rung23_arith_ext	
 directive_41	chunk:07	family:rung23_arith_ext	
 directive_43	chunk:06	family:rung24	
-directive_44	chunk:06	family:rung24	
+directive_44	chunk:07	family:rung24	
 directive_45	chunk:07	family:rung24	
 directive_46	chunk:07	family:rung24	
 directive_47	chunk:07	family:rung24	
@@ -122,7 +122,7 @@ directive_66	chunk:07	family:rung26_copy_concat
 directive_83	chunk:01	family:ladder	
 directive_88	chunk:07	family:cut_in_a_disjunction_arm_then_a_fresh_local_bound_after_it	
 directive_89	chunk:07	family:cut_in_a_disjunction_arm_then_is_on_the_head_argument	
-directive_90	chunk:07	family:cut_in_a_disjunction_arm_with_no_alternative_left	
+directive_90	chunk:08	family:cut_in_a_disjunction_arm_with_no_alternative_left	
 disjunction_both_branches_1	chunk:01	family:ladder	
 disjunction_in_rule_body_1	chunk:01	family:ladder	
 fact_anonymous_var_arg_1	chunk:01	family:ladder	
@@ -134,6 +134,7 @@ fact_two_args_1	chunk:01	family:ladder
 fact_zero_arity_1	chunk:01	family:ladder	
 global_vars_prolog_flag_read_1	chunk:01	family:ladder	
 global_vars_prolog_flag_set_1	chunk:01	family:ladder	
+ladder__rung00_include_takes_a_double_quoted_path	chunk:01	family:ladder	
 rule_body_two_goals_1	chunk:01	family:ladder	
 rule_head_var_passthrough_1	chunk:01	family:ladder	
 rule_head_var_repeated_1	chunk:01	family:ladder	
@@ -194,7 +195,7 @@ directive_70	chunk:07	family:rung27
 directive_72	chunk:07	family:rung27	
 directive_75	chunk:07	family:rung29	
 directive_76	chunk:07	family:rung29	
-evaluable_exp_log_sqrt_1	chunk:01	family:ladder	
+evaluable_exp_log_sqrt_1	chunk:02	family:ladder	
 evaluable_sign_1	chunk:02	family:ladder	
 evaluable_sin_cos_atan_1	chunk:02	family:ladder	
 index_directive_1	chunk:02	family:ladder	
@@ -270,7 +271,7 @@ erriso_domain_error_1	chunk:03	feat:catch	catch
 erriso_evaluation_error_1	chunk:03	feat:catch	catch
 erriso_existence_error_1	chunk:03	feat:catch	catch
 erriso_instantiation_error_1	chunk:03	feat:catch	catch
-erriso_type_error_1	chunk:03	feat:catch	catch
+erriso_type_error_1	chunk:04	feat:catch	catch
 findall_directive_4	chunk:04	feat:findall	findall
 findall_empty_result_1	chunk:04	feat:findall	findall
 ite_10	chunk:02	feat:if_then_else	if_then_else
@@ -333,7 +334,7 @@ swi_cause1__c1b01_bound_arm_resumes_current_predicate	chunk:06	feat:atom	atom cu
 swi_d1__d1b	chunk:06	feat:copy_term	copy_term writeq
 swi_qq__qq01_string_plain	chunk:05	feat:writeq	unify writeq
 bagof_setof_bagof_basic_1	chunk:07	feat:bagof	bagof
-clause_choice_no_clause_fails_1	chunk:02	feat:if_then_else	if_then_else
+clause_choice_no_clause_fails_1	chunk:03	feat:if_then_else	if_then_else
 cut_directive_2	chunk:03	feat:cut	cut
 cut_directive_3	chunk:03	feat:cut	cut
 cut_first_goal_1	chunk:03	feat:cut	cut
@@ -528,13 +529,13 @@ cut_directive_8	chunk:03	feat:cut	cut unify
 dcg_ite_directive_1	chunk:06	feat:dcg	dcg if_then_else
 lifo__lifo_repeat_read_loop_in_setup_call_cleanup	chunk:05	feat:assertz	assertz catch cut if_then_else
 univ_3	chunk:07	feat:univ	unify univ
-xsb_update_view__immediate	chunk:05	feat:assertz	assertz findall
+xsb_update_view__immediate	chunk:06	feat:assertz	assertz findall
 benchmark_witness_depth_nrev8	chunk:03	feat:list_cons	cut list_cons
 catch_ite_directive_1	chunk:04	feat:catch	catch if_then_else
 frames__retained_iteration_euler24_loop	chunk:03	feat:list_cons	list_cons unify
 ite_directive_replace_3	chunk:02	feat:unify	if_then_else unify
 call_directive_replace_1	chunk:04	feat:call	call unify
-call_directive_replace_2	chunk:04	feat:call	call unify
+call_directive_replace_2	chunk:05	feat:call	call unify
 catch_directive_replace_1	chunk:04	feat:catch	catch unify
 catch_directive_replace_2	chunk:04	feat:catch	catch unify
 forall_ite_directive_2	chunk:06	feat:forall	forall if_then_else
