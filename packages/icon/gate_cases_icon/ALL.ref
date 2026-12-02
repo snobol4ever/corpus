@@ -52643,8 +52643,7 @@ fixed three
 #------------- 336 test_gate_builder_mines_an_icon_collection_by_unicon__refused
 File test_gate_builder_mines_an_icon_collection_by_unicon__refused.icn; Line 2 # ";": missing right parenthesis
 #--------------------------- 337 test_gate_gc_differential_configs_agree__broken
-File test_gate_gc_differential_configs_agree__broken.icn; Line 3 # ":=": invalid argument in assignment
-File test_gate_gc_differential_configs_agree__broken.icn; Line 4 # "end": invalid argument for unary operator
+test_gate_gc_differential_configs_agree__broken.icn:3: # ":=" Assignment is missing right operand value.
 #------------------------------- 338 test_gate_icn_alternation_beyond_32_arms__a
 plain s1
 plain s2
