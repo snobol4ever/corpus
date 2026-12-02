@@ -1,0 +1,4 @@
+uflex 0.9 invoked on test/calcscan.l
+NFA states: 24 (8 accepting); DFA may take a bit
+DFA states: 13 (11 accepting)
+No errors
