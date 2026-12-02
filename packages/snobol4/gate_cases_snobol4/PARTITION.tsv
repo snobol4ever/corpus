@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=564 features=43 ubiquitous=1(package) distinctive=42 core=28 clusters=102 chunks=3 sizes=247,1,288
+# shape: entries=566 features=43 ubiquitous=1(package) distinctive=42 core=28 clusters=102 chunks=3 sizes=247,1,290
 entry	part	cluster	shells
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__deep	core	core	ARBNO DUPL FENCE POS RPOS SIZE SPAN alternation arbno_with_alt deferred_eval fence_guarded_fail goto_fail
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__gcdeep	chunk:01	feat:DUPL	DEFINE DUPL SIZE arith goto_success
@@ -566,3 +566,5 @@ test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_back
 test_gate_sno_a_bare_fence_in_a_pattern_thunk_releases_the_cells_to_its_left__ev	chunk:03	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
 test_gate_sno_a_builtin_called_short_or_over_its_arity_pads_with_null_and_drops_extras__ev	chunk:03	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
 test_gate_sno_a_call_saves_binds_and_restores_an_io_associated_name_without_io__outlocal	chunk:03	feat:goto_fail	DEFINE goto_fail
+test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b	chunk:03	feat:DATATYPE	DATATYPE EVAL goto_fail goto_success
+test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev	chunk:03	feat:TRIM	DATATYPE EVAL TRIM goto_fail goto_success keyword_ref
