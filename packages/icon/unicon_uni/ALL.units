@@ -1,3 +1,2 @@
 uflex/main	flexgram.icn	uflex-lex.icn	ulexskel.icn	uflexskel.icn	automata.icn	tree.icn	convert.icn	automatadfa.icn	ulpp.icn
 uflex/dfa2auto	ulexskel.icn
-unidep/main	filearg.icn	fileargclass.icn	symbolinfo.icn	symboltable.icn	util.icn
