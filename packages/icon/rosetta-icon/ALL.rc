@@ -47,7 +47,6 @@ binary-strings-1	1
 caesar-cipher-2	1
 call-a-function	1
 check-that-file-exists	1
-closures-value-capture-1	1
 closures-value-capture-2	1
 collections-1	1
 collections-2	1
@@ -164,7 +163,6 @@ pangram-checker-3	1
 parse-command-line-arguments	1
 pick-random-element-2	1
 power-set-2	1
-power-set-3	1
 pragmatic-directives	1
 price-fraction	1
 priority-queue	1
