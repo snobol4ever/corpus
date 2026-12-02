@@ -457,3 +457,5 @@ uflex/main.icn	same-code
 unidep/main.icn	same-code
 progs/idxGen.icn	same-code
 uscribe/main.icn	same-code
+uflex/test/nummain.icn	same-code
+uflex/test/numbers.icn	same-code

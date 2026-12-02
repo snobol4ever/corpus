@@ -472,4 +472,5 @@ gprogs/abook	chunk:05	dir:gprogs
 monvis/tvs	chunk:03	feat:want_rc	want_rc
 progs/heap_demo	chunk:03	feat:want_rc	want_rc
 unicon/merr	chunk:03	feat:want_rc	want_rc
+uflex/test/nummain	chunk:05	dir:uflex/test	
 gprogs/qmazer	chunk:05	dir:gprogs	
