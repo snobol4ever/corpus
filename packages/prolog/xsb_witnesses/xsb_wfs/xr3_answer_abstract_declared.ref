@@ -1,0 +1,4 @@
+l(a) - []
+l(f(a)) - []
+l(f(f(A))) - [l(f(f(B))),tnot brat_undefined]
+l(f(f(A))) - [tnot brat_undefined]

@@ -1,0 +1,10 @@
+% xr1_answer_size_error (officer_04 2026-12-02): under max_table_answer_size 1 and the default action error, an answer whose substitution
+% holds a term at depth 3 (the binding itself depth 1) raises table_error; one of depth 2 is kept. g/1 stops at f(a), h/1 reaches f(f(a)).
+:- set_prolog_flag(max_table_answer_size, 1).
+:- table g/1, h/1.
+g(a).
+g(f(X)) :- g(X), X == a.
+h(a).
+h(f(X)) :- h(X), X \= f(f(_)).
+test :- g(X), writeln(g(X)), fail.
+test :- catch((h(X), writeln(h(X)), fail ; writeln(h_none)), error(T, _), writeln(h_caught(T))).

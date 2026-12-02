@@ -39,3 +39,12 @@ Five witnesses, each a `.P` beside its `.ref`, copied from `/home/resources/prog
 ## 2026-12-02 (officer_04, a call subsumed by an incomplete table: step 29)
 
 `xs1_subsumed_by_incomplete.P` beside its `.ref` (`[a]`), cut from XSB 5.0.0 twice by the plan's protocol, equal: `p/1` tabled `as subsumptive` with `p(X) :- q(X). q(X) :- p(f(X)).`, so the call `p(f(X))` is subsumed by `p(X)` while that table is still incomplete. XSB consumes the subsumer's answers and ends (`[a]`, 15 MB, 0.4 s); variant tabling never ends, since `p(f(X))`, `p(f(f(X)))`, ... are each new. `compiler_options([spec_off])` stands so that XSB's own specialisation does not double-table `p/1` (MEASURED: the form without it times out at 60 s in XSB 5.0.0 unless `-S` is given, and this plan's cut passes no switch). The cause of sub_tests_pilegaard's hang. RED on SCRIP 0715e4471 on this road: m3=0/1 m4=0/1, mode 3 ending at the 128 MB hard cap, since SCRIP's subsumptive lookup takes a subsuming table only once it is complete.
+
+## 2026-12-02 (officer_04, bounded rationality: steps 30 to 33)
+
+Five witnesses, each `.ref` cut from XSB 5.0.0 twice by the plan's protocol, equal. The size N of `max_table_answer_size` is read on the answer SUBSTITUTION, each binding at depth 1: an answer exceeds N when a binding holds a term at depth N+2 (MEASURED on probes: `f(a)` kept and `f(f(a))` over at N=1, lists alike).
+- `xr1_answer_size_error` (step 30): under the default action `error`, `g/1` stops at depth 2 and is kept; `h/1` reaches depth 3 and raises `table_error`.
+- `xh2_bounded_rationality` and `xr2_brat_substitution` (step 31): under `max_table_answer_size_action` `bounded_rationality`, an answer over the size is abstracted (each subterm at depth N+2 a fresh variable) and kept undefined, its residual the derivation's own delays followed by `tnot brat_undefined`; so a table whose answers grow without bound completes. xr2 shows the size read on the substitution of the call `m(1,Y)`.
+- `xr3_answer_abstract_declared` (step 32): `:- table l/1 as answer_abstract(1).` with no size flag gives the answers of the flag at 1.
+- `xr4_explain_u_val` (step 33): `explain_u_val/3` names `radial_restraint` (XSB 5.0.0's word; its manual says `bounded_rationality`) beside `negative_loops(cycle)` and `negative_loops(dependent)`.
+All four steps read RED on SCRIP 0715e4471 on this plan's road (xr1 prints `h_none` where XSB raises; the others run to the hard cap). They serve table_tests_test_brat_ansdepth, test_brat_ansdepth_i and test_euv.
