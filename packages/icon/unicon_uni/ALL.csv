@@ -468,3 +468,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 467,unidep/main,unidep/main.icn,unicon_uni__unidep/main,unicon_uni,167,0,131072,4096,60,,unicon,,,,
 468,uscribe/main,uscribe/main.icn,unicon_uni__uscribe/main,unicon_uni,1414,0,131072,4096,60,,unicon,,merged,,
 469,progs/idxGen,progs/idxGen.icn,unicon_uni__progs/idxGen,unicon_uni,955,0,131072,4096,60,,unicon,,,,
+470,gprogs/abook,gprogs/abook.icn,unicon_uni__gprogs/abook,unicon_uni,64,0,131072,4096,1800,,unicon,screen.dump,,,
