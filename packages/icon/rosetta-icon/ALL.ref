@@ -55957,11 +55957,9 @@ Iterations: 21
 12285 : 14595
 17296 : 18416
 #------------------------------------------------------------- 426 100-prisoners
-File 100-prisoners.icn; Line 8 # "runs": missing semicolon or operator
-File 100-prisoners.icn; Line 21 # "p": missing semicolon or operator
-File 100-prisoners.icn; Line 28 # ":": invalid expression list
-File 100-prisoners.icn; Line 35 # "end": missing semicolon or operator
-File 100-prisoners.icn; Line 39 # "every": missing semicolon or operator
+3000 runs using 100 prisoners.
+Simple:   0.00%
+Smart:   29.80%
 #------------------------------------------------------------ 427 almost-prime-2
 File almost-prime-2.icn; Line 1 # "(": invalid declaration
 #------------------------------------------------------------------ 428 anagrams
