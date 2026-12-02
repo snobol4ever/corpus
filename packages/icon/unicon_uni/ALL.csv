@@ -1,4 +1,4 @@
-rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,dialect,out_files,stderr,fixtures
+rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,dialect,out_files,stderr,fixtures,compare
 1,gprogs/kaleid,gprogs/kaleid.icn,unicon_uni__gprogs/kaleid,unicon_uni,628,0,131072,4096,1800,--no-randomize,unicon,screen.dump,,
 2,gui/guidemos/componentscrollareatest,gui/guidemos/componentscrollareatest.icn,unicon_uni__gui/guidemos/componentscrollareatest,unicon_uni,194,0,131072,4096,1800,--no-randomize,unicon,screen.dump,,
 3,gui/guidemos/demo,gui/guidemos/demo.icn,unicon_uni__gui/guidemos/demo,unicon_uni,1962,0,131072,4096,1800,--no-randomize,unicon,screen.dump,,
@@ -311,9 +311,9 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 310,cint/test1,cint/test1.icn,unicon_uni__cint/test1,unicon_uni,10,1,131072,4096,,--dialect=unicon --no-randomize,,,,
 311,cint/test3,cint/test3.icn,unicon_uni__cint/test3,unicon_uni,31,1,131072,4096,,--dialect=unicon --no-randomize,,,,
 312,cint/test4,cint/test4.icn,unicon_uni__cint/test4,unicon_uni,35,1,131072,4096,,--dialect=unicon --no-randomize,,,,
-313,unicon/grok,unicon/grok.icn,unicon_uni__unicon/grok,unicon_uni,34,1,131072,4096,,--dialect=unicon --no-randomize,,,,
-314,unicon/samp,unicon/samp.icn,unicon_uni__unicon/samp,unicon_uni,3,1,131072,4096,,--dialect=unicon --no-randomize,,,,
-315,unicon/tstfld,unicon/tstfld.icn,unicon_uni__unicon/tstfld,unicon_uni,56,1,131072,4096,,--dialect=unicon --no-randomize,,,,
+313,unicon/grok,unicon/grok.icn,unicon_uni__unicon/grok,unicon_uni,34,1,131072,4096,,--dialect=unicon --no-randomize,,,,,refusal-first-line
+314,unicon/samp,unicon/samp.icn,unicon_uni__unicon/samp,unicon_uni,3,1,131072,4096,,--dialect=unicon --no-randomize,,,,,refusal-first-line
+315,unicon/tstfld,unicon/tstfld.icn,unicon_uni__unicon/tstfld,unicon_uni,56,1,131072,4096,,--dialect=unicon --no-randomize,,,,,refusal-first-line
 316,shell/dist/client,shell/dist/client.icn,unicon_uni__shell/dist/client,unicon_uni,41,1,131072,4096,,--dialect=unicon --no-randomize,,,merged,
 317,shell/dist/consumer,shell/dist/consumer.icn,unicon_uni__shell/dist/consumer,unicon_uni,24,1,131072,4096,,--dialect=unicon --no-randomize,,,merged,
 318,shell/dist/producer,shell/dist/producer.icn,unicon_uni__shell/dist/producer,unicon_uni,21,1,131072,4096,,--dialect=unicon --no-randomize,,,merged,
