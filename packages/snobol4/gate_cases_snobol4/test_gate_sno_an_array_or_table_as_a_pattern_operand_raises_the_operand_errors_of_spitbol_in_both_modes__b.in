@@ -1,0 +1,14 @@
+'0' ? t
+'ab' ? a
+LEN(2) | a
+a | LEN(2)
+a[1] ? t 'a'
+'a' | a | 'b'
+'a' | 'b' | a
+'a' ? 'a' | a
+'ab' ? ARBNO(t)
+'ab' ? FENCE(t)
+'ab' ? *t
+'ab' ? t . x
+'ab' ? a $ x
+LEN(1) | 'b'
