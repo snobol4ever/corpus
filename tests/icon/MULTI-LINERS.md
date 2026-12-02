@@ -15086,7 +15086,7 @@ end
 ```stdout
 0
 fail
-fail
+
 fail
 1
 fail
@@ -15100,7 +15100,7 @@ procedure or integer expected
 &null
 0
 fail
-fail
+
 fail
 ```
 
