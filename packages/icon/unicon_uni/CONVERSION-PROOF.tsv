@@ -464,3 +464,17 @@ unidoc/parlett/class.icn	same-code
 unidoc/parlett/classvar.icn	same-code
 unidoc/parlett/method.icn	same-code
 unidoc/parlett/other.icn	same-code
+uflex/test/j0.icn	same-code
+uflex/test/javalex.icn	same-code
+uflex/test/k0.icn	same-code
+uflex/test/k0lex.icn	same-code
+uflex/test/gomain.icn	same-code
+uflex/test/go.icn	same-code
+uflex/test/rustmain.icn	same-code
+uflex/test/rustlex.icn	same-code
+uflex/test/toymain.icn	same-code
+uflex/test/toy.icn	same-code
+uflex/test/cmain.icn	same-code
+uflex/test/clex.icn	same-code
+uflex/test/timetst2.icn	same-code
+uflex/test/uniflex.icn	same-code

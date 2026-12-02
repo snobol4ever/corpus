@@ -10,3 +10,10 @@ uflex/dfa2auto	test/calcscan.l
 unidep/main	-r	symbolinfo.icn
 progs/idxGen	idxdemo.tex
 unidoc/parlett/main	parser
+uflex/test/j0	hello.java
+uflex/test/k0	hello.kt
+uflex/test/gomain	hello.go
+uflex/test/rustmain	hello.rs
+uflex/test/toymain	hello.p
+uflex/test/cmain	hello.c
+uflex/test/timetst2	-p hello.icn

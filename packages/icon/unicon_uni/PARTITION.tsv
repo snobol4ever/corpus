@@ -475,3 +475,10 @@ unicon/merr	chunk:03	feat:want_rc	want_rc
 uflex/test/nummain	chunk:05	dir:uflex/test	
 gprogs/qmazer	chunk:05	dir:gprogs	
 unidoc/parlett/main	chunk:05	dir:unidoc/parlett	
+uflex/test/j0	chunk:05	feat:fixtures	fixtures
+uflex/test/k0	chunk:05	feat:fixtures	fixtures
+uflex/test/gomain	chunk:05	feat:fixtures	fixtures
+uflex/test/rustmain	chunk:05	feat:fixtures	fixtures
+uflex/test/toymain	chunk:05	feat:fixtures	fixtures
+uflex/test/cmain	chunk:05	feat:fixtures	fixtures
+uflex/test/timetst2	chunk:05	feat:fixtures	fixtures

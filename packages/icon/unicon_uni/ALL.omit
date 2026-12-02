@@ -500,19 +500,12 @@ uflex/flexgram.icn: a library graded through its driver flexgram_driver, which i
 uflex/flexgram_tab.icn: a library graded through its driver flexgram_tab_driver, which is the entry uflex/flexgram_tab_driver
 uflex/nfa2dfa.icn: OWED: no NFA input in the tree. nfa2dfa reads one line per NFA state (labels A..Z, a..z, # $ ! @ % * +, its words the edges), and nothing in the tree writes or ships that file (automatadfa does the same in-process). MEASURED 2026-12-02: calcscan.l gives run-time error 103 at nfa2dfa.icn line 383 (string expected); the output of uflex -automaton gives error 114 at line 412 (invalid type to subscript). Owed until an NFA input exists.
 uflex/test/cgram.tab.icn: a library graded through its driver cgram.tab_driver, which is the entry uflex/test/cgram.tab_driver
-uflex/test/cmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: ucc filename
 uflex/test/foo.icn: LIBRARY: no procedure main
 uflex/test/go.tab.icn: a library graded through its driver go.tab_driver, which is the entry uflex/test/go.tab_driver
-uflex/test/gomain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: g0 filename
-uflex/test/j0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: j0 filename
-uflex/test/k0.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: k0 filename
 uflex/test/k0tok.icn: a library graded through its driver k0tok_driver, which is the entry uflex/test/k0tok_driver
 uflex/test/punygram.tab.icn: a library graded through its driver punygram.tab_driver, which is the entry uflex/test/punygram.tab_driver
 uflex/test/rustgram.tab.icn: a library graded through its driver rustgram.tab_driver, which is the entry uflex/test/rustgram.tab_driver
-uflex/test/rustmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: fec filename
-uflex/test/timetst2.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: can't open no file given
 uflex/test/timetst3.icn: ORACLE-REFUSES: unicon does not translate it: File timetst3.icn; Line 2 # $include: cannot open "../../unicon/ytab_h.icn"
-uflex/test/toymain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: toy file.p
 uflex/test/y_tab.icn: a library graded through its driver y_tab_driver, which is the entry uflex/test/y_tab_driver
 uflex/tree.icn: a library graded through its driver tree_driver, which is the entry uflex/tree_driver
 uflex/uflex-lex.icn: a library graded through its driver uflex-lex_driver, which is the entry uflex/uflex-lex_driver
