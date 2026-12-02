@@ -10,6 +10,5 @@ aa/aa.sno	INCLUDED_BY	tests.in -- its include directive splices this file, which
 bb/bb.sno	INCLUDED_BY	tests.in -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
 basename.sno	INCLUDED_BY	base.sno -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
 host.sno	INCLUDED_BY	basename.sno -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
-json.sno	INCLUDED_BY	json1.sno -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
 line2.sno	INCLUDED_BY	include.sno -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
 utf.sno	INCLUDED_BY	json.sno -- its include directive splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272)
