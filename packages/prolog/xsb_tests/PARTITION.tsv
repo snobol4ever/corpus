@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=538 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,5
+# shape: entries=536 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,3
 entry	part	cluster	shells
 ai_tests_cs_o	chunk:01	feat:stage	stage unify
 ai_tests_cs_r	chunk:01	feat:stage	stage unify
@@ -38,7 +38,7 @@ basic_tests_tsstr23	chunk:03	feat:writeq	unify writeq
 basic_tests_tsstr33	chunk:04	feat:findall_with_var_goal	call findall_with_var_goal
 basic_tests_tstr11	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr12	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr13	chunk:05	family:basic_tests_tstr	
+basic_tests_tstr13	chunk:04	family:basic_tests_tstr	
 basic_tests_tstr21	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr22	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr23	chunk:05	family:basic_tests_tstr	
@@ -193,7 +193,6 @@ incremental_tests_s_test_introspection	chunk:05	family:incremental_tests_s_test_
 incremental_tests_s_test_invalidate	chunk:04	feat:assert_then_retract	assert_then_retract
 incremental_tests_s_test_iso_basic	core	core	arg assert call cut functor if_then_else setof unify
 incremental_tests_s_test_iso_hash	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
-incremental_tests_s_test_iso_mult_visit	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
 incremental_tests_s_test_iso_undef	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
 incremental_tests_s_test_lazy	chunk:04	feat:assert_then_retract	assert_then_retract unify
 incremental_tests_s_test_set_pp	chunk:01	feat:if_then_else	if_then_else unify
@@ -252,7 +251,6 @@ nonmt_tests_test_invalidate	chunk:04	feat:assert_then_retract	assert_then_retrac
 nonmt_tests_test_iso_attr	core	core	arg assert call cut functor if_then_else setof stage unify
 nonmt_tests_test_iso_basic	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
 nonmt_tests_test_iso_hash	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
-nonmt_tests_test_iso_mult_visit	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
 nonmt_tests_test_iso_undef	chunk:04	feat:setof	arg assert call cut functor if_then_else setof unify
 nonmt_tests_test_lazy	chunk:04	feat:assert_then_retract	assert_then_retract unify
 nonmt_tests_test_maxans	chunk:04	feat:assert_then_retract	assert_then_retract call
@@ -339,7 +337,7 @@ retract_tests_test_retra_gc	core	core	abolish assert assert_then_retract retract
 retract_tests_test_retra_gc_fancy	chunk:04	feat:retract	assert assert_then_retract retract
 retract_tests_test_retra_gc_noind	chunk:04	feat:retract	assert assert_then_retract retract
 retract_tests_test_retra_gc_nongen_fancy	chunk:03	feat:assert	assert
-retract_tests_test_retract_gc	chunk:05	feat:retract	assert assert_then_retract retract
+retract_tests_test_retract_gc	chunk:04	feat:retract	assert assert_then_retract retract
 retract_tests_testretract	chunk:04	feat:cut	cut stage
 sub_tests_decker	chunk:02	feat:stage	stage
 sub_tests_drtc1	chunk:02	feat:stage	stage
@@ -459,10 +457,10 @@ table_tests_test_trans_bug	chunk:05	family:table_tests_test_trans_bug
 table_tests_test_trie_property	chunk:05	family:table_tests_test_trie_property	
 table_tests_test_trievars	chunk:05	feat:arg	arg assert functor
 table_tests_test_unknown	chunk:03	feat:assert	assert
-table_tests_test_wcs_1	chunk:06	feat:copy_term	copy_term functor
+table_tests_test_wcs_1	chunk:05	feat:copy_term	copy_term functor
 table_tests_test_wcs_simpl	core	core	copy_term findall findall_with_var_goal if_then_else unify
 table_tests_test_wcs_wfs	chunk:05	family:table_tests_test_wcs_wfs	
-table_tests_testdyntable	chunk:06	family:table_tests_testdyntable	
+table_tests_testdyntable	chunk:05	family:table_tests_testdyntable	
 table_tests_testh	chunk:04	feat:unify	unify
 table_tests_tfinda	chunk:01	feat:if_then_else	if_then_else
 table_tests_trassert	core	core	assert_then_retract call cut findall findall_with_var_goal if_then_else negation nonvar stage unify
