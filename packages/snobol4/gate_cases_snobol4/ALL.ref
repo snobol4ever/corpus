@@ -53506,3 +53506,94 @@ execution time msec  0
 REGENERATIONS        0
 memory used (bytes)  11920
 memory left (bytes)  1036648
+*- 569 test_gate_sno_an_array_or_table_as_a_pattern_operand_raises_the_operand_errors_of_spitbol_in_both_modes__b
+ERROR 240
+ERROR 240
+ERROR 5
+ERROR 6
+ERROR 8
+ERROR 6
+ERROR 5
+ERROR 5
+ERROR 61
+ERROR 259
+ERROR 46
+ERROR 30
+ERROR 25
+PATTERN
+*- 570 test_gate_sno_an_operand_pushed_before_a_match_is_read_after_its_frame_is_whacked__ev
+ERROR 233
+PATTERN
+PATTERN
+*- 571 test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__e
+STRING b
+STRING ab
+ERROR 59
+ERROR 151
+ERROR 188
+ERROR 69
+ERROR 70
+ERROR 188
+ERROR 69
+ERROR 151
+ERROR 59
+ERROR 59
+PATTERN
+STRING ab
+STRING 5
+ERROR 69
+*- 572 test_gate_sno_code_of_text_that_does_not_compile_raises_spitbols_compile_error__cd
+trapped 226 syntax error: missing right paren
+failed 226
+trapped 221 syntax error: missing operand
+failed 221
+trapped 232 syntax error: unmatched string quote
+failed 232
+trapped 224 syntax error: unbalanced right parenthesis
+failed 224
+trapped 10 negation operand is not numeric
+failed 10
+trapped 2 addition right operand is not numeric
+failed 2
+trapped 226 syntax error: missing right paren
+failed 226
+trapped 227 syntax error: right paren missing from goto
+failed 227
+trapped 218 syntax error: duplicated goto field
+failed 218
+trapped 227 syntax error: right paren missing from goto
+failed 227
+trapped 223 syntax error: invalid use of comma
+failed 223
+trapped 231 syntax error: invalid numeric item
+failed 231
+trapped 220 syntax error: missing operator
+failed 220
+trapped 234 syntax error: goto field incorrect
+failed 234
+trapped 233 syntax error: invalid use of operator
+failed 233
+trapped 214 bad label or misplaced continuation line
+failed 214
+trapped 228 syntax error: right bracket missing from goto
+failed 228
+trapped 212 syntax error: value used where name is required
+failed 212
+trapped 234 syntax error: goto field incorrect
+failed 234
+succeeded
+succeeded
+succeeded
+succeeded
+succeeded
+succeeded
+succeeded
+succeeded
+*- 573 test_gate_sno_convert_takes_its_datatype_name_exactly_as_spitbol_does__ev
+FAIL
+INTEGER [1]
+FAIL
+STRING [1]
+FAIL
+REAL [1.5]
+FAIL

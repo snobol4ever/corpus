@@ -1,0 +1,7 @@
+CONVERT('1', 'integer')
+CONVERT('1', 'INTEGER')
+CONVERT('1', 'string')
+CONVERT('1', 'STRING')
+CONVERT('1.5', 'real')
+CONVERT('1.5', 'REAL')
+CONVERT('1', 'Integer')

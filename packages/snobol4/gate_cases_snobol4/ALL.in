@@ -145,3 +145,75 @@ world
 *------------------ 559 test_gate_sno_terminal_read_fails_without_a_tty__w_input
 a
 b
+*- 569 test_gate_sno_an_array_or_table_as_a_pattern_operand_raises_the_operand_errors_of_spitbol_in_both_modes__b
+'0' ? t
+'ab' ? a
+LEN(2) | a
+a | LEN(2)
+a[1] ? t 'a'
+'a' | a | 'b'
+'a' | 'b' | a
+'a' ? 'a' | a
+'ab' ? ARBNO(t)
+'ab' ? FENCE(t)
+'ab' ? *t
+'ab' ? t . x
+'ab' ? a $ x
+LEN(1) | 'b'
+*- 570 test_gate_sno_an_operand_pushed_before_a_match_is_read_after_its_frame_is_whacked__ev
+"b" ? LEN(1)^ LEN(2)
+FENCE
+'(matched [things])' ?&STLIMIT | (']' ? *']')
+*- 571 test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__e
+'abc' ? ANY(*'b')
+'abc' ? BREAK(*'c')
+ANY('')
+NOTANY('')
+SPAN('')
+BREAK('')
+BREAKX('')
+'a' ? SPAN('')
+*+-BREAK('')
+&ALPHABET ?2.0 *-(NOTANY(''))
+ANY('') - &ANCHOR -LEN(1) ? ')'
+'abc' * -ANY('')
+ANY('ab')
+'abc' ? BREAK('c')
+'a5' ? ANY(5)
+BREAK(LEN(1))
+*- 572 test_gate_sno_code_of_text_that_does_not_compile_raises_spitbols_compile_error__cd
+ X = (1
+ X = 1 +
+ X = 'abc
+ X = 1 2 )
+ X = -POS(0)
+ X = 1 + 'a'
+ X = 1; Y = (2
+ X = 1 :S(L1
+ X = 1 :S(L1)S(L2)
+ X = 1 :(
+ X = 1 , 2
+ X = 99999999999999999999
+ X = 'a''b'
+ X = 1 :F(L1) junk
+ X= 1
+.X = 1
+ X = 1 :<C
+ X = 1 :S()
+ X = 1 :S(L1))
+ X = 1
+L X = 1
+ X = 1 :S(L1) F(L2)
+ X = 1 :S<L1>
+ :(L1)
+ X = 1 ;
+X=1
+ X =1
+*- 573 test_gate_sno_convert_takes_its_datatype_name_exactly_as_spitbol_does__ev
+CONVERT('1', 'integer')
+CONVERT('1', 'INTEGER')
+CONVERT('1', 'string')
+CONVERT('1', 'STRING')
+CONVERT('1.5', 'real')
+CONVERT('1.5', 'REAL')
+CONVERT('1', 'Integer')
