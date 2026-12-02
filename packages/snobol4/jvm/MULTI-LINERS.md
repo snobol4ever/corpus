@@ -63342,7 +63342,7 @@ END
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 16:55:35 2026
+x86-64  Tue Dec  1 20:01:57 2026
 
 
 
@@ -63373,7 +63373,7 @@ END
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 16:55:35 2026
+x86-64  Tue Dec  1 20:01:58 2026
 
 
 
@@ -63404,7 +63404,7 @@ END
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 16:55:35 2026
+x86-64  Tue Dec  1 20:01:59 2026
 
 
 
@@ -63420,8 +63420,7 @@ ntinuation line
 ## test_spitbol_rules_1118__a-carriage-return-is-a-character-of-its-line__4
 
 ```SNOBOL4
-        X = 'a
-b'
+        X = 'ab'
         OUTPUT = SIZE(X)
 END
 ```
