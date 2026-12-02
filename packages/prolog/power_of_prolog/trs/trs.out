@@ -1,0 +1,18 @@
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:67:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:67:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:69:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:69:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:71:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:71:
+Warning:    Goal (directive) failed: user:use_module(library(iso_ext))
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:72:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:72:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:261:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_32sayr_x/f/trs.pl:269:9: Syntax error: Operator expected

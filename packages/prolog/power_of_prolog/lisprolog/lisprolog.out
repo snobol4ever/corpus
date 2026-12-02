@@ -1,0 +1,6 @@
+ERROR: /tmp/s4e/designer_06/mine_rwt7e0bg/f/lisprolog.pl:8:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_rwt7e0bg/f/lisprolog.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+Warning: /tmp/s4e/designer_06/mine_rwt7e0bg/f/lisprolog.pl:164:
+Warning:    Local definition of user:last/2 overrides weak import from lists

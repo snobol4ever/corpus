@@ -1,0 +1,24 @@
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:22:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:22:
+Warning:    Goal (directive) failed: bitcoinolog:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:24:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:24:
+Warning:    Goal (directive) failed: bitcoinolog:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:26:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:26:
+Warning:    Goal (directive) failed: bitcoinolog:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:28:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:28:
+Warning:    Goal (directive) failed: bitcoinolog:use_module(library(between))
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:69:13: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:95:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:182:33: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:190:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:202:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_693uuv2g/f/bitcoinolog.pl:208:29: Syntax error: Operator expected
+ERROR: Exported procedure bitcoinolog:new_private_key/1 is not defined
+ERROR: Exported procedure bitcoinolog:private_key_to_public_key/2 is not defined

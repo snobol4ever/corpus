@@ -1,0 +1,20 @@
+ERROR: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:27:
+ERROR:    source_sink `library(sockets)' does not exist
+Warning: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:27:
+Warning:    Goal (directive) failed: user:use_module(library(sockets))
+ERROR: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:29:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:29:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:31:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:31:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:32:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:32:
+Warning:    Goal (directive) failed: user:use_module(library(iso_ext))
+ERROR: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:35:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_dy2nu393/f/server.pl:35:
+Warning:    Goal (directive) failed: user:use_module(library(reif))

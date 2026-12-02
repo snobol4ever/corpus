@@ -1,0 +1,24 @@
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:2:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:4:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:4:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:5:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:5:
+Warning:    Goal (directive) failed: user:use_module(library(between))
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:9:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:9:
+Warning:    Goal (directive) failed: user:use_module(library(reif))
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:10:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:10:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:50:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:72:21: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:85:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_0vcrk8e6/f/kernels.pl:105:35: Syntax error: Operator expected

@@ -1,0 +1,18 @@
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:3:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(between))
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:5:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:5:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:7:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:7:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:66:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_y6_rjfrw/f/matchsticks.pl:97:9: Syntax error: Operator expected
