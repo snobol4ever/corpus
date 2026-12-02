@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=461 features=3 ubiquitous=1(package) distinctive=2 core=6 clusters=23 chunks=5 sizes=100,100,100,100,55
+# shape: entries=461 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=23 chunks=5 sizes=100,100,100,100,55
 entry	part	cluster	shells
 gprogs/kaleid	chunk:05	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:03	dir:gui/guidemos	
@@ -10,7 +10,7 @@ gui/guidemos/dyncomps	chunk:03	dir:gui/guidemos
 gui/guidemos/editlisttest	core	core	fixtures
 gui/guidemos/editor	chunk:03	dir:gui/guidemos	
 gui/guidemos/fillpanel	chunk:03	dir:gui/guidemos	
-gui/guidemos/getweb	core	core	want_rc
+gui/guidemos/getweb	chunk:02	feat:want_rc	want_rc
 gui/guidemos/imageview	chunk:03	dir:gui/guidemos	
 gui/guidemos/leak	chunk:03	dir:gui/guidemos	
 gui/guidemos/lines	chunk:03	dir:gui/guidemos	
@@ -31,8 +31,8 @@ gui/guidemos/themedemo	chunk:04	dir:gui/guidemos
 gui/guidemos/ticks	chunk:04	dir:gui/guidemos	
 gui/guidemos/toolbar	chunk:04	dir:gui/guidemos	
 ide/ivib/icon/xpmtoims	chunk:05	dir:ide/ivib/icon	
-ide/wu	core	core	want_rc
-lib/FxPt_driver	core	core	want_rc
+ide/wu	chunk:02	feat:want_rc	want_rc
+lib/FxPt_driver	chunk:02	feat:want_rc	want_rc
 lib/_button_driver	chunk:01	dir:lib	
 lib/_menu_driver	chunk:01	dir:lib	
 lib/_node_driver	chunk:01	dir:lib	
@@ -273,9 +273,9 @@ udb/externals_driver	chunk:04	dir:udb
 udb/help_driver	chunk:04	dir:udb	
 udb/icode_driver	chunk:04	dir:udb	
 udb/internals_driver	chunk:04	dir:udb	
-udb/lib/counter_deref_driver	chunk:02	feat:want_rc	want_rc
-udb/lib/counter_line_driver	chunk:02	feat:want_rc	want_rc
-udb/lib/counter_pcall_driver	chunk:02	feat:want_rc	want_rc
+udb/lib/counter_deref_driver	chunk:03	feat:want_rc	want_rc
+udb/lib/counter_line_driver	chunk:03	feat:want_rc	want_rc
+udb/lib/counter_pcall_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/counter_syntax_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/deadvar_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/failedloop_driver	chunk:03	feat:want_rc	want_rc
@@ -311,9 +311,9 @@ lib/sql_driver	chunk:02	dir:lib
 lib/ssh_driver	chunk:02	dir:lib	
 lib/str_util_driver	chunk:02	dir:lib	
 lib/stringbuff_driver	chunk:02	dir:lib	
-unicon/grok	chunk:03	feat:want_rc	want_rc
-unicon/samp	chunk:03	feat:want_rc	want_rc
-unicon/tstfld	chunk:03	feat:want_rc	want_rc
+unicon/grok	core	core	compare want_rc
+unicon/samp	core	core	compare want_rc
+unicon/tstfld	core	core	compare want_rc
 shell/dist/client	chunk:03	feat:want_rc	want_rc
 shell/dist/consumer	chunk:03	feat:want_rc	want_rc
 shell/dist/producer	chunk:03	feat:want_rc	want_rc
