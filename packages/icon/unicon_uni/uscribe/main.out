@@ -1,0 +1,14 @@
+warning: literalinclude not found: book.conf
+warning: image not found: images/uscribe-logo.png
+theme: basic (default; all themes available in UI)
+wrote ./htmlBook/searchindex.js
+wrote ./htmlBook/search.html
+wrote ./htmlBook/index.html
+wrote ./htmlBook/intro.html
+wrote ./htmlBook/install.html
+wrote ./htmlBook/quickstart.html
+wrote ./htmlBook/reports.html
+wrote ./htmlBook/config.html
+wrote ./htmlBook/markup.html
+wrote ./htmlBook/themes.html
+wrote ./htmlBook/cli.html
