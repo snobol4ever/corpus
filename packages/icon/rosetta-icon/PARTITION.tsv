@@ -426,7 +426,7 @@ palindromic-gapful-numbers	chunk:04	feat:pop	aug_assign element_gen gen_with_alt
 summarize-and-say-sequence-1	chunk:05	feat:member	aug_assign element_gen insert integer limitation member next put repeat return seq set table to_by
 summarize-and-say-sequence-2	chunk:05	feat:insert	aug_assign element_gen gen_with_alternation insert limitation put return seq set table to_by upto writes
 amicable-pairs	chunk:02	feat:seq	aug_assign fail gen_with_alternation limitation return seq static table
-100-prisoners	chunk:04	feat:global	aug_assign break element_gen gen_with_alternation global insert limitation return scan set swap to_by want_rc
+100-prisoners	chunk:04	feat:global	aug_assign break element_gen gen_with_alternation global insert limitation return scan set swap to_by
 almost-prime-2	chunk:05	feat:find	coexpr_activate find limitation return scan to_by want_rc
 anagrams	chunk:05	feat:insert	aug_assign element_gen find gen_with_alternation insert keyword_ref limitation return set table want_rc writes
 anonymous-recursion-1	chunk:03	feat:type	coexpr_activate element_gen keyword_ref local return static table type
