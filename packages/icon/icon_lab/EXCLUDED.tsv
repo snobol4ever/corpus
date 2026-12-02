@@ -1,5 +1,5 @@
 # EXCLUDED.tsv -- icon_lab: the programs this package ships and does not grade, one row a program: name<TAB>CLASS<TAB>evidence (the grader 2026-11-15, iconlab_cut.py, each measured twice)
-lab1/p3	NO_ORACLE_ANSWER	it seeds &random from &clock: iconx answers differently on two runs a second apart
-lab3/p1	NO_ORACLE_ANSWER	iconx runs past 30 s: it writes every 13-letter combination of the alphabet (26 choose 13, about ten million lines)
-other/prog2	NO_ORACLE_ANSWER	iconx runs past 30 s: a prime generator in an endless repeat loop
+lab1/p3	NO_ORACLE_ANSWER	it seeds &random from &clock: iconx answers differently on two runs a second apart ; RE-MEASURED 2026-12-02: two runs of the oracle, a few seconds apart, print different second lines (femsjyiadwzolgnrqxphkbtcuv and piwxembvdyjqsrktlzofcnhuga): it seeds &random from &clock, so there is no one answer
+lab3/p1	NO_ORACLE_ANSWER	iconx runs past 30 s: it writes every 13-letter combination of the alphabet (26 choose 13, about ten million lines) ; RE-MEASURED 2026-12-02: iconx 900 s with stdin /dev/null wrote 2598519126 bytes and was still running at the limit (rc 124): a combinations program that does not end in any bound this grader can give
+other/prog2	NO_ORACLE_ANSWER	iconx runs past 30 s: a prime generator in an endless repeat loop ; RE-MEASURED 2026-12-02: endless: iconx 60 s printed 200599 bytes of primes and was still running at the limit (rc 124)
 lab2/q	NEEDS_TERMINAL	a NAND-circuit simulator that waits on the keyboard (kbhit) in a repeat loop and draws with terminal escape codes (crt.icn)
