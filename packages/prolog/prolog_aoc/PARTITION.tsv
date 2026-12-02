@@ -1,273 +1,273 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=269 features=3 ubiquitous=1(package) distinctive=2 core=3 clusters=89 chunks=59 sizes=9,1,6,7,5,4,9,9,4,5,2,1,2,3,1,1,3,1,1,2,3,4,3,7,9,8,2,9,2,2,6,5,3,2,4,2,2,1,5,7,8,6,6,4,9,8,3,9,1,5,1,3,6,6,5,9,9,2,4
+# shape: entries=269 features=3 ubiquitous=1(package) distinctive=2 core=3 clusters=89 chunks=81 sizes=9,3,5,3,4,4,4,5,6,7,2,2,3,2,1,1,1,2,4,1,3,1,1,2,4,4,4,6,6,10,1,1,7,3,1,1,6,3,2,1,3,2,1,3,2,1,1,1,5,4,2,9,2,1,3,7,1,8,1,1,5,3,2,5,3,3,1,5,1,3,1,6,4,5,5,4,8,2,3,2,1
 entry	part	cluster	shells
-Annoiiyed_aoc-2025/solutions/day-01	chunk:40	dir:Annoiiyed_aoc-2025/solutions	
-Annoiiyed_aoc-2025/solutions/day-02-part-1	chunk:40	dir:Annoiiyed_aoc-2025/solutions	
-Annoiiyed_aoc-2025/solutions/day-02-part-2	chunk:40	dir:Annoiiyed_aoc-2025/solutions	
-EJSteen_AdventOfCode2022/Day1/main	chunk:48	dir:EJSteen_AdventOfCode2022/Day1	
-EJSteen_AdventOfCode2022/Day2/main	chunk:48	dir:EJSteen_AdventOfCode2022/Day2	
-Keaton-Clark_AdventOfCode2023/5-pl/5-1	chunk:40	dir:Keaton-Clark_AdventOfCode2023/5-pl	
-Keaton-Clark_AdventOfCode2023/5-pl/5-2	chunk:40	dir:Keaton-Clark_AdventOfCode2023/5-pl	
-Kim-Hammar_Advent-Of-Code16-Prolog/day1/1a	chunk:48	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day1	
-Kim-Hammar_Advent-Of-Code16-Prolog/day11/11ab	chunk:49	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day11	
-Kim-Hammar_Advent-Of-Code16-Prolog/day13/13a	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day13	
-Kim-Hammar_Advent-Of-Code16-Prolog/day13/13b	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day13	
-Kim-Hammar_Advent-Of-Code16-Prolog/day14/14a	chunk:50	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day14	
-Kim-Hammar_Advent-Of-Code16-Prolog/day15/15ab	chunk:50	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day15	
-Kim-Hammar_Advent-Of-Code16-Prolog/day17/17a	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day17	
-Kim-Hammar_Advent-Of-Code16-Prolog/day17/17b	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day17	
-Kim-Hammar_Advent-Of-Code16-Prolog/day2/2a	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day2	
-Kim-Hammar_Advent-Of-Code16-Prolog/day2/2b	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day2	
-Kim-Hammar_Advent-Of-Code16-Prolog/day20/20ab	chunk:50	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day20	
-Kim-Hammar_Advent-Of-Code16-Prolog/day21/21ab	chunk:50	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day21	
-Kim-Hammar_Advent-Of-Code16-Prolog/day23/23ab	chunk:50	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day23	
-Kim-Hammar_Advent-Of-Code16-Prolog/day24/24ab	chunk:51	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day24	
-Kim-Hammar_Advent-Of-Code16-Prolog/day25/25ab	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day25	
-Kim-Hammar_Advent-Of-Code16-Prolog/day3/3a	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day3	
-Kim-Hammar_Advent-Of-Code16-Prolog/day3/3b	chunk:41	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day3	
-Kim-Hammar_Advent-Of-Code16-Prolog/day4/4b	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day4	
-Kim-Hammar_Advent-Of-Code16-Prolog/day5/5a	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day5	
-Kim-Hammar_Advent-Of-Code16-Prolog/day5/5b	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day5	
-Kim-Hammar_Advent-Of-Code16-Prolog/day6/6a	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day6	
-Kim-Hammar_Advent-Of-Code16-Prolog/day6/6b	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day6	
-Kim-Hammar_Advent-Of-Code16-Prolog/day7/7a	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day7	
-Kim-Hammar_Advent-Of-Code16-Prolog/day7/7b	chunk:42	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day7	
-Kim-Hammar_Advent-Of-Code16-Prolog/day8/8ab	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day8	
-Kim-Hammar_Advent-Of-Code16-Prolog/day9/9a	chunk:43	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day9	
-Kim-Hammar_Advent-Of-Code16-Prolog/day9/9b	chunk:43	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day9	
-Meisterlala_advent-of-code-2024/src/day_04	chunk:53	dir:Meisterlala_advent-of-code-2024/src	
-Minipoloalex_AdventOfCode2025/1/part1	chunk:43	dir:Minipoloalex_AdventOfCode2025/1	
-Minipoloalex_AdventOfCode2025/1/part2	chunk:43	dir:Minipoloalex_AdventOfCode2025/1	
-Mousaka_advent-of-code-2020/4/4	chunk:43	dir:Mousaka_advent-of-code-2020/4	
-Mousaka_advent-of-code-2020/4/4b	chunk:43	dir:Mousaka_advent-of-code-2020/4	
-RottenFishbone_advent-of-code/day_1/day_1	chunk:53	dir:RottenFishbone_advent-of-code/day_1	
-RottenFishbone_advent-of-code/day_2/day_2	chunk:53	dir:RottenFishbone_advent-of-code/day_2	
-RottenFishbone_advent-of-code/day_3/day_3	chunk:53	dir:RottenFishbone_advent-of-code/day_3	
-RottenFishbone_advent-of-code/day_4/day_4	chunk:53	dir:RottenFishbone_advent-of-code/day_4	
-RottenFishbone_advent-of-code/day_5/day_5	chunk:53	dir:RottenFishbone_advent-of-code/day_5	
-RottenFishbone_advent-of-code/day_6/day_6	chunk:54	dir:RottenFishbone_advent-of-code/day_6	
-ThChatz_advent-of-code-2020/day2	chunk:44	dir:ThChatz_advent-of-code-2020	
-ThChatz_advent-of-code-2020/day4	chunk:44	dir:ThChatz_advent-of-code-2020	
+Annoiiyed_aoc-2025/solutions/day-01	chunk:50	dir:Annoiiyed_aoc-2025/solutions	
+Annoiiyed_aoc-2025/solutions/day-02-part-1	chunk:50	dir:Annoiiyed_aoc-2025/solutions	
+Annoiiyed_aoc-2025/solutions/day-02-part-2	chunk:51	dir:Annoiiyed_aoc-2025/solutions	
+EJSteen_AdventOfCode2022/Day1/main	chunk:66	dir:EJSteen_AdventOfCode2022/Day1	
+EJSteen_AdventOfCode2022/Day2/main	chunk:66	dir:EJSteen_AdventOfCode2022/Day2	
+Keaton-Clark_AdventOfCode2023/5-pl/5-1	chunk:51	dir:Keaton-Clark_AdventOfCode2023/5-pl	
+Keaton-Clark_AdventOfCode2023/5-pl/5-2	chunk:52	dir:Keaton-Clark_AdventOfCode2023/5-pl	
+Kim-Hammar_Advent-Of-Code16-Prolog/day1/1a	chunk:66	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day1	
+Kim-Hammar_Advent-Of-Code16-Prolog/day11/11ab	chunk:67	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day11	
+Kim-Hammar_Advent-Of-Code16-Prolog/day13/13a	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day13	
+Kim-Hammar_Advent-Of-Code16-Prolog/day13/13b	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day13	
+Kim-Hammar_Advent-Of-Code16-Prolog/day14/14a	chunk:68	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day14	
+Kim-Hammar_Advent-Of-Code16-Prolog/day15/15ab	chunk:68	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day15	
+Kim-Hammar_Advent-Of-Code16-Prolog/day17/17a	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day17	
+Kim-Hammar_Advent-Of-Code16-Prolog/day17/17b	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day17	
+Kim-Hammar_Advent-Of-Code16-Prolog/day2/2a	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day2	
+Kim-Hammar_Advent-Of-Code16-Prolog/day2/2b	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day2	
+Kim-Hammar_Advent-Of-Code16-Prolog/day20/20ab	chunk:68	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day20	
+Kim-Hammar_Advent-Of-Code16-Prolog/day21/21ab	chunk:68	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day21	
+Kim-Hammar_Advent-Of-Code16-Prolog/day23/23ab	chunk:68	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day23	
+Kim-Hammar_Advent-Of-Code16-Prolog/day24/24ab	chunk:69	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day24	
+Kim-Hammar_Advent-Of-Code16-Prolog/day25/25ab	chunk:70	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day25	
+Kim-Hammar_Advent-Of-Code16-Prolog/day3/3a	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day3	
+Kim-Hammar_Advent-Of-Code16-Prolog/day3/3b	chunk:52	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day3	
+Kim-Hammar_Advent-Of-Code16-Prolog/day4/4b	chunk:70	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day4	
+Kim-Hammar_Advent-Of-Code16-Prolog/day5/5a	chunk:53	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day5	
+Kim-Hammar_Advent-Of-Code16-Prolog/day5/5b	chunk:53	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day5	
+Kim-Hammar_Advent-Of-Code16-Prolog/day6/6a	chunk:54	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day6	
+Kim-Hammar_Advent-Of-Code16-Prolog/day6/6b	chunk:55	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day6	
+Kim-Hammar_Advent-Of-Code16-Prolog/day7/7a	chunk:55	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day7	
+Kim-Hammar_Advent-Of-Code16-Prolog/day7/7b	chunk:55	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day7	
+Kim-Hammar_Advent-Of-Code16-Prolog/day8/8ab	chunk:70	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day8	
+Kim-Hammar_Advent-Of-Code16-Prolog/day9/9a	chunk:56	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day9	
+Kim-Hammar_Advent-Of-Code16-Prolog/day9/9b	chunk:56	dir:Kim-Hammar_Advent-Of-Code16-Prolog/day9	
+Meisterlala_advent-of-code-2024/src/day_04	chunk:71	dir:Meisterlala_advent-of-code-2024/src	
+Minipoloalex_AdventOfCode2025/1/part1	chunk:56	dir:Minipoloalex_AdventOfCode2025/1	
+Minipoloalex_AdventOfCode2025/1/part2	chunk:56	dir:Minipoloalex_AdventOfCode2025/1	
+Mousaka_advent-of-code-2020/4/4	chunk:56	dir:Mousaka_advent-of-code-2020/4	
+Mousaka_advent-of-code-2020/4/4b	chunk:56	dir:Mousaka_advent-of-code-2020/4	
+RottenFishbone_advent-of-code/day_1/day_1	chunk:72	dir:RottenFishbone_advent-of-code/day_1	
+RottenFishbone_advent-of-code/day_2/day_2	chunk:72	dir:RottenFishbone_advent-of-code/day_2	
+RottenFishbone_advent-of-code/day_3/day_3	chunk:72	dir:RottenFishbone_advent-of-code/day_3	
+RottenFishbone_advent-of-code/day_4/day_4	chunk:72	dir:RottenFishbone_advent-of-code/day_4	
+RottenFishbone_advent-of-code/day_5/day_5	chunk:72	dir:RottenFishbone_advent-of-code/day_5	
+RottenFishbone_advent-of-code/day_6/day_6	chunk:72	dir:RottenFishbone_advent-of-code/day_6	
+ThChatz_advent-of-code-2020/day2	chunk:56	dir:ThChatz_advent-of-code-2020	
+ThChatz_advent-of-code-2020/day4	chunk:57	dir:ThChatz_advent-of-code-2020	
 YauHsien_advent-of-code-2015/in-prolog/day-01	chunk:01	feat:language	language
 YauHsien_advent-of-code-2021/prolog/src/day17_code	chunk:01	feat:language	language
 YauHsien_advent-of-code-2021/prolog/src/day21_code	chunk:01	feat:language	language
 YauHsien_advent-of-code-2021/prolog/src/day24_code	chunk:01	feat:language	language
-abarhub_advent_of_code/2023/day02/exemple10	chunk:44	dir:abarhub_advent_of_code/2023/day02	
-abarhub_advent_of_code/2023/day02/exemple11	chunk:44	dir:abarhub_advent_of_code/2023/day02	
-abarhub_advent_of_code_2023/day02/exemple10	chunk:45	dir:abarhub_advent_of_code_2023/day02	
-abarhub_advent_of_code_2023/day02/exemple11	chunk:45	dir:abarhub_advent_of_code_2023/day02	
-acmiyaguchi_advent-of-code/2022/11/main	chunk:54	dir:acmiyaguchi_advent-of-code/2022/11	
-acmiyaguchi_advent-of-code/2024/03/main	chunk:54	dir:acmiyaguchi_advent-of-code/2024/03	
-ananthakumaran_advent-of-code/2015/9a	chunk:45	dir:ananthakumaran_advent-of-code/2015	
-ananthakumaran_advent-of-code/2015/9b	chunk:45	dir:ananthakumaran_advent-of-code/2015	
-bmaddy_advent-of-code/2020/day02	chunk:36	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2020/day03	chunk:36	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2020/day04	chunk:37	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2020/day05	chunk:37	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2020/day06	chunk:38	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2020/day07	chunk:39	dir:bmaddy_advent-of-code/2020	
-bmaddy_advent-of-code/2021/day03	chunk:45	dir:bmaddy_advent-of-code/2021	
-bmaddy_advent-of-code/2021/day09	chunk:45	dir:bmaddy_advent-of-code/2021	
-bnjmnalbertus_advent-of-code-2022/day_four	chunk:08	feat:want_rc	want_rc
-bnjmnalbertus_advent-of-code-2022/day_one	chunk:08	feat:want_rc	want_rc
-bnjmnalbertus_advent-of-code-2022/day_one_part_2	chunk:08	feat:want_rc	want_rc
-bnjmnalbertus_advent-of-code-2022/day_three	chunk:08	feat:want_rc	want_rc
-bnjmnalbertus_advent-of-code-2022/day_two	chunk:08	feat:want_rc	want_rc
-bnjmnalbertus_advent-of-code-2022/day_two_part_two	chunk:08	feat:want_rc	want_rc
+abarhub_advent_of_code/2023/day02/exemple10	chunk:58	dir:abarhub_advent_of_code/2023/day02	
+abarhub_advent_of_code/2023/day02/exemple11	chunk:58	dir:abarhub_advent_of_code/2023/day02	
+abarhub_advent_of_code_2023/day02/exemple10	chunk:58	dir:abarhub_advent_of_code_2023/day02	
+abarhub_advent_of_code_2023/day02/exemple11	chunk:58	dir:abarhub_advent_of_code_2023/day02	
+acmiyaguchi_advent-of-code/2022/11/main	chunk:73	dir:acmiyaguchi_advent-of-code/2022/11	
+acmiyaguchi_advent-of-code/2024/03/main	chunk:73	dir:acmiyaguchi_advent-of-code/2024/03	
+ananthakumaran_advent-of-code/2015/9a	chunk:58	dir:ananthakumaran_advent-of-code/2015	
+ananthakumaran_advent-of-code/2015/9b	chunk:58	dir:ananthakumaran_advent-of-code/2015	
+bmaddy_advent-of-code/2020/day02	chunk:45	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2020/day03	chunk:45	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2020/day04	chunk:46	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2020/day05	chunk:47	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2020/day06	chunk:48	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2020/day07	chunk:49	dir:bmaddy_advent-of-code/2020	
+bmaddy_advent-of-code/2021/day03	chunk:58	dir:bmaddy_advent-of-code/2021	
+bmaddy_advent-of-code/2021/day09	chunk:58	dir:bmaddy_advent-of-code/2021	
+bnjmnalbertus_advent-of-code-2022/day_four	chunk:10	feat:want_rc	want_rc
+bnjmnalbertus_advent-of-code-2022/day_one	chunk:10	feat:want_rc	want_rc
+bnjmnalbertus_advent-of-code-2022/day_one_part_2	chunk:10	feat:want_rc	want_rc
+bnjmnalbertus_advent-of-code-2022/day_three	chunk:10	feat:want_rc	want_rc
+bnjmnalbertus_advent-of-code-2022/day_two	chunk:10	feat:want_rc	want_rc
+bnjmnalbertus_advent-of-code-2022/day_two_part_two	chunk:10	feat:want_rc	want_rc
 camsaul_advent-of-code-2024/day-04a-alternate	chunk:01	feat:language	language
-dustinheestand_advent-of-code/prolog/day07	chunk:54	dir:dustinheestand_advent-of-code/prolog	
-enevoldsen1oo_AdventOfCode/day1/day1_p2	chunk:54	dir:enevoldsen1oo_AdventOfCode/day1	
-enevoldsen1oo_AdventOfCode/day2/day2_p1	chunk:45	dir:enevoldsen1oo_AdventOfCode/day2	
-enevoldsen1oo_AdventOfCode/day2/day2_p2	chunk:45	dir:enevoldsen1oo_AdventOfCode/day2	
+dustinheestand_advent-of-code/prolog/day07	chunk:73	dir:dustinheestand_advent-of-code/prolog	
+enevoldsen1oo_AdventOfCode/day1/day1_p2	chunk:73	dir:enevoldsen1oo_AdventOfCode/day1	
+enevoldsen1oo_AdventOfCode/day2/day2_p1	chunk:59	dir:enevoldsen1oo_AdventOfCode/day2	
+enevoldsen1oo_AdventOfCode/day2/day2_p2	chunk:60	dir:enevoldsen1oo_AdventOfCode/day2	
 fkokosinski_advent-of-code-2023/day_01/puzzle_01	chunk:01	feat:language	language
 fkokosinski_advent-of-code-2023/day_01/puzzle_02	chunk:01	feat:language	language
 fkokosinski_advent-of-code-2023/day_02/puzzle_01	chunk:01	feat:language	language
 fkokosinski_advent-of-code-2023/day_02/puzzle_02	chunk:01	feat:language	language
 fkokosinski_advent-of-code-2023/day_03/puzzle_01	chunk:02	feat:language	language
-fkokosinski_advent-of-code-2023/day_03/puzzle_02	chunk:03	feat:language	language
-fkokosinski_advent-of-code-2023/day_04/puzzle_01	chunk:03	feat:language	language
+fkokosinski_advent-of-code-2023/day_03/puzzle_02	chunk:02	feat:language	language
+fkokosinski_advent-of-code-2023/day_04/puzzle_01	chunk:02	feat:language	language
 fkokosinski_advent-of-code-2023/day_04/puzzle_02	chunk:03	feat:language	language
 fkokosinski_advent-of-code-2023/day_05/puzzle_01	chunk:03	feat:language	language
 fkokosinski_advent-of-code-2023/day_05/puzzle_02	chunk:03	feat:language	language
 fkokosinski_advent-of-code-2023/day_06/puzzle_01	chunk:03	feat:language	language
-fkokosinski_advent-of-code-2023/day_06/puzzle_02	chunk:04	feat:language	language
+fkokosinski_advent-of-code-2023/day_06/puzzle_02	chunk:03	feat:language	language
 fkokosinski_advent-of-code-2023/day_07/puzzle_01	chunk:04	feat:language	language
 fkokosinski_advent-of-code-2023/day_07/puzzle_02	chunk:04	feat:language	language
 fkokosinski_advent-of-code-2023/day_08/puzzle_01	chunk:04	feat:language	language
-fkokosinski_advent-of-code-2023/day_08/puzzle_02	chunk:04	feat:language	language
-fkokosinski_advent-of-code-2023/day_09/puzzle_01	chunk:04	feat:language	language
-fkokosinski_advent-of-code-2023/day_09/puzzle_02	chunk:04	feat:language	language
+fkokosinski_advent-of-code-2023/day_08/puzzle_02	chunk:05	feat:language	language
+fkokosinski_advent-of-code-2023/day_09/puzzle_01	chunk:05	feat:language	language
+fkokosinski_advent-of-code-2023/day_09/puzzle_02	chunk:05	feat:language	language
 fkokosinski_advent-of-code-2023/day_10/puzzle_01	chunk:05	feat:language	language
-fkokosinski_advent-of-code-2023/day_11/puzzle_01	chunk:05	feat:language	language
-fkokosinski_advent-of-code-2023/day_11/puzzle_02	chunk:05	feat:language	language
-fkokosinski_advent-of-code-2023/day_12/puzzle_01	chunk:05	feat:language	language
-gamache_advent2019/01/01	chunk:05	feat:language	language
-gamache_advent2019/02/02	chunk:06	feat:language	language
-gamache_advent2019/04/04	chunk:06	feat:language	language
-gamache_advent2019/05/05	chunk:06	feat:language	language
-gamache_advent2019/08/08	chunk:06	feat:language	language
-gamache_advent2019/12/12	chunk:07	feat:language	language
-gorkempacaci_Aoc25/05/program	chunk:54	dir:gorkempacaci_Aoc25/05	
-gromgull_advent-of-code-2020/day1-1	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day1	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day10-2	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day10	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day2-2	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day2	chunk:24	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day3-2	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day3	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day4-2	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day4	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day5-2	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day5	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day6-2	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day6	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day7-2	chunk:25	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day7	chunk:26	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day8-2	chunk:26	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day8	chunk:09	feat:want_rc	want_rc
-gromgull_advent-of-code-2020/day9-2	chunk:26	dir:gromgull_advent-of-code-2020	
-gromgull_advent-of-code-2020/day9	chunk:26	dir:gromgull_advent-of-code-2020	
-hakank_hakank/advent-of-code-2022/1_swi	chunk:39	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2022/2_swi	chunk:39	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2022/3_swi	chunk:39	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2022/4_swi	chunk:39	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2022/5_swi	chunk:40	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2022/6_swi	chunk:40	dir:hakank_hakank/advent-of-code-2022	
-hakank_hakank/advent-of-code-2023/1_swi	chunk:09	feat:want_rc	want_rc
-hakank_hakank/advent-of-code-2023/2_swi	chunk:09	feat:want_rc	want_rc
-hakank_hakank/advent-of-code-2023/3_swi	chunk:09	feat:want_rc	want_rc
-hakank_hakank/advent-of-code-2023/4_swi	chunk:10	feat:want_rc	want_rc
-jamesconstable_aoc2016/23	chunk:55	dir:jamesconstable_aoc2016	
-jasagredo_advent-of-prolog-2025/01	chunk:32	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/02	chunk:33	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/03	chunk:33	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/04	chunk:33	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/05	chunk:34	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/06	chunk:34	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/07	chunk:35	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/08	chunk:35	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/09	chunk:35	dir:jasagredo_advent-of-prolog-2025	
-jasagredo_advent-of-prolog-2025/10	chunk:35	dir:jasagredo_advent-of-prolog-2025	
-jesperes_advent-of-code-prolog/day01	chunk:10	feat:want_rc	want_rc
-jesperes_advent-of-code-prolog/day02	chunk:10	feat:want_rc	want_rc
-jesperes_advent-of-code-prolog/day03	chunk:10	feat:want_rc	want_rc
-jesperes_advent-of-code-prolog/day04	chunk:10	feat:want_rc	want_rc
-jesperes_advent-of-code-prolog/day05	chunk:11	feat:want_rc	want_rc
-jinwoo_aoc2023/main	chunk:55	dir:jinwoo_aoc2023	
-jwoudenberg_advent-of-code-2020/day1/solution	chunk:55	dir:jwoudenberg_advent-of-code-2020/day1	
-jwoudenberg_advent-of-code-2020/day10/solution	chunk:55	dir:jwoudenberg_advent-of-code-2020/day10	
-jwoudenberg_advent-of-code-2020/day11/solution-part1	chunk:55	dir:jwoudenberg_advent-of-code-2020/day11	
-jwoudenberg_advent-of-code-2020/day12/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day12	
-jwoudenberg_advent-of-code-2020/day13/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day13	
-jwoudenberg_advent-of-code-2020/day2/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day2	
-jwoudenberg_advent-of-code-2020/day3/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day3	
-jwoudenberg_advent-of-code-2020/day4/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day4	
-jwoudenberg_advent-of-code-2020/day5/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day5	
-jwoudenberg_advent-of-code-2020/day6/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day6	
-jwoudenberg_advent-of-code-2020/day7/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day7	
-jwoudenberg_advent-of-code-2020/day8/solution	chunk:56	dir:jwoudenberg_advent-of-code-2020/day8	
-jwoudenberg_advent-of-code-2020/day9/solution	chunk:57	dir:jwoudenberg_advent-of-code-2020/day9	
-k3ut0i_aoc19/src/day12	chunk:45	dir:k3ut0i_aoc19/src	
-k3ut0i_aoc19/src/day4	chunk:46	dir:k3ut0i_aoc19/src	
-kamahen_advent-of-code-2022/21	chunk:46	dir:kamahen_advent-of-code-2022	
-kamahen_advent-of-code-2022/7	chunk:46	dir:kamahen_advent-of-code-2022	
-kamahen_advent-of-code-2023/day01_trebuchet	chunk:57	dir:kamahen_advent-of-code-2023	
-kkweon_advent-of-code-2024/day1_part1	chunk:46	dir:kkweon_advent-of-code-2024	
-kkweon_advent-of-code-2024/day1_part2	chunk:46	dir:kkweon_advent-of-code-2024	
-kristianhasselknippe_advent-of-code-2019/day1/main	chunk:57	dir:kristianhasselknippe_advent-of-code-2019/day1	
-lewtds_advent-code-2019-prolog/a_01a	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_01b	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_02a	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_02b	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_04a	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_05a	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_05b	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_06a	chunk:07	feat:language	language
-lewtds_advent-code-2019-prolog/a_06b	chunk:08	feat:language	language
-lynn_aoc-prolog/2015/day-06	chunk:08	feat:language	language
-marvinkohl_Advent-of-Code-2025/day01	chunk:46	dir:marvinkohl_Advent-of-Code-2025	
-marvinkohl_Advent-of-Code-2025/day01b	chunk:46	dir:marvinkohl_Advent-of-Code-2025	
-mathijs-tobe_AoC2021/day1	chunk:57	dir:mathijs-tobe_AoC2021	
-moussetf_AdventOfCode2025/day05	chunk:57	dir:moussetf_AdventOfCode2025	
-noeppi-noeppi_aoc/2024/day25/part2	chunk:08	feat:language	language
-oregenal_aoc/2022/01-prolog/main	chunk:57	dir:oregenal_aoc/2022/01-prolog	
-oregenal_aoc/2022/02-prolog/main	chunk:57	dir:oregenal_aoc/2022/02-prolog	
-pkoch_aoc-2020/1/1	chunk:46	dir:pkoch_aoc-2020/1	
-pkoch_aoc-2020/1/2	chunk:47	dir:pkoch_aoc-2020/1	
-pkoch_aoc-2020/2/1	chunk:47	dir:pkoch_aoc-2020/2	
-pkoch_aoc-2020/2/2	chunk:47	dir:pkoch_aoc-2020/2	
-pkoch_aoc-2020/3/1	chunk:48	dir:pkoch_aoc-2020/3	
-pkoch_aoc-2020/3/2	chunk:48	dir:pkoch_aoc-2020/3	
-pkoch_aoc-2020/4/1	chunk:48	dir:pkoch_aoc-2020/4	
-pkoch_aoc-2020/4/2	chunk:48	dir:pkoch_aoc-2020/4	
-pkoch_aoc-2020/6/1	chunk:48	dir:pkoch_aoc-2020/6	
-pkoch_aoc-2020/6/2	chunk:48	dir:pkoch_aoc-2020/6	
-pkoch_aoc-2020/7/1	chunk:57	dir:pkoch_aoc-2020/7	
-samarthkishor_Advent-of-Code-2020/Day1/day1	chunk:57	dir:samarthkishor_Advent-of-Code-2020/Day1	
-samarthkishor_Advent-of-Code-2020/Day10/day10	chunk:58	dir:samarthkishor_Advent-of-Code-2020/Day10	
-samarthkishor_Advent-of-Code-2020/Day5/day5	chunk:58	dir:samarthkishor_Advent-of-Code-2020/Day5	
-samarthkishor_Advent-of-Code-2020/Day9/day9	chunk:59	dir:samarthkishor_Advent-of-Code-2020/Day9	
-samwalrus_prolog_advent_of_code/advent_of_code/day1/day1	chunk:59	dir:samwalrus_prolog_advent_of_code/advent_of_code/day1	
-sindrekjr_AdventOfCode2015/01/solution	chunk:59	dir:sindrekjr_AdventOfCode2015/01	
-socksy_advent-of-code-2019/1	chunk:59	dir:socksy_advent-of-code-2019	
-stevemccoy_aoc2025/pl/day11/main	chunk:11	feat:want_rc	want_rc
+fkokosinski_advent-of-code-2023/day_11/puzzle_01	chunk:06	feat:language	language
+fkokosinski_advent-of-code-2023/day_11/puzzle_02	chunk:06	feat:language	language
+fkokosinski_advent-of-code-2023/day_12/puzzle_01	chunk:06	feat:language	language
+gamache_advent2019/01/01	chunk:06	feat:language	language
+gamache_advent2019/02/02	chunk:07	feat:language	language
+gamache_advent2019/04/04	chunk:07	feat:language	language
+gamache_advent2019/05/05	chunk:07	feat:language	language
+gamache_advent2019/08/08	chunk:07	feat:language	language
+gamache_advent2019/12/12	chunk:08	feat:language	language
+gorkempacaci_Aoc25/05/program	chunk:74	dir:gorkempacaci_Aoc25/05	
+gromgull_advent-of-code-2020/day1-1	chunk:27	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day1	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day10-2	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day10	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day2-2	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day2	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day3-2	chunk:28	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day3	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day4-2	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day4	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day5-2	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day5	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day6-2	chunk:29	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day6	chunk:30	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day7-2	chunk:30	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day7	chunk:30	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day8-2	chunk:30	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day8	chunk:11	feat:want_rc	want_rc
+gromgull_advent-of-code-2020/day9-2	chunk:30	dir:gromgull_advent-of-code-2020	
+gromgull_advent-of-code-2020/day9	chunk:30	dir:gromgull_advent-of-code-2020	
+hakank_hakank/advent-of-code-2022/1_swi	chunk:49	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2022/2_swi	chunk:49	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2022/3_swi	chunk:49	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2022/4_swi	chunk:49	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2022/5_swi	chunk:50	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2022/6_swi	chunk:50	dir:hakank_hakank/advent-of-code-2022	
+hakank_hakank/advent-of-code-2023/1_swi	chunk:11	feat:want_rc	want_rc
+hakank_hakank/advent-of-code-2023/2_swi	chunk:12	feat:want_rc	want_rc
+hakank_hakank/advent-of-code-2023/3_swi	chunk:12	feat:want_rc	want_rc
+hakank_hakank/advent-of-code-2023/4_swi	chunk:13	feat:want_rc	want_rc
+jamesconstable_aoc2016/23	chunk:74	dir:jamesconstable_aoc2016	
+jasagredo_advent-of-prolog-2025/01	chunk:40	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/02	chunk:41	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/03	chunk:41	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/04	chunk:41	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/05	chunk:42	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/06	chunk:42	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/07	chunk:43	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/08	chunk:44	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/09	chunk:44	dir:jasagredo_advent-of-prolog-2025	
+jasagredo_advent-of-prolog-2025/10	chunk:44	dir:jasagredo_advent-of-prolog-2025	
+jesperes_advent-of-code-prolog/day01	chunk:13	feat:want_rc	want_rc
+jesperes_advent-of-code-prolog/day02	chunk:13	feat:want_rc	want_rc
+jesperes_advent-of-code-prolog/day03	chunk:14	feat:want_rc	want_rc
+jesperes_advent-of-code-prolog/day04	chunk:14	feat:want_rc	want_rc
+jesperes_advent-of-code-prolog/day05	chunk:15	feat:want_rc	want_rc
+jinwoo_aoc2023/main	chunk:74	dir:jinwoo_aoc2023	
+jwoudenberg_advent-of-code-2020/day1/solution	chunk:74	dir:jwoudenberg_advent-of-code-2020/day1	
+jwoudenberg_advent-of-code-2020/day10/solution	chunk:74	dir:jwoudenberg_advent-of-code-2020/day10	
+jwoudenberg_advent-of-code-2020/day11/solution-part1	chunk:75	dir:jwoudenberg_advent-of-code-2020/day11	
+jwoudenberg_advent-of-code-2020/day12/solution	chunk:75	dir:jwoudenberg_advent-of-code-2020/day12	
+jwoudenberg_advent-of-code-2020/day13/solution	chunk:75	dir:jwoudenberg_advent-of-code-2020/day13	
+jwoudenberg_advent-of-code-2020/day2/solution	chunk:75	dir:jwoudenberg_advent-of-code-2020/day2	
+jwoudenberg_advent-of-code-2020/day3/solution	chunk:75	dir:jwoudenberg_advent-of-code-2020/day3	
+jwoudenberg_advent-of-code-2020/day4/solution	chunk:76	dir:jwoudenberg_advent-of-code-2020/day4	
+jwoudenberg_advent-of-code-2020/day5/solution	chunk:76	dir:jwoudenberg_advent-of-code-2020/day5	
+jwoudenberg_advent-of-code-2020/day6/solution	chunk:76	dir:jwoudenberg_advent-of-code-2020/day6	
+jwoudenberg_advent-of-code-2020/day7/solution	chunk:76	dir:jwoudenberg_advent-of-code-2020/day7	
+jwoudenberg_advent-of-code-2020/day8/solution	chunk:77	dir:jwoudenberg_advent-of-code-2020/day8	
+jwoudenberg_advent-of-code-2020/day9/solution	chunk:77	dir:jwoudenberg_advent-of-code-2020/day9	
+k3ut0i_aoc19/src/day12	chunk:61	dir:k3ut0i_aoc19/src	
+k3ut0i_aoc19/src/day4	chunk:61	dir:k3ut0i_aoc19/src	
+kamahen_advent-of-code-2022/21	chunk:61	dir:kamahen_advent-of-code-2022	
+kamahen_advent-of-code-2022/7	chunk:61	dir:kamahen_advent-of-code-2022	
+kamahen_advent-of-code-2023/day01_trebuchet	chunk:77	dir:kamahen_advent-of-code-2023	
+kkweon_advent-of-code-2024/day1_part1	chunk:61	dir:kkweon_advent-of-code-2024	
+kkweon_advent-of-code-2024/day1_part2	chunk:62	dir:kkweon_advent-of-code-2024	
+kristianhasselknippe_advent-of-code-2019/day1/main	chunk:77	dir:kristianhasselknippe_advent-of-code-2019/day1	
+lewtds_advent-code-2019-prolog/a_01a	chunk:08	feat:language	language
+lewtds_advent-code-2019-prolog/a_01b	chunk:08	feat:language	language
+lewtds_advent-code-2019-prolog/a_02a	chunk:08	feat:language	language
+lewtds_advent-code-2019-prolog/a_02b	chunk:08	feat:language	language
+lewtds_advent-code-2019-prolog/a_04a	chunk:09	feat:language	language
+lewtds_advent-code-2019-prolog/a_05a	chunk:09	feat:language	language
+lewtds_advent-code-2019-prolog/a_05b	chunk:09	feat:language	language
+lewtds_advent-code-2019-prolog/a_06a	chunk:09	feat:language	language
+lewtds_advent-code-2019-prolog/a_06b	chunk:09	feat:language	language
+lynn_aoc-prolog/2015/day-06	chunk:09	feat:language	language
+marvinkohl_Advent-of-Code-2025/day01	chunk:62	dir:marvinkohl_Advent-of-Code-2025	
+marvinkohl_Advent-of-Code-2025/day01b	chunk:62	dir:marvinkohl_Advent-of-Code-2025	
+mathijs-tobe_AoC2021/day1	chunk:77	dir:mathijs-tobe_AoC2021	
+moussetf_AdventOfCode2025/day05	chunk:77	dir:moussetf_AdventOfCode2025	
+noeppi-noeppi_aoc/2024/day25/part2	chunk:10	feat:language	language
+oregenal_aoc/2022/01-prolog/main	chunk:77	dir:oregenal_aoc/2022/01-prolog	
+oregenal_aoc/2022/02-prolog/main	chunk:77	dir:oregenal_aoc/2022/02-prolog	
+pkoch_aoc-2020/1/1	chunk:63	dir:pkoch_aoc-2020/1	
+pkoch_aoc-2020/1/2	chunk:63	dir:pkoch_aoc-2020/1	
+pkoch_aoc-2020/2/1	chunk:64	dir:pkoch_aoc-2020/2	
+pkoch_aoc-2020/2/2	chunk:64	dir:pkoch_aoc-2020/2	
+pkoch_aoc-2020/3/1	chunk:64	dir:pkoch_aoc-2020/3	
+pkoch_aoc-2020/3/2	chunk:64	dir:pkoch_aoc-2020/3	
+pkoch_aoc-2020/4/1	chunk:64	dir:pkoch_aoc-2020/4	
+pkoch_aoc-2020/4/2	chunk:65	dir:pkoch_aoc-2020/4	
+pkoch_aoc-2020/6/1	chunk:65	dir:pkoch_aoc-2020/6	
+pkoch_aoc-2020/6/2	chunk:65	dir:pkoch_aoc-2020/6	
+pkoch_aoc-2020/7/1	chunk:78	dir:pkoch_aoc-2020/7	
+samarthkishor_Advent-of-Code-2020/Day1/day1	chunk:78	dir:samarthkishor_Advent-of-Code-2020/Day1	
+samarthkishor_Advent-of-Code-2020/Day10/day10	chunk:79	dir:samarthkishor_Advent-of-Code-2020/Day10	
+samarthkishor_Advent-of-Code-2020/Day5/day5	chunk:79	dir:samarthkishor_Advent-of-Code-2020/Day5	
+samarthkishor_Advent-of-Code-2020/Day9/day9	chunk:79	dir:samarthkishor_Advent-of-Code-2020/Day9	
+samwalrus_prolog_advent_of_code/advent_of_code/day1/day1	chunk:80	dir:samwalrus_prolog_advent_of_code/advent_of_code/day1	
+sindrekjr_AdventOfCode2015/01/solution	chunk:80	dir:sindrekjr_AdventOfCode2015/01	
+socksy_advent-of-code-2019/1	chunk:81	dir:socksy_advent-of-code-2019	
+stevemccoy_aoc2025/pl/day11/main	chunk:16	feat:want_rc	want_rc
 strguntbr_AoC2024/10	core	core	language want_rc
 strguntbr_AoC2024/11	core	core	language want_rc
 strguntbr_AoC2024/12	core	core	language want_rc
-strguntbr_AoC2024/13	chunk:12	feat:want_rc	language want_rc
-strguntbr_AoC2024/14	chunk:13	feat:want_rc	language want_rc
-strguntbr_AoC2024/15	chunk:13	feat:want_rc	language want_rc
-strguntbr_AoC2024/16	chunk:14	feat:want_rc	language want_rc
-strguntbr_AoC2024/17	chunk:14	feat:want_rc	language want_rc
-strguntbr_AoC2024/18	chunk:14	feat:want_rc	language want_rc
-strguntbr_AoC2024/19	chunk:15	feat:want_rc	language want_rc
-strguntbr_AoC2024/2	chunk:16	feat:want_rc	language want_rc
-strguntbr_AoC2024/20	chunk:17	feat:want_rc	language want_rc
-strguntbr_AoC2024/21	chunk:17	feat:want_rc	language want_rc
-strguntbr_AoC2024/22	chunk:17	feat:want_rc	language want_rc
-strguntbr_AoC2024/23	chunk:18	feat:want_rc	language want_rc
-strguntbr_AoC2024/24	chunk:19	feat:want_rc	language want_rc
-strguntbr_AoC2024/3	chunk:20	feat:want_rc	language want_rc
-strguntbr_AoC2024/5	chunk:20	feat:want_rc	language want_rc
-strguntbr_AoC2024/7	chunk:21	feat:want_rc	language want_rc
-strguntbr_AoC2024/8	chunk:21	feat:want_rc	language want_rc
-strguntbr_AoC2024/lib/solve	chunk:21	feat:want_rc	language want_rc
-strguntbr_AoC2025/11	chunk:22	feat:want_rc	language want_rc
-strguntbr_AoC2025/2	chunk:22	feat:want_rc	language want_rc
-strguntbr_AoC2025/3	chunk:22	feat:want_rc	language want_rc
-strguntbr_AoC2025/4	chunk:22	feat:want_rc	language want_rc
-strguntbr_AoC2025/8	chunk:23	feat:want_rc	language want_rc
-strguntbr_AoC2025/9	chunk:23	feat:want_rc	language want_rc
-strguntbr_AoC2025/lib/solve	chunk:23	feat:want_rc	language want_rc
-tatut_aoc2015-prolog/day1	chunk:26	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day10	chunk:24	feat:want_rc	want_rc
-tatut_aoc2015-prolog/day13	chunk:26	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day14	chunk:26	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day16	chunk:26	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day17	chunk:27	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day18	chunk:27	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day2	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day21	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day22	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day23	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day25	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day3	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day5	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day7	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2015-prolog/day8	chunk:28	dir:tatut_aoc2015-prolog	
-tatut_aoc2023-prolog/day1	chunk:29	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day12	chunk:29	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day14	chunk:30	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day16	chunk:30	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day18	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day19	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day2	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day20	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day21	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day3	chunk:31	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day5	chunk:32	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day6	chunk:32	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day8	chunk:32	dir:tatut_aoc2023-prolog	
-tatut_aoc2023-prolog/day9	chunk:32	dir:tatut_aoc2023-prolog	
+strguntbr_AoC2024/13	chunk:17	feat:want_rc	language want_rc
+strguntbr_AoC2024/14	chunk:18	feat:want_rc	language want_rc
+strguntbr_AoC2024/15	chunk:18	feat:want_rc	language want_rc
+strguntbr_AoC2024/16	chunk:19	feat:want_rc	language want_rc
+strguntbr_AoC2024/17	chunk:19	feat:want_rc	language want_rc
+strguntbr_AoC2024/18	chunk:19	feat:want_rc	language want_rc
+strguntbr_AoC2024/19	chunk:19	feat:want_rc	language want_rc
+strguntbr_AoC2024/2	chunk:20	feat:want_rc	language want_rc
+strguntbr_AoC2024/20	chunk:21	feat:want_rc	language want_rc
+strguntbr_AoC2024/21	chunk:21	feat:want_rc	language want_rc
+strguntbr_AoC2024/22	chunk:21	feat:want_rc	language want_rc
+strguntbr_AoC2024/23	chunk:22	feat:want_rc	language want_rc
+strguntbr_AoC2024/24	chunk:23	feat:want_rc	language want_rc
+strguntbr_AoC2024/3	chunk:24	feat:want_rc	language want_rc
+strguntbr_AoC2024/5	chunk:24	feat:want_rc	language want_rc
+strguntbr_AoC2024/7	chunk:25	feat:want_rc	language want_rc
+strguntbr_AoC2024/8	chunk:25	feat:want_rc	language want_rc
+strguntbr_AoC2024/lib/solve	chunk:25	feat:want_rc	language want_rc
+strguntbr_AoC2025/11	chunk:25	feat:want_rc	language want_rc
+strguntbr_AoC2025/2	chunk:26	feat:want_rc	language want_rc
+strguntbr_AoC2025/3	chunk:26	feat:want_rc	language want_rc
+strguntbr_AoC2025/4	chunk:26	feat:want_rc	language want_rc
+strguntbr_AoC2025/8	chunk:26	feat:want_rc	language want_rc
+strguntbr_AoC2025/9	chunk:27	feat:want_rc	language want_rc
+strguntbr_AoC2025/lib/solve	chunk:27	feat:want_rc	language want_rc
+tatut_aoc2015-prolog/day1	chunk:30	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day10	chunk:27	feat:want_rc	want_rc
+tatut_aoc2015-prolog/day13	chunk:30	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day14	chunk:30	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day16	chunk:30	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day17	chunk:31	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day18	chunk:32	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day2	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day21	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day22	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day23	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day25	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day3	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day5	chunk:33	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day7	chunk:34	dir:tatut_aoc2015-prolog	
+tatut_aoc2015-prolog/day8	chunk:34	dir:tatut_aoc2015-prolog	
+tatut_aoc2023-prolog/day1	chunk:34	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day12	chunk:35	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day14	chunk:36	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day16	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day18	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day19	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day2	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day20	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day21	chunk:37	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day3	chunk:38	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day5	chunk:38	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day6	chunk:38	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day8	chunk:39	dir:tatut_aoc2023-prolog	
+tatut_aoc2023-prolog/day9	chunk:39	dir:tatut_aoc2023-prolog	

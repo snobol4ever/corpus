@@ -185,7 +185,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 184,lewtds_advent-code-2019-prolog/a_06b,lewtds_advent-code-2019-prolog/a_06b.prolog,prolog,prolog_aoc__lewtds_advent-code-2019-prolog/a_06b,prolog_aoc,1209,0,131072,4096,60,,swi,
 185,lynn_aoc-prolog/2015/day-06,lynn_aoc-prolog/2015/day-06.prolog,prolog,prolog_aoc__lynn_aoc-prolog/2015/day-06,prolog_aoc,27,0,131072,4096,60,,swi,
 186,marvinkohl_Advent-of-Code-2025/day01,marvinkohl_Advent-of-Code-2025/day01.pl,,prolog_aoc__marvinkohl_Advent-of-Code-2025/day01,prolog_aoc,69,0,131072,16384,60,,swi,
-187,marvinkohl_Advent-of-Code-2025/day01b,marvinkohl_Advent-of-Code-2025/day01b.pl,,prolog_aoc__marvinkohl_Advent-of-Code-2025/day01b,prolog_aoc,85,0,131072,8192,60,,swi,
+187,marvinkohl_Advent-of-Code-2025/day01b,marvinkohl_Advent-of-Code-2025/day01b.pl,,prolog_aoc__marvinkohl_Advent-of-Code-2025/day01b,prolog_aoc,85,0,131072,32768,60,,swi,
 188,mathijs-tobe_AoC2021/day1,mathijs-tobe_AoC2021/day1.pl,,prolog_aoc__mathijs-tobe_AoC2021/day1,prolog_aoc,55,0,131072,4096,60,,swi,
 189,moussetf_AdventOfCode2025/day05,moussetf_AdventOfCode2025/day05.pl,,prolog_aoc__moussetf_AdventOfCode2025/day05,prolog_aoc,63,0,131072,4096,60,,swi,
 190,noeppi-noeppi_aoc/2024/day25/part2,noeppi-noeppi_aoc/2024/day25/part2.pro,prolog,prolog_aoc__noeppi-noeppi_aoc/2024/day25/part2,prolog_aoc,68,0,131072,4096,60,,swi,
