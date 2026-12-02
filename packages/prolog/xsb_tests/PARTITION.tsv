@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=536 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,3
+# shape: entries=534 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,1
 entry	part	cluster	shells
 ai_tests_cs_o	chunk:01	feat:stage	stage unify
 ai_tests_cs_r	chunk:01	feat:stage	stage unify
@@ -17,7 +17,7 @@ attv_tests_assert_attv	core	core	assert assert_then_retract call if_then_else no
 attv_tests_attv_test	chunk:05	feat:var	cut if_then_else nonvar unify var
 attv_tests_attvar_assert_regalloc	chunk:03	feat:assert	assert unify
 attv_tests_copyterm_attv	core	core	copy_term nonvar unify
-attv_tests_fd1	chunk:02	feat:stage	stage unify
+attv_tests_fd1	chunk:01	feat:stage	stage unify
 attv_tests_findall_attv	core	core	findall findall_with_var_goal nonvar unify writeq
 attv_tests_general	chunk:04	feat:unify	unify
 attv_tests_ret_attv	chunk:04	feat:unify	unify
@@ -41,15 +41,15 @@ basic_tests_tstr12	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr13	chunk:04	family:basic_tests_tstr	
 basic_tests_tstr21	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr22	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr23	chunk:05	family:basic_tests_tstr	
+basic_tests_tstr23	chunk:04	family:basic_tests_tstr	
 basic_tests_tstr31	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr32	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr33	chunk:05	family:basic_tests_tstr	
+basic_tests_tstr33	chunk:04	family:basic_tests_tstr	
 basic_tests_tstr51	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr52	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr53	chunk:05	family:basic_tests_tstr	
 basic_tests_tstr61	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr62	chunk:04	feat:writeq	unify writeq
+basic_tests_tstr62	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr63	chunk:05	family:basic_tests_tstr	
 cdf_tests_checks	chunk:02	feat:stage	stage unify
 cdf_tests_dlQuery	chunk:02	feat:stage	stage
@@ -73,7 +73,7 @@ delay_tests_abol_susp2	chunk:05	family:delay_tests_abol_susp
 delay_tests_ac_tests	chunk:05	feat:var	call cut if_then_else unify var
 delay_tests_asl_dupl	chunk:01	feat:if_then_else	if_then_else unify
 delay_tests_avoid_flounder	chunk:05	feat:var	if_then_else unify var
-delay_tests_cond_uncond	chunk:06	feat:dcg	dcg if_then_else unify
+delay_tests_cond_uncond	chunk:05	feat:dcg	dcg if_then_else unify
 delay_tests_delay_var	chunk:01	feat:if_then_else	if_then_else unify
 delay_tests_dl_dupl	chunk:01	feat:if_then_else	if_then_else unify
 delay_tests_dret_test	chunk:05	family:delay_tests_dret_test	
@@ -153,7 +153,7 @@ delay_tests_weidong8	chunk:01	feat:if_then_else	if_then_else
 delay_tests_win	chunk:04	feat:negation	if_then_else negation unify
 delay_tests_wmay_winbug	chunk:05	family:delay_tests_wmay_winbug	
 float_tests_assert_test	chunk:02	feat:stage	stage
-float_tests_read_test	chunk:06	feat:univ	cut stage unify univ
+float_tests_read_test	chunk:05	feat:univ	cut stage unify univ
 float_tests_roots	chunk:04	feat:unify	unify
 float_tests_roots_int_comp	chunk:04	feat:unify	unify
 float_tests_vac	chunk:04	feat:cut	cut if_then_else unify
@@ -327,8 +327,6 @@ prolog_tests_unsafe2	chunk:05	feat:arg	arg
 prolog_tests_uwoc	chunk:01	feat:if_then_else	if_then_else unify
 prolog_tests_varcond	chunk:05	feat:var	arg if_then_else unify var
 prolog_tests_wttest	chunk:05	family:prolog_tests_wttest	
-regmatch_tests_regtest	chunk:04	feat:unify	unify
-regmatch_tests_wildtest	chunk:01	feat:if_then_else	if_then_else
 retract_tests_boyer_assert	core	core	arg asserta cut functor if_then_else unify
 retract_tests_load_backsuite	chunk:02	feat:stage	stage
 retract_tests_test_retr_gc_fancy	chunk:04	feat:retract	assert assert_then_retract retract unify
@@ -492,7 +490,7 @@ wfs_tests_p29	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p30	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p31	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p32	chunk:02	feat:answer	answer call cut if_then_else stage unify
-wfs_tests_p33	chunk:03	feat:answer	answer call cut if_then_else stage unify
+wfs_tests_p33	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p34	chunk:03	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p35	chunk:03	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p36	chunk:03	feat:answer	answer call cut if_then_else stage unify

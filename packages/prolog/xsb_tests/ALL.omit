@@ -369,3 +369,5 @@ table_tests_write_canonical_fv: EXCLUDED.tsv names it NO_ORACLE_ANSWER (a measur
 wfs_tests_gen: EXCLUDED.tsv names it NO_ORACLE_ANSWER (a measured exclusion holds across builds)
 wfs_tests_wfs_test: XSB's own test scripts run it nowhere (no ORACLE_RUNS.tsv row): a library its loader opens (CONTAINERS.tsv LOADED_BY) or a program no XSB script runs (EXCLUDED.tsv NO_ORACLE_ANSWER)
 wfs_tests_wfsexs: EXCLUDED.tsv names it NO_ORACLE_ANSWER (a measured exclusion holds across builds)
+regmatch_tests_regtest: EXCLUDED.tsv names it C_INTERFACE_RULED_OUT_BY_LON (a measured exclusion holds across builds)
+regmatch_tests_wildtest: EXCLUDED.tsv names it C_INTERFACE_RULED_OUT_BY_LON (a measured exclusion holds across builds)
