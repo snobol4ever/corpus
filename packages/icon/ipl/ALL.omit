@@ -550,7 +550,6 @@ procs/ximage.icn: a library graded through its driver ximage_driver, which is th
 procs/xrotate.icn: a library graded through its driver xrotate_driver, which is the entry procs/xrotate_driver (CONTRACT.tsv units=ref-beside, R-1269)
 procs/zipread.icn: a library graded through its driver zipread_driver, which is the entry procs/zipread_driver (CONTRACT.tsv units=ref-beside, R-1269)
 progs/banner: no banner.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
-progs/bj: no bj.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
 progs/daystil: oracle produced EMPTY output -- refusing to mint a vacuous ref
 progs/hcal4unx: no hcal4unx.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
 progs/hebcalen: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
