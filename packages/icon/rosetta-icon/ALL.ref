@@ -56321,15 +56321,7 @@ File knuths-algorithm-s.icn; Line 1 # "import": invalid declaration
 File knuths-algorithm-s.icn; Line 5 # "every": missing semicolon or operator
 File knuths-algorithm-s.icn; Line 15 # "itemCnt": missing semicolon or operator
 #-------------------------------------------------------------- 521 langtons-ant
-
-Run-time error 106
-File langtons-ant.icn; Line 23
-procedure or integer expected
-offending value: &null
-Traceback:
-main(list_1 = [])
-LangtonsAnt(100) from line 5 in langtons-ant.icn
-&null("fg=red") from line 23 in langtons-ant.icn
+screen 1024x768 md5 67842c488ac7d4d9eae8680dc24a2b34
 #---------------------------------------- 522 largest-int-from-concatenated-ints
 File largest-int-from-concatenated-ints.icn; Line 1 # "import": invalid declaration
 File largest-int-from-concatenated-ints.icn; Line 5 # "end": missing semicolon or operator
@@ -56417,14 +56409,7 @@ File multiple-distinct-objects-2.icn; Line 1 # "items": invalid declaration
 #--------------------------------------------------- 547 multiplication-tables-2
 File multiplication-tables-2.icn; Line 1 # "(": invalid declaration
 #---------------------------------------------------------- 548 munching-squares
-
-Run-time error 106
-File munching-squares.icn; Line 12
-procedure or integer expected
-offending value: &null
-Traceback:
-main(list_1 = [])
-&null("0,32768,0") from line 12 in munching-squares.icn
+screen 1024x768 md5 f93853c5cb9166084c8b1a26bfe82623
 #-------------------------------------------------------- 549 n-queens-problem-2
 
 Run-time error 106

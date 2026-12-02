@@ -520,7 +520,7 @@ jensens-device-3	chunk:05	feat:coexpr_activate	aug_assign coexpr_activate to_by 
 json-2	chunk:01	feat:want_rc	to_by want_rc
 knapsack-problem-continuous	chunk:06	feat:break	aug_assign break element_gen limitation record return want_rc
 knuths-algorithm-s	chunk:05	feat:repeat	aug_assign coexpr_activate gen_with_alternation keyword_ref limitation put repeat return scan table to_by want_rc
-langtons-ant	chunk:03	feat:map	aug_assign break case element_gen gen_with_alternation integer keyword_ref limitation list map next record repeat stop to_by want_rc
+langtons-ant	chunk:03	feat:map	aug_assign break case element_gen gen_with_alternation integer keyword_ref limitation list map next record repeat stop to_by
 largest-int-from-concatenated-ints	chunk:04	feat:aug_assign	aug_assign return want_rc
 last-friday-of-each-month	chunk:06	feat:next	aug_assign case element_gen every_with_suspend gen_with_alternation next suspend to_by until want_rc
 list-comprehensions-1	chunk:02	feat:seq	seq want_rc
@@ -547,7 +547,7 @@ minesweeper-game	core	core	aug_assign case element_gen gen_with_alternation glob
 multiple-distinct-objects-1	chunk:05	feat:push	element_gen list push to_by want_rc
 multiple-distinct-objects-2	chunk:03	feat:list	list to_by want_rc
 multiplication-tables-2	chunk:04	feat:limitation	limitation want_rc
-munching-squares	chunk:03	feat:stop	gen_with_alternation keyword_ref stop to_by until want_rc
+munching-squares	chunk:03	feat:stop	gen_with_alternation keyword_ref stop to_by until
 n-queens-problem-2	chunk:01	feat:want_rc	want_rc
 nth-2	chunk:03	feat:map	limitation map want_rc
 odd-word-problem-2	core	core	any break keyword_ref limitation reads repeat return want_rc while writes
