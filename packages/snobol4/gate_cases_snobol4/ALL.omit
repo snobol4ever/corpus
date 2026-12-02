@@ -13,7 +13,6 @@ test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q: o
 test_gate_probe_suite_grading_path__zzz_gate_suite: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_scrip_sizes_the_heap_with_d_and_i__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_scrip_switches_are_spitbols__r: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snc_two_nreturn_functions_link_in_m4__t: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_capture_over_an_alternation_whose_arms_each_capture_reads_its_own_save_cell__hdr: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_nul_in_a_string_arm_of_an_alternation_is_matched_whole_in_both_modes__b: oracle produced EMPTY output -- refusing to mint a vacuous ref
