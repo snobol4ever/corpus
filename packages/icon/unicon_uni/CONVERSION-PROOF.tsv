@@ -452,3 +452,5 @@ uflex/uflex-lex.icn	same-code
 uflex/uflexskel.icn	same-code
 uflex/ulexskel.icn	same-code
 uflex/ulpp.icn	same-code
+uflex/dfa2auto.icn	same-code
+uflex/main.icn	same-code
