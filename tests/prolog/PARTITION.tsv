@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=759 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,21
+# shape: entries=760 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,22
 entry	part	cluster	shells
 runtime_consult__a_directive_of_a_file_consulted_at_run_time_runs_as_at_compile_time	chunk:08	family:runtime_consult	
 write_family_writeln_1	chunk:01	family:ladder	
@@ -167,7 +167,7 @@ directive_73	chunk:07	family:rung29
 directive_77	chunk:07	family:rung29	
 directive_85	chunk:01	family:ladder	
 directive_86	chunk:01	family:ladder	
-directive_87	chunk:07	family:cut_in_a_disjunction_arm_after_a_guard_then_the_last_call	
+directive_87	chunk:08	family:cut_in_a_disjunction_arm_after_a_guard_then_the_last_call	
 evaluable_float_fractional_part_1	chunk:01	family:ladder	
 evaluable_float_integer_part_1	chunk:01	family:ladder	
 evaluable_pi_e_constants_1	chunk:01	family:ladder	
@@ -184,7 +184,7 @@ clpr_chr__cr09_linprog	chunk:02	feat:unify	if_then_else unify
 directive_1	chunk:08	family:hello	
 directive_14	chunk:07	family:probe_plz	
 directive_33	chunk:06	family:rung23	
-directive_34	chunk:06	family:rung23	
+directive_34	chunk:07	family:rung23	
 directive_37	chunk:07	family:rung23	
 directive_48	chunk:07	family:rung24_string_io	
 directive_50	chunk:07	family:rung24_string_io	
@@ -529,6 +529,7 @@ xpce__l_read_at	chunk:06	feat:forall	forall if_then_else unify
 cut_directive_8	chunk:03	feat:cut	cut unify
 dcg_ite_directive_1	chunk:06	feat:dcg	dcg if_then_else
 lifo__lifo_repeat_read_loop_in_setup_call_cleanup	chunk:06	feat:assertz	assertz catch cut if_then_else
+op__op_module_qualified	chunk:06	feat:op	if_then_else op
 univ_3	chunk:07	feat:univ	unify univ
 xsb_update_view__immediate	chunk:06	feat:assertz	assertz findall
 benchmark_witness_depth_nrev8	chunk:03	feat:list_cons	cut list_cons
