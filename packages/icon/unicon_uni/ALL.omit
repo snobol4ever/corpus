@@ -500,12 +500,10 @@ udb/watchpoint.icn: LIBRARY: no procedure main
 uflex/automata.icn: LIBRARY: no procedure main
 uflex/automatadfa.icn: LIBRARY: no procedure main
 uflex/convert.icn: LIBRARY: no procedure main
-uflex/dfa2auto.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Need  file
 uflex/dfadebug.icn: LIBRARY: no procedure main
 uflex/flexgram.icn: LIBRARY: no procedure main
 uflex/flexgram_tab.icn: LIBRARY: no procedure main
-uflex/main.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: uflex [-nopp|-token|-tree|-automaton] file
-uflex/nfa2dfa.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Need  file
+uflex/nfa2dfa.icn: OWED: no NFA input in the tree. nfa2dfa reads one line per NFA state (labels A..Z, a..z, # $ ! @ % * +, its words the edges), and nothing in the tree writes or ships that file (automatadfa does the same in-process). MEASURED 2026-12-02: calcscan.l gives run-time error 103 at nfa2dfa.icn line 383 (string expected); the output of uflex -automaton gives error 114 at line 412 (invalid type to subscript). Owed until an NFA input exists.
 uflex/test/cgram.tab.icn: LIBRARY: no procedure main
 uflex/test/cmain.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: ucc filename
 uflex/test/foo.icn: LIBRARY: no procedure main
