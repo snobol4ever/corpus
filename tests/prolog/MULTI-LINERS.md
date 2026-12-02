@@ -3937,6 +3937,17 @@ main :- (fail -> write(then) ; write(else)), nl.
 else
 ```
 
+## ladder__rung00_compound_closure_autoloads_re_replace
+
+```Prolog
+:- initialization(main, main).
+main :- call(re_replace("a"/g, "b"), "aaa", X), write(X), nl.
+```
+
+```stdout
+bbb
+```
+
 ## ofi_ignore_of_failing_goal_1
 
 ```Prolog
