@@ -1,6 +1,28 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=2 features=1 ubiquitous=1(package) distinctive=0 core=1 clusters=1 chunks=1 sizes=1
+# shape: entries=24 features=1 ubiquitous=1(package) distinctive=0 core=2 clusters=5 chunks=4 sizes=19,1,1,1
 entry	part	cluster	shells
-iclp2015/fqueens	core	core	
-iclp2015/packing	chunk:01	dir:iclp2015	
+icfp2007/execute	core	core	
+icfp2007/rope	chunk:04	dir:icfp2007	
+iclp2005/cong	core	core	
+iclp2005/didit	chunk:01	dir:iclp2005	
+iclp2005/maxnoncom	chunk:01	dir:iclp2005	
+iclp2005/pebble	chunk:01	dir:iclp2005	
+iclp2005/turing	chunk:01	dir:iclp2005	
+iclp2005/xmas	chunk:01	dir:iclp2005	
+iclp2006/berge	chunk:01	dir:iclp2006	
+iclp2006/cake	chunk:01	dir:iclp2006	
+iclp2006/goodstein	chunk:01	dir:iclp2006	
+iclp2006/hbn	chunk:01	dir:iclp2006	
+iclp2006/snow	chunk:01	dir:iclp2006	
+iclp2006/soccer	chunk:01	dir:iclp2006	
+iclp2006/sorted	chunk:01	dir:iclp2006	
+iclp2006/ukodus	chunk:01	dir:iclp2006	
+iclp2007/bitrev	chunk:01	dir:iclp2007	
+iclp2007/bookmove	chunk:01	dir:iclp2007	
+iclp2007/carpet	chunk:01	dir:iclp2007	
+iclp2007/juggle	chunk:01	dir:iclp2007	
+iclp2007/optisort	chunk:01	dir:iclp2007	
+iclp2007/sumdiff	chunk:01	dir:iclp2007	
+iclp2015/fqueens	chunk:02	dir:iclp2015	
+iclp2015/packing	chunk:03	dir:iclp2015	
