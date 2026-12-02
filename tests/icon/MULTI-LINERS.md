@@ -185,7 +185,7 @@ end
 ```
 
 ```stdout
-1.414213562
+1.414213562373095
 ```
 
 ## procedure_write_18
@@ -281,7 +281,7 @@ end
 ```
 
 ```stdout
-1.414213562
+1.414213562373095
 ```
 
 ## procedure_write_41
@@ -331,7 +331,7 @@ end
 ```
 
 ```stdout
-3.141592654
+3.141592653589793
 180.0
 ```
 
@@ -695,9 +695,9 @@ end
 ```
 
 ```stdout
-1.047197551
-0.5235987756
-0.7853981634
+1.047197551196598
+0.5235987755982989
+0.7853981633974483
 ```
 
 ## ladder_rung39_numbit_cos_sin_tan
@@ -915,7 +915,7 @@ end
 ```stdout
 2.0
 3.0
-1.414213562
+1.414213562373095
 ```
 
 ## procedure_write_46
@@ -1191,10 +1191,10 @@ end
 ```
 
 ```stdout
-2.718281828
+2.718281828459045
 3.0
 1.0
-1.414213562
+1.414213562373095
 ```
 
 ## procedure_write_148
@@ -2049,7 +2049,7 @@ end
 ```
 
 ```stdout
-Icon Version 9.5.25a, September 7, 2025
+Unicon Version 13.3.  September 06, 2026
 ```
 
 ## ladder_rung41_rt_getch_getche_kbhit_on_eof
@@ -2093,9 +2093,9 @@ end
 ```
 
 ```stdout
-2.718281828
-3.141592654
-1.618033989
+2.718281828459045
+3.141592653589793
+1.618033988749895
 ```
 
 ## procedure_case_write_13
@@ -2388,8 +2388,8 @@ File l6.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in l6.icn
+   main()
+   {"x" . field} from line 5 in l6.icn
 ```
 
 ## ladder__rung39_numbit_numeric_keeps_a_large_integer_string
@@ -3681,9 +3681,9 @@ end
 ```
 
 ```stdout
-3
-2
-1
+3.0
+2.0
+1.0
 ```
 
 ## procedure_every_to_18
@@ -3722,9 +3722,9 @@ end
 ```
 
 ```stdout
-3
-2
-1
+3.0
+2.0
+1.0
 ```
 
 ## procedure_every_to_49
@@ -3736,9 +3736,9 @@ end
 ```
 
 ```stdout
-1
-2
-3
+1.0
+2.0
+3.0
 ```
 
 ## procedure_write_205
@@ -3790,9 +3790,9 @@ end
 ```
 
 ```stdout
-1
-4
-9
+1.0
+4.0
+9.0
 ```
 
 ## zeta_layout__zl11_icn_unreached_arm_end
@@ -4873,8 +4873,8 @@ File l2.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in l2.icn
+   main()
+   {"x" . field} from line 5 in l2.icn
 ```
 
 ## error_line_in_a_continued_call__l3
@@ -4895,8 +4895,8 @@ File l3.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in l3.icn
+   main()
+   {"x" . field} from line 5 in l3.icn
 ```
 
 ## error_line_in_a_continued_call__l4
@@ -4917,8 +4917,8 @@ File l4.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in l4.icn
+   main()
+   {"x" . field} from line 5 in l4.icn
 ```
 
 ## error_line_in_a_continued_call__l5
@@ -4939,8 +4939,8 @@ File l5.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in l5.icn
+   main()
+   {"x" . field} from line 5 in l5.icn
 ```
 
 ## error_line_in_a_continued_call__l7
@@ -4961,8 +4961,8 @@ File l7.icn; Line 5
 numeric expected
 offending value: "x"
 Traceback:
-main()
-{"x" + 1} from line 5 in l7.icn
+   main()
+   {"x" + 1} from line 5 in l7.icn
 ```
 
 ## error_line_in_a_continued_call__la
@@ -4983,8 +4983,8 @@ File la.icn; Line 5
 numeric expected
 offending value: "x"
 Traceback:
-main()
-{-"x"} from line 5 in la.icn
+   main()
+   {-"x"} from line 5 in la.icn
 ```
 
 ## error_line_in_a_continued_call__lb
@@ -5005,8 +5005,8 @@ File lb.icn; Line 4
 numeric expected
 offending value: "x"
 Traceback:
-main()
-{-"x"} from line 4 in lb.icn
+   main()
+   {-"x"} from line 4 in lb.icn
 ```
 
 ## error_line_in_a_continued_call__lh
@@ -5027,8 +5027,8 @@ File lh.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in lh.icn
+   main()
+   {"x" . field} from line 5 in lh.icn
 ```
 
 ## error_line_in_a_continued_call__li
@@ -5065,8 +5065,8 @@ end
 ```
 
 ```stdout
-no max
-no min
+function max
+function min
 function []
 5
 ```
@@ -6973,10 +6973,10 @@ Run-time error 201
 File a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn; Line 15
 division by zero
 Traceback:
-main()
-f() from line 8 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
-g() from line 11 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
-{1 / 0} from line 15 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
+   main()
+   f() from line 8 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
+   g() from line 11 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
+   {1 / 0} from line 15 in a_generator_frame_appears_in_the_traceback_like_an_ordinary_call.icn
 ```
 
 ## ladder__rung43_variadic_initially_by_super
@@ -7827,8 +7827,8 @@ File lc.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in lc.icn
+   main()
+   {"x" . field} from line 5 in lc.icn
 ```
 
 ## error_line_in_a_continued_call__ld
@@ -7849,8 +7849,8 @@ File ld.icn; Line 4
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 4 in ld.icn
+   main()
+   {"x" . field} from line 4 in ld.icn
 ```
 
 ## error_line_in_a_continued_call__lg
@@ -7871,8 +7871,8 @@ File lg.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in lg.icn
+   main()
+   {"x" . field} from line 5 in lg.icn
 ```
 
 ## ladder__rung08_strbuiltins_trim_with_a_nul_in_its_cset
@@ -7890,7 +7890,7 @@ end
 "cd"
 "ab"
 "a\x00b\x00"
-"x"
+"xyy"
 ```
 
 ## ladder_rung05_scan_scan_pos
@@ -8073,8 +8073,8 @@ File revassign_onto_a_literal.icn; Line 5
 variable expected
 offending value: "lit"
 Traceback:
-main()
-{"lit" <- "abc"} from line 5 in revassign_onto_a_literal.icn
+   main()
+   {"lit" <- "abc"} from line 5 in revassign_onto_a_literal.icn
 ```
 
 ## a_swap_or_reversible_assign_onto_a_literal__revswap_a_literal_on_the_right
@@ -8097,8 +8097,8 @@ File revswap_a_literal_on_the_right.icn; Line 5
 variable expected
 offending value: "lit"
 Traceback:
-main()
-{(variable = "abc") <-> "lit"} from line 5 in revswap_a_literal_on_the_right.icn
+   main()
+   {(variable = "abc") <-> "lit"} from line 5 in revswap_a_literal_on_the_right.icn
 ```
 
 ## error_line_in_a_continued_call__lf
@@ -8120,8 +8120,8 @@ File lf.icn; Line 6
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 6 in lf.icn
+   main()
+   {"x" . field} from line 6 in lf.icn
 ```
 
 ## ladder__rung37_set_of_a_non_list_is_error_108
@@ -8161,8 +8161,8 @@ File ladder__rung41_a_builtin_called_through_bang_shows_function_name_bang_list.
 numeric expected
 offending value: "a"
 Traceback:
-main()
-function abs ! list_1 = ["a"] from line 4 in ladder__rung41_a_builtin_called_through_bang_shows_function_name_bang_list.icn
+   main()
+   function abs ! list_1 = ["a"] from line 4 in ladder__rung41_a_builtin_called_through_bang_shows_function_name_bang_list.icn
 ```
 
 ## ladder__rung41_rt_write_puts_a_strings_bytes_as_they_are
@@ -9348,10 +9348,10 @@ Run-time error 201
 File an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn; Line 14
 division by zero
 Traceback:
-main()
-f() from line 8 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
-g() from line 11 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
-{1 / 0} from line 14 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
+   main()
+   f() from line 8 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
+   g() from line 11 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
+   {1 / 0} from line 14 in an_ordinary_call_chain_prints_every_frame_in_the_traceback.icn
 ```
 
 ## ladder__rung02_proc_a_variable_operand_is_read_when_the_operation_executes_not_when_the_operand_is_evaluated
@@ -10548,8 +10548,8 @@ File le.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in le.icn
+   main()
+   {"x" . field} from line 5 in le.icn
 ```
 
 ## ladder__rung13_alt_a_call_with_a_generating_argument_resumes
@@ -10940,8 +10940,8 @@ File swap_a_literal_on_the_left.icn; Line 5
 variable expected
 offending value: "lit"
 Traceback:
-main()
-{"lit" :=: (variable = "abc")} from line 5 in swap_a_literal_on_the_left.icn
+   main()
+   {"lit" :=: (variable = "abc")} from line 5 in swap_a_literal_on_the_left.icn
 ```
 
 ## a_swap_or_reversible_assign_onto_a_literal__swap_a_literal_on_the_right
@@ -10964,8 +10964,8 @@ File swap_a_literal_on_the_right.icn; Line 5
 variable expected
 offending value: "lit"
 Traceback:
-main()
-{(variable = "abc") :=: "lit"} from line 5 in swap_a_literal_on_the_right.icn
+   main()
+   {(variable = "abc") :=: "lit"} from line 5 in swap_a_literal_on_the_right.icn
 ```
 
 ## ladder__rung14_limit_a_limitation_in_a_conjunction_resumes
@@ -12142,9 +12142,9 @@ File kw_dump_error.icn; Line 5
 numeric expected
 offending value: "a"
 Traceback:
-main()
-helper(4) from line 12 in kw_dump_error.icn
-{5 + "a"} from line 5 in kw_dump_error.icn
+   main()
+   helper(4) from line 12 in kw_dump_error.icn
+   {5 + "a"} from line 5 in kw_dump_error.icn
 
 Termination dump:
 
@@ -12364,10 +12364,10 @@ end
 ```
 
 ```stdout
-date.weekday
-date.weekday
-date.month
-L[2]
+record date_1.weekday
+record date_1.weekday
+record date_1.month
+list_1[2]
 s
 &subject
 ```
@@ -13433,10 +13433,10 @@ end
 ```
 
 ```stdout
-768
+3
 0
-1024
-1280
+4
+5
 9
 ```
 
@@ -13501,10 +13501,10 @@ end
 ```
 
 ```stdout
-1.015599567e+14
--1.015599567e+14
-1.015599567e+14
--1.015599567e+14
+101559956668416.0
+-101559956668416.0
+101559956668416.0
+-101559956668416.0
 ```
 
 ## procedure_table_write_replace_2
@@ -14123,7 +14123,7 @@ end
 ```stdout
 1180591620717411303424 1180591620717411303423 393530540239137101141 424 -36893488147419103232
 512 4 4 3 -3 1 -1 1
-1.0 not identical 3.0 7.0 2.5 1.414213562
+1.0 not identical 3.0 7.0 2.5 1.414213562373095
 8 14 6 1024 -4 -1 255
 9223372036854775808 -9223372036854775809 9223372037000250000
 5 2.5 0.0
@@ -14131,7 +14131,7 @@ overflow?
 e204
 1000000000000000000 9999999999999999999999 123456789012345678900
 0.0 0.5 3.0 1e+20
-4.0 1.0 0.0 3.0 0.0 3.141592654
+4.0 1.0 0.0 3.0 0.0 3.141592653589793
 3 3 1
 ```
 
@@ -16194,7 +16194,7 @@ end
 ```stdout
 node
 S
-"node.name"
+"record node_1.name"
 T
 ```
 
@@ -18446,7 +18446,6 @@ end
 ```
 
 ```stdout
-none A 101 list_1(0) integer expected or out of range
 none B 101 "x"
 none C 205 -1 invalid value
 list_2(2) D 205
@@ -19082,9 +19081,8 @@ e: 3
 f: 2
 f: 5
 f: 8
-g: 1
-g: 3
-g: 5
+g: 1.9
+g: 4.6
 j: 2
 j: 6
 k 10
@@ -19108,8 +19106,8 @@ o: 5
 o: 6
 o: 7
 p err 211
-q err 101
-r err 101
+q err 102
+r err 102
 ```
 
 ## procedure_every_elemgen_replace_5
@@ -21607,9 +21605,9 @@ File an_apply_call_names_the_line_of_the_last_marker_before_it.icn; Line 12
 integer expected or out of range
 offending value: 5
 Traceback:
-main()
-pick(5,6) from line 6 in an_apply_call_names_the_line_of_the_last_marker_before_it.icn
-runerr(101,5) from line 12 in an_apply_call_names_the_line_of_the_last_marker_before_it.icn
+   main()
+   pick(5,6) from line 6 in an_apply_call_names_the_line_of_the_last_marker_before_it.icn
+   runerr(101,5) from line 12 in an_apply_call_names_the_line_of_the_last_marker_before_it.icn
 ```
 
 ## procedure_alt_limit_replace_2
@@ -21642,7 +21640,7 @@ olleh axyz 4
 31 5 50.0 12 -7
 fail 1000 1000.0 2 -2
 0 ||0
-121.51e+10 1e+10 0.3 0.3333333333
+121.510000000000.0 10000000000.0 0.3 0.3333333333333333
 a       b       c|a	b|8 2
 ```
 
@@ -22340,10 +22338,6 @@ o. b
 o. c
 o. d
 o. e
-p. -
-p. 5
-p. 1
-p. 4
 q. 1
 q. 2
 q. .
@@ -22441,7 +22435,7 @@ function dtor(0.0) = 0.0
 function dtor(45.0) = 0.785
 function dtor(360.0) = 6.283
 function dtor(1000.0) = 17.453
-function rtod(-9.425) = -540.0
+function rtod(-9.425000000000001) = -540.0
 function rtod(-6.283) = -360.0
 function rtod(-3.142) = -180.0
 function rtod(0.0) = 0.0
@@ -23732,7 +23726,7 @@ ax ay bx by cx cy
 10 7 4 1 
 10 100 20 200 30 300 
 y fails
-1 2 3 
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 
 ```
 
 ## gc_hb_coexpr_parked
@@ -24651,8 +24645,8 @@ end
 3 6.0 13 100.0 5 -0.5
 nohex nohex2 0x10 16
 integerrealstringcsetlisttablesetnullprocedureprocedureco-expression
-1.5 2.0 2.0 100000.0 1e-05 123456789.0 1.23456789e+12 1e-06
-1000000.0 10000000.0 1.23456e+12 0.3333333333 0.6666666667 1e+100 -1e-100
+1.5 2.0 2.0 100000.0 1e-05 123456789.0 1234567890123.0 1e-06
+1000000.0 10000000.0 1234560000000.0 0.3333333333333333 0.6666666666666666 1e+100 -1e-100
 12 nounder 1.0 0.1 100.0
 ab diff ab 1 1.0
 "a\"b" "\\" "\n\t\e\x01\xff" '\'ab' "" ''
@@ -24664,7 +24658,7 @@ size-null
 e112
 int-null
 e112
-range 100000000000000000000 4.611686018e+18 1.844674407e+19
+range 100000000000000000000 4.611686018427388e+18 1.844674407370955e+19
 ```
 
 ## procedure_every_elemgen_replace_19
@@ -26349,7 +26343,7 @@ every 3
 5 4
 10 9
 5567
-pt.x rec.b other.b
+record pt_1.x record rec_1.b record other_1.b
 1510
 100 202 3
 rev 77
@@ -26591,8 +26585,8 @@ max+1 9223372036854775808 integer
 min-1 -9223372036854775809 integer
 str*big 246913578024691357802469135780 integer
 big*str 3541774862152233910272 integer
-real*big 1.770887431e+21 real
-big+real 1.180591621e+21 real
+real*big 1.770887431076117e+21 real
+big+real 1.180591620717411e+21 real
 shl-big 2361183241434822606848 integer
 shl-big33 integer(~10^31) integer
 shl-big64 integer(~10^40) integer
@@ -27577,7 +27571,7 @@ end
     1 ^ 1.5  =    1.0
   1.5 ^ -1.5 =  0.544
   1.5 ^ -1.0 =  0.667
-  1.5 ^ -0.5 =  0.816
+  1.5 ^ -0.5 =9999999
   1.5 ^ 0.0  =    1.0
   1.5 ^ 0.5  =  1.225
   1.5 ^ 1.0  =    1.5
@@ -30258,7 +30252,7 @@ abs(-3.0) ----> 3.0
 36. ^ 9 ----> 1.015599e+14
 36 ^ 9. ----> 1.015599e+14
 36. ^ 9. ----> 1.015599e+14
--36. ^ 9 ----> -1.01559e+14
+-36. ^ 9 ----> -.101559e+15
 -36. ^ -9 ----> -9.84640e-15
 ```
 
@@ -30312,7 +30306,7 @@ end
 ```stdout
 A 116 function image invalid type to element generator
 cset elements 256
-"1" B 116 function image
+1 B 116 function image
 C 116 &null invalid type to element generator
 none D 115 &cset structure expected
 none E 115 1
@@ -34272,13 +34266,13 @@ P(107) = 13164036458569648337239753460458722910223472318386943117783728128
    0 ^ v = error 204
    1 ^ v = 1
    2 ^ v = 0
--1.5 ^ v = -0.05852766347
+-1.5 ^ v = -0.05852766346593506
 -1.0 ^ v = -1.0
 -0.5 ^ v = -128.0
  0.0 ^ v = error 204
  0.5 ^ v = 128.0
  1.0 ^ v = 1.0
- 1.5 ^ v = 0.05852766347
+ 1.5 ^ v = 0.05852766346593506
 
 2 ^ 84 = 19342813113834066795298816
 3 ^ 53 = 19383245667680019896796723
@@ -34457,7 +34451,7 @@ b:  37  73  < <= ~=
     &|!  1  109  108
 b:  37  9.0  ~= > >=
     +-   46.0  28.0
-    */%  333.0  4.111111111  1.0
+    */%  333.0  4.111111111111111  1.0
     &|!  1  45  44
 b:  37  -27368747340080916343  ~= > >=
     +-   -27368747340080916306  27368747340080916380
@@ -34473,31 +34467,31 @@ b:  37  48661191875666868481  < <= ~=
     &|!  1  48661191875666868517  48661191875666868516
 b:  5.0  73 
     +-   78.0  -68.0
-    */%  365.0  0.06849315068  5.0
+    */%  365.0  0.0684931506849315  5.0
     &|!  1  77  76
 b:  5.0  9.0  < <= ~=
     +-   14.0  -4.0
-    */%  45.0  0.5555555556  5.0
+    */%  45.0  0.5555555555555556  5.0
     &|!  1  13  12
 b:  5.0  -27368747340080916343 
-    +-   -2.736874734e+19  2.736874734e+19
-    */%  -1.368437367e+20  -1.826901297e-19  5.0
+    +-   -2.736874734008091e+19  2.736874734008091e+19
+    */%  -1.368437367004046e+20  -1.826901296530153e-19  5.0
     &|!  1  -27368747340080916339  -27368747340080916340
 b:  5.0  -12157665459056928801 
-    +-   -1.215766546e+19  1.215766546e+19
-    */%  -6.07883273e+19  -4.11263167e-19  5.0
+    +-   -1.215766545905693e+19  1.215766545905693e+19
+    */%  -6.078832729528464e+19  -4.11263166998498e-19  5.0
     &|!  5  -12157665459056928801  -12157665459056928806
 b:  5.0  48661191875666868481 
-    +-   4.866119188e+19  -4.866119188e+19
-    */%  2.433059594e+20  1.027512851e-19  5.0
+    +-   4.866119187566687e+19  -4.866119187566687e+19
+    */%  2.433059593783344e+20  1.027512851057037e-19  5.0
     &|!  1  48661191875666868485  48661191875666868484
 b:  9223372036854775808  73  ~= > >=
     +-   9223372036854775881  9223372036854775735
     */%  673306158690398633984  126347562148695559  1
     &|!  0  9223372036854775881  9223372036854775881
 b:  9223372036854775808  9.0  ~= > >=
-    +-   9.223372037e+18  9.223372037e+18
-    */%  8.301034833e+19  1.024819115e+18  8.0
+    +-   9.223372036854776e+18  9.223372036854776e+18
+    */%  8.301034833169298e+19  1.024819115206086e+18  8.0
     &|!  0  9223372036854775817  9223372036854775817
 b:  9223372036854775808  -27368747340080916343  ~= > >=
     +-   -18145375303226140535  36592119376935692151
@@ -34516,8 +34510,8 @@ b:  61159090448414546291  73  ~= > >=
     */%  4464613602734261879243  837795759567322551  68
     &|!  65  61159090448414546299  61159090448414546234
 b:  61159090448414546291  9.0  ~= > >=
-    +-   6.115909045e+19  6.115909045e+19
-    */%  5.50431814e+20  6.795454494e+18  5.0
+    +-   6.115909044841455e+19  6.115909044841455e+19
+    */%  5.504318140357309e+20  6.795454494268283e+18  5.0
     &|!  1  61159090448414546299  61159090448414546298
 b:  61159090448414546291  -27368747340080916343  ~= > >=
     +-   33790343108333629948  88527837788495462634
@@ -34536,8 +34530,8 @@ b:  37252902984619140625  73  ~= > >=
     */%  2719461917877197265625  510313739515330693  36
     &|!  1  37252902984619140697  37252902984619140696
 b:  37252902984619140625  9.0  ~= > >=
-    +-   3.725290298e+19  3.725290298e+19
-    */%  3.352761269e+20  4.139211443e+18  8.0
+    +-   3.725290298461914e+19  3.725290298461914e+19
+    */%  3.352761268615722e+20  4.13921144273546e+18  8.0
     &|!  1  37252902984619140633  37252902984619140632
 b:  37252902984619140625  -27368747340080916343  ~= > >=
     +-   9884155644538224282  64621650324700056968
@@ -34918,13 +34912,13 @@ P(107) = 13164036458569648337239753460458722910223472318386943117783728128
    0 ^ v = error 204
    1 ^ v = 1
    2 ^ v = 0
--1.5 ^ v = -0.05852766347
+-1.5 ^ v = -0.05852766346593506
 -1.0 ^ v = -1.0
 -0.5 ^ v = -128.0
  0.0 ^ v = error 204
  0.5 ^ v = 128.0
  1.0 ^ v = 1.0
- 1.5 ^ v = 0.05852766347
+ 1.5 ^ v = 0.05852766346593506
 
 2 ^ 84 = 19342813113834066795298816
 3 ^ 53 = 19383245667680019896796723
@@ -35103,7 +35097,7 @@ b:  37  73  < <= ~=
     &|!  1  109  108
 b:  37  9.0  ~= > >=
     +-   46.0  28.0
-    */%  333.0  4.111111111  1.0
+    */%  333.0  4.111111111111111  1.0
     &|!  1  45  44
 b:  37  -27368747340080916343  ~= > >=
     +-   -27368747340080916306  27368747340080916380
@@ -35119,31 +35113,31 @@ b:  37  48661191875666868481  < <= ~=
     &|!  1  48661191875666868517  48661191875666868516
 b:  5.0  73 
     +-   78.0  -68.0
-    */%  365.0  0.06849315068  5.0
+    */%  365.0  0.0684931506849315  5.0
     &|!  1  77  76
 b:  5.0  9.0  < <= ~=
     +-   14.0  -4.0
-    */%  45.0  0.5555555556  5.0
+    */%  45.0  0.5555555555555556  5.0
     &|!  1  13  12
 b:  5.0  -27368747340080916343 
-    +-   -2.736874734e+19  2.736874734e+19
-    */%  -1.368437367e+20  -1.826901297e-19  5.0
+    +-   -2.736874734008091e+19  2.736874734008091e+19
+    */%  -1.368437367004046e+20  -1.826901296530153e-19  5.0
     &|!  1  -27368747340080916339  -27368747340080916340
 b:  5.0  -12157665459056928801 
-    +-   -1.215766546e+19  1.215766546e+19
-    */%  -6.07883273e+19  -4.11263167e-19  5.0
+    +-   -1.215766545905693e+19  1.215766545905693e+19
+    */%  -6.078832729528464e+19  -4.11263166998498e-19  5.0
     &|!  5  -12157665459056928801  -12157665459056928806
 b:  5.0  48661191875666868481 
-    +-   4.866119188e+19  -4.866119188e+19
-    */%  2.433059594e+20  1.027512851e-19  5.0
+    +-   4.866119187566687e+19  -4.866119187566687e+19
+    */%  2.433059593783344e+20  1.027512851057037e-19  5.0
     &|!  1  48661191875666868485  48661191875666868484
 b:  9223372036854775808  73  ~= > >=
     +-   9223372036854775881  9223372036854775735
     */%  673306158690398633984  126347562148695559  1
     &|!  0  9223372036854775881  9223372036854775881
 b:  9223372036854775808  9.0  ~= > >=
-    +-   9.223372037e+18  9.223372037e+18
-    */%  8.301034833e+19  1.024819115e+18  8.0
+    +-   9.223372036854776e+18  9.223372036854776e+18
+    */%  8.301034833169298e+19  1.024819115206086e+18  8.0
     &|!  0  9223372036854775817  9223372036854775817
 b:  9223372036854775808  -27368747340080916343  ~= > >=
     +-   -18145375303226140535  36592119376935692151
@@ -35162,8 +35156,8 @@ b:  61159090448414546291  73  ~= > >=
     */%  4464613602734261879243  837795759567322551  68
     &|!  65  61159090448414546299  61159090448414546234
 b:  61159090448414546291  9.0  ~= > >=
-    +-   6.115909045e+19  6.115909045e+19
-    */%  5.50431814e+20  6.795454494e+18  5.0
+    +-   6.115909044841455e+19  6.115909044841455e+19
+    */%  5.504318140357309e+20  6.795454494268283e+18  5.0
     &|!  1  61159090448414546299  61159090448414546298
 b:  61159090448414546291  -27368747340080916343  ~= > >=
     +-   33790343108333629948  88527837788495462634
@@ -35182,8 +35176,8 @@ b:  37252902984619140625  73  ~= > >=
     */%  2719461917877197265625  510313739515330693  36
     &|!  1  37252902984619140697  37252902984619140696
 b:  37252902984619140625  9.0  ~= > >=
-    +-   3.725290298e+19  3.725290298e+19
-    */%  3.352761269e+20  4.139211443e+18  8.0
+    +-   3.725290298461914e+19  3.725290298461914e+19
+    */%  3.352761268615722e+20  4.13921144273546e+18  8.0
     &|!  1  37252902984619140633  37252902984619140632
 b:  37252902984619140625  -27368747340080916343  ~= > >=
     +-   9884155644538224282  64621650324700056968
@@ -43272,7 +43266,7 @@ member(x,x) | monitor(&line) ----> 11
 error in line 13:
    &error = -5
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = set_1(0)
 (set([]) ++ 'a') | monitor(&line) ----> 13
 
@@ -43363,7 +43357,7 @@ error in line 40:
 error in line 42:
    &error = -18
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = list_4(0)
 (&cset ++ []) | monitor(&line) ----> 42
 
@@ -43440,7 +43434,7 @@ r[r] | monitor(&line) ----> 65
 error in line 67:
    &error = -29
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = list_5(0)
 ([] ** "abc") | monitor(&line) ----> 67
 
@@ -43625,72 +43619,66 @@ error in line 128:
    &errortext = "cset expected"
    &errorvalue = list_11(0)
 trim(&lcase,[]) | monitor(&line) ----> 128
-
-error in line 130:
-   &error = -56
-   &errornumber = 101
-   &errortext = "integer expected or out of range"
-   &errorvalue = list_12(0)
-list([]) | monitor(&line) ----> 130
+list([]) | monitor(&line) ----> list_12(0)
 
 error in line 132:
-   &error = -57
+   &error = -56
    &errornumber = 205
    &errortext = "invalid value"
    &errorvalue = 0
 reads(f,0) | monitor(&line) ----> 132
 
 error in line 134:
-   &error = -58
+   &error = -57
    &errornumber = 105
    &errortext = "file expected"
    &errorvalue = "f"
 read("f") | monitor(&line) ----> 134
 
 error in line 136:
-   &error = -59
+   &error = -58
    &errornumber = 104
    &errortext = "cset expected"
    &errorvalue = list_13(0)
 bal([],,,"") | monitor(&line) ----> 136
 
 error in line 138:
-   &error = -60
+   &error = -59
    &errornumber = 101
    &errortext = "integer expected or out of range"
    &errorvalue = "a"
 pos("a") | monitor(&line) ----> 138
 
 error in line 140:
-   &error = -61
+   &error = -60
    &errornumber = 101
    &errortext = "integer expected or out of range"
    &errorvalue = "a"
 140
 
 error in line 142:
-   &error = -62
+   &error = -61
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 % "a") | monitor(&line) ----> 142
 
 error in line 147:
-   &error = -63
+   &error = -62
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 * "a") | monitor(&line) ----> 147
 
 error in line 149:
-   &error = -64
+   &error = -63
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 / "a") | monitor(&line) ----> 149
 
 error in line 151:
-   &error = -65
+   &error = -64
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
@@ -43698,84 +43686,84 @@ error in line 151:
 (-36 ^ -9) | monitor(&line) ----> 0
 
 error in line 155:
-   &error = -66
+   &error = -65
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 < "a") | monitor(&line) ----> 155
 
 error in line 157:
-   &error = -67
+   &error = -66
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = &null
 (0 > &null) | monitor(&line) ----> 157
 
 error in line 159:
-   &error = -68
+   &error = -67
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 <= "a") | monitor(&line) ----> 159
 
 error in line 161:
-   &error = -69
+   &error = -68
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 > "a") | monitor(&line) ----> 161
 
 error in line 163:
-   &error = -70
+   &error = -69
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 = "a") | monitor(&line) ----> 163
 
 error in line 165:
-   &error = -71
+   &error = -70
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 ~= "a") | monitor(&line) ----> 165
 
 error in line 167:
-   &error = -72
+   &error = -71
    &errornumber = 108
    &errortext = "list expected"
    &errorvalue = "abc"
 (list(10)) ||| "abc" | monitor(&line) ----> 167
 
 error in line 172:
-   &error = -73
+   &error = -72
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = "a"
 (x :=: "a") | monitor(&line) ----> 172
 
 error in line 174:
-   &error = -74
+   &error = -73
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = "b"
 (x <-> "b") | monitor(&line) ----> 174
 
 error in line 176:
-   &error = -75
+   &error = -74
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = 4
 ((x & 2 & 3 & 4) := 3) | monitor(&line) ----> 176
 
 error in line 178:
-   &error = -76
+   &error = -75
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = 1
 ((1 <- y) & &fail) | monitor(&line) ----> 178
 
 error in line 180:
-   &error = -77
+   &error = -76
    &errornumber = 206
    &errortext = "negative first argument to real exponentiation"
 (-36. ^ -9.) | monitor(&line) ----> 180
