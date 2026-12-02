@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=761 features=39 ubiquitous=3(write nl directive) distinctive=36 core=38 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,23
+# shape: entries=762 features=39 ubiquitous=3(write nl directive) distinctive=36 core=39 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,23
 entry	part	cluster	shells
 runtime_consult__a_directive_of_a_file_consulted_at_run_time_runs_as_at_compile_time	chunk:08	family:runtime_consult	
 write_family_writeln_1	chunk:01	family:ladder	
@@ -731,6 +731,7 @@ one_engine__oe2_mono_once	chunk:06	feat:forall	assertz findall forall format uni
 one_engine__oe4_incr_reeval	chunk:06	feat:forall	assertz findall forall format unify
 ladder__rung10_assertz_retract_with_pending_choice_points_keeps_the_predicate_entry	chunk:05	feat:assert_then_retract	assert_then_retract assertz if_then_else retract unify
 one_engine__oe5_incr_wfs	chunk:06	feat:forall	assertz forall format if_then_else unify
+xsb_constraintlib__constraintlib_step3	core	core	catch if_then_else nonvar unify var writeq
 xpce__xpce_p_reader	core	core	forall if_then_else op unify writeq
 termops_directive_1	core	core	arg copy_term functor succ unify univ
 lifo__lifo_ite_throw_arms	chunk:05	feat:catch_with_throw	catch catch_with_throw cut if_then_else throw unify

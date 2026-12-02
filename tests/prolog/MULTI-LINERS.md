@@ -14790,6 +14790,65 @@ oe_sorted(G) :- with_output_to(string(S), G), split_string(S, '\n', '', L0), mso
 2 c true
 ```
 
+## xsb_constraintlib__constraintlib_step3
+
+```Prolog
+:- import when/2, unifiable/3 from constraintLib.
+:- import globalize/1, unglobalize/1, var_compare/3, lookup_variable_id/2 from constraintLib.
+t1 :- when(nonvar(X), writeln(t1_fired)), writeln(t1_before), X = f(_), writeln(t1_after).
+t2 :- when(ground(X), writeln(t2_fired)), X = f(Y), writeln(t2_mid), Y = 1, writeln(t2_after).
+t3 :- when(?=(X,Y), writeln(t3_fired)), X = Y, writeln(t3_after).
+t4 :- when(?=(X,Y), writeln(t4_fired)), X = a, Y = b, writeln(t4_after).
+t5 :- when((nonvar(A);nonvar(C)), writeln(t5_fired)), A = 1, writeln(t5_after).
+t6 :- unifiable(_X, f(Y,a), L), numbervars(Y-L, 0, _), writeq(L), nl, fail.
+t6.
+t7 :- unifiable(f(X), f(a), L), numbervars(X-L, 0, _), writeq(L), nl, fail.
+t7.
+t8 :- ( unifiable(a, b, L) -> numbervars(L, 0, _), writeq(yes(L)) ; writeq(no) ), nl.
+t9 :- unifiable(X, X, L), numbervars(X-L, 0, _), writeq(L), nl.
+t11 :- globalize(f(X,Y)), var_compare(<, X, Y), writeln(t11_lt_ok), (var_compare(>, X, Y) -> writeln(t11_bad) ; writeln(t11_gt_no)).
+t12 :- catch(var_compare(<, _A, _B), E, (writeq(caught(E)), nl)).
+t13 :- globalize(f(X,Y)), unglobalize(f(X,Y)), catch(var_compare(<, X, Y), E, (writeq(caught(E)), nl)).
+t14 :- globalize(f(X,Y)), lookup_variable_id(X, I), (var(I) -> writeln(t14_unbound) ; writeln(t14_bound)), lookup_variable_id(Y, J), (I == J -> writeln(t14_same) ; writeln(t14_diff)).
+t17 :- globalize(f(X)), Z = _, X = Z, lookup_variable_id(Z, I), lookup_variable_id(X, J), (I == J -> writeln(t17_same) ; writeln(t17_diff)).
+:- t1, t2, t3, t4, t5.
+:- t6.
+:- t7.
+:- t8.
+:- t9.
+:- t11.
+:- t12.
+:- t13.
+:- t14.
+:- t17.
+```
+
+```stdout
+t1_before
+t1_fired
+t1_after
+t2_mid
+t2_fired
+t2_after
+t3_fired
+t3_after
+t4_fired
+t4_after
+t5_fired
+t5_after
+[B = f(A,a)]
+[A = a]
+no
+[]
+t11_lt_ok
+t11_gt_no
+caught(not_globalized)
+caught(not_globalized)
+t14_bound
+t14_diff
+t17_same
+```
+
 ## xpce__xpce_p_reader
 
 ```Prolog
