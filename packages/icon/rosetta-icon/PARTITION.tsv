@@ -429,7 +429,7 @@ amicable-pairs	chunk:02	feat:seq	aug_assign fail gen_with_alternation limitation
 100-prisoners	chunk:04	feat:global	aug_assign break element_gen gen_with_alternation global insert limitation return scan set swap to_by want_rc
 almost-prime-2	chunk:05	feat:find	coexpr_activate find limitation return scan to_by want_rc
 anagrams	chunk:05	feat:insert	aug_assign element_gen find gen_with_alternation insert keyword_ref limitation return set table want_rc writes
-anonymous-recursion-1	chunk:04	feat:type	coexpr_activate element_gen keyword_ref local return static table type want_rc
+anonymous-recursion-1	chunk:04	feat:type	coexpr_activate element_gen keyword_ref local return static table type
 arithmetic-complex-1	chunk:03	feat:keyword_ref	element_gen keyword_ref want_rc
 arithmetic-rational-3	chunk:02	feat:record	record to_by want_rc
 array-length	chunk:01	feat:want_rc	want_rc
@@ -442,7 +442,7 @@ binary-strings-1	chunk:02	feat:create	aug_assign create keyword_ref limitation s
 caesar-cipher-2	chunk:03	feat:map	map table want_rc
 call-a-function	chunk:02	feat:create	coexpr_activate create limitation to_by want_rc
 check-that-file-exists	chunk:01	feat:want_rc	want_rc
-closures-value-capture-1	chunk:05	feat:repeat	coexpr_activate keyword_ref put repeat return to_by want_rc
+closures-value-capture-1	chunk:05	feat:repeat	coexpr_activate keyword_ref put repeat return to_by
 closures-value-capture-2	chunk:01	feat:want_rc	want_rc
 collections-1	chunk:04	feat:type	record set table type want_rc
 collections-2	chunk:05	feat:insert	aug_assign create insert put want_rc
@@ -559,7 +559,7 @@ pangram-checker-3	chunk:04	feat:case	case scan to_by want_rc
 parse-command-line-arguments	chunk:03	feat:stop	limitation stop want_rc
 pick-random-element-2	chunk:01	feat:want_rc	want_rc
 power-set-2	chunk:06	feat:set	element_gen set to_by want_rc writes
-power-set-3	chunk:06	feat:set	element_gen every_with_suspend scan set suspend want_rc writes
+power-set-3	chunk:06	feat:set	element_gen every_with_suspend scan set suspend writes
 pragmatic-directives	chunk:03	feat:keyword_ref	keyword_ref want_rc
 price-fraction	chunk:02	feat:record	element_gen fail record return to_by want_rc
 priority-queue	chunk:04	feat:get	get return want_rc while
