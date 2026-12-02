@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=534 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=93 chunks=6 sizes=100,100,100,100,100,1
+# shape: entries=534 features=40 ubiquitous=7(package compare catch write nl list_cons directive) distinctive=33 core=33 clusters=92 chunks=6 sizes=100,100,100,100,100,1
 entry	part	cluster	shells
 ai_tests_cs_o	chunk:01	feat:stage	stage unify
 ai_tests_cs_r	chunk:01	feat:stage	stage unify
@@ -44,12 +44,12 @@ basic_tests_tstr22	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr23	chunk:04	family:basic_tests_tstr	
 basic_tests_tstr31	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr32	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr33	chunk:04	family:basic_tests_tstr	
+basic_tests_tstr33	chunk:05	family:basic_tests_tstr	
 basic_tests_tstr51	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr52	chunk:03	feat:writeq	unify writeq
 basic_tests_tstr53	chunk:05	family:basic_tests_tstr	
 basic_tests_tstr61	chunk:03	feat:writeq	unify writeq
-basic_tests_tstr62	chunk:03	feat:writeq	unify writeq
+basic_tests_tstr62	chunk:04	feat:writeq	unify writeq
 basic_tests_tstr63	chunk:05	family:basic_tests_tstr	
 cdf_tests_checks	chunk:02	feat:stage	stage unify
 cdf_tests_dlQuery	chunk:02	feat:stage	stage
@@ -458,7 +458,7 @@ table_tests_test_unknown	chunk:03	feat:assert	assert
 table_tests_test_wcs_1	chunk:05	feat:copy_term	copy_term functor
 table_tests_test_wcs_simpl	core	core	copy_term findall findall_with_var_goal if_then_else unify
 table_tests_test_wcs_wfs	chunk:05	family:table_tests_test_wcs_wfs	
-table_tests_testdyntable	chunk:05	family:table_tests_testdyntable	
+table_tests_testdyntable	chunk:02	feat:stage	stage
 table_tests_testh	chunk:04	feat:unify	unify
 table_tests_tfinda	chunk:01	feat:if_then_else	if_then_else
 table_tests_trassert	core	core	assert_then_retract call cut findall findall_with_var_goal if_then_else negation nonvar stage unify
@@ -490,7 +490,7 @@ wfs_tests_p29	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p30	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p31	chunk:02	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p32	chunk:02	feat:answer	answer call cut if_then_else stage unify
-wfs_tests_p33	chunk:02	feat:answer	answer call cut if_then_else stage unify
+wfs_tests_p33	chunk:03	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p34	chunk:03	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p35	chunk:03	feat:answer	answer call cut if_then_else stage unify
 wfs_tests_p36	chunk:03	feat:answer	answer call cut if_then_else stage unify
