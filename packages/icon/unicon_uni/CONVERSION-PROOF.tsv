@@ -455,3 +455,5 @@ uflex/ulpp.icn	same-code
 uflex/dfa2auto.icn	same-code
 uflex/main.icn	same-code
 unidep/main.icn	same-code
+progs/idxGen.icn	same-code
+uscribe/main.icn	same-code
