@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
-# params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=622 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=11 sizes=60,60,60,60,60,60,60,60,60,60,5
+# params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=none
+# shape: entries=623 features=65 ubiquitous=10(package write every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=55 core=17 clusters=54 chunks=11 sizes=60,60,60,60,60,60,60,60,60,60,6
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:07	feat:list	aug_assign element_gen image list
@@ -365,7 +365,7 @@ procs/weaving_driver	chunk:08	feat:return	image return
 procs/weavutil_driver	chunk:01	feat:type	element_gen image record sort table type writes
 procs/weighted_driver	chunk:08	feat:case	case element_gen image return scan sort writes
 procs/wildcard_driver	chunk:03	feat:fail	case element_gen fail image put return scan scan_with_tab tab type writes
-procs/word_driver	chunk:10	feat:scan_with_tab	image limitation scan scan_with_tab tab
+procs/word_driver	chunk:11	feat:scan_with_tab	image limitation scan scan_with_tab tab
 procs/wrap_driver	chunk:02	feat:writes	image writes
 procs/writecpt_driver	chunk:05	dir:procs	
 procs/xcode_driver	chunk:05	feat:create	aug_assign create element_gen find get image limitation move put read record return scan scan_with_tab set sort tab table type while writes
@@ -559,6 +559,7 @@ gprogs/pgmtoims	core	core	any aug_assign fixtures image limitation many map move
 gprogs/xbm2pat	chunk:05	feat:fixtures	fixtures put stop
 progs/applyfnc	chunk:02	feat:stop	element_gen read stop while
 progs/bfd	chunk:08	feat:trim	aug_assign element_gen get global integer limitation many next put read record return scan scan_with_tab stop tab trim while
+progs/bj	chunk:10	dir:progs	
 progs/calc	chunk:03	feat:fail	aug_assign case element_gen fail global image put read return scan section while
 progs/catlines	chunk:06	feat:read	aug_assign read while
 progs/chkhtml	core	core	aug_assign break case coexpr_activate delete element_gen every_with_suspend fail find get global image insert limitation many map match member move pop pos push put read record repeat return scan scan_with_tab section set static stop suspend tab table type until upto while writes
