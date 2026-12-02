@@ -7,4 +7,3 @@ progs/uwc	/dev/stdin
 ide/ivib/icon/xpmtoims	-d	-A	canvas=normal
 uflex/main	test/calcscan.l
 uflex/dfa2auto	test/calcscan.l
-unidep/main	-r symbolinfo.icn
