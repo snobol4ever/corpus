@@ -3,3 +3,4 @@ oracle	unicon	the answers are cut from the Unicon translator through unicon_bin(
 unmarked_compile_args	--dialect=unicon	CTO-473: the programs are Unicon (package and import declarations)
 ipath	../ipl/procs	the programs link array and strings of the Icon program library, semicolon-ready in the sibling ipl
 stderr	merged	the answers were cut with stderr merged into stdout, so a run-time error is graded as an answer
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)

@@ -3,3 +3,4 @@ unmarked_compile_args	--dialect=unicon	CTO-473: the benchmarks are Unicon progra
 ipath	.	the twenty modules the drivers link (the eighteen benchmarks, pool and shuffle) sit beside the drivers at the package root
 ipath	../uni_ipl/procs	printf, which n-body, pidigits and k-nucleotide link: Unicon's own copy, semicolon-ready in the sibling uni_ipl, searched before Arizona's
 ipath	../ipl/procs	sort and findre, which k-nucleotide and regex-dna link, semicolon-ready in the sibling ipl
+random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)
