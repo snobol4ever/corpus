@@ -13005,6 +13005,56 @@ len(9)
 [a-a,a-b,a-c,b-a,b-b,b-c,c-a,c-b,c-c]
 ```
 
+## xsb_mutablevar__mutablevar_step2
+
+```Prolog
+:- import create_mutable/2, get_mutable/2, update_mutable/2, is_mutable/1 from mutablevar.
+t1 :- create_mutable(1, M), get_mutable(V, M), write(get(V)), nl.
+t2 :- create_mutable(1, M), update_mutable(2, M), get_mutable(V, M), write(upd(V)), nl.
+t3 :- create_mutable(1, M), (update_mutable(9, M), fail ; true), get_mutable(V, M), write(undo(V)), nl.
+t4 :- create_mutable(1, M), (M = 5 -> write(bound) ; write(no_bind)), nl.
+t5 :- create_mutable(1, M), (is_mutable(M) -> write(is_yes) ; write(is_no)), nl, (is_mutable(_) -> write(free_yes) ; write(free_no)), nl.
+t6 :- (get_mutable(_, foo) -> write(get_foo_yes) ; write(get_foo_no)), nl.
+t7 :- update_mutable(2, X), get_mutable(V, X), write(fresh(V)), nl.
+t8 :- create_mutable(1, M1), create_mutable(2, M2), (M1 = M2 -> write(same) ; write(distinct)), nl.
+t9 :- create_mutable(1, M), update_mutable(3, M), (M = 3 -> write(eq3) ; write(ne3)), nl.
+t10 :- create_mutable(1, M), (M = a -> write(bound_a) ; write(no_a)), nl.
+t11 :- catch(update_mutable(2, 5), error(_, _), (write(raised), nl)).
+t12 :- create_mutable(f(X), M), get_mutable(V, M), (V = f(Y), Y == X -> write(term_kept) ; write(term_lost)), nl.
+t13 :- (is_mutable(foo) -> write(foo_yes) ; write(foo_no)), nl.
+:- t1 ; true.
+:- t2 ; true.
+:- t3 ; true.
+:- t4 ; true.
+:- t5 ; true.
+:- t6 ; true.
+:- t7 ; true.
+:- t8 ; true.
+:- t9 ; true.
+:- t10 ; true.
+:- t11 ; true.
+:- t12 ; true.
+:- t13 ; true.
+:- halt.
+```
+
+```stdout
+get(1)
+upd(2)
+undo(1)
+no_bind
+is_yes
+free_no
+get_foo_no
+fresh(2)
+distinct
+ne3
+no_a
+raised
+term_kept
+foo_no
+```
+
 ## scrip_test_coverage_net_gaps
 
 ```Prolog
