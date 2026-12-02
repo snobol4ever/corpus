@@ -6998,3 +6998,50 @@ END
 *--------------------------------- 550 test_gate_scrip_switches_are_spitbols__c2
 ERR     OUTPUT = 'channel 1 did not open'
 END
+*- 551 test_gate_sno_a_capture_over_succeed_or_a_bare_fence_reads_its_own_saved_cursor__ev
+        &TRIM = 1
+loop    line = INPUT                                    :F(END)
+        r = EVAL(line)                                  :S(ok)
+        OUTPUT = 'FAIL'                                 :(loop)
+ok      OUTPUT = DATATYPE(r) ' [' r ']'                 :(loop)
+END
+*- 552 test_gate_sno_a_deferred_cset_argument_that_evaluates_to_null_or_a_pattern_raises_spitbols_error__e
+        &TRIM = 1
+L       LINE = INPUT                                     :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('H')
+        R = EVAL(LINE)                                   :S(OK)
+        OUTPUT = 'FAIL'                                  :(L)
+OK      OUTPUT = DATATYPE(R)                             :(L)
+H       OUTPUT = 'ERROR ' &ERRTYPE                       :(L)
+END
+*- 553 test_gate_sno_a_failed_unary_minus_or_plus_takes_its_boxs_failure_exit__ev
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = DATATYPE(r) ' ' r                              :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END
+*- 554 test_gate_sno_a_fence_inside_a_match_keeps_its_state_in_the_match_frame__ev
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = DATATYPE(r) ' ' SIZE(r)                        :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END
+*- 555 test_gate_sno_a_match_inside_eval_that_fails_after_a_backtrack_point_returns_from_its_chain__ev
+        &TRIM = 1
+loop    line = INPUT                                            :F(END)
+        &ERRLIMIT = 1000
+        SETEXIT('errh')
+        r = EVAL(line)                                          :S(ok)
+        OUTPUT = 'FAIL'                                         :(loop)
+ok      OUTPUT = DATATYPE(r) ' ' SIZE(r)                        :(loop)
+errh    OUTPUT = 'ERROR ' &ERRTYPE                              :(loop)
+END

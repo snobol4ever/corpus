@@ -9,3 +9,66 @@ one
 two
 *------------ 542 test_gate_harness_road_lib_reads_the_per_process_verdict__echo
 abc
+*- 551 test_gate_sno_a_capture_over_succeed_or_a_bare_fence_reads_its_own_saved_cursor__ev
+'abc' ? SUCCEED . n
+'abc' ? SUCCEED $ n
+'abc' ? (SUCCEED 'a') . n
+'abc' ? FENCE . n
+'abc' ? (FENCE . n) 'x'
+'abc' ? ('a' FENCE) . n 'b'
+'abc' ? ('a' FENCE) . n 'x'
+'abc' ? (SUCCEED . n 'a') . m
+'abc' ? ('a' | FENCE) $ n 'b'
+*- 552 test_gate_sno_a_deferred_cset_argument_that_evaluates_to_null_or_a_pattern_raises_spitbols_error__e
+'xyz' ? ANY(*'')
+'xyz' ? NOTANY(*'')
+'xyz' ? SPAN(*'')
+'xyz' ? BREAK(*'')
+'xyz' ? BREAKX(*'')
+'xyz' ? SPAN(*LEN(1))
+'' ? ANY(*'')
+'' ? NOTANY(*'')
+'x' ? 'x' ANY(*'')
+'' ? ANY(*'a')
+'xyz' ? ANY(*'y')
+*- 553 test_gate_sno_a_failed_unary_minus_or_plus_takes_its_boxs_failure_exit__ev
+'abc' ? -ARB ABORT
+'abc' ? +ARB ABORT
+-ARB
++ARB
+'abc' ? (-ARB) LEN(1)
+'abc' ? FENCE(-ARB)
+-'abc'
++'abc'
+'abc' ? -&ARB
+'abc' ? ARB ABORT
+-'12'
+*- 554 test_gate_sno_a_fence_inside_a_match_keeps_its_state_in_the_match_frame__ev
+'z' ? FENCE('a') | ARB
+'z' ? FENCE('a') | BREAKX('*/')
+'' ? FENCE('1') | REM
+'z' ? FENCE('a') | 'z'
+'z' ? (FENCE('a') | 'b') 'c'
+'abc' ? FENCE(ARB 'c')
+'abc' ? FENCE(LEN(1)) | TAB(2)
+'xy' ? FENCE('x') FENCE('y') | ARB
+*- 555 test_gate_sno_a_match_inside_eval_that_fails_after_a_backtrack_point_returns_from_its_chain__ev
+'z' ? ARB FAIL
+'a' ? ABORT
+'z' ? BAL FAIL
+'1' ? TAB(0) | ARBNO(LEN(1))
+'ab' ? 'y' &ARB | &COMPARE
+'zz' ? REM FAIL
+'zz' ? TAB(1) FAIL
+'zz' ? RTAB(0) FAIL
+'zz' ? SPAN('z') FAIL
+'zz' ? BREAK('q') FAIL
+'zz' ? BREAKX('q') FAIL
+'zz' ? FENCE(ARB) FAIL
+'zz' ? FENCE(ARB)
+'zz' ? ABORT 'q'
+'zz' ? &BAL FAIL
+'zz' ? &REM FAIL
+'zz' ? &ABORT
+'zz' ? ARB
+'zz' ? FAIL
