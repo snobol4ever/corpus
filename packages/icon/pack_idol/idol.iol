@@ -207,9 +207,9 @@ end
 #
 # a class defining operations on classes
 #
-class class : declaration (supers,methods,text,imethods,ifields,glob)
+class klass : declaration (supers,methods,text,imethods,ifields,glob)
   # imethods and ifields are all lists of these:
-  record classident(class,ident)
+  record classident(klass,ident)
 
   method read(line,phase)
     self$declaration.read(line)
@@ -227,14 +227,14 @@ class class : declaration (supers,methods,text,imethods,ifields,glob)
 				# generation of the appropriate return value
 	    return
 	} else if ="method" then {
-	    decl := method(self.name)
+	    decl := methud(self.name)
 	    decl$read(line,phase)
 	    self.methods$insert(decl,decl$name())
 	} else if ="end" then {
 	    # "end" is tossed here. see "initially" above
 	    return
 	} else if ="procedure" then {
-	    decl := method("")
+	    decl := methud("")
 	    decl$read(line,phase)
 	    /self.glob := []
 	    put(self.glob,decl)
@@ -304,7 +304,7 @@ class class : declaration (supers,methods,text,imethods,ifields,glob)
     if *rv > 0 then rv ||:= ","
     if s~=="class" & *(\self.ifields)>0 then	{	# inherited fields
       every l := !self.ifields do rv ||:= l.ident || ","
-      if /(superclass := classes$lookup(l.class)) then
+      if /(superclass := classes$lookup(l.klass)) then
 	  halt("class/resolve: couldn't find superclass ",sc)
       if superclass$isvarg(l.ident) then rv := rv[1:-1]||"[],"
     }
@@ -424,7 +424,7 @@ class class : declaration (supers,methods,text,imethods,ifields,glob)
 		write(f,"    every i := 2 to *self do clone[i] := self[i]\n",
 			"    ",super,"initially(clone)")
 		every l := !self.ifields do {
-		    if l.class == super then
+		    if l.klass == super then
 			write(f,"    self.",l.ident," := clone.",l.ident)
 		}
 	    }
@@ -455,7 +455,7 @@ class class : declaration (supers,methods,text,imethods,ifields,glob)
     }
     every l := !self.imethods do {			# inherited methods
       if *rv>1 then rv ||:= ","
-      rv ||:= l.class||"_"||l.ident
+      rv ||:= l.klass||"_"||l.ident
     }
     write(f,rv,")\n","end")
     #
@@ -521,7 +521,7 @@ class class : declaration (supers,methods,text,imethods,ifields,glob)
 	    }
 	}
 	every public := (!ipublics) do {
-	    if public.class == sc then
+	    if public.klass == sc then
 		put (self.imethods, classident(sc,public.ident))
 	}
     }
@@ -531,7 +531,7 @@ end
 #
 # a class defining operations on methods and procedures
 #
-class method : declaration (class,text)
+class methud : declaration (klass,text)
   method read(line,phase)
     self$declaration.read(line)
     self.text := body()
@@ -543,8 +543,8 @@ class method : declaration (class,text)
     if s == "method" then decl[1:upto(white,decl)] := "method"
     else {
 	decl[1:upto(white,decl)] := "procedure"
-	if *(self.class)>0 then {
-	    decl[upto(white,decl)] ||:= self.class||"_"
+	if *(self.klass)>0 then {
+	    decl[upto(white,decl)] ||:= self.klass||"_"
 	    i := find("(",decl)
 	    decl[i] ||:= "self" || (((decl[i+1] ~== ")"), ",") | "")
 	}
@@ -693,7 +693,7 @@ procedure readinput(name,phase,ct2)
 	line ? {
 	    tab(many(white))
 	    if ="class" then {
-		decl := class()
+		decl := klass()
 		decl$read(line,phase)
 		if phase=1 then {
 		    decl$writemethods()
@@ -702,7 +702,7 @@ procedure readinput(name,phase,ct2)
 	    }
 	    else if ="procedure" then {
 		if comp = 0 then comp := 1
-		decl := method("")
+		decl := methud("")
 		decl$read(line,phase)
 		decl$write(fout,"")
 		}
