@@ -1,0 +1,440 @@
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:15:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:15:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:19:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:19:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:20:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:20:
+Warning:    Goal (directive) failed: user:aleph_set(i,2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:21:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:21:
+Warning:    Goal (directive) failed: user:aleph_set(clauselength,4)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:22:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:22:
+Warning:    Goal (directive) failed: user:aleph_set(mode_overlap_threshold,0.95)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:37:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:37:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,short/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:38:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:38:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,closed/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:39:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:39:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,long/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:40:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:40:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,open_car/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:41:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:41:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,double/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:42:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:42:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,jagged/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:43:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:43:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,shape/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:44:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:44:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,wheels/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:45:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:45:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,has_car/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:46:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:46:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,load/3)
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:71:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:103:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:106:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:109:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:111:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:112:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:115:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:120:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:126:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:128:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:129:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:132:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:133:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:135:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:138:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:143:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:151:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:155:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:160:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:162:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:163:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:164:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:168:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:174:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:180:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:183:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:186:
+Warning:    Clauses of double/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:159
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous double/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:187:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:188:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:190:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:193:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:198:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:202:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:203:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:204:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:206:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:207:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:208:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:210:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:214:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:220:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:222:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:223:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:226:
+Warning:    Clauses of double/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:159
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous double/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:227:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:230:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: jagged/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:233:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:238:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:242:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:243:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:244:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:246:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:68
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:247:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:248:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:250:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:254:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:262:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:263:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:264:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:266:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:270:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:271:
+Warning:    Clauses of jagged/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:229
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous jagged/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:272:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: jagged/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:274:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:278:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:284:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:91
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:288:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:67
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:289:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:69
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:290:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:79
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:292:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:72
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:294:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:83
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:296:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:87
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:380:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:380:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:381:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:381:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:503:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:503:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:505:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:505:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:518:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/modes.pl:518:
+Warning:    Goal (directive) failed: user:end_in_neg

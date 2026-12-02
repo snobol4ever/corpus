@@ -1,0 +1,104 @@
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:16:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:16:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:20:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:20:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:22:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:22:
+Warning:    Goal (directive) failed: user:aleph_set(evalfn,posonly)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:23:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:23:
+Warning:    Goal (directive) failed: user:aleph_set(clauselength,2)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:24:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:24:
+Warning:    Goal (directive) failed: user:aleph_set(gsamplesize,20)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:31:26: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:32:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:32:
+Warning:    Goal (directive) failed: user:modeb(1,has_gills(+animal))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:33:33: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:34:29: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:35:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:35:
+Warning:    Goal (directive) failed: user:modeb(1,homeothermic(+animal))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:36:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:36:
+Warning:    Goal (directive) failed: user:modeb(1,has_eggs(+animal))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:37:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:37:
+Warning:    Goal (directive) failed: user:modeb(1,not(has_gills(+animal)))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:38:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:38:
+Warning:    Goal (directive) failed: user:modeb(1,nhas_gills(+animal))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:39:28: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:40:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:40:
+Warning:    Goal (directive) failed: user:modeb(1,has_milk(+animal))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:42:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:42:
+Warning:    Goal (directive) failed: user:determination(class/2,has_gills/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:43:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:43:
+Warning:    Goal (directive) failed: user:determination(class/2,has_covering/2)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:44:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:44:
+Warning:    Goal (directive) failed: user:determination(class/2,has_legs/2)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:45:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:45:
+Warning:    Goal (directive) failed: user:determination(class/2,momeotermic/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:46:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:46:
+Warning:    Goal (directive) failed: user:determination(class/2,has_egss/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:47:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:47:
+Warning:    Goal (directive) failed: user:determination(class/2,nhas_gills/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:48:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:48:
+Warning:    Goal (directive) failed: user:determination(class/2,habitat/2)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:49:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:49:
+Warning:    Goal (directive) failed: user:determination(class/2,has_milk/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:51:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:51:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:167:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:167:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:168:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:168:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:189:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:189:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:191:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:191:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:193:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/posonly.pl:193:
+Warning:    Goal (directive) failed: user:end_in_neg

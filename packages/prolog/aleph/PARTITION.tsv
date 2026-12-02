@@ -1,5 +1,31 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=1 features=1 ubiquitous=1(package) distinctive=0 core=1 clusters=0 chunks=0 sizes=
+# shape: entries=27 features=1 ubiquitous=1(package) distinctive=0 core=2 clusters=4 chunks=2 sizes=23,2
 entry	part	cluster	shells
-prolog/aleph_orig	core	core	
+pack	core	core	
+prolog/aleph	core	core	
+prolog/aleph_orig	chunk:02	dir:prolog	
+prolog/aleph_test/test_aleph	chunk:02	dir:prolog/aleph_test	
+prolog/examples/abduce	chunk:01	dir:prolog/examples	
+prolog/examples/animals	chunk:01	dir:prolog/examples	
+prolog/examples/constraints	chunk:01	dir:prolog/examples	
+prolog/examples/features	chunk:01	dir:prolog/examples	
+prolog/examples/gcws	chunk:01	dir:prolog/examples	
+prolog/examples/good	chunk:01	dir:prolog/examples	
+prolog/examples/interactive_animals	chunk:01	dir:prolog/examples	
+prolog/examples/interactive_mem	chunk:01	dir:prolog/examples	
+prolog/examples/modes	chunk:01	dir:prolog/examples	
+prolog/examples/numbers_guess	chunk:01	dir:prolog/examples	
+prolog/examples/numbers_ineq	chunk:01	dir:prolog/examples	
+prolog/examples/numbers_line	chunk:01	dir:prolog/examples	
+prolog/examples/numbers_miline	chunk:01	dir:prolog/examples	
+prolog/examples/portray/portray_hypothesis	chunk:01	dir:prolog/examples/portray	
+prolog/examples/portray/portray_literals	chunk:01	dir:prolog/examples/portray	
+prolog/examples/portray/portray_search	chunk:01	dir:prolog/examples/portray	
+prolog/examples/portray_train	chunk:01	dir:prolog/examples	
+prolog/examples/posonly	chunk:01	dir:prolog/examples	
+prolog/examples/recursion	chunk:01	dir:prolog/examples	
+prolog/examples/refine	chunk:01	dir:prolog/examples	
+prolog/examples/train	chunk:01	dir:prolog/examples	
+prolog/examples/weather	chunk:01	dir:prolog/examples	
+prolog/examples/wedge	chunk:01	dir:prolog/examples	
