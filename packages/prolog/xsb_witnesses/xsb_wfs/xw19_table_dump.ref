@@ -1,6 +1,10 @@
 caught(domain_error([summary(<true/False>),details(<subgoals/answers/false>),results(<var>),output(<true/false>)],badopt))
-details = p(A,B) - subgoals(2) - details([p(C,D) - times_called(1) - answers(5) - [p(7,c) - t,p(2,f(y)) - t,p(2,f(x)) - t,p(1,b) - t,p(1,a) - t] - completed,p(1,E) - times_called(2) - answers(2) - [p(1,b) - t,p(1,a) - t] - completed]).
 details = p(A,B) - subgoals(2) - details([p(C,D) - times_called(1) - answers(5) - completed,p(1,E) - times_called(2) - answers(2) - completed]).
+details = w(A,B) - subgoals(3) - details([w(1,C) - times_called(1) - answers(1) - [w(1,a) - t] - completed,w(2,D) - times_called(2) - answers(1) - [w(2,b) - t] - completed,w(3,z) - times_called(1) - answers(0) - [] - completed]).
+details = w(A,B) - subgoals(3) - details([w(1,C) - times_called(1) - answers(1) - [w(1,a) - t] - completed,w(2,D) - times_called(2) - answers(1) - [w(2,b) - t] - completed,w(3,z) - times_called(1) - answers(0) - [] - completed]).
+results(details = w(A,B) - subgoals(3) - details([w(1,C) - times_called(1) - answers(1) - [w(1,a) - t] - completed,w(2,D) - times_called(2) - answers(1) - [w(2,b) - t] - completed,w(3,z) - times_called(1) - answers(0) - [] - completed]))
 results(summary = p(A,B) - subgoals(2) - total_times_called(3) - total_answers(7))
+results(summary = w(A,B) - subgoals(3) - total_times_called(4) - total_answers(2))
 summary = p(A,B) - subgoals(2) - total_times_called(3) - total_answers(7).
-summary = p(A,B) - subgoals(2) - total_times_called(3) - total_answers(7).
+summary = w(A,B) - subgoals(3) - total_times_called(4) - total_answers(2).
+summary = w(A,B) - subgoals(3) - total_times_called(4) - total_answers(2).
