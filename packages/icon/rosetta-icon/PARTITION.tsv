@@ -544,7 +544,7 @@ lychrel-numbers	chunk:05	feat:member	aug_assign element_gen gen_with_alternation
 maze-solving-1	chunk:06	feat:until	keyword_ref limitation tab until want_rc
 maze-solving-3	core	core	aug_assign break delete fail gen_with_alternation get global insert keyword_ref limitation list record repeat return scan set stop to_by until want_rc while
 memory-allocation	chunk:05	feat:table	keyword_ref table want_rc
-minesweeper-game	core	core	aug_assign case element_gen gen_with_alternation global integer keyword_ref limitation list local many map move read record repl return scan scan_with_tab section static stop swap tab to_by trim until want_rc while writes
+minesweeper-game	core	core	aug_assign case element_gen gen_with_alternation global integer keyword_ref limitation list local many map move read record repl return scan scan_with_tab section static stop swap tab to_by trim until while writes
 multiple-distinct-objects-1	chunk:05	feat:push	element_gen list push to_by want_rc
 multiple-distinct-objects-2	chunk:03	feat:list	list to_by want_rc
 multiplication-tables-2	chunk:05	feat:limitation	limitation want_rc

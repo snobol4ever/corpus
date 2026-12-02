@@ -56403,11 +56403,15 @@ File maze-solving-3.icn; Line 121 # "maze": missing right brace
 #--------------------------------------------------------- 543 memory-allocation
 File memory-allocation.icn; Line 1 # "t": invalid declaration
 #---------------------------------------------------------- 544 minesweeper-game
-File minesweeper-game.icn; Line 18 # "initial": invalid declaration
-File minesweeper-game.icn; Line 20 # "DEFARGS": missing semicolon or operator
-File minesweeper-game.icn; Line 83 # "end": missing semicolon or operator
-File minesweeper-game.icn; Line 87 # "if": missing semicolon or operator
-File minesweeper-game.icn; Line 130 # "return": missing right brace
+Creating 6x4 mine field with 5 (21.13248653363085%).
+         ----
+     1 : ....
+     2 : ....
+     3 : ....
+     4 : ....
+     5 : ....
+     6 : ....
+0 marked mines and 5 mines left to be marked.
 #----------------------------------------------- 545 multiple-distinct-objects-1
 File multiple-distinct-objects-1.icn; Line 1 # "items_wrong": invalid declaration
 #----------------------------------------------- 546 multiple-distinct-objects-2
