@@ -466,5 +466,5 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 466,uflex/dfa2auto,uflex/dfa2auto.icn,unicon_uni__uflex/dfa2auto,unicon_uni,807,0,131072,4096,60,,unicon,,,,
 465,uflex/main,uflex/main.icn,unicon_uni__uflex/main,unicon_uni,256,0,131072,4096,60,,unicon,,,,
 467,unidep/main,unidep/main.icn,unicon_uni__unidep/main,unicon_uni,167,0,131072,4096,60,,unicon,,,,
-467,uscribe/main,uscribe/main.icn,unicon_uni__uscribe/main,unicon_uni,1414,0,131072,4096,60,,unicon,,merged,,
-468,progs/idxGen,progs/idxGen.icn,unicon_uni__progs/idxGen,unicon_uni,955,0,131072,4096,60,,unicon,,,,
+468,uscribe/main,uscribe/main.icn,unicon_uni__uscribe/main,unicon_uni,1414,0,131072,4096,60,,unicon,,merged,,
+469,progs/idxGen,progs/idxGen.icn,unicon_uni__progs/idxGen,unicon_uni,955,0,131072,4096,60,,unicon,,,,
