@@ -76,7 +76,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 75,dustinheestand_advent-of-code/prolog/day07,dustinheestand_advent-of-code/prolog/day07.pl,,prolog_aoc__dustinheestand_advent-of-code/prolog/day07,prolog_aoc,132,0,131072,4096,60,,swi,
 76,enevoldsen1oo_AdventOfCode/day1/day1_p2,enevoldsen1oo_AdventOfCode/day1/day1_p2.pl,,prolog_aoc__enevoldsen1oo_AdventOfCode/day1/day1_p2,prolog_aoc,95,0,131072,4096,60,,swi,
 77,enevoldsen1oo_AdventOfCode/day2/day2_p1,enevoldsen1oo_AdventOfCode/day2/day2_p1.pl,,prolog_aoc__enevoldsen1oo_AdventOfCode/day2/day2_p1,prolog_aoc,61,0,131072,4096,60,,swi,
-78,enevoldsen1oo_AdventOfCode/day2/day2_p2,enevoldsen1oo_AdventOfCode/day2/day2_p2.pl,,prolog_aoc__enevoldsen1oo_AdventOfCode/day2/day2_p2,prolog_aoc,80,0,131072,4096,60,,swi,
+78,enevoldsen1oo_AdventOfCode/day2/day2_p2,enevoldsen1oo_AdventOfCode/day2/day2_p2.pl,,prolog_aoc__enevoldsen1oo_AdventOfCode/day2/day2_p2,prolog_aoc,80,0,131072,4096,230,,swi,
 79,fkokosinski_advent-of-code-2023/day_01/puzzle_01,fkokosinski_advent-of-code-2023/day_01/puzzle_01.pro,prolog,prolog_aoc__fkokosinski_advent-of-code-2023/day_01/puzzle_01,prolog_aoc,41,0,131072,4096,60,,swi,
 80,fkokosinski_advent-of-code-2023/day_01/puzzle_02,fkokosinski_advent-of-code-2023/day_01/puzzle_02.pro,prolog,prolog_aoc__fkokosinski_advent-of-code-2023/day_01/puzzle_02,prolog_aoc,51,0,131072,4096,60,,swi,
 81,fkokosinski_advent-of-code-2023/day_02/puzzle_01,fkokosinski_advent-of-code-2023/day_02/puzzle_01.pro,prolog,prolog_aoc__fkokosinski_advent-of-code-2023/day_02/puzzle_01,prolog_aoc,59,0,131072,4096,60,,swi,
