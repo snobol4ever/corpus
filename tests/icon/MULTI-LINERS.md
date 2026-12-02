@@ -5049,8 +5049,8 @@ File li.icn; Line 5
 record expected
 offending value: "x"
 Traceback:
-main()
-{"x" . field} from line 5 in li.icn
+   main()
+   {"x" . tieup} from line 5 in li.icn
 ```
 
 ## ladder__rung29_builtins_proc_finds_only_icon_functions
