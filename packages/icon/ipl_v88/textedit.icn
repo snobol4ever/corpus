@@ -931,7 +931,7 @@ procedure EditShiftLines(e,n)
    text := e.text;
    EditSelectWholeLines(e);
    EditAddUndo(e,EditReplace,sel,sel,oldSel);
-   every i := sel.r1 to sel.r2 - 1do {
+   every i := sel.r1 to sel.r2 - 1 do {
       line := text[i];
       if p := many(' \t',line) then h := detab(line[1:p],Tabs)
       else {p := 1 ; h := ""};

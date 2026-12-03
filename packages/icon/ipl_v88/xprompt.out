@@ -4,5 +4,5 @@ File xprompt.icn; Line 26
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = ["What","is","your","name"])
-&null() from line 26 in xprompt.icn
+   main(list_1 = ["What","is","your","name"])
+   &null() from line 26 in xprompt.icn
