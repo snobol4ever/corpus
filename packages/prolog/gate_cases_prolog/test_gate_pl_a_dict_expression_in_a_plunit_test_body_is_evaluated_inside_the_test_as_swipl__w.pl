@@ -6,3 +6,5 @@ test(raise, error(_)) :- X = [a(x):1, b:2].a, writeq(never(X)), nl.
 test(after) :- writeq(after-ran), nl.
 test(nested) :- D = _{p:_{q:7}}, X = D.p.q, writeq(nested-X), nl.
 :- end_tests(dot_in_body).
+
+:- initialization(run_tests).

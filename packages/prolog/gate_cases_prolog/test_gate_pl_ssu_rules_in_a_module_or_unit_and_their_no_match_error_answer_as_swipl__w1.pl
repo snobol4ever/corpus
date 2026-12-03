@@ -15,3 +15,5 @@ test(a) :- pt(user_f, f(a, X1), X1), pt(user_f2, f(b, X2), X2), pt(user_g, g(-a,
            pt(user_nomatch, f(c, _), _), pt(user_unbound, f(_, _), _).
 test(b) :- pt(unit_k, k(a, Y1), Y1), pt(unit_k2, k(-b, Y2), Y2), pt(unit_m1, m(z, Y3), Y3), pt(unit_m2, m(q, Y4), Y4), pt(unit_nomatch, k(c, _), _).
 :- end_tests(u).
+
+:- initialization(run_tests).

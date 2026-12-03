@@ -9,3 +9,5 @@ pt(N, G, X) :- catch((G -> R = ok(X) ; R = no), error(E, C), R = err(E, C)), \+ 
 :- begin_tests(u).
 test(a) :- pt(mod_f, f(a, X1), X1), pt(mod_g, g(-a, X2), X2), pt(mod_h1, h(z, X3), X3), pt(mod_h2, h(q, X4), X4), pt(mod_nomatch, f(b, _), _).
 :- end_tests(u).
+
+:- initialization(run_tests).

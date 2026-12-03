@@ -6,3 +6,6 @@ test(raises, [condition(no_such_pred_xyz)]) :- true.
 test(dup, [condition(fail)]) :- true.
 test(dup, [condition(true)]) :- true.
 :- end_tests(cond).
+
+main :- run_tests.
+:- initialization(main).
