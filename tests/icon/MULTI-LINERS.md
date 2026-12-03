@@ -24533,6 +24533,314 @@ A8 hit at visit 4
 A8 visits=4
 ```
 
+## ladder__rung50_every_builtin_is_a_function_value
+
+```Icon
+procedure main()
+   local fs;
+   fs := set(); every insert(fs, function());
+   write("Abort ", image(Abort), " ", image(proc("Abort")) | "noproc", " ", (type(Abort) == "procedure" & args(Abort)) | "noargs", " ", if member(fs, "Abort") then "listed" else "unlisted");
+   write("Any ", image(Any), " ", image(proc("Any")) | "noproc", " ", (type(Any) == "procedure" & args(Any)) | "noargs", " ", if member(fs, "Any") then "listed" else "unlisted");
+   write("Arb ", image(Arb), " ", image(proc("Arb")) | "noproc", " ", (type(Arb) == "procedure" & args(Arb)) | "noargs", " ", if member(fs, "Arb") then "listed" else "unlisted");
+   write("Arbno ", image(Arbno), " ", image(proc("Arbno")) | "noproc", " ", (type(Arbno) == "procedure" & args(Arbno)) | "noargs", " ", if member(fs, "Arbno") then "listed" else "unlisted");
+   write("array ", image(array), " ", image(proc("array")) | "noproc", " ", (type(array) == "procedure" & args(array)) | "noargs", " ", if member(fs, "array") then "listed" else "unlisted");
+   write("atanh ", image(atanh), " ", image(proc("atanh")) | "noproc", " ", (type(atanh) == "procedure" & args(atanh)) | "noargs", " ", if member(fs, "atanh") then "listed" else "unlisted");
+   write("Attrib ", image(Attrib), " ", image(proc("Attrib")) | "noproc", " ", (type(Attrib) == "procedure" & args(Attrib)) | "noargs", " ", if member(fs, "Attrib") then "listed" else "unlisted");
+   write("Bal ", image(Bal), " ", image(proc("Bal")) | "noproc", " ", (type(Bal) == "procedure" & args(Bal)) | "noargs", " ", if member(fs, "Bal") then "listed" else "unlisted");
+   write("Break ", image(Break), " ", image(proc("Break")) | "noproc", " ", (type(Break) == "procedure" & args(Break)) | "noargs", " ", if member(fs, "Break") then "listed" else "unlisted");
+   write("Breakx ", image(Breakx), " ", image(proc("Breakx")) | "noproc", " ", (type(Breakx) == "procedure" & args(Breakx)) | "noargs", " ", if member(fs, "Breakx") then "listed" else "unlisted");
+   write("callout ", image(callout), " ", image(proc("callout")) | "noproc", " ", (type(callout) == "procedure" & args(callout)) | "noargs", " ", if member(fs, "callout") then "listed" else "unlisted");
+   write("chmod ", image(chmod), " ", image(proc("chmod")) | "noproc", " ", (type(chmod) == "procedure" & args(chmod)) | "noargs", " ", if member(fs, "chmod") then "listed" else "unlisted");
+   write("chown ", image(chown), " ", image(proc("chown")) | "noproc", " ", (type(chown) == "procedure" & args(chown)) | "noargs", " ", if member(fs, "chown") then "listed" else "unlisted");
+   write("chroot ", image(chroot), " ", image(proc("chroot")) | "noproc", " ", (type(chroot) == "procedure" & args(chroot)) | "noargs", " ", if member(fs, "chroot") then "listed" else "unlisted");
+   write("classname ", image(classname), " ", image(proc("classname")) | "noproc", " ", (type(classname) == "procedure" & args(classname)) | "noargs", " ", if member(fs, "classname") then "listed" else "unlisted");
+   write("cofail ", image(cofail), " ", image(proc("cofail")) | "noproc", " ", (type(cofail) == "procedure" & args(cofail)) | "noargs", " ", if member(fs, "cofail") then "listed" else "unlisted");
+   write("condvar ", image(condvar), " ", image(proc("condvar")) | "noproc", " ", (type(condvar) == "procedure" & args(condvar)) | "noargs", " ", if member(fs, "condvar") then "listed" else "unlisted");
+   write("constructor ", image(constructor), " ", image(proc("constructor")) | "noproc", " ", (type(constructor) == "procedure" & args(constructor)) | "noargs", " ", if member(fs, "constructor") then "listed" else "unlisted");
+   write("crypt ", image(crypt), " ", image(proc("crypt")) | "noproc", " ", (type(crypt) == "procedure" & args(crypt)) | "noargs", " ", if member(fs, "crypt") then "listed" else "unlisted");
+   write("ctime ", image(ctime), " ", image(proc("ctime")) | "noproc", " ", (type(ctime) == "procedure" & args(ctime)) | "noargs", " ", if member(fs, "ctime") then "listed" else "unlisted");
+   write("DrawCube ", image(DrawCube), " ", image(proc("DrawCube")) | "noproc", " ", (type(DrawCube) == "procedure" & args(DrawCube)) | "noargs", " ", if member(fs, "DrawCube") then "listed" else "unlisted");
+   write("DrawCylinder ", image(DrawCylinder), " ", image(proc("DrawCylinder")) | "noproc", " ", (type(DrawCylinder) == "procedure" & args(DrawCylinder)) | "noargs", " ", if member(fs, "DrawCylinder") then "listed" else "unlisted");
+   write("DrawDisk ", image(DrawDisk), " ", image(proc("DrawDisk")) | "noproc", " ", (type(DrawDisk) == "procedure" & args(DrawDisk)) | "noargs", " ", if member(fs, "DrawDisk") then "listed" else "unlisted");
+   write("DrawSphere ", image(DrawSphere), " ", image(proc("DrawSphere")) | "noproc", " ", (type(DrawSphere) == "procedure" & args(DrawSphere)) | "noargs", " ", if member(fs, "DrawSphere") then "listed" else "unlisted");
+   write("DrawTorus ", image(DrawTorus), " ", image(proc("DrawTorus")) | "noproc", " ", (type(DrawTorus) == "procedure" & args(DrawTorus)) | "noargs", " ", if member(fs, "DrawTorus") then "listed" else "unlisted");
+   write("EvSend ", image(EvSend), " ", image(proc("EvSend")) | "noproc", " ", (type(EvSend) == "procedure" & args(EvSend)) | "noargs", " ", if member(fs, "EvSend") then "listed" else "unlisted");
+   write("exec ", image(exec), " ", image(proc("exec")) | "noproc", " ", (type(exec) == "procedure" & args(exec)) | "noargs", " ", if member(fs, "exec") then "listed" else "unlisted");
+   write("Eye ", image(Eye), " ", image(proc("Eye")) | "noproc", " ", (type(Eye) == "procedure" & args(Eye)) | "noargs", " ", if member(fs, "Eye") then "listed" else "unlisted");
+   write("Fail ", image(Fail), " ", image(proc("Fail")) | "noproc", " ", (type(Fail) == "procedure" & args(Fail)) | "noargs", " ", if member(fs, "Fail") then "listed" else "unlisted");
+   write("fcntl ", image(fcntl), " ", image(proc("fcntl")) | "noproc", " ", (type(fcntl) == "procedure" & args(fcntl)) | "noargs", " ", if member(fs, "fcntl") then "listed" else "unlisted");
+   write("fdup ", image(fdup), " ", image(proc("fdup")) | "noproc", " ", (type(fdup) == "procedure" & args(fdup)) | "noargs", " ", if member(fs, "fdup") then "listed" else "unlisted");
+   write("Fence ", image(Fence), " ", image(proc("Fence")) | "noproc", " ", (type(Fence) == "procedure" & args(Fence)) | "noargs", " ", if member(fs, "Fence") then "listed" else "unlisted");
+   write("fetch ", image(fetch), " ", image(proc("fetch")) | "noproc", " ", (type(fetch) == "procedure" & args(fetch)) | "noargs", " ", if member(fs, "fetch") then "listed" else "unlisted");
+   write("fieldnames ", image(fieldnames), " ", image(proc("fieldnames")) | "noproc", " ", (type(fieldnames) == "procedure" & args(fieldnames)) | "noargs", " ", if member(fs, "fieldnames") then "listed" else "unlisted");
+   write("filepair ", image(filepair), " ", image(proc("filepair")) | "noproc", " ", (type(filepair) == "procedure" & args(filepair)) | "noargs", " ", if member(fs, "filepair") then "listed" else "unlisted");
+   write("flock ", image(flock), " ", image(proc("flock")) | "noproc", " ", (type(flock) == "procedure" & args(flock)) | "noargs", " ", if member(fs, "flock") then "listed" else "unlisted");
+   write("fork ", image(fork), " ", image(proc("fork")) | "noproc", " ", (type(fork) == "procedure" & args(fork)) | "noargs", " ", if member(fs, "fork") then "listed" else "unlisted");
+   write("getegid ", image(getegid), " ", image(proc("getegid")) | "noproc", " ", (type(getegid) == "procedure" & args(getegid)) | "noargs", " ", if member(fs, "getegid") then "listed" else "unlisted");
+   write("geteuid ", image(geteuid), " ", image(proc("geteuid")) | "noproc", " ", (type(geteuid) == "procedure" & args(geteuid)) | "noargs", " ", if member(fs, "geteuid") then "listed" else "unlisted");
+   write("getgid ", image(getgid), " ", image(proc("getgid")) | "noproc", " ", (type(getgid) == "procedure" & args(getgid)) | "noargs", " ", if member(fs, "getgid") then "listed" else "unlisted");
+   write("getgr ", image(getgr), " ", image(proc("getgr")) | "noproc", " ", (type(getgr) == "procedure" & args(getgr)) | "noargs", " ", if member(fs, "getgr") then "listed" else "unlisted");
+   write("gethost ", image(gethost), " ", image(proc("gethost")) | "noproc", " ", (type(gethost) == "procedure" & args(gethost)) | "noargs", " ", if member(fs, "gethost") then "listed" else "unlisted");
+   write("getpgrp ", image(getpgrp), " ", image(proc("getpgrp")) | "noproc", " ", (type(getpgrp) == "procedure" & args(getpgrp)) | "noargs", " ", if member(fs, "getpgrp") then "listed" else "unlisted");
+   write("getpid ", image(getpid), " ", image(proc("getpid")) | "noproc", " ", (type(getpid) == "procedure" & args(getpid)) | "noargs", " ", if member(fs, "getpid") then "listed" else "unlisted");
+   write("getppid ", image(getppid), " ", image(proc("getppid")) | "noproc", " ", (type(getppid) == "procedure" & args(getppid)) | "noargs", " ", if member(fs, "getppid") then "listed" else "unlisted");
+   write("getpw ", image(getpw), " ", image(proc("getpw")) | "noproc", " ", (type(getpw) == "procedure" & args(getpw)) | "noargs", " ", if member(fs, "getpw") then "listed" else "unlisted");
+   write("getrusage ", image(getrusage), " ", image(proc("getrusage")) | "noproc", " ", (type(getrusage) == "procedure" & args(getrusage)) | "noargs", " ", if member(fs, "getrusage") then "listed" else "unlisted");
+   write("getserv ", image(getserv), " ", image(proc("getserv")) | "noproc", " ", (type(getserv) == "procedure" & args(getserv)) | "noargs", " ", if member(fs, "getserv") then "listed" else "unlisted");
+   write("gettimeofday ", image(gettimeofday), " ", image(proc("gettimeofday")) | "noproc", " ", (type(gettimeofday) == "procedure" & args(gettimeofday)) | "noargs", " ", if member(fs, "gettimeofday") then "listed" else "unlisted");
+   write("getuid ", image(getuid), " ", image(proc("getuid")) | "noproc", " ", (type(getuid) == "procedure" & args(getuid)) | "noargs", " ", if member(fs, "getuid") then "listed" else "unlisted");
+   write("globalnames ", image(globalnames), " ", image(proc("globalnames")) | "noproc", " ", (type(globalnames) == "procedure" & args(globalnames)) | "noargs", " ", if member(fs, "globalnames") then "listed" else "unlisted");
+   write("gtime ", image(gtime), " ", image(proc("gtime")) | "noproc", " ", (type(gtime) == "procedure" & args(gtime)) | "noargs", " ", if member(fs, "gtime") then "listed" else "unlisted");
+   write("hardlink ", image(hardlink), " ", image(proc("hardlink")) | "noproc", " ", (type(hardlink) == "procedure" & args(hardlink)) | "noargs", " ", if member(fs, "hardlink") then "listed" else "unlisted");
+   write("IdentityMatrix ", image(IdentityMatrix), " ", image(proc("IdentityMatrix")) | "noproc", " ", (type(IdentityMatrix) == "procedure" & args(IdentityMatrix)) | "noargs", " ", if member(fs, "IdentityMatrix") then "listed" else "unlisted");
+   write("ioctl ", image(ioctl), " ", image(proc("ioctl")) | "noproc", " ", (type(ioctl) == "procedure" & args(ioctl)) | "noargs", " ", if member(fs, "ioctl") then "listed" else "unlisted");
+   write("istate ", image(istate), " ", image(proc("istate")) | "noproc", " ", (type(istate) == "procedure" & args(istate)) | "noargs", " ", if member(fs, "istate") then "listed" else "unlisted");
+   write("keyword ", image(keyword), " ", image(proc("keyword")) | "noproc", " ", (type(keyword) == "procedure" & args(keyword)) | "noargs", " ", if member(fs, "keyword") then "listed" else "unlisted");
+   write("kill ", image(kill), " ", image(proc("kill")) | "noproc", " ", (type(kill) == "procedure" & args(kill)) | "noargs", " ", if member(fs, "kill") then "listed" else "unlisted");
+   write("Len ", image(Len), " ", image(proc("Len")) | "noproc", " ", (type(Len) == "procedure" & args(Len)) | "noargs", " ", if member(fs, "Len") then "listed" else "unlisted");
+   write("localnames ", image(localnames), " ", image(proc("localnames")) | "noproc", " ", (type(localnames) == "procedure" & args(localnames)) | "noargs", " ", if member(fs, "localnames") then "listed" else "unlisted");
+   write("lock ", image(lock), " ", image(proc("lock")) | "noproc", " ", (type(lock) == "procedure" & args(lock)) | "noargs", " ", if member(fs, "lock") then "listed" else "unlisted");
+   write("lstat ", image(lstat), " ", image(proc("lstat")) | "noproc", " ", (type(lstat) == "procedure" & args(lstat)) | "noargs", " ", if member(fs, "lstat") then "listed" else "unlisted");
+   write("MatrixMode ", image(MatrixMode), " ", image(proc("MatrixMode")) | "noproc", " ", (type(MatrixMode) == "procedure" & args(MatrixMode)) | "noargs", " ", if member(fs, "MatrixMode") then "listed" else "unlisted");
+   write("membernames ", image(membernames), " ", image(proc("membernames")) | "noproc", " ", (type(membernames) == "procedure" & args(membernames)) | "noargs", " ", if member(fs, "membernames") then "listed" else "unlisted");
+   write("methodnames ", image(methodnames), " ", image(proc("methodnames")) | "noproc", " ", (type(methodnames) == "procedure" & args(methodnames)) | "noargs", " ", if member(fs, "methodnames") then "listed" else "unlisted");
+   write("methods ", image(methods), " ", image(proc("methods")) | "noproc", " ", (type(methods) == "procedure" & args(methods)) | "noargs", " ", if member(fs, "methods") then "listed" else "unlisted");
+   write("mkdir ", image(mkdir), " ", image(proc("mkdir")) | "noproc", " ", (type(mkdir) == "procedure" & args(mkdir)) | "noargs", " ", if member(fs, "mkdir") then "listed" else "unlisted");
+   write("MultMatrix ", image(MultMatrix), " ", image(proc("MultMatrix")) | "noproc", " ", (type(MultMatrix) == "procedure" & args(MultMatrix)) | "noargs", " ", if member(fs, "MultMatrix") then "listed" else "unlisted");
+   write("mutex ", image(mutex), " ", image(proc("mutex")) | "noproc", " ", (type(mutex) == "procedure" & args(mutex)) | "noargs", " ", if member(fs, "mutex") then "listed" else "unlisted");
+   write("Normals ", image(Normals), " ", image(proc("Normals")) | "noproc", " ", (type(Normals) == "procedure" & args(Normals)) | "noargs", " ", if member(fs, "Normals") then "listed" else "unlisted");
+   write("NotAny ", image(NotAny), " ", image(proc("NotAny")) | "noproc", " ", (type(NotAny) == "procedure" & args(NotAny)) | "noargs", " ", if member(fs, "NotAny") then "listed" else "unlisted");
+   write("Nspan ", image(Nspan), " ", image(proc("Nspan")) | "noproc", " ", (type(Nspan) == "procedure" & args(Nspan)) | "noargs", " ", if member(fs, "Nspan") then "listed" else "unlisted");
+   write("oprec ", image(oprec), " ", image(proc("oprec")) | "noproc", " ", (type(oprec) == "procedure" & args(oprec)) | "noargs", " ", if member(fs, "oprec") then "listed" else "unlisted");
+   write("paramnames ", image(paramnames), " ", image(proc("paramnames")) | "noproc", " ", (type(paramnames) == "procedure" & args(paramnames)) | "noargs", " ", if member(fs, "paramnames") then "listed" else "unlisted");
+   write("parent ", image(parent), " ", image(proc("parent")) | "noproc", " ", (type(parent) == "procedure" & args(parent)) | "noargs", " ", if member(fs, "parent") then "listed" else "unlisted");
+   write("pattern_alternate ", image(pattern_alternate), " ", image(proc("pattern_alternate")) | "noproc", " ", (type(pattern_alternate) == "procedure" & args(pattern_alternate)) | "noargs", " ", if member(fs, "pattern_alternate") then "listed" else "unlisted");
+   write("pattern_assign_immediate ", image(pattern_assign_immediate), " ", image(proc("pattern_assign_immediate")) | "noproc", " ", (type(pattern_assign_immediate) == "procedure" & args(pattern_assign_immediate)) | "noargs", " ", if member(fs, "pattern_assign_immediate") then "listed" else "unlisted");
+   write("pattern_assign_onmatch ", image(pattern_assign_onmatch), " ", image(proc("pattern_assign_onmatch")) | "noproc", " ", (type(pattern_assign_onmatch) == "procedure" & args(pattern_assign_onmatch)) | "noargs", " ", if member(fs, "pattern_assign_onmatch") then "listed" else "unlisted");
+   write("pattern_boolfunccall ", image(pattern_boolfunccall), " ", image(proc("pattern_boolfunccall")) | "noproc", " ", (type(pattern_boolfunccall) == "procedure" & args(pattern_boolfunccall)) | "noargs", " ", if member(fs, "pattern_boolfunccall") then "listed" else "unlisted");
+   write("pattern_boolmethodcall ", image(pattern_boolmethodcall), " ", image(proc("pattern_boolmethodcall")) | "noproc", " ", (type(pattern_boolmethodcall) == "procedure" & args(pattern_boolmethodcall)) | "noargs", " ", if member(fs, "pattern_boolmethodcall") then "listed" else "unlisted");
+   write("pattern_concat ", image(pattern_concat), " ", image(proc("pattern_concat")) | "noproc", " ", (type(pattern_concat) == "procedure" & args(pattern_concat)) | "noargs", " ", if member(fs, "pattern_concat") then "listed" else "unlisted");
+   write("pattern_match ", image(pattern_match), " ", image(proc("pattern_match")) | "noproc", " ", (type(pattern_match) == "procedure" & args(pattern_match)) | "noargs", " ", if member(fs, "pattern_match") then "listed" else "unlisted");
+   write("pattern_setcur ", image(pattern_setcur), " ", image(proc("pattern_setcur")) | "noproc", " ", (type(pattern_setcur) == "procedure" & args(pattern_setcur)) | "noargs", " ", if member(fs, "pattern_setcur") then "listed" else "unlisted");
+   write("pattern_stringfunccall ", image(pattern_stringfunccall), " ", image(proc("pattern_stringfunccall")) | "noproc", " ", (type(pattern_stringfunccall) == "procedure" & args(pattern_stringfunccall)) | "noargs", " ", if member(fs, "pattern_stringfunccall") then "listed" else "unlisted");
+   write("pattern_stringmethodcall ", image(pattern_stringmethodcall), " ", image(proc("pattern_stringmethodcall")) | "noproc", " ", (type(pattern_stringmethodcall) == "procedure" & args(pattern_stringmethodcall)) | "noargs", " ", if member(fs, "pattern_stringmethodcall") then "listed" else "unlisted");
+   write("pattern_unevalvar ", image(pattern_unevalvar), " ", image(proc("pattern_unevalvar")) | "noproc", " ", (type(pattern_unevalvar) == "procedure" & args(pattern_unevalvar)) | "noargs", " ", if member(fs, "pattern_unevalvar") then "listed" else "unlisted");
+   write("pindex_image ", image(pindex_image), " ", image(proc("pindex_image")) | "noproc", " ", (type(pindex_image) == "procedure" & args(pindex_image)) | "noargs", " ", if member(fs, "pindex_image") then "listed" else "unlisted");
+   write("pipe ", image(pipe), " ", image(proc("pipe")) | "noproc", " ", (type(pipe) == "procedure" & args(pipe)) | "noargs", " ", if member(fs, "pipe") then "listed" else "unlisted");
+   write("PopMatrix ", image(PopMatrix), " ", image(proc("PopMatrix")) | "noproc", " ", (type(PopMatrix) == "procedure" & args(PopMatrix)) | "noargs", " ", if member(fs, "PopMatrix") then "listed" else "unlisted");
+   write("Pos ", image(Pos), " ", image(proc("Pos")) | "noproc", " ", (type(Pos) == "procedure" & args(Pos)) | "noargs", " ", if member(fs, "Pos") then "listed" else "unlisted");
+   write("PushMatrix ", image(PushMatrix), " ", image(proc("PushMatrix")) | "noproc", " ", (type(PushMatrix) == "procedure" & args(PushMatrix)) | "noargs", " ", if member(fs, "PushMatrix") then "listed" else "unlisted");
+   write("PushRotate ", image(PushRotate), " ", image(proc("PushRotate")) | "noproc", " ", (type(PushRotate) == "procedure" & args(PushRotate)) | "noargs", " ", if member(fs, "PushRotate") then "listed" else "unlisted");
+   write("PushScale ", image(PushScale), " ", image(proc("PushScale")) | "noproc", " ", (type(PushScale) == "procedure" & args(PushScale)) | "noargs", " ", if member(fs, "PushScale") then "listed" else "unlisted");
+   write("PushTranslate ", image(PushTranslate), " ", image(proc("PushTranslate")) | "noproc", " ", (type(PushTranslate) == "procedure" & args(PushTranslate)) | "noargs", " ", if member(fs, "PushTranslate") then "listed" else "unlisted");
+   write("readlink ", image(readlink), " ", image(proc("readlink")) | "noproc", " ", (type(readlink) == "procedure" & args(readlink)) | "noargs", " ", if member(fs, "readlink") then "listed" else "unlisted");
+   write("ready ", image(ready), " ", image(proc("ready")) | "noproc", " ", (type(ready) == "procedure" & args(ready)) | "noargs", " ", if member(fs, "ready") then "listed" else "unlisted");
+   write("receive ", image(receive), " ", image(proc("receive")) | "noproc", " ", (type(receive) == "procedure" & args(receive)) | "noargs", " ", if member(fs, "receive") then "listed" else "unlisted");
+   write("Refresh ", image(Refresh), " ", image(proc("Refresh")) | "noproc", " ", (type(Refresh) == "procedure" & args(Refresh)) | "noargs", " ", if member(fs, "Refresh") then "listed" else "unlisted");
+   write("Rem ", image(Rem), " ", image(proc("Rem")) | "noproc", " ", (type(Rem) == "procedure" & args(Rem)) | "noargs", " ", if member(fs, "Rem") then "listed" else "unlisted");
+   write("rmdir ", image(rmdir), " ", image(proc("rmdir")) | "noproc", " ", (type(rmdir) == "procedure" & args(rmdir)) | "noargs", " ", if member(fs, "rmdir") then "listed" else "unlisted");
+   write("Rotate ", image(Rotate), " ", image(proc("Rotate")) | "noproc", " ", (type(Rotate) == "procedure" & args(Rotate)) | "noargs", " ", if member(fs, "Rotate") then "listed" else "unlisted");
+   write("Rpos ", image(Rpos), " ", image(proc("Rpos")) | "noproc", " ", (type(Rpos) == "procedure" & args(Rpos)) | "noargs", " ", if member(fs, "Rpos") then "listed" else "unlisted");
+   write("Rtab ", image(Rtab), " ", image(proc("Rtab")) | "noproc", " ", (type(Rtab) == "procedure" & args(Rtab)) | "noargs", " ", if member(fs, "Rtab") then "listed" else "unlisted");
+   write("Scale ", image(Scale), " ", image(proc("Scale")) | "noproc", " ", (type(Scale) == "procedure" & args(Scale)) | "noargs", " ", if member(fs, "Scale") then "listed" else "unlisted");
+   write("select ", image(select), " ", image(proc("select")) | "noproc", " ", (type(select) == "procedure" & args(select)) | "noargs", " ", if member(fs, "select") then "listed" else "unlisted");
+   write("send ", image(send), " ", image(proc("send")) | "noproc", " ", (type(send) == "procedure" & args(send)) | "noargs", " ", if member(fs, "send") then "listed" else "unlisted");
+   write("setenv ", image(setenv), " ", image(proc("setenv")) | "noproc", " ", (type(setenv) == "procedure" & args(setenv)) | "noargs", " ", if member(fs, "setenv") then "listed" else "unlisted");
+   write("setgid ", image(setgid), " ", image(proc("setgid")) | "noproc", " ", (type(setgid) == "procedure" & args(setgid)) | "noargs", " ", if member(fs, "setgid") then "listed" else "unlisted");
+   write("setgrent ", image(setgrent), " ", image(proc("setgrent")) | "noproc", " ", (type(setgrent) == "procedure" & args(setgrent)) | "noargs", " ", if member(fs, "setgrent") then "listed" else "unlisted");
+   write("sethostent ", image(sethostent), " ", image(proc("sethostent")) | "noproc", " ", (type(sethostent) == "procedure" & args(sethostent)) | "noargs", " ", if member(fs, "sethostent") then "listed" else "unlisted");
+   write("setpgrp ", image(setpgrp), " ", image(proc("setpgrp")) | "noproc", " ", (type(setpgrp) == "procedure" & args(setpgrp)) | "noargs", " ", if member(fs, "setpgrp") then "listed" else "unlisted");
+   write("setpwent ", image(setpwent), " ", image(proc("setpwent")) | "noproc", " ", (type(setpwent) == "procedure" & args(setpwent)) | "noargs", " ", if member(fs, "setpwent") then "listed" else "unlisted");
+   write("setservent ", image(setservent), " ", image(proc("setservent")) | "noproc", " ", (type(setservent) == "procedure" & args(setservent)) | "noargs", " ", if member(fs, "setservent") then "listed" else "unlisted");
+   write("setuid ", image(setuid), " ", image(proc("setuid")) | "noproc", " ", (type(setuid) == "procedure" & args(setuid)) | "noargs", " ", if member(fs, "setuid") then "listed" else "unlisted");
+   write("signal ", image(signal), " ", image(proc("signal")) | "noproc", " ", (type(signal) == "procedure" & args(signal)) | "noargs", " ", if member(fs, "signal") then "listed" else "unlisted");
+   write("Span ", image(Span), " ", image(proc("Span")) | "noproc", " ", (type(Span) == "procedure" & args(Span)) | "noargs", " ", if member(fs, "Span") then "listed" else "unlisted");
+   write("spawn ", image(spawn), " ", image(proc("spawn")) | "noproc", " ", (type(spawn) == "procedure" & args(spawn)) | "noargs", " ", if member(fs, "spawn") then "listed" else "unlisted");
+   write("stat ", image(stat), " ", image(proc("stat")) | "noproc", " ", (type(stat) == "procedure" & args(stat)) | "noargs", " ", if member(fs, "stat") then "listed" else "unlisted");
+   write("staticnames ", image(staticnames), " ", image(proc("staticnames")) | "noproc", " ", (type(staticnames) == "procedure" & args(staticnames)) | "noargs", " ", if member(fs, "staticnames") then "listed" else "unlisted");
+   write("structure ", image(structure), " ", image(proc("structure")) | "noproc", " ", (type(structure) == "procedure" & args(structure)) | "noargs", " ", if member(fs, "structure") then "listed" else "unlisted");
+   write("Succeed ", image(Succeed), " ", image(proc("Succeed")) | "noproc", " ", (type(Succeed) == "procedure" & args(Succeed)) | "noargs", " ", if member(fs, "Succeed") then "listed" else "unlisted");
+   write("symlink ", image(symlink), " ", image(proc("symlink")) | "noproc", " ", (type(symlink) == "procedure" & args(symlink)) | "noargs", " ", if member(fs, "symlink") then "listed" else "unlisted");
+   write("sys_errstr ", image(sys_errstr), " ", image(proc("sys_errstr")) | "noproc", " ", (type(sys_errstr) == "procedure" & args(sys_errstr)) | "noargs", " ", if member(fs, "sys_errstr") then "listed" else "unlisted");
+   write("syswrite ", image(syswrite), " ", image(proc("syswrite")) | "noproc", " ", (type(syswrite) == "procedure" & args(syswrite)) | "noargs", " ", if member(fs, "syswrite") then "listed" else "unlisted");
+   write("Tab ", image(Tab), " ", image(proc("Tab")) | "noproc", " ", (type(Tab) == "procedure" & args(Tab)) | "noargs", " ", if member(fs, "Tab") then "listed" else "unlisted");
+   write("Texcoord ", image(Texcoord), " ", image(proc("Texcoord")) | "noproc", " ", (type(Texcoord) == "procedure" & args(Texcoord)) | "noargs", " ", if member(fs, "Texcoord") then "listed" else "unlisted");
+   write("Texture ", image(Texture), " ", image(proc("Texture")) | "noproc", " ", (type(Texture) == "procedure" & args(Texture)) | "noargs", " ", if member(fs, "Texture") then "listed" else "unlisted");
+   write("Translate ", image(Translate), " ", image(proc("Translate")) | "noproc", " ", (type(Translate) == "procedure" & args(Translate)) | "noargs", " ", if member(fs, "Translate") then "listed" else "unlisted");
+   write("trap ", image(trap), " ", image(proc("trap")) | "noproc", " ", (type(trap) == "procedure" & args(trap)) | "noargs", " ", if member(fs, "trap") then "listed" else "unlisted");
+   write("truncate ", image(truncate), " ", image(proc("truncate")) | "noproc", " ", (type(truncate) == "procedure" & args(truncate)) | "noargs", " ", if member(fs, "truncate") then "listed" else "unlisted");
+   write("trylock ", image(trylock), " ", image(proc("trylock")) | "noproc", " ", (type(trylock) == "procedure" & args(trylock)) | "noargs", " ", if member(fs, "trylock") then "listed" else "unlisted");
+   write("umask ", image(umask), " ", image(proc("umask")) | "noproc", " ", (type(umask) == "procedure" & args(umask)) | "noargs", " ", if member(fs, "umask") then "listed" else "unlisted");
+   write("unlock ", image(unlock), " ", image(proc("unlock")) | "noproc", " ", (type(unlock) == "procedure" & args(unlock)) | "noargs", " ", if member(fs, "unlock") then "listed" else "unlisted");
+   write("utime ", image(utime), " ", image(proc("utime")) | "noproc", " ", (type(utime) == "procedure" & args(utime)) | "noargs", " ", if member(fs, "utime") then "listed" else "unlisted");
+   write("wait ", image(wait), " ", image(proc("wait")) | "noproc", " ", (type(wait) == "procedure" & args(wait)) | "noargs", " ", if member(fs, "wait") then "listed" else "unlisted");
+   write("WinAssociate ", image(WinAssociate), " ", image(proc("WinAssociate")) | "noproc", " ", (type(WinAssociate) == "procedure" & args(WinAssociate)) | "noargs", " ", if member(fs, "WinAssociate") then "listed" else "unlisted");
+   write("WinButton ", image(WinButton), " ", image(proc("WinButton")) | "noproc", " ", (type(WinButton) == "procedure" & args(WinButton)) | "noargs", " ", if member(fs, "WinButton") then "listed" else "unlisted");
+   write("WinColorDialog ", image(WinColorDialog), " ", image(proc("WinColorDialog")) | "noproc", " ", (type(WinColorDialog) == "procedure" & args(WinColorDialog)) | "noargs", " ", if member(fs, "WinColorDialog") then "listed" else "unlisted");
+   write("WindowContents ", image(WindowContents), " ", image(proc("WindowContents")) | "noproc", " ", (type(WindowContents) == "procedure" & args(WindowContents)) | "noargs", " ", if member(fs, "WindowContents") then "listed" else "unlisted");
+   write("WinEditRegion ", image(WinEditRegion), " ", image(proc("WinEditRegion")) | "noproc", " ", (type(WinEditRegion) == "procedure" & args(WinEditRegion)) | "noargs", " ", if member(fs, "WinEditRegion") then "listed" else "unlisted");
+   write("WinFontDialog ", image(WinFontDialog), " ", image(proc("WinFontDialog")) | "noproc", " ", (type(WinFontDialog) == "procedure" & args(WinFontDialog)) | "noargs", " ", if member(fs, "WinFontDialog") then "listed" else "unlisted");
+   write("WinMenuBar ", image(WinMenuBar), " ", image(proc("WinMenuBar")) | "noproc", " ", (type(WinMenuBar) == "procedure" & args(WinMenuBar)) | "noargs", " ", if member(fs, "WinMenuBar") then "listed" else "unlisted");
+   write("WinOpenDialog ", image(WinOpenDialog), " ", image(proc("WinOpenDialog")) | "noproc", " ", (type(WinOpenDialog) == "procedure" & args(WinOpenDialog)) | "noargs", " ", if member(fs, "WinOpenDialog") then "listed" else "unlisted");
+   write("WinPlayMedia ", image(WinPlayMedia), " ", image(proc("WinPlayMedia")) | "noproc", " ", (type(WinPlayMedia) == "procedure" & args(WinPlayMedia)) | "noargs", " ", if member(fs, "WinPlayMedia") then "listed" else "unlisted");
+   write("WinSaveDialog ", image(WinSaveDialog), " ", image(proc("WinSaveDialog")) | "noproc", " ", (type(WinSaveDialog) == "procedure" & args(WinSaveDialog)) | "noargs", " ", if member(fs, "WinSaveDialog") then "listed" else "unlisted");
+   write("WinScrollBar ", image(WinScrollBar), " ", image(proc("WinScrollBar")) | "noproc", " ", (type(WinScrollBar) == "procedure" & args(WinScrollBar)) | "noargs", " ", if member(fs, "WinScrollBar") then "listed" else "unlisted");
+   write("WinSelectDialog ", image(WinSelectDialog), " ", image(proc("WinSelectDialog")) | "noproc", " ", (type(WinSelectDialog) == "procedure" & args(WinSelectDialog)) | "noargs", " ", if member(fs, "WinSelectDialog") then "listed" else "unlisted");
+   write("WSection ", image(WSection), " ", image(proc("WSection")) | "noproc", " ", (type(WSection) == "procedure" & args(WSection)) | "noargs", " ", if member(fs, "WSection") then "listed" else "unlisted");
+end
+```
+
+```stdout
+Abort function Abort function Abort 0 listed
+Any function Any function Any 1 listed
+Arb function Arb function Arb 0 listed
+Arbno function Arbno function Arbno 1 listed
+array function array function array -1 listed
+atanh function atanh function atanh 1 listed
+Attrib function Attrib function Attrib -1 listed
+Bal function Bal function Bal 0 listed
+Break function Break function Break 1 listed
+Breakx function Breakx function Breakx 1 listed
+callout function callout function callout -1 listed
+chmod function chmod function chmod 2 listed
+chown function chown function chown 3 listed
+chroot function chroot function chroot 1 listed
+classname function classname function classname 1 listed
+cofail function cofail function cofail 1 listed
+condvar function condvar function condvar 1 listed
+constructor function constructor function constructor -2 listed
+crypt function crypt function crypt 2 listed
+ctime function ctime function ctime 1 listed
+DrawCube function DrawCube function DrawCube -1 listed
+DrawCylinder function DrawCylinder function DrawCylinder -1 listed
+DrawDisk function DrawDisk function DrawDisk -1 listed
+DrawSphere function DrawSphere function DrawSphere -1 listed
+DrawTorus function DrawTorus function DrawTorus -1 listed
+EvSend function EvSend function EvSend 3 listed
+exec function exec function exec -2 listed
+Eye function Eye function Eye -1 listed
+Fail function Fail function Fail 0 listed
+fcntl function fcntl function fcntl 3 listed
+fdup function fdup function fdup 2 listed
+Fence function Fence function Fence 1 listed
+fetch function fetch function fetch 2 listed
+fieldnames function fieldnames function fieldnames 1 listed
+filepair function filepair function filepair 0 listed
+flock function flock function flock 2 listed
+fork function fork function fork 0 listed
+getegid function getegid function getegid 0 listed
+geteuid function geteuid function geteuid 0 listed
+getgid function getgid function getgid 0 listed
+getgr function getgr function getgr 1 listed
+gethost function gethost function gethost 2 listed
+getpgrp function getpgrp function getpgrp 0 listed
+getpid function getpid function getpid 0 listed
+getppid function getppid function getppid 0 listed
+getpw function getpw function getpw 1 listed
+getrusage function getrusage function getrusage 1 listed
+getserv function getserv function getserv 2 listed
+gettimeofday function gettimeofday function gettimeofday 0 listed
+getuid function getuid function getuid 0 listed
+globalnames function globalnames function globalnames 1 listed
+gtime function gtime function gtime 1 listed
+hardlink function hardlink function hardlink 2 listed
+IdentityMatrix function IdentityMatrix function IdentityMatrix -1 listed
+ioctl function ioctl function ioctl 3 listed
+istate function istate function istate 2 listed
+keyword function keyword function keyword 3 listed
+kill function kill function kill 2 listed
+Len function Len function Len 1 listed
+localnames function localnames function localnames 2 listed
+lock function lock function lock 1 listed
+lstat function lstat function lstat 1 listed
+MatrixMode function MatrixMode function MatrixMode -1 listed
+membernames function membernames function membernames 1 listed
+methodnames function methodnames function methodnames 2 listed
+methods function methods function methods 1 listed
+mkdir function mkdir function mkdir 2 listed
+MultMatrix function MultMatrix function MultMatrix -1 listed
+mutex function mutex function mutex 2 listed
+Normals function Normals function Normals -1 listed
+NotAny function NotAny function NotAny 1 listed
+Nspan function Nspan function Nspan 1 listed
+oprec function oprec function oprec 1 listed
+paramnames function paramnames function paramnames 2 listed
+parent function parent function parent 1 listed
+pattern_alternate function pattern_alternate function pattern_alternate 2 listed
+pattern_assign_immediate function pattern_assign_immediate function pattern_assign_immediate 2 listed
+pattern_assign_onmatch function pattern_assign_onmatch function pattern_assign_onmatch 2 listed
+pattern_boolfunccall function pattern_boolfunccall function pattern_boolfunccall 1 listed
+pattern_boolmethodcall function pattern_boolmethodcall function pattern_boolmethodcall 1 listed
+pattern_concat function pattern_concat function pattern_concat 2 listed
+pattern_match function pattern_match function pattern_match 2 listed
+pattern_setcur function pattern_setcur function pattern_setcur 1 listed
+pattern_stringfunccall function pattern_stringfunccall function pattern_stringfunccall 1 listed
+pattern_stringmethodcall function pattern_stringmethodcall function pattern_stringmethodcall 1 listed
+pattern_unevalvar function pattern_unevalvar function pattern_unevalvar 1 listed
+pindex_image function pindex_image function pindex_image 2 listed
+pipe function pipe function pipe 0 listed
+PopMatrix function PopMatrix function PopMatrix -1 listed
+Pos function Pos function Pos 1 listed
+PushMatrix function PushMatrix function PushMatrix -1 listed
+PushRotate function PushRotate function PushRotate -1 listed
+PushScale function PushScale function PushScale -1 listed
+PushTranslate function PushTranslate function PushTranslate -1 listed
+readlink function readlink function readlink 1 listed
+ready function ready function ready 2 listed
+receive function receive function receive 2 listed
+Refresh function Refresh function Refresh -1 listed
+Rem function Rem function Rem 0 listed
+rmdir function rmdir function rmdir 1 listed
+Rotate function Rotate function Rotate -1 listed
+Rpos function Rpos function Rpos 1 listed
+Rtab function Rtab function Rtab 1 listed
+Scale function Scale function Scale -1 listed
+select function select function select -1 listed
+send function send function send 4 listed
+setenv function setenv function setenv 2 listed
+setgid function setgid function setgid 1 listed
+setgrent function setgrent function setgrent 0 listed
+sethostent function sethostent function sethostent 1 listed
+setpgrp function setpgrp function setpgrp 0 listed
+setpwent function setpwent function setpwent 0 listed
+setservent function setservent function setservent 1 listed
+setuid function setuid function setuid 1 listed
+signal function signal function signal 2 listed
+Span function Span function Span 1 listed
+spawn function spawn function spawn 5 listed
+stat function stat function stat 2 listed
+staticnames function staticnames function staticnames 2 listed
+structure function structure function structure 1 listed
+Succeed function Succeed function Succeed 0 listed
+symlink function symlink function symlink 2 listed
+sys_errstr function sys_errstr function sys_errstr 1 listed
+syswrite function syswrite function syswrite 2 listed
+Tab function Tab function Tab 1 listed
+Texcoord function Texcoord function Texcoord -1 listed
+Texture function Texture function Texture -1 listed
+Translate function Translate function Translate -1 listed
+trap function trap function trap 2 listed
+truncate function truncate function truncate 2 listed
+trylock function trylock function trylock 1 listed
+umask function umask function umask 1 listed
+unlock function unlock function unlock 1 listed
+utime function utime function utime 3 listed
+wait function wait function wait 2 listed
+WinAssociate function WinAssociate function WinAssociate 1 listed
+WinButton function WinButton function WinButton -1 listed
+WinColorDialog function WinColorDialog function WinColorDialog -1 listed
+WindowContents function WindowContents function WindowContents -1 listed
+WinEditRegion function WinEditRegion function WinEditRegion -1 listed
+WinFontDialog function WinFontDialog function WinFontDialog -1 listed
+WinMenuBar function WinMenuBar function WinMenuBar -1 listed
+WinOpenDialog function WinOpenDialog function WinOpenDialog -1 listed
+WinPlayMedia function WinPlayMedia function WinPlayMedia -1 listed
+WinSaveDialog function WinSaveDialog function WinSaveDialog -1 listed
+WinScrollBar function WinScrollBar function WinScrollBar -1 listed
+WinSelectDialog function WinSelectDialog function WinSelectDialog -1 listed
+WSection function WSection function WSection -1 listed
+```
+
 ## scanning_asm__is03d_results
 
 ```Icon
