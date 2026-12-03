@@ -1,0 +1,36 @@
+############################################################################
+#
+#	File:     getchlib_driver.icn
+#
+#	Subject:  Driver of the library getchlib.icn: its single-key and line
+#	          procedures run on the terminal, and what each returns is
+#	          written out
+#
+############################################################################
+#
+#  The library reads keystrokes from a terminal (getch, getche) and a line
+#  with getse.  The package grades it through this driver: the terminal
+#  road types the keys (getchlib_driver.keys) and the answer is the text
+#  the driver writes after each read.
+#
+############################################################################
+
+link getchlib
+
+procedure main()
+    local c, i, s
+
+    write("getch:")
+    every i := 1 to 3 do {
+        c := getch();
+        write("  ", image(c))
+    };
+    write("getche:")
+    c := getche();
+    write("  ", image(c));
+    write("getse:")
+    s := getse();
+    write("  ", image(s));
+    reset_tty();
+    write("done")
+end

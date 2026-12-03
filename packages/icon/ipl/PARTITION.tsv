@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=630 features=65 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=56 core=17 clusters=55 chunks=7 sizes=100,100,100,100,100,100,13
+# shape: entries=632 features=65 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=56 core=17 clusters=55 chunks=7 sizes=100,100,100,100,100,100,15
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:04	feat:list	aug_assign element_gen image keyword_ref list
@@ -28,7 +28,7 @@ gprocs/fetchpat_driver	chunk:05	feat:find	fail find image
 gprocs/fstars_driver	chunk:03	feat:global	aug_assign global image limitation
 gprocs/fstartbl_driver	chunk:01	feat:type	aug_assign element_gen image limitation put record sort type
 gprocs/gdisable_driver	chunk:01	feat:image	image keyword_ref
-gprocs/gifsize_driver	chunk:03	feat:until	break fail read repeat until
+gprocs/gifsize_driver	chunk:04	feat:until	break fail read repeat until
 gprocs/glabels_driver	chunk:01	feat:writes	element_gen writes
 gprocs/glib_driver	chunk:02	feat:fail	aug_assign element_gen fail image keyword_ref record return type
 gprocs/gpxlib_driver	chunk:06	feat:push	element_gen image keyword_ref push want_rc writes
@@ -42,7 +42,7 @@ gprocs/imageseq_driver	chunk:06	feat:next	image keyword_ref next return table
 gprocs/imrutils_driver	chunk:06	feat:move	image keyword_ref move record return scan while writes
 gprocs/imscanon_driver	chunk:05	feat:case	case
 gprocs/imscolor_driver	chunk:02	feat:want_rc	case image keyword_ref repl stop want_rc
-gprocs/imsutils_driver	chunk:04	feat:repl	element_gen image keyword_ref limitation next put repl section set stop type writes
+gprocs/imsutils_driver	chunk:05	feat:repl	element_gen image keyword_ref limitation next put repl section set stop type writes
 gprocs/imutils_driver	chunk:02	feat:want_rc	element_gen image keyword_ref want_rc writes
 gprocs/imxform_driver	chunk:01	feat:stop	element_gen keyword_ref return stop writes
 gprocs/isdplot_driver	chunk:02	feat:fail	fail image keyword_ref record
@@ -57,9 +57,9 @@ gprocs/modlines_driver	chunk:03	feat:every_with_suspend	aug_assign every_with_su
 gprocs/navitrix_driver	chunk:03	feat:global	element_gen global image keyword_ref limitation return
 gprocs/optwindw_driver	chunk:04	feat:sort	element_gen image sort stop writes
 gprocs/orbits_driver	chunk:05	feat:return	aug_assign limitation return
-gprocs/palettes_driver	chunk:03	feat:until	aug_assign element_gen global image list record table type until writes
+gprocs/palettes_driver	chunk:04	feat:until	aug_assign element_gen global image list record table type until writes
 gprocs/pattread_driver	chunk:01	feat:stop	image read stop
-gprocs/patutils_driver	chunk:04	feat:repl	element_gen image keyword_ref limitation record repl return stop type writes
+gprocs/patutils_driver	chunk:05	feat:repl	element_gen image keyword_ref limitation record repl return stop type writes
 gprocs/patxform_driver	chunk:01	feat:writes	element_gen return writes
 gprocs/psrecord_driver	chunk:02	feat:fail	fail global image keyword_ref limitation while
 gprocs/putpixel_driver	chunk:03	feat:global	aug_assign element_gen global image writes
@@ -103,7 +103,7 @@ gprocs/window_driver	chunk:02	feat:set	case element_gen image keyword_ref return
 gprocs/wopen_driver	chunk:02	feat:want_rc	image integer keyword_ref reads stop type want_rc writes
 gprocs/xbfont_driver	chunk:03	feat:global	element_gen global image keyword_ref limitation writes
 gprocs/xcolor_driver	chunk:02	feat:fail	case fail image
-gprocs/xcompat_driver	chunk:03	feat:until	image keyword_ref until
+gprocs/xcompat_driver	chunk:04	feat:until	image keyword_ref until
 gprocs/xform_driver	chunk:03	feat:every_with_suspend	aug_assign coexpr_activate create every_with_suspend fail keyword_ref limitation record return suspend while
 gprocs/xgtrace_driver	chunk:02	feat:fail	fail image return
 gprocs/xio_driver	chunk:01	feat:type	element_gen image sort stop table type writes
@@ -148,13 +148,13 @@ procs/bold_driver	chunk:06	feat:section	image section
 procs/boolops_driver	chunk:01	feat:writes	element_gen writes
 procs/bufread_driver	chunk:01	feat:type	image keyword_ref stop type
 procs/calendar_driver	chunk:01	feat:image	image
-procs/calendat_driver	chunk:04	dir:procs	
+procs/calendat_driver	chunk:03	dir:procs	
 procs/calls_driver	chunk:03	feat:every_with_suspend	element_gen every_with_suspend image keyword_ref return suspend table writes
 procs/capture_driver	chunk:01	feat:stop	image keyword_ref stop while writes
 procs/cartog_driver	chunk:04	feat:integer	element_gen integer return type writes
 procs/caseless_driver	chunk:02	feat:fail	fail image keyword_ref move scan writes
 procs/codeobj_driver	chunk:02	feat:set	element_gen image keyword_ref limitation put record set table type
-procs/colmize_driver	chunk:04	dir:procs	
+procs/colmize_driver	chunk:03	dir:procs	
 procs/complete_driver	chunk:02	feat:set	element_gen image put set sort writes
 procs/complex_driver	chunk:02	feat:record	image record
 procs/conffile_driver	chunk:02	feat:fail	case element_gen fail image keyword_ref limitation put return sort table type writes
@@ -169,18 +169,18 @@ procs/datetime_driver	chunk:01	feat:stop	image stop
 procs/ddfread_driver	chunk:05	feat:pos	break element_gen image keyword_ref limitation pos put record return scan table while writes
 procs/dif_driver	chunk:03	feat:create	aug_assign create element_gen fail get image keyword_ref many map put read return scan scan_with_tab tab type upto while writes
 procs/digitcnt_driver	chunk:01	feat:writes	element_gen keyword_ref writes
-procs/dijkstra_driver	chunk:03	feat:until	aug_assign global keyword_ref return static until writes
+procs/dijkstra_driver	chunk:04	feat:until	aug_assign global keyword_ref return static until writes
 procs/divide_driver	chunk:06	feat:break	break image
 procs/ebcdic_driver	chunk:03	feat:coexpr_activate	coexpr_activate image keyword_ref limitation return section type writes
 procs/echo_driver	chunk:03	feat:global	global image keyword_ref scan
 procs/empgsup_driver	chunk:01	feat:type	type
 procs/emptygen_driver	chunk:07	feat:suspend	fail return suspend
-procs/equiv_driver	chunk:03	feat:until	keyword_ref put record set table type until
+procs/equiv_driver	chunk:04	feat:until	keyword_ref put record set table type until
 procs/escape_driver	chunk:03	feat:coexpr_activate	coexpr_activate image limitation
 procs/escapesq_driver	chunk:07	feat:scan_with_tab	image keyword_ref limitation scan scan_with_tab tab
 procs/eval_driver	chunk:05	feat:repl	find image keyword_ref map repl return type upto
 procs/evallist_driver	chunk:05	feat:case	case element_gen image writes
-procs/eventgen_driver	chunk:04	dir:procs	
+procs/eventgen_driver	chunk:03	dir:procs	
 procs/everycat_driver	chunk:02	feat:set	aug_assign element_gen limitation set sort writes
 procs/expander_driver	chunk:01	feat:image	image keyword_ref
 procs/exprfile_driver	chunk:03	feat:global	element_gen global image limitation writes
@@ -197,7 +197,7 @@ procs/gauss_driver	chunk:01	feat:type	aug_assign type
 procs/gdl2_driver	chunk:01	feat:stop	image limitation stop
 procs/gdl_driver	chunk:01	feat:stop	image limitation stop
 procs/gedcom_driver	chunk:03	feat:coexpr_activate	aug_assign case coexpr_activate element_gen global image limitation next put repl return stop table type while
-procs/gen_driver	chunk:04	dir:procs	
+procs/gen_driver	chunk:03	dir:procs	
 procs/gener_driver	chunk:01	feat:writes	aug_assign image limitation writes
 procs/genrfncs_driver	chunk:03	feat:coexpr_activate	coexpr_activate create limitation scan while writes
 procs/geodat_driver	chunk:04	feat:integer	aug_assign element_gen image integer keyword_ref return type
@@ -213,7 +213,7 @@ procs/hostname_driver	chunk:06	feat:static	static
 procs/html_driver	chunk:02	feat:stop	aug_assign image stop writes
 procs/ibench_driver	chunk:06	feat:static	global image keyword_ref static
 procs/ichartp	core	core	aug_assign break case coexpr_activate create element_gen every_with_suspend insert keyword_ref limitation list many map match member move next pos put read record repeat return scan scan_with_tab section set static stop suspend tab table type until upto want_rc while writes
-procs/identgen_driver	chunk:04	dir:procs	
+procs/identgen_driver	chunk:03	dir:procs	
 procs/identity_driver	chunk:01	feat:type	image type
 procs/ifncs_driver	chunk:04	feat:sort	element_gen keyword_ref limitation put record scan sort writes
 procs/iftrace_driver	chunk:05	feat:repl	find global image keyword_ref repl writes
@@ -237,13 +237,13 @@ procs/labeler_driver	chunk:01	feat:writes	writes
 procs/lastc_driver	chunk:02	feat:fail	fail keyword_ref scan scan_with_tab tab writes
 procs/lastname_driver	chunk:01	feat:image	image
 procs/lcseval_driver	chunk:02	feat:want_rc	keyword_ref set stop want_rc
-procs/levensht_driver	chunk:04	dir:procs	
+procs/levensht_driver	chunk:03	dir:procs	
 procs/lindgen_driver	chunk:06	feat:table	aug_assign element_gen table
 procs/lindstrp_driver	chunk:06	feat:table	image table
 procs/list2tab_driver	chunk:02	feat:limitation	limitation
 procs/lists_driver	chunk:02	feat:set	element_gen image set sort table writes
 procs/longstr_driver	chunk:02	feat:set	fail image keyword_ref scan scan_with_tab set tab
-procs/lrgapprx_driver	chunk:04	dir:procs	
+procs/lrgapprx_driver	chunk:03	dir:procs	
 procs/lstfncs_driver	chunk:06	feat:seq	aug_assign element_gen return seq
 procs/lterps_driver	chunk:01	feat:writes	writes
 procs/lu_driver	chunk:04	feat:list	aug_assign element_gen list return
@@ -254,7 +254,7 @@ procs/matchlib_driver	chunk:03	feat:coexpr_activate	coexpr_activate fail image k
 procs/math_driver	chunk:02	feat:fail	fail
 procs/matrix2_driver	chunk:01	feat:writes	element_gen image keyword_ref return writes
 procs/matrix_driver	chunk:03	feat:create	create image keyword_ref stop
-procs/memlog_driver	chunk:03	feat:until	keyword_ref list stop type until writes
+procs/memlog_driver	chunk:04	feat:until	keyword_ref list stop type until writes
 procs/memrfncs_driver	chunk:01	feat:writes	writes
 procs/mixsort_driver	chunk:05	feat:case	case element_gen image keyword_ref table writes
 procs/models_driver	chunk:06	feat:map	image keyword_ref map scan scan_with_tab tab upto writes
@@ -305,14 +305,14 @@ procs/rec2tab_driver	chunk:02	feat:record	keyword_ref limitation record
 procs/recog_driver	chunk:03	feat:global	global return
 procs/records_driver	chunk:02	feat:record	image record
 procs/recrfncs_driver	chunk:06	feat:aug_assign	aug_assign
-procs/recurmap_driver	chunk:04	dir:procs	
+procs/recurmap_driver	chunk:03	dir:procs	
 procs/reduce_driver	chunk:02	feat:stop	image return stop
 procs/regexp_driver	chunk:03	feat:coexpr_activate	aug_assign case coexpr_activate create image keyword_ref limitation return scan scan_with_tab tab while
 procs/repetit_driver	chunk:01	feat:image	image
 procs/revadd_driver	chunk:01	feat:type	image limitation stop type writes
 procs/rewrap_driver	chunk:06	feat:static	break element_gen image keyword_ref scan static
 procs/rng_driver	chunk:01	feat:writes	aug_assign keyword_ref limitation writes
-procs/sandgen_driver	chunk:04	dir:procs	
+procs/sandgen_driver	chunk:03	dir:procs	
 procs/scan_driver	chunk:06	feat:bal	aug_assign bal coexpr_activate create fail keyword_ref limitation move return scan scan_with_tab tab upto while
 procs/scanmodl_driver	chunk:06	feat:move	image keyword_ref move scan scan_with_tab tab type upto
 procs/scanset_driver	chunk:03	feat:every_with_suspend	any every_with_suspend fail image keyword_ref many move pos scan scan_with_tab suspend tab upto
@@ -321,9 +321,9 @@ procs/senten1_driver	chunk:02	feat:stop	aug_assign image limitation read stop
 procs/sentence_driver	chunk:05	feat:trim	aug_assign element_gen image limitation stop trim while
 procs/seqfncs_driver	chunk:01	feat:writes	limitation writes
 procs/seqimage_driver	chunk:06	feat:seq	fail keyword_ref seq
-procs/seqops_driver	chunk:03	feat:until	element_gen fail global image keyword_ref limitation return until
+procs/seqops_driver	chunk:04	feat:until	element_gen fail global image keyword_ref limitation return until
 procs/serial_driver	chunk:03	feat:create	create keyword_ref record set table
-procs/sername_driver	chunk:04	dir:procs	
+procs/sername_driver	chunk:03	dir:procs	
 procs/sets_driver	chunk:02	feat:set	aug_assign element_gen fail image keyword_ref return section set sort table writes
 procs/showtbl_driver	chunk:06	feat:table	stop table
 procs/shquote_driver	chunk:05	feat:return	image limitation return
@@ -333,28 +333,28 @@ procs/sortt_driver	chunk:01	feat:type	element_gen image table type
 procs/soundex1_driver	chunk:05	feat:pos	global image keyword_ref pos
 procs/soundex_driver	chunk:05	feat:case	case image
 procs/speedo_driver	chunk:01	feat:type	image keyword_ref record type
-procs/spin_driver	chunk:04	dir:procs	
+procs/spin_driver	chunk:03	dir:procs	
 procs/statemap_driver	chunk:04	feat:sort	image sort
 procs/step_driver	chunk:02	feat:stop	aug_assign keyword_ref limitation stop writes
 procs/str2toks_driver	chunk:06	feat:move	image keyword_ref move scan
 procs/strings_driver	chunk:03	feat:coexpr_activate	aug_assign case coexpr_activate create fail image limitation return while
 procs/strip_driver	chunk:02	feat:limitation	image limitation
 procs/stripcom_driver	chunk:02	feat:fail	fail image limitation
-procs/stripunb_driver	chunk:06	feat:table	image keyword_ref limitation stop table
+procs/stripunb_driver	chunk:07	feat:table	image keyword_ref limitation stop table
 procs/tab2list_driver	chunk:01	feat:writes	element_gen image limitation writes
 procs/tab2rec_driver	chunk:04	feat:list	aug_assign element_gen image limitation list record return type
 procs/tables_driver	chunk:04	feat:sort	element_gen image sort table writes
 procs/tclass_driver	chunk:03	feat:create	create keyword_ref record set table type
 procs/title_driver	chunk:01	feat:image	image
 procs/titleset_driver	chunk:05	feat:member	element_gen image member sort
-procs/tokgen_driver	chunk:04	dir:procs	
+procs/tokgen_driver	chunk:03	dir:procs	
 procs/trees_driver	chunk:01	feat:writes	writes
 procs/tuple_driver	chunk:05	feat:case	case element_gen image return table type writes
 procs/typecode_driver	chunk:03	feat:create	create keyword_ref record set table type
 procs/unsigned_driver	chunk:02	feat:limitation	image limitation
 procs/usage_driver	chunk:02	feat:limitation	image keyword_ref limitation
 procs/varsub_driver	chunk:03	feat:global	global image limitation return table
-procs/verncnt_driver	chunk:04	dir:procs	
+procs/verncnt_driver	chunk:03	dir:procs	
 procs/version_driver	chunk:05	feat:pos	keyword_ref many pos scan scan_with_tab tab
 procs/vrml1lib_driver	chunk:01	feat:type	image record type writes
 procs/vrml2lib_driver	chunk:01	feat:type	image record type writes
@@ -382,8 +382,8 @@ progs/adllist	chunk:05	feat:case	case limitation table while
 progs/adlsort	chunk:04	feat:get	case element_gen get limitation put sort table while
 progs/animal	chunk:05	feat:trim	any aug_assign case element_gen fail global keyword_ref limitation map move put read record repl return scan scan_with_tab section sort static tab table trim type upto while writes
 progs/based	chunk:05	feat:trim	aug_assign break case coexpr_activate element_gen find global integer keyword_ref limitation list many map next put read repeat return scan scan_with_tab section stop tab trim upto while writes
-progs/blnk2tab	chunk:05	feat:find	find limitation many read scan scan_with_tab tab while writes
-progs/c2icn	chunk:03	feat:until	any aug_assign break case find keyword_ref limitation move read repeat return scan scan_with_tab section stop tab trim until upto while
+progs/blnk2tab	chunk:06	feat:find	find limitation many read scan scan_with_tab tab while writes
+progs/c2icn	chunk:04	feat:until	any aug_assign break case find keyword_ref limitation move read repeat return scan scan_with_tab section stop tab trim until upto while
 progs/chars	chunk:03	feat:read	aug_assign element_gen image read while
 progs/comfiles	chunk:05	feat:insert	element_gen insert set stop
 progs/comply83	chunk:03	feat:coexpr_activate	coexpr_activate keyword_ref move next read scan scan_with_tab tab upto while
@@ -391,8 +391,8 @@ progs/concord	chunk:03	feat:every_with_suspend	aug_assign break every_with_suspe
 progs/countlst	chunk:04	feat:get	aug_assign element_gen get limitation put read sort table while
 progs/cross	chunk:06	feat:push	aug_assign break every_with_suspend get global keyword_ref map pos push put read repl return stop suspend upto while
 progs/crypt	chunk:02	feat:want_rc	aug_assign element_gen get put read reads want_rc while writes
-progs/csgen	chunk:03	feat:until	break element_gen every_with_suspend find global integer keyword_ref limitation move next put read repeat return scan scan_with_tab stop suspend tab until upto while
-progs/cwd	chunk:06	feat:upto	read scan scan_with_tab tab upto
+progs/csgen	chunk:04	feat:until	break element_gen every_with_suspend find global integer keyword_ref limitation move next put read repeat return scan scan_with_tab stop suspend tab until upto while
+progs/cwd	chunk:07	feat:upto	read scan scan_with_tab tab upto
 progs/deal	chunk:06	feat:push	element_gen global keyword_ref limitation map push repl return section static
 progs/declchck	chunk:05	feat:member	break fixtures global image insert keyword_ref limitation many member move next read scan scan_with_tab set tab upto while
 progs/delta	chunk:03	feat:read	read while
@@ -403,7 +403,7 @@ progs/duplproc	core	core	aug_assign break case element_gen fail find fixtures in
 progs/edscript	chunk:05	feat:insert	find global insert keyword_ref limitation move next read return scan scan_with_tab static suspend tab upto while
 progs/empg	chunk:06	feat:next	element_gen global image keyword_ref limitation next put read record return scan scan_with_tab tab while
 progs/extweave	chunk:04	feat:reads	aug_assign break element_gen find get keyword_ref limitation list many map move put reads repeat return scan scan_with_tab stop tab upto while
-progs/farb	chunk:03	feat:until	break case integer limitation next scan until while
+progs/farb	chunk:04	feat:until	break case integer limitation next scan until while
 progs/filehtml	chunk:03	feat:create	create element_gen
 progs/fileprep	chunk:03	feat:fixtures	find fixtures keyword_ref next read scan scan_with_tab tab while
 progs/filexref	chunk:05	feat:member	aug_assign coexpr_activate create element_gen insert integer keyword_ref limitation map member put read repl scan scan_with_tab section set sort stop tab table trim upto while writes
@@ -428,7 +428,7 @@ progs/hufftab	chunk:05	feat:pos	aug_assign element_gen global integer keyword_re
 progs/ibar	chunk:05	feat:repl	read repl scan upto while
 progs/ibrow	core	core	any aug_assign break case element_gen find fixtures global insert integer keyword_ref limitation many member next pos put read record repeat return scan scan_with_tab section set sort stop tab table until upto while writes
 progs/icalc	chunk:06	feat:bal	any aug_assign bal break case element_gen every_with_suspend fail global keyword_ref limitation many move pos put read record repeat return scan scan_with_tab static suspend tab table trim type until upto while
-progs/icalls	chunk:05	feat:find	aug_assign find get keyword_ref move scan scan_with_tab sort tab table upto while
+progs/icalls	chunk:06	feat:find	aug_assign find get keyword_ref move scan scan_with_tab sort tab table upto while
 progs/icn2c	chunk:04	feat:until	any aug_assign break case coexpr_activate find keyword_ref limitation many move pos read repeat return scan scan_with_tab section stop tab trim until upto while
 progs/icontent	chunk:06	feat:section	aug_assign element_gen keyword_ref limitation many put read record scan scan_with_tab section stop tab while
 progs/idepth	chunk:06	feat:find	aug_assign find keyword_ref scan scan_with_tab tab upto
@@ -519,7 +519,7 @@ progs/sample	chunk:04	feat:integer	integer read while
 progs/scale	chunk:07	feat:upto	limitation read scan scan_with_tab tab upto while
 progs/scramble	chunk:06	feat:static	aug_assign global keyword_ref many next put read return scan scan_with_tab static tab table upto while writes
 progs/shar	chunk:03	feat:fixtures	aug_assign create element_gen fixtures keyword_ref limitation read stop while
-progs/shortest	chunk:03	feat:read	aug_assign keyword_ref limitation read
+progs/shortest	chunk:04	feat:read	aug_assign keyword_ref limitation read
 progs/shuffile	chunk:06	feat:put	element_gen keyword_ref limitation put
 progs/shuffle	chunk:06	feat:put	element_gen put read stop while
 progs/sing	chunk:06	feat:static	case element_gen keyword_ref return section static tab
@@ -528,7 +528,7 @@ progs/solit	core	core	aug_assign break case coexpr_activate element_gen fail get
 progs/sortname	chunk:05	feat:insert	element_gen get insert read set sort table while
 progs/splitlit	chunk:05	feat:repl	case create image limitation move read repl scan scan_with_tab section tab while writes
 progs/spread	chunk:04	feat:integer	aug_assign element_gen integer limitation move next put read record scan scan_with_tab stop tab upto while writes
-progs/strimlen	chunk:03	feat:read	read while
+progs/strimlen	chunk:04	feat:read	read while
 progs/tabexten	chunk:04	feat:get	aug_assign get keyword_ref move next read scan scan_with_tab sort tab table upto while
 progs/tablc	chunk:04	feat:reads	aug_assign get image limitation reads sort table while
 progs/tablw	chunk:03	feat:every_with_suspend	any aug_assign case every_with_suspend get global keyword_ref limitation many map read scan scan_with_tab sort suspend tab table upto while
@@ -542,7 +542,7 @@ progs/unclog	chunk:06	feat:find	aug_assign break element_gen fail find get keywo
 progs/unique	chunk:06	feat:keyword_ref	keyword_ref
 progs/unpack	chunk:02	feat:stop	limitation read stop while
 progs/upper	chunk:06	feat:map	keyword_ref map read while
-progs/url2link	chunk:03	feat:read	read while
+progs/url2link	chunk:04	feat:read	read while
 progs/vnq	chunk:03	feat:coexpr_activate	aug_assign coexpr_activate create get global integer keyword_ref limitation list next read record repeat repl return static stop while writes
 progs/vrepl	chunk:04	feat:integer	integer read while
 progs/what	chunk:04	feat:match	aug_assign coexpr_activate keyword_ref limitation match move next pop reads scan scan_with_tab section tab upto while
@@ -562,7 +562,7 @@ progs/banner	chunk:06	dir:progs
 progs/bfd	chunk:05	feat:trim	aug_assign element_gen get global integer keyword_ref limitation many next put read record return scan scan_with_tab stop tab trim while
 progs/bj	chunk:06	dir:progs	
 progs/calc	chunk:02	feat:fail	aug_assign case element_gen fail global image keyword_ref put read return scan section while
-progs/catlines	chunk:03	feat:read	aug_assign read while
+progs/catlines	chunk:04	feat:read	aug_assign read while
 progs/chkhtml	core	core	aug_assign break case coexpr_activate delete element_gen every_with_suspend fail find get global image insert keyword_ref limitation many map match member move pop pos push put read record repeat return scan scan_with_tab section set static stop suspend tab table type until upto while writes
 progs/choose	chunk:04	feat:get	aug_assign element_gen get global integer keyword_ref put read record return scan stop while
 progs/chop	chunk:07	feat:upto	limitation read scan scan_with_tab tab upto while
@@ -581,7 +581,7 @@ progs/digcol	chunk:04	feat:integer	integer keyword_ref many read scan scan_with_
 progs/diskpack	chunk:05	feat:delete	aug_assign break delete element_gen integer keyword_ref limitation many next put scan scan_with_tab sort stop tab table upto while
 progs/duplfile	chunk:03	feat:fixtures	element_gen fixtures get image limitation next put read return scan scan_with_tab sort tab table while
 progs/envelope	chunk:05	feat:trim	aug_assign break coexpr_activate element_gen global keyword_ref limitation many map next put return scan scan_with_tab section stop tab trim upto while writes
-progs/evaluate	chunk:03	feat:read	limitation read while
+progs/evaluate	chunk:04	feat:read	limitation read while
 progs/farb2	chunk:04	feat:reads	aug_assign break fixtures read reads repeat scan stop writes
 progs/filecnvt	chunk:04	feat:reads	case find fixtures keyword_ref limitation move next reads return scan scan_with_tab stop tab while writes
 progs/fileprnt	chunk:04	feat:reads	aug_assign case coexpr_activate create element_gen fixtures keyword_ref limitation map reads repl section stop table while writes
@@ -632,3 +632,5 @@ progs/strpsgml	chunk:06	feat:pop	get keyword_ref limitation pop stop want_rc whi
 progs/textcvt	chunk:04	feat:match	aug_assign element_gen global keyword_ref limitation match move next reads return scan scan_with_tab stop tab upto while writes
 progs/utrim	chunk:04	feat:until	aug_assign break element_gen fixtures get global insert keyword_ref limitation many next put read record return scan scan_with_tab set sort stop tab table until upto while writes
 progs/yahtz	chunk:06	dir:progs	
+procs/getchlib_driver	chunk:03	dir:procs	
+procs/ansi_driver	chunk:03	dir:procs	
