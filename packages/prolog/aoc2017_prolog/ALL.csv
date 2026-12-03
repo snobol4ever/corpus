@@ -15,7 +15,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 14,day16,day16.pl,aoc2017_prolog__day16,aoc2017_prolog,79,0,131072,16384,120,,swi
 15,day17,day17.pl,aoc2017_prolog__day17,aoc2017_prolog,36,0,131072,,120,,swi
 16,day18,day18.pl,aoc2017_prolog__day18,aoc2017_prolog,98,0,262144,131072,120,,swi
-17,day19,day19.pl,aoc2017_prolog__day19,aoc2017_prolog,83,0,131072,65536,120,,swi
+17,day19,day19.pl,aoc2017_prolog__day19,aoc2017_prolog,83,0,131072,,120,,swi
 18,day20,day20.pl,aoc2017_prolog__day20,aoc2017_prolog,50,0,131072,,120,,swi
 19,day21,day21.pl,aoc2017_prolog__day21,aoc2017_prolog,99,0,131072,,120,,swi
 20,day22,day22.pl,aoc2017_prolog__day22,aoc2017_prolog,99,0,524288,,120,,swi
