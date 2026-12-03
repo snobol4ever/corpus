@@ -9,5 +9,5 @@ File version8.icn; Line 10
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null("testing, testing") from line 10 in version8.icn
+   main(list_1 = [])
+   &null("testing, testing") from line 10 in version8.icn

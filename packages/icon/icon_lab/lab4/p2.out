@@ -1,1 +1,1 @@
-File p2.icn; Line 14 # "procedura": invalid declaration
+p2.icn:14: # "procedura" global, class, or link expected
