@@ -9,14 +9,14 @@
 
 procedure main(args)
    if not (&features == "concurrent threads") then
-      stop("This program requires concurrent threads.")
+      stop("This program requires concurrent threads.");
    if not (&features == "operator overloading") then
-       stop("This program requires operator overloading.")
+       stop("This program requires operator overloading.");
 
    if not(&features == "large integers") then
-      stop("This program requires large integers.")
+      stop("This program requires large integers.");
 
-   runTests(args)
+   runTests(args);
 end
 
 $include "data/FxPtTests.icn"

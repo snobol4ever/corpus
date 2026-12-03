@@ -18,16 +18,16 @@ class tester(id,                # Name of test
 
    # ----------------------------------------
    method reset(q, testName: &null)
-      critical mtx: passes := fails := 0
-      id := \testName
+      critical mtx: passes := fails := 0;
+      id := \testName;
       if 0 <= q <= 2 then {
          quiet := q
       } else {
-         write(opf, id, " Initialisation FAILED")
-         quiet := 0
+         write(opf, id, " Initialisation FAILED");
+         quiet := 0;
          critical mtx: fails +:= 1
-      }
-      banner := &null           # No start banner has been written (yet)
+      };
+      banner := &null;           # No start banner has been written (yet)
    end
 
    # ----------------------------------------
@@ -36,17 +36,17 @@ class tester(id,                # Name of test
    method verify(args)
       if *args = 2 then {
          if @args[2] then {
-            critical mtx: passes +:= 1
-            if quiet < 1 then write(opf, id, " ", @args[1], " PASSED")
+            critical mtx: passes +:= 1;
+            if quiet < 1 then write(opf, id, " ", @args[1], " PASSED");
             return  # success
          } else {
-            critical mtx: fails +:= 1
-            if quiet < 2 then write(opf, id, " ", @args[1], " FAILED")
+            critical mtx: fails +:= 1;
+            if quiet < 2 then write(opf, id, " ", @args[1], " FAILED");
             fail
          }
       } else {
          stop("verify() must have two arguments")
-      }
+      };
    end
 
    # ----------------------------------------
@@ -54,36 +54,36 @@ class tester(id,                # Name of test
    method expectFail(args)
       if *args = 2 then {
          if not @args[2] then {
-            critical mtx: passes +:= 1
-            if quiet < 1 then write(opf, id, " ", @args[1], " Expected FAILURE")
+            critical mtx: passes +:= 1;
+            if quiet < 1 then write(opf, id, " ", @args[1], " Expected FAILURE");
             return  # success
          } else {
-            critical mtx: fails +:= 1
-            if quiet < 2 then write(opf, id, " ", @args[1], " Unexpected PASS")
+            critical mtx: fails +:= 1;
+            if quiet < 2 then write(opf, id, " ", @args[1], " Unexpected PASS");
             fail
          }
       } else {
          stop("expectedFail() must have two arguments")
-      }
+      };
    end
 
    # ----------------------------------------
    # write a "start test" banner once
    method start(q: &null, testName: &null)
-      local bannerMaker := &null
+      local bannerMaker := &null;
       critical mtx: {
-         quiet := \q
-         id := \testName
+         quiet := \q;
+         id := \testName;
          if /banner then {
-            bannerMaker := banner := 1
+            bannerMaker := banner := 1;
             if quiet < 2 & (*id > 0) then {
-               write(opf, repl("-",50))
+               write(opf, repl("-",50));
                write(opf, repl(" ", 10), id, " Start")
  #             write(opf, repl("-",50))
             }
          }
-      }
-      if \bannerMaker then return # success
+      };
+      if \bannerMaker then return; # success
       # otherwise fail
    end
 
@@ -96,32 +96,32 @@ class tester(id,                # Name of test
   #            write(opf, repl("-",50))
                write(opf, repl(" ", 10), id,
                      " Passed = ", passes,
-                     " Failed = ", fails)
+                     " Failed = ", fails);
                write(opf, repl("-",50))
             }
-         }
+         };
          banner := &null
-      }
-      if fails = 0 then return  # success
+      };
+      if fails = 0 then return;  # success
       # otherwise fail
    end
 
    # ----------------------------------------
    # Store start time
    method _0uS()
-      t0 := gettimeofday()
+      t0 := gettimeofday();
    end
 
    # ----------------------------------------
    # Cumulative uS since timer was started
    method uS()
-      local t1 := gettimeofday()
-      return (t1.sec - t0.sec) *1000000 + t1.usec - t0.usec
+      local t1 := gettimeofday();
+      return (t1.sec - t0.sec) *1000000 + t1.usec - t0.usec;
    end
 
    # ----------------------------------------
    initially(name: "", q: 1, f: &errout)
-      mtx := mutex()
-      opf := f
-      reset(q, name)
+      mtx := mutex();
+      opf := f;
+      reset(q, name);
 end
