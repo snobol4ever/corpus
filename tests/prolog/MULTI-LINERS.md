@@ -12344,6 +12344,28 @@ after_cut
 cno
 ```
 
+## weak_import__load_time_head_of_system_is_refused
+
+```Prolog
+:- multifile user:message_hook/3.
+:- dynamic seen/1.
+user:message_hook(error(permission_error(A, B, C), _), error, _) :- assertz(seen(perm(A, B, C))), fail.
+open(_, _, _) :- write(mine), nl.
+close(_) :- write(mine), nl.
+nl(_) :- write(mine), nl.
+main :- forall(seen(X), (writeq(X), nl)),
+        open('wi_out.txt', write, S), write(S, 'x.'), nl(S), close(S),
+        open('wi_out.txt', read, R), read_term(R, T, []), close(R), writeq(read(T)), nl.
+:- initialization(main).
+```
+
+```stdout
+perm(modify,static_procedure,open/3)
+perm(modify,static_procedure,close/1)
+perm(modify,static_procedure,nl/1)
+read(x)
+```
+
 ## ite_naf_directive_replace_1
 
 ```Prolog
@@ -14363,6 +14385,31 @@ foo(1,2)
 abc
 'x!y'
 goal_failed
+done
+```
+
+## weak_import__public_directive_of_system_is_refused
+
+```Prolog
+:- multifile user:message_hook/3.
+:- dynamic seen/1.
+user:message_hook(error(permission_error(A, B, C), _), error, _) :- assertz(seen(perm(A, B, C))), fail.
+:- public open/3.
+:- public close/1.
+:- public nl/1.
+:- public mine/0.
+mine.
+main :- forall(seen(X), (writeq(X), nl)),
+        ( predicate_property(mine, public) -> write(mine_public) ; write(mine_not_public) ), nl,
+        open('wi_out.txt', write, S), write(S, y), nl(S), close(S), write(done), nl.
+:- initialization(main).
+```
+
+```stdout
+perm(modify,static_procedure,open/3)
+perm(modify,static_procedure,close/1)
+perm(modify,static_procedure,nl/1)
+mine_public
 done
 ```
 
