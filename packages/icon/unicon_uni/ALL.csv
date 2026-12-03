@@ -482,3 +482,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 480,uflex/test/toymain,uflex/test/toymain.icn,unicon_uni__uflex/test/toymain,unicon_uni,4,0,131072,4096,60,,unicon,,,staged,
 481,uflex/test/cmain,uflex/test/cmain.icn,unicon_uni__uflex/test/cmain,unicon_uni,7,0,131072,4096,60,,unicon,,,staged,
 482,uflex/test/timetst2,uflex/test/timetst2.icn,unicon_uni__uflex/test/timetst2,unicon_uni,23,0,131072,4096,60,,unicon,,,staged,
+484,parser/showdb,parser/showdb.icn,unicon_uni__parser/showdb,unicon_uni,25,0,131072,4096,,,unicon,,merged,staged,

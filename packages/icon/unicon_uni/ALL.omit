@@ -432,7 +432,6 @@ parser/parsedprogram.icn: a library graded through its driver parsedprogram_driv
 parser/parsedrecord.icn: a library graded through its driver parsedrecord_driver, which is the entry parser/parsedrecord_driver
 parser/parser.icn: a library graded through its driver parser_driver, which is the entry parser/parser_driver
 parser/preproce.icn: a library graded through its driver preproce_driver, which is the entry parser/preproce_driver
-parser/showdb.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 124
 parser/unigram.action.icn: LIBRARY: no procedure main
 parser/unigram.icn: a library graded through its driver unigram_driver, which is the entry parser/unigram_driver
 parser/unigram.prefix.icn: LIBRARY: no procedure main

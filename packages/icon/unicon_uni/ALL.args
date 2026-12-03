@@ -17,3 +17,4 @@ uflex/test/rustmain	hello.rs
 uflex/test/toymain	hello.p
 uflex/test/cmain	hello.c
 uflex/test/timetst2	-p hello.icn
+parser/showdb	uniclass	lang

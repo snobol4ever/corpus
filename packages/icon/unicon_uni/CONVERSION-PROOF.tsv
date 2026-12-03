@@ -478,3 +478,4 @@ uflex/test/cmain.icn	same-code
 uflex/test/clex.icn	same-code
 uflex/test/timetst2.icn	same-code
 uflex/test/uniflex.icn	same-code
+parser/showdb.icn	same-code
