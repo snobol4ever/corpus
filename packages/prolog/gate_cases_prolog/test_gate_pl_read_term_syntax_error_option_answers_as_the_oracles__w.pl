@@ -1,3 +1,6 @@
+:- setup_call_cleanup(open('bad.txt', write, S), write(S, "foo(. \nok_term.\nbar)) .\nlast.\n"), close(S)).
+:- setup_call_cleanup(open('good.txt', write, S), write(S, "good(1).\n"), close(S)).
+:- setup_call_cleanup(open('eof.txt', write, S), write(S, "foo("), close(S)).
 :- initialization(main).
 w('bad.txt', syntax_error(error)).
 w('bad.txt', syntax_error(fail)).

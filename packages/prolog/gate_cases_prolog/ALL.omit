@@ -1,5 +1,4 @@
 test_gate_a_runtime_compiled_big_clause_costs_a_doubling_of_its_goals_about_twice_the_instructions__wrap: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_builder_mines_a_prolog_collection_by_swipl__beside: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_builder_mines_a_prolog_collection_by_swipl__differs: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_builder_mines_a_prolog_collection_by_swipl__quiet: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_frame_layout_retires_a_dead_graphs_record__wrap: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -19,8 +18,6 @@ test_gate_pl_a_file_that_consults_a_yall_loading_file_keeps_its_lambda_parameter
 test_gate_pl_a_file_that_consults_a_yall_loading_file_keeps_its_lambda_parameters_local_as_swipl__lam_yall: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_float_is_written_at_its_dialects_precision_xsb_15_gnu_17_swi_shortest__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_library_reaching_with_output_to_pulls_its_stream_sink_road__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_a_list_goal_consults_its_files_directly_and_through_call__g: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_a_list_goal_consults_its_files_directly_and_through_call__s: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_loaded_clause_creates_its_dynamic_predicate_and_a_dot_P_file_loads_as_named__ld: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_loaded_clause_creates_its_dynamic_predicate_and_a_dot_P_file_loads_as_named__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__b: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -29,11 +26,7 @@ test_gate_pl_a_module_qualified_assert_or_retract_of_a_loaded_modules_dynamic_pr
 test_gate_pl_a_module_qualified_assert_or_retract_of_a_loaded_modules_dynamic_predicate_reaches_the_modules_own_clauses_as_swipl__main: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_pipe_stream_has_a_position_as_swipl_and_phrase_from_file_reads_standard_input_through_it__rev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_run_time_clause_calling_a_predicate_created_by_assert_sees_every_clause__two: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_a_text_stream_reads_characters_not_bytes__orc: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_a_text_stream_reads_characters_not_bytes__rd: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_an_asserted_atom_survives_a_collection__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_an_xsb_file_loaded_at_run_time_reads_meta_predicate_module_import_dync_loading_attributes_and_table_tries_as_swipl__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_an_xsb_file_loaded_into_a_module_keeps_its_asserts_there_and_reads_its_if_branches_as_swipl__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_an_xsb_import_loads_the_module_beside_the_file_and_its_header_as_swipl__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_atom_name_survives_a_collect_mid_operation__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_backslash_c_layout_escape_agrees_with_the_oracle__bad: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -60,22 +53,17 @@ test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__once: oracle
 test_gate_pl_integer_division_floors_and_int64_overflow_promotes__wrap: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_library_main_argv_options_and_a_module_qualified_current_predicate_answer_as_swipl__g: helper -- the runner of test_gate_pl_library_main_argv_options_and_a_module_qualified_current_predicate_answer_as_swipl__w: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_meta_call_reaches_control_constructs__user: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_modules_that_import_each_other_load_once_as_swipl__main: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_multifile_initialization_runs_every_file__quiet: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_no_synthetic_main__bare: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_predicate_property_of_a_head_known_only_at_run_time_asks_the_registry__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_prelude_libs_cost__data: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_raising_directive_does_not_abort_the_load__initraise: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_read_term_syntax_error_option_answers_as_the_oracles__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_readutil_and_the_file_name_builtins_answer_as_swipl__terms: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_readutil_and_the_file_name_builtins_answer_as_swipl__w1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_set_stream_position_round_trips_and_refuses__terms: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_slash_on_two_integers_is_a_float_in_xsb_and_gnu_and_an_exact_integer_in_swi__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_source_path_switch__h: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_source_path_switch__m: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_source_path_switch__p: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__g: helper -- the runner of test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w1, test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w2: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
-test_gate_pl_stream_arg_errors_are_catchable__h: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_swi_a_clause_asserted_from_a_runtime_term_inside_a_plunit_unit_lands_in_the_unit_predicate_answers_as_swipl__wrap: helper -- the runner of test_gate_pl_swi_a_clause_asserted_from_a_runtime_term_inside_a_plunit_unit_lands_in_the_unit_predicate_answers_as_swipl__u: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_swi_an_unknown_procedure_called_from_a_plunit_unit_is_module_qualified_in_its_existence_error_answers_as_swipl__wrap: helper -- the runner of test_gate_pl_swi_an_unknown_procedure_called_from_a_plunit_unit_is_module_qualified_in_its_existence_error_answers_as_swipl__u: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_swi_an_unreachable_engine_is_reclaimed_after_a_collection_and_a_held_one_survives_as_swipl__ewc: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -91,7 +79,6 @@ test_gate_pl_the_integer_flags_answer_from_the_dialects_row_xsb_and_gnu_bounded_
 test_gate_pl_the_prelude_sees_every_clause_of_the_program__inc: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__m: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__main: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_utf16_and_utf32_text_streams_read_and_write__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_wall_us_arity1__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_writeq_brackets_a_declaration_atom_as_swipl_in_the_iso_default_and_as_gprolog_in_the_gnu_dialect__gnu: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_xsb_builtins_term_size_number_digits_is_acyclic_do_all_answer_as_xsb__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -102,7 +89,6 @@ test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle pr
 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__forever: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_cr: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_dat: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_norun: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_sib: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_silent: oracle produced EMPTY output -- refusing to mint a vacuous ref

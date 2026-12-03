@@ -1,3 +1,4 @@
+:- setup_call_cleanup(open('gen.txt', write, S), write(S, ":-(dynamic(/(d,1))).\nd(1).\n"), close(S)).
 :- initialization(main).
 main :- F = 'gen.txt', consult(F), dynamic(e/1), assertz(f(1)),
   ( predicate_property(d(_), dynamic) -> write(d_dynamic) ; write(d_not) ), nl,
