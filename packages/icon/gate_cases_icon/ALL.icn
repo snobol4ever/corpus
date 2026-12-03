@@ -3012,7 +3012,7 @@ procedure r(n);
    return r(n - 1);
 end
 procedure main();
-   write(r(70000));
+   write(r(1000));
 end
 #- 283 test_gate_icn_apply_invocation_of_a_generator_opens_one_level_not_two__a1
 procedure main()

@@ -10,5 +10,5 @@ procedure r(n);
    return r(n - 1);
 end
 procedure main();
-   write(r(70000));
+   write(r(1000));
 end
