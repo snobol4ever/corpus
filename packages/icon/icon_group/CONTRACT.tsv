@@ -1,3 +1,4 @@
 ipath	../ipl/procs	ximage and regexp of the Icon program library, which five of the programs link, semicolon-ready in the sibling ipl
 oracle	unicon	Unicon 13.3 is the one oracle of every Icon suite (the chairman 2026-12-01, answer-icon-which-oracle-grades-the-icon-suites-for-the-count)
 random_switch	--no-randomize	the chairman's step (c) of the NoRandomize ruling (2026-12-01, skill unicon R2): every entry of this package carries the switch, written into its compile_args cell by the builder (--contract-cells, row icon-every-unicon-cut-entry-runs-under-no-randomize-and-the-harness-admits-the-switch)
+unmarked_compile_args	--dialect=unicon	the one-oracle ruling (skill unicon R1, CTO-473): an unmarked program of this package is graded in the Unicon state, as unicon 13.3 compiles it (the recut of 2026-12-02)
