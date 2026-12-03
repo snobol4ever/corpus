@@ -1,0 +1,11 @@
+record logstruct record constructor logstruct 3
+procedure logger_new procedure logger_new 1
+procedure logger_close procedure logger_close 1
+procedure log_level procedure log_level 2
+procedure log_add procedure log_add 3
+procedure log_unknown procedure log_unknown 2
+procedure log_fatal procedure log_fatal 2
+procedure log_error procedure log_error 2
+procedure log_warn procedure log_warn 2
+procedure log_info procedure log_info 2
+procedure log_debug procedure log_debug 2

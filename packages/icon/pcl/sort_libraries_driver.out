@@ -1,0 +1,11 @@
+procedure list_is_sorted procedure list_is_sorted 2
+procedure list_sort procedure list_sort 2
+procedure list_merge procedure list_merge 3
+procedure list_delete_neighbour_dups procedure list_delete_neighbour_dups 2
+procedure list_find_median procedure list_find_median 4
+procedure list_select procedure list_select 3
+procedure list_separate procedure list_separate 3
+procedure list_binary_search procedure list_binary_search 6
+procedure list_merge_sort procedure list_merge_sort 4
+procedure list_merge_inplace procedure list_merge_inplace 5
+procedure list_default_mean procedure list_default_mean 2
