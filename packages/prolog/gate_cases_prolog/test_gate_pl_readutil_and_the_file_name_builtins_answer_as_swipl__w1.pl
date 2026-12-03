@@ -1,3 +1,5 @@
+:- setup_call_cleanup(open('ru.txt', write, S), write(S, "line one\nline two\r\n\nlast"), close(S)).
+:- setup_call_cleanup(open('terms.pl', write, S), write(S, "a(1).\nb(\"x\").\n"), close(S)).
 :- use_module(library(readutil)).
 :- initialization(main).
 main :- open('ru.txt', read, S), read_line_to_codes(S, L1), read_line_to_string(S, L2), read_line_to_codes(S, L3, T3), T3 = [], read_line_to_string(S, L4), read_line_to_string(S, L5), read_line_to_codes(S, L6), close(S),

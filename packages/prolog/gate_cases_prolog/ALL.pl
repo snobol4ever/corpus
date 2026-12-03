@@ -4498,3 +4498,786 @@ test(wrong, [error(type_error(atom, foo))]) :- atom_length(abc, foo).
 
 main :- run_tests.
 :- initialization(main).
+%-------------- 357 test_gate_builder_mines_a_prolog_collection_by_swipl__beside
+:- setup_call_cleanup(open('beside.txt', write, S), write(S, "a_term_beside.\n"), close(S)).
+:- initialization(main, main).
+main :- open('beside.txt', read, S), read_term(S, X, []), close(S), write(X), nl.
+%---------------- 358 test_gate_pl_a_text_stream_reads_characters_not_bytes__orc
+:- setup_call_cleanup(open('plain.txt', write, S, [type(binary)]), maplist(put_byte(S), [97,195,169,98,10]), close(S)).
+:- setup_call_cleanup(open('bom.txt', write, S, [type(binary)]), maplist(put_byte(S), [239,187,191,104,105,10]), close(S)).
+:- initialization(main, main).
+rd(S,L) :- get_char(S,C), ( C == end_of_file -> L=[] ; L=[C|T], rd(S,T) ).
+main :- open('plain.txt', read, S, []), rd(S,L), close(S), length(L,N),
+	open('bom.txt', read, S4, []), get_char(S4,B1), close(S4), format("chars=~w bom_first=~q~n",[N,B1]).
+%----------------- 359 test_gate_pl_a_text_stream_reads_characters_not_bytes__rd
+:- setup_call_cleanup(open('plain.txt', write, S, [type(binary)]), maplist(put_byte(S), [97,195,169,98,10]), close(S)).
+:- setup_call_cleanup(open('bom.txt', write, S, [type(binary)]), maplist(put_byte(S), [239,187,191,104,105,10]), close(S)).
+:- initialization(main).
+rd(S,L) :- get_char(S,C), ( C == end_of_file -> L=[] ; L=[C|T], rd(S,T) ).
+main :- open('plain.txt', read, S, []), rd(S,L), close(S), length(L,N), write(text_chars(N)), nl,
+	open('plain.txt', read, S2, []), get_char(S2,_), peek_char(S2,P), get_char(S2,G), close(S2),
+	( P == G -> write(peek_agrees_with_get) ; write(peek_disagrees(P,G)) ), nl,
+	open('plain.txt', read, S3, []), get_char(S3,_), get_code(S3,C3), close(S3), write(second_code(C3)), nl,
+	open('bom.txt', read, S4, []), get_char(S4,B1), close(S4), write(bom_skipped_first(B1)), nl,
+	open('bom.txt', read, S5, [bom(false)]), get_code(S5,B2), close(S5), write(bom_kept_code(B2)), nl,
+	open('plain.txt', read, S6, [type(binary)]), get_byte(S6,Y1), get_byte(S6,Y2), close(S6),
+	write(binary_bytes(Y1,Y2)), nl, halt.
+%- 360 test_gate_pl_predicate_property_of_a_head_known_only_at_run_time_asks_the_registry__w
+:- setup_call_cleanup(open('gen.txt', write, S), write(S, ":-(dynamic(/(d,1))).\nd(1).\n"), close(S)).
+:- initialization(main).
+main :- F = 'gen.txt', consult(F), dynamic(e/1), assertz(f(1)),
+  ( predicate_property(d(_), dynamic) -> write(d_dynamic) ; write(d_not) ), nl,
+  ( predicate_property(e(_), dynamic) -> write(e_dynamic) ; write(e_not) ), nl,
+  ( predicate_property(f(_), dynamic) -> write(f_dynamic) ; write(f_not) ), nl,
+  ( predicate_property(d(_), defined) -> write(d_defined) ; write(d_undefined) ), nl,
+  ( predicate_property(g(_), dynamic) -> write(g_dynamic) ; write(g_not) ), nl.
+%------ 361 test_gate_pl_read_term_syntax_error_option_answers_as_the_oracles__w
+:- setup_call_cleanup(open('bad.txt', write, S), write(S, "foo(. \nok_term.\nbar)) .\nlast.\n"), close(S)).
+:- setup_call_cleanup(open('good.txt', write, S), write(S, "good(1).\n"), close(S)).
+:- setup_call_cleanup(open('eof.txt', write, S), write(S, "foo("), close(S)).
+:- initialization(main).
+w('bad.txt', syntax_error(error)).
+w('bad.txt', syntax_error(fail)).
+w('bad.txt', syntax_error(warning)).
+w('bad.txt', syntax_error(quiet)).
+w('bad.txt', syntax_error(_)).
+w('bad.txt', variable_names(_)).
+w('good.txt', syntax_error(fail)).
+w('eof.txt', syntax_error(fail)).
+w('eof.txt', syntax_error(error)).
+w('bad.txt', syntax_errors(error)).
+w('bad.txt', syntax_errors(fail)).
+w('bad.txt', syntax_errors(quiet)).
+w('bad.txt', syntax_errors(dec10)).
+w('good.txt', syntax_errors(dec10)).
+w('eof.txt', syntax_errors(dec10)).
+w('eof.txt', syntax_errors(fail)).
+main :- w(F, O), open(F, read, R), r1(R, O), r2(R), close(R), write('--'), nl, fail.
+main.
+r1(R, O) :- catch((read_term(R, T, [O]) -> (write('T:'), writeq(T)) ; write('F')), E, cls(E)), nl.
+r2(R) :- catch((read_term(R, T, []), write('T:'), writeq(T)), E, cls(E)), nl.
+cls(error(syntax_error(_), _)) :- !, write('E').
+cls(error(domain_error(read_option, _), _)) :- !, write('D').
+cls(error(instantiation_error, _)) :- !, write('I').
+cls(E) :- write(other(E)).
+%------ 362 test_gate_pl_readutil_and_the_file_name_builtins_answer_as_swipl__w1
+:- setup_call_cleanup(open('ru.txt', write, S), write(S, "line one\nline two\r\n\nlast"), close(S)).
+:- setup_call_cleanup(open('terms.pl', write, S), write(S, "a(1).\nb(\"x\").\n"), close(S)).
+:- use_module(library(readutil)).
+:- initialization(main).
+main :- open('ru.txt', read, S), read_line_to_codes(S, L1), read_line_to_string(S, L2), read_line_to_codes(S, L3, T3), T3 = [], read_line_to_string(S, L4), read_line_to_string(S, L5), read_line_to_codes(S, L6), close(S),
+    atom_codes(A1, L1), writeq([A1, L2, L3, L4, L5, L6]), nl,
+    read_file_to_codes('ru.txt', C, []), length(C, N), writeq(N), nl, read_file_to_codes('ru.txt', C2, [tail(Tl)]), Tl = [0'z], last(C2, X), writeq(X), nl,
+    read_file_to_string('ru.txt', Str, []), string_length(Str, SL), writeq(SL), nl, read_file_to_terms('terms.pl', Ts, []), writeq(Ts), nl,
+    open('ru.txt', read, S2), read_stream_to_codes(S2, C3), close(S2), length(C3, N3), writeq(N3), nl,
+    catch(read_file_to_codes(nosuch, _, []), error(E, _), (writeq(E), nl)).
+%--------------------------- 363 test_gate_pl_stream_arg_errors_are_catchable__h
+:- initialization(main).
+main :- open('h.txt', write, S), write(S, hi), nl(S), close(S),
+        open('h.txt', read, R), get_char(R, C), close(R), write(handle_ok(C)), nl, halt.
+%--------------- 364 test_gate_pl_utf16_and_utf32_text_streams_read_and_write__w
+:- initialization(main).
+main :- open('w.bin', write, S, [encoding('utf16be'), bom(true)]), writeq(S, f('Γειά', '🀙x')), write(S, '.'), nl(S), close(S),
+    open('w.bin', read, R, []), stream_property(R, encoding(E2)), read_term(R, T, []), close(R), writeq(E2-T), nl.
+%-- 365 test_gate_pl_a_list_goal_consults_its_files_directly_and_through_call__g
+:- initialization(main).
+t(G) :- copy_term(G, C), catch(findall(C, C, L), E, true), ( var(E) -> R = L ; E = error(F, _) -> R = error(F) ; R = ball(E) ), \+ \+ ( numbervars(G-R, 0, _), writeq(G), write(' => '), writeq(R), nl ).
+main :- open('lq.pl', write, S), write(S, 'lq(7).'), nl(S), close(S), ['lq.pl'], lq(X), write(X), nl,
+  t((['lq.pl'], lq(_))), t([lq]), t([nosuch]), G = ['lq.pl'], t((call(G), lq(_))).
+%-- 366 test_gate_pl_a_list_goal_consults_its_files_directly_and_through_call__s
+:- use_module(library(lists)).
+:- initialization(main).
+t(G) :- copy_term(G, C), catch(findall(C, C, L), E, true), ( var(E) -> R = L ; E = error(F, _) -> R = error(F) ; R = ball(E) ), \+ \+ ( numbervars(G-R, 0, _), writeq(G), write(' => '), writeq(R), nl ).
+main :- open('lq.pl', write, S), write(S, 'lq(7).'), nl(S), close(S), open('lr.pl', write, S2), write(S2, 'lr(8).'), nl(S2), close(S2),
+  ['lq.pl'], lq(X), write(X), nl, G = ['lr.pl'], t((call(G), lr(_))), t([nosuch]).
+%- 367 test_gate_pl_an_xsb_file_loaded_at_run_time_reads_meta_predicate_module_import_dync_loading_attributes_and_table_tries_as_swipl__w
+:- setup_call_cleanup(open('at.P', write, S), write(S, ":- import put_attr/3, get_attr/3 from machine.\na1(V) :- put_attr(X, ct, v(a)), get_attr(X, ct, V).\n"), close(S)).
+:- setup_call_cleanup(open('mp.P', write, S), write(S, ":- export pa/2.\n:- import append/3 from basics.\n:- meta_predicate pa(2, +).\npa(M:Nt, _S) :- Nt =.. Tl, append(Tl, [0,3], Ntl), C =.. Ntl, call(M:C).\n"), close(S)).
+:- setup_call_cleanup(open('mc.P', write, S), write(S, ":- import pa/2 from mp.\ns(x, 0, 3).\nt(X) :- pa(s(X), foo).\n"), close(S)).
+:- setup_call_cleanup(open('hm.P', write, S), write(S, ":- export mp1/1.\nmp1(Y) :- arc(1, Y).\n"), close(S)).
+:- setup_call_cleanup(open('im.P', write, S), write(S, "arc(1,2).\narc(1,3).\n:- import mp1/1 from hm.\n:- prolog_load_context(module, M), hm:import(M:arc/2).\nw3(Y) :- mp1(Y).\n"), close(S)).
+:- setup_call_cleanup(open('factsP', write, S), write(S, "node(a).\nnode(b).\n"), close(S)).
+:- setup_call_cleanup(open('dl.P', write, S), write(S, ":- import ensure_dync_loaded/1 from consult.\n:- ensure_dync_loaded('factsP').\nn(X) :- node(X).\n"), close(S)).
+:- setup_call_cleanup(open('ab.P', write, S), write(S, ":- import abolish_module_tables/1 from tables.\n:- table tp/1.\ntp(1).\ntp(2).\nc1(B-A) :- context_module(M), tp(_), findall(x, current_table(M:tp(_), _), L0), length(L0, B), abolish_module_tables(M), findall(x, current_table(M:tp(_), _), L1), length(L1, A).\n"), close(S)).
+:- setup_call_cleanup(open('lt.P', write, S), write(S, ":- table lp(_, lattice(gt(_,_,_))).\nlp(a,1).\nlp(a,3).\nlp(a,2).\ngt(X,Y,Z) :- ( X > Y -> Z = X ; Z = Y ).\n"), close(S)).
+:- use_module(library(lists)).
+:- table tt/1.
+tt(1).
+tt(2).
+:- initialization(main).
+in(M, G) :- M:G.
+main :- load_files(m1:'at.P', [dialect(xsb)]), in(m1, a1(V1)), write(V1), nl,
+        load_files(m2:'mc.P', [dialect(xsb)]), in(m2, t(V2)), write(V2), nl,
+        load_files(m3:'im.P', [dialect(xsb)]), findall(Y, in(m3, w3(Y)), L3), msort(L3, S3), write(S3), nl,
+        load_files(m4:'dl.P', [dialect(xsb)]), findall(N, in(m4, n(N)), L4), msort(L4, S4), write(S4), nl,
+        load_files(m6:'lt.P', [dialect(xsb)]), findall(R7, in(m6, lp(a, R7)), L7), write(L7), nl,
+        load_files(m5:'ab.P', [dialect(xsb)]), in(m5, c1(C6)), write(C6), nl,
+        tt(_), '$tbl_trienode'(R),
+        findall(A, ( current_table(M5:V5, T), subsumes_term(user:tt(_), M5:V5), '$tbl_table_status'(T, _, user:A, Sk), trie_gen(T, Sk, R) ), L5), msort(L5, S5), write(S5), nl,
+        halt.
+%- 368 test_gate_pl_an_xsb_file_loaded_into_a_module_keeps_its_asserts_there_and_reads_its_if_branches_as_swipl__w
+:- setup_call_cleanup(open('drv.P', write, S), write(S, ":- if(current_prolog_flag(version_data, swi(_,_,_,_))).\nwhich(swi).\n:- else.\nwhich(other).\n:- endif.\nld([]).\nld([T|Ts]) :- assert(T), ld(Ts).\ndrop(T) :- retract(T).\nq(X) :- p(X).\nfx(B, E) :- file_name_extension(B, E, 'a/b.P').\nmk :- assert(r(1)), assert((s(X) :- r(X))).\n:- table t/1.\nt(1).\nt(2).\nres(G, R) :- get_residual(G, R).\nrc(L) :- findall(R, get_returns_for_call(t(_), R), L0), msort(L0, L).\n:- table u/1.\n:- dynamic u/1.\nua :- assert(u(a)), assert(u(b)).\n"), close(S)).
+:- setup_call_cleanup(open('a.P', write, S), write(S, ":- include('drv').\n"), close(S)).
+:- setup_call_cleanup(open('b.P', write, S), write(S, ":- include('drv').\n"), close(S)).
+:- use_module(library(lists)).
+:- initialization(main).
+in(M, G) :- M:G.
+main :- load_files(m1:'a.P', [dialect(xsb)]), load_files(m2:'b.P', [dialect(xsb)]),
+        findall(W, in(m1, which(W)), Ws), write(Ws), nl,
+        current_prolog_flag(dialect, D), current_prolog_flag(version_data, V), functor(V, VN, VA), write(D-VN/VA), nl,
+        in(m1, ld([p(1), p(2)])), in(m2, ld([p(3)])),
+        findall(X, in(m1, q(X)), L1), write(L1), nl,
+        findall(X, in(m2, q(X)), L2), write(L2), nl,
+        in(m1, drop(p(1))), findall(X, in(m1, q(X)), L3), write(L3), nl,
+        findall(X, in(m2, q(X)), L4), write(L4), nl,
+        in(m2, fx(B, E)), write(B-E), nl,
+        ( catch(p(_), error(existence_error(_, _), _), fail) -> write(user_p) ; write(no_user_p) ), nl,
+        in(m1, mk), findall(X, in(m1, s(X)), L5), write(L5), nl,
+        ( catch(r(_), error(existence_error(_, _), _), fail) -> write(user_r) ; write(no_user_r) ), nl,
+        ( in(m1, t(_)), fail ; true ), findall(X-R, in(m1, res(t(X), R)), L6), msort(L6, L7), write(L7), nl,
+        in(m1, rc(L8)), write(L8), nl,
+        in(m1, ua), ( in(m1, u(_)), fail ; true ), findall(X-R, in(m1, res(u(X), R)), L9), msort(L9, L10), write(L10), nl,
+        halt.
+%------ 369 test_gate_pl_modules_that_import_each_other_load_once_as_swipl__main
+:- setup_call_cleanup(open('a.pl', write, S), write(S, ":- module(a, [a_says/0]).\n:- use_module(b, [b_says/0]).\n:- use_module(c, [c_says/0]).\n:- initialization((write(loaded_a), nl)).\na_says :- write(a_says), nl.\n"), close(S)).
+:- setup_call_cleanup(open('b.pl', write, S), write(S, ":- module(b, [b_says/0]).\n:- use_module(a, [a_says/0]).\n:- use_module(c, [c_says/0]).\n:- initialization((write(loaded_b), nl)).\nb_says :- write(b_says), nl.\n"), close(S)).
+:- setup_call_cleanup(open('c.pl', write, S), write(S, ":- module(c, [c_says/0]).\n:- use_module(a, [a_says/0]).\n:- use_module(b, [b_says/0]).\n:- initialization((write(loaded_c), nl)).\nc_says :- write(c_says), nl.\n"), close(S)).
+:- use_module(a).
+:- initialization(main, main).
+main :- a_says, b:b_says, c:c_says.
+%- 370 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_dat
+:- (exists_directory(data) -> true ; make_directory(data)).
+:- setup_call_cleanup(open('data/d.txt', write, S), write(S, "from_data.\n"), close(S)).
+:- initialization((see('data/d.txt'), read(X), seen, write(X), nl)).
+%- 371 test_gate_pl_a_file_that_consults_a_yall_loading_file_keeps_its_lambda_parameters_local_as_swipl__main_yall
+:- setup_call_cleanup(open('lam_yall.pl', write, S), write(S, ":- use_module(library(yall)).\n:- use_module(library(apply)).\n"), close(S)).
+:- ensure_loaded(lam_yall).
+q(Es, Out) :- Es = [a,b], foldl([X,Es,Es1]>>(Es1 is Es+X), [1,2,3], 0, Out).
+r(Es, Out) :- Es = [a,b], maplist({Es}/[X,Y]>>(Y = Es-X), [1,2], Out).
+:- initialization((catch((q(_, O) -> R = yes(O) ; R = no), Ex, R = ex(Ex)), writeq(q(R)), nl)).
+:- initialization((catch((r(_, O) -> R = yes(O) ; R = no), Ex, R = ex(Ex)), writeq(r(R)), nl)).
+%- 372 test_gate_pl_a_file_that_consults_a_yall_loading_file_keeps_its_lambda_parameters_local_as_swipl__main_plain
+:- setup_call_cleanup(open('lam_plain.pl', write, S), write(S, ":- use_module(library(apply)).\n"), close(S)).
+:- ensure_loaded(lam_plain).
+q(Es, Out) :- Es = [a,b], foldl([X,Es,Es1]>>(Es1 is Es+X), [1,2,3], 0, Out).
+r(Es, Out) :- Es = [a,b], maplist({Es}/[X,Y]>>(Y = Es-X), [1,2], Out).
+:- initialization((catch((q(_, O) -> R = yes(O) ; R = no), Ex, R = ex(Ex)), writeq(q(R)), nl)).
+:- initialization((catch((r(_, O) -> R = yes(O) ; R = no), Ex, R = ex(Ex)), writeq(r(R)), nl)).
+%- 373 test_gate_pl_a_clause_body_variable_reads_as_call_and_gnu_open_close_consult_check_their_arguments__main_s
+:- use_module(library(lists)).
+:- initialization(main).
+t(G) :- copy_term(G, C), catch(findall(C, C, L), E, true), ( var(E) -> R = L ; E = error(F, _) -> R = error(F) ; R = ball(E) ), \+ \+ ( numbervars(R, 0, _), writeq(R), nl ).
+:- dynamic(h/1).
+h0 :- assertz((h(Y) :- Y)), assertz((h(Z) :- (Z *-> true ; Z))), assertz((h(W) :- findall(x, W, _), call(W), \+ (W, true))), assertz((h(V) :- (V -> V ; true), V)).
+main :- h0, t(clause(h(foo), _)), t(retract((h(Q) :- call(Q)))), t(clause(h(_), _)), t(open('probe.txt', write, _, [alias(_)])), t(close(user_output, [force(_)])).
+%----------- 374 test_gate_pl_the_prelude_sees_every_clause_of_the_program__main
+:- setup_call_cleanup(open('inc.pl', write, S), write(S, "q1 :- member(X, [a,b]), write(X), nl, fail.\nq1.\n"), close(S)).
+:- initialization(main).
+:- include(inc).
+filler(1).
+filler(2).
+filler(3).
+filler(4).
+filler(5).
+filler(6).
+filler(7).
+filler(8).
+filler(9).
+filler(10).
+filler(11).
+filler(12).
+filler(13).
+filler(14).
+filler(15).
+filler(16).
+filler(17).
+filler(18).
+filler(19).
+filler(20).
+filler(21).
+filler(22).
+filler(23).
+filler(24).
+filler(25).
+filler(26).
+filler(27).
+filler(28).
+filler(29).
+filler(30).
+filler(31).
+filler(32).
+filler(33).
+filler(34).
+filler(35).
+filler(36).
+filler(37).
+filler(38).
+filler(39).
+filler(40).
+filler(41).
+filler(42).
+filler(43).
+filler(44).
+filler(45).
+filler(46).
+filler(47).
+filler(48).
+filler(49).
+filler(50).
+filler(51).
+filler(52).
+filler(53).
+filler(54).
+filler(55).
+filler(56).
+filler(57).
+filler(58).
+filler(59).
+filler(60).
+filler(61).
+filler(62).
+filler(63).
+filler(64).
+filler(65).
+filler(66).
+filler(67).
+filler(68).
+filler(69).
+filler(70).
+filler(71).
+filler(72).
+filler(73).
+filler(74).
+filler(75).
+filler(76).
+filler(77).
+filler(78).
+filler(79).
+filler(80).
+filler(81).
+filler(82).
+filler(83).
+filler(84).
+filler(85).
+filler(86).
+filler(87).
+filler(88).
+filler(89).
+filler(90).
+filler(91).
+filler(92).
+filler(93).
+filler(94).
+filler(95).
+filler(96).
+filler(97).
+filler(98).
+filler(99).
+filler(100).
+filler(101).
+filler(102).
+filler(103).
+filler(104).
+filler(105).
+filler(106).
+filler(107).
+filler(108).
+filler(109).
+filler(110).
+filler(111).
+filler(112).
+filler(113).
+filler(114).
+filler(115).
+filler(116).
+filler(117).
+filler(118).
+filler(119).
+filler(120).
+filler(121).
+filler(122).
+filler(123).
+filler(124).
+filler(125).
+filler(126).
+filler(127).
+filler(128).
+filler(129).
+filler(130).
+filler(131).
+filler(132).
+filler(133).
+filler(134).
+filler(135).
+filler(136).
+filler(137).
+filler(138).
+filler(139).
+filler(140).
+filler(141).
+filler(142).
+filler(143).
+filler(144).
+filler(145).
+filler(146).
+filler(147).
+filler(148).
+filler(149).
+filler(150).
+filler(151).
+filler(152).
+filler(153).
+filler(154).
+filler(155).
+filler(156).
+filler(157).
+filler(158).
+filler(159).
+filler(160).
+filler(161).
+filler(162).
+filler(163).
+filler(164).
+filler(165).
+filler(166).
+filler(167).
+filler(168).
+filler(169).
+filler(170).
+filler(171).
+filler(172).
+filler(173).
+filler(174).
+filler(175).
+filler(176).
+filler(177).
+filler(178).
+filler(179).
+filler(180).
+filler(181).
+filler(182).
+filler(183).
+filler(184).
+filler(185).
+filler(186).
+filler(187).
+filler(188).
+filler(189).
+filler(190).
+filler(191).
+filler(192).
+filler(193).
+filler(194).
+filler(195).
+filler(196).
+filler(197).
+filler(198).
+filler(199).
+filler(200).
+filler(201).
+filler(202).
+filler(203).
+filler(204).
+filler(205).
+filler(206).
+filler(207).
+filler(208).
+filler(209).
+filler(210).
+filler(211).
+filler(212).
+filler(213).
+filler(214).
+filler(215).
+filler(216).
+filler(217).
+filler(218).
+filler(219).
+filler(220).
+filler(221).
+filler(222).
+filler(223).
+filler(224).
+filler(225).
+filler(226).
+filler(227).
+filler(228).
+filler(229).
+filler(230).
+filler(231).
+filler(232).
+filler(233).
+filler(234).
+filler(235).
+filler(236).
+filler(237).
+filler(238).
+filler(239).
+filler(240).
+filler(241).
+filler(242).
+filler(243).
+filler(244).
+filler(245).
+filler(246).
+filler(247).
+filler(248).
+filler(249).
+filler(250).
+filler(251).
+filler(252).
+filler(253).
+filler(254).
+filler(255).
+filler(256).
+filler(257).
+filler(258).
+filler(259).
+filler(260).
+filler(261).
+filler(262).
+filler(263).
+filler(264).
+filler(265).
+filler(266).
+filler(267).
+filler(268).
+filler(269).
+filler(270).
+filler(271).
+filler(272).
+filler(273).
+filler(274).
+filler(275).
+filler(276).
+filler(277).
+filler(278).
+filler(279).
+filler(280).
+filler(281).
+filler(282).
+filler(283).
+filler(284).
+filler(285).
+filler(286).
+filler(287).
+filler(288).
+filler(289).
+filler(290).
+filler(291).
+filler(292).
+filler(293).
+filler(294).
+filler(295).
+filler(296).
+filler(297).
+filler(298).
+filler(299).
+filler(300).
+filler(301).
+filler(302).
+filler(303).
+filler(304).
+filler(305).
+filler(306).
+filler(307).
+filler(308).
+filler(309).
+filler(310).
+filler(311).
+filler(312).
+filler(313).
+filler(314).
+filler(315).
+filler(316).
+filler(317).
+filler(318).
+filler(319).
+filler(320).
+filler(321).
+filler(322).
+filler(323).
+filler(324).
+filler(325).
+filler(326).
+filler(327).
+filler(328).
+filler(329).
+filler(330).
+filler(331).
+filler(332).
+filler(333).
+filler(334).
+filler(335).
+filler(336).
+filler(337).
+filler(338).
+filler(339).
+filler(340).
+filler(341).
+filler(342).
+filler(343).
+filler(344).
+filler(345).
+filler(346).
+filler(347).
+filler(348).
+filler(349).
+filler(350).
+filler(351).
+filler(352).
+filler(353).
+filler(354).
+filler(355).
+filler(356).
+filler(357).
+filler(358).
+filler(359).
+filler(360).
+filler(361).
+filler(362).
+filler(363).
+filler(364).
+filler(365).
+filler(366).
+filler(367).
+filler(368).
+filler(369).
+filler(370).
+filler(371).
+filler(372).
+filler(373).
+filler(374).
+filler(375).
+filler(376).
+filler(377).
+filler(378).
+filler(379).
+filler(380).
+filler(381).
+filler(382).
+filler(383).
+filler(384).
+filler(385).
+filler(386).
+filler(387).
+filler(388).
+filler(389).
+filler(390).
+filler(391).
+filler(392).
+filler(393).
+filler(394).
+filler(395).
+filler(396).
+filler(397).
+filler(398).
+filler(399).
+filler(400).
+filler(401).
+filler(402).
+filler(403).
+filler(404).
+filler(405).
+filler(406).
+filler(407).
+filler(408).
+filler(409).
+filler(410).
+filler(411).
+filler(412).
+filler(413).
+filler(414).
+filler(415).
+filler(416).
+filler(417).
+filler(418).
+filler(419).
+filler(420).
+filler(421).
+filler(422).
+filler(423).
+filler(424).
+filler(425).
+filler(426).
+filler(427).
+filler(428).
+filler(429).
+filler(430).
+filler(431).
+filler(432).
+filler(433).
+filler(434).
+filler(435).
+filler(436).
+filler(437).
+filler(438).
+filler(439).
+filler(440).
+filler(441).
+filler(442).
+filler(443).
+filler(444).
+filler(445).
+filler(446).
+filler(447).
+filler(448).
+filler(449).
+filler(450).
+filler(451).
+filler(452).
+filler(453).
+filler(454).
+filler(455).
+filler(456).
+filler(457).
+filler(458).
+filler(459).
+filler(460).
+filler(461).
+filler(462).
+filler(463).
+filler(464).
+filler(465).
+filler(466).
+filler(467).
+filler(468).
+filler(469).
+filler(470).
+filler(471).
+filler(472).
+filler(473).
+filler(474).
+filler(475).
+filler(476).
+filler(477).
+filler(478).
+filler(479).
+filler(480).
+filler(481).
+filler(482).
+filler(483).
+filler(484).
+filler(485).
+filler(486).
+filler(487).
+filler(488).
+filler(489).
+filler(490).
+filler(491).
+filler(492).
+filler(493).
+filler(494).
+filler(495).
+filler(496).
+filler(497).
+filler(498).
+filler(499).
+filler(500).
+filler(501).
+filler(502).
+filler(503).
+filler(504).
+filler(505).
+filler(506).
+filler(507).
+filler(508).
+filler(509).
+filler(510).
+filler(511).
+filler(512).
+filler(513).
+filler(514).
+filler(515).
+filler(516).
+filler(517).
+filler(518).
+filler(519).
+filler(520).
+filler(521).
+filler(522).
+filler(523).
+filler(524).
+filler(525).
+filler(526).
+filler(527).
+filler(528).
+filler(529).
+filler(530).
+filler(531).
+filler(532).
+filler(533).
+filler(534).
+filler(535).
+filler(536).
+filler(537).
+filler(538).
+filler(539).
+filler(540).
+filler(541).
+filler(542).
+filler(543).
+filler(544).
+filler(545).
+filler(546).
+filler(547).
+filler(548).
+filler(549).
+filler(550).
+filler(551).
+filler(552).
+filler(553).
+filler(554).
+filler(555).
+filler(556).
+filler(557).
+filler(558).
+filler(559).
+filler(560).
+filler(561).
+filler(562).
+filler(563).
+filler(564).
+filler(565).
+filler(566).
+filler(567).
+filler(568).
+filler(569).
+filler(570).
+filler(571).
+filler(572).
+filler(573).
+filler(574).
+filler(575).
+filler(576).
+filler(577).
+filler(578).
+filler(579).
+filler(580).
+filler(581).
+filler(582).
+filler(583).
+filler(584).
+filler(585).
+filler(586).
+filler(587).
+filler(588).
+filler(589).
+filler(590).
+filler(591).
+filler(592).
+filler(593).
+filler(594).
+filler(595).
+filler(596).
+filler(597).
+filler(598).
+filler(599).
+filler(600).
+reverse(X, mine(X)).
+main :- q1, findall(R, reverse([a,b], R), L), write(L), nl, ( last([x,y,z], E) -> write(E) ; write(none) ), nl, halt.
+%--------------- 375 test_gate_pl_multifile_initialization_runs_every_file__main
+:- setup_call_cleanup(open('quiet.pl', write, S), write(S, "helper(X) :- X = 1.\n"), close(S)).
+:- setup_call_cleanup(open('one.pl', write, S), write(S, "one :- write(one_ran), nl.\n:- initialization(one).\n"), close(S)).
+:- setup_call_cleanup(open('two.pl', write, S), write(S, "two :- write(two_ran), nl.\n:- initialization(two).\n"), close(S)).
+:- consult([quiet, one, two]).

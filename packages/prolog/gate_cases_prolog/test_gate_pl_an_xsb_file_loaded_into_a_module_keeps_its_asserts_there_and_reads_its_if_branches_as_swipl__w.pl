@@ -1,3 +1,6 @@
+:- setup_call_cleanup(open('drv.P', write, S), write(S, ":- if(current_prolog_flag(version_data, swi(_,_,_,_))).\nwhich(swi).\n:- else.\nwhich(other).\n:- endif.\nld([]).\nld([T|Ts]) :- assert(T), ld(Ts).\ndrop(T) :- retract(T).\nq(X) :- p(X).\nfx(B, E) :- file_name_extension(B, E, 'a/b.P').\nmk :- assert(r(1)), assert((s(X) :- r(X))).\n:- table t/1.\nt(1).\nt(2).\nres(G, R) :- get_residual(G, R).\nrc(L) :- findall(R, get_returns_for_call(t(_), R), L0), msort(L0, L).\n:- table u/1.\n:- dynamic u/1.\nua :- assert(u(a)), assert(u(b)).\n"), close(S)).
+:- setup_call_cleanup(open('a.P', write, S), write(S, ":- include('drv').\n"), close(S)).
+:- setup_call_cleanup(open('b.P', write, S), write(S, ":- include('drv').\n"), close(S)).
 :- use_module(library(lists)).
 :- initialization(main).
 in(M, G) :- M:G.
