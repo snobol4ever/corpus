@@ -1,0 +1,13 @@
+#  xformimg_driver.icn -- the grading vehicle for gprocs/xformimg.icn: wreflect, wrotate and wcatenate of a small painted window, a pixel read of each result.
+link wopen
+link xformimg
+procedure main()
+   local w1, w2;
+   w1 := WOpen("size=20,10") | stop("no window");
+   Fg("red");
+   FillRectangle(w1, 0, 0, 5, 10);
+   write("reflect: ", Pixel(wreflect(w1, "v"), 2, 2, 1, 1) | "none");
+   write("rotate: ", Pixel(wrotate(w1, "90"), 2, 2, 1, 1) | "none");
+   w2 := WOpen("size=20,10") | stop("no window");
+   write("catenate: ", Pixel(wcatenate(w1, w2, "h"), 2, 2, 1, 1) | "none");
+end

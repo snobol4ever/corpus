@@ -1,0 +1,11 @@
+#  imgcolor_driver.icn -- the grading vehicle for gprocs/imgcolor.icn: imgcolor() of a small window, a pixel read inside and outside.
+link wopen
+link imgcolor
+procedure main()
+   WOpen("size=40,30") | stop("no window");
+   Fg("red");
+   FillRectangle(&window, 0, 0, 40, 30);
+   imgcolor(&window, 5, 5, 10, 10);
+   write("inside: ", Pixel(&window, 7, 7, 1, 1));
+   write("outside: ", Pixel(&window, 30, 25, 1, 1));
+end

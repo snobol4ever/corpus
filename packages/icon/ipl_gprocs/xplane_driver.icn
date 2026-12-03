@@ -1,0 +1,7 @@
+#  xplane_driver.icn -- the grading vehicle for gprocs/xplane.icn, the compatibility file that links bitplane: its AlcPlane reached through it.
+link xplane
+link wopen
+procedure main()
+   WOpen("size=30,20") | stop("no window");
+   write("plane: ", AlcPlane(&window, 1) | "none");
+end

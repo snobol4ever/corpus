@@ -1,0 +1,11 @@
+#  bitplane_driver.icn -- the grading vehicle for gprocs/bitplane.icn: AlcPlane, FrontPlane and BackPlane on a small window, the planes' results written.
+link wopen
+link bitplane
+procedure main()
+   local bp;
+   WOpen("size=30,20") | stop("no window");
+   bp := AlcPlane(&window, 1) | stop("no plane");
+   write("plane: ", bp);
+   write("front: ", FrontPlane(&window, bp, "red") | "none");
+   write("back: ", BackPlane(&window, bp, "blue") | "none");
+end

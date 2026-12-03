@@ -1,0 +1,9 @@
+#  drawcolr_driver.icn -- the grading vehicle for gprocs/drawcolr.icn: draw_colors() of a colour list on a window, a pixel read in each band.
+link wopen
+link drawcolr
+procedure main()
+   WOpen("size=90,20") | stop("no window");
+   draw_colors(["red", "green", "blue"]);
+   write("band1: ", Pixel(&window, 5, 5, 1, 1));
+   write("band3: ", Pixel(&window, 85, 5, 1, 1));
+end
