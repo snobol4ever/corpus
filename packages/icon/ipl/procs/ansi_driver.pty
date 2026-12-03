@@ -1,0 +1,1 @@
+the library ansi writes terminal-control codes: its driver calls its procedures on a pseudo-terminal of 24 by 80

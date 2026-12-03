@@ -50193,3 +50193,79 @@ if testo:=open(nfile,"r") then              # apre il file per la lettura
    write();
 end
 #############################################################################
+#--------------------------------------------------------- 631 procs/ansi_driver
+############################################################################
+#
+#	File:     ansi_driver.icn
+#
+#	Subject:  Driver of the library ansi.icn: each terminal-control
+#	          procedure is called once, and the screen it leaves is the
+#	          answer
+#
+############################################################################
+#
+#  The library writes cursor movement, erase and rendition codes.  On a
+#  vt100 terminal (the terminal road's TERM) its procedures answer through
+#  the termcap entry.  The package grades the library through this driver
+#  on the terminal road: the answer is the screen the calls leave.
+#
+#  CUF, CUB, CUU and CUD are not called: on the termcap path iolib's igoto
+#  takes two arguments, and a one-argument capability (RI, LE, UP, DO) stops
+#  the program with run-time error 102 at iolib.icn line 520 (measured
+#  2026-12-03 on unicon 13.3 under the terminal road).
+#
+############################################################################
+
+link ansi
+
+procedure main()
+    ED(2);
+    CUP(3, 5);
+    writes("hello");
+    writes("xy");
+    writes("z");
+    EL(0);
+    CUP(6, 1);
+    SGR(1);
+    writes("bold");
+    SGR(0);
+    CUP(8, 1);
+    writes("end")
+end
+#----------------------------------------------------- 632 procs/getchlib_driver
+############################################################################
+#
+#	File:     getchlib_driver.icn
+#
+#	Subject:  Driver of the library getchlib.icn: its single-key and line
+#	          procedures run on the terminal, and what each returns is
+#	          written out
+#
+############################################################################
+#
+#  The library reads keystrokes from a terminal (getch, getche) and a line
+#  with getse.  The package grades it through this driver: the terminal
+#  road types the keys (getchlib_driver.keys) and the answer is the text
+#  the driver writes after each read.
+#
+############################################################################
+
+link getchlib
+
+procedure main()
+    local c, i, s
+
+    write("getch:")
+    every i := 1 to 3 do {
+        c := getch();
+        write("  ", image(c))
+    };
+    write("getche:")
+    c := getche();
+    write("  ", image(c));
+    write("getse:")
+    s := getse();
+    write("  ", image(s));
+    reset_tty();
+    write("done")
+end

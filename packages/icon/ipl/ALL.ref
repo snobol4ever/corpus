@@ -22739,3 +22739,74 @@ pty 80x24 end
               X - Torna al DOS
 
                SCELTA >>
+#--------------------------------------------------------- 631 procs/ansi_driver
+pty 80x24 end
+
+
+    helloxyz
+
+
+bold
+
+end
+#----------------------------------------------------- 632 procs/getchlib_driver
+pty 80x24 step 1
+getch:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+getch:
+  "a"
+       "b"
+            "c"
+               getche:
+                      d  "d"
+                            getse:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 end
+getch:
+  "a"
+       "b"
+            "c"
+               getche:
+                      d  "d"
+                            getse:
+                                  ef  "ef"
+                                          done
