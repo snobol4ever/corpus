@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=531 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=6 sizes=100,100,100,100,100,25
+# shape: entries=553 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=6 sizes=100,100,100,100,100,47
 entry	part	cluster	shells
 gprogs/kaleid	chunk:06	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:04	dir:gui/guidemos	
@@ -147,17 +147,17 @@ progs/uget	chunk:03	feat:want_rc	want_rc
 progs/ush	chunk:05	dir:progs	
 progs/uwc	chunk:05	dir:progs	
 udb/lib/memory_alloc	chunk:06	dir:udb/lib	
-uflex/test/hello	chunk:05	dir:uflex/test	
+uflex/test/hello	chunk:06	dir:uflex/test	
 ulsp/launch-lsp	chunk:03	feat:want_rc	want_rc
 unicon/i	chunk:03	feat:want_rc	want_rc
 unicon/iol2htm	chunk:06	dir:unicon	
 unicon/lump	chunk:06	dir:unicon	
 unidoc/UniDoc	chunk:03	feat:want_rc	want_rc
 util/ivibmigrate	chunk:06	dir:util	
-xml/createdemo	chunk:03	dir:xml	
-xml/globaldemo	chunk:03	dir:xml	
-xml/testpatterns	chunk:03	dir:xml	
-xml/testxml	chunk:03	dir:xml	
+xml/createdemo	chunk:04	dir:xml	
+xml/globaldemo	chunk:04	dir:xml	
+xml/testpatterns	chunk:04	dir:xml	
+xml/testxml	chunk:04	dir:xml	
 gui/guidemos/explorer	core	core	fixtures
 gui/guidemos/ttexplorer	core	core	fixtures
 unidep/filearg_driver	chunk:06	dir:unidep	
@@ -204,8 +204,8 @@ ide/templates_driver	chunk:04	dir:ide
 ide/uproject_driver	chunk:04	dir:ide	
 ide/utags_driver	chunk:03	feat:want_rc	want_rc
 ide/verifymake_driver	chunk:04	dir:ide	
-xml/attlist_driver	chunk:03	dir:xml	
-xml/attributedef_driver	chunk:03	dir:xml	
+xml/attlist_driver	chunk:04	dir:xml	
+xml/attributedef_driver	chunk:04	dir:xml	
 xml/cdata_driver	chunk:04	dir:xml	
 xml/comment_driver	chunk:04	dir:xml	
 xml/contentspec_driver	chunk:04	dir:xml	
@@ -247,20 +247,20 @@ parser/unigram_driver	chunk:05	dir:parser
 parser/unilex_driver	chunk:05	dir:parser	
 parser/ytab_h_driver	chunk:05	dir:parser	
 uflex/automata_driver	chunk:03	feat:want_rc	want_rc
-uflex/convert_driver	chunk:05	dir:uflex	
-uflex/dfadebug_driver	chunk:05	dir:uflex	
-uflex/flexgram_tab_driver	chunk:05	dir:uflex	
-uflex/test/cgram.tab_driver	chunk:05	dir:uflex/test	
-uflex/test/go.tab_driver	chunk:05	dir:uflex/test	
-uflex/test/k0tok_driver	chunk:05	dir:uflex/test	
-uflex/test/punygram.tab_driver	chunk:05	dir:uflex/test	
-uflex/test/rustgram.tab_driver	chunk:05	dir:uflex/test	
-uflex/test/y_tab_driver	chunk:05	dir:uflex/test	
-uflex/tree_driver	chunk:05	dir:uflex	
-uflex/uflex-lex_driver	chunk:05	dir:uflex	
+uflex/convert_driver	chunk:06	dir:uflex	
+uflex/dfadebug_driver	chunk:06	dir:uflex	
+uflex/flexgram_tab_driver	chunk:06	dir:uflex	
+uflex/test/cgram.tab_driver	chunk:06	dir:uflex/test	
+uflex/test/go.tab_driver	chunk:06	dir:uflex/test	
+uflex/test/k0tok_driver	chunk:06	dir:uflex/test	
+uflex/test/punygram.tab_driver	chunk:06	dir:uflex/test	
+uflex/test/rustgram.tab_driver	chunk:06	dir:uflex/test	
+uflex/test/y_tab_driver	chunk:06	dir:uflex/test	
+uflex/tree_driver	chunk:06	dir:uflex	
+uflex/uflex-lex_driver	chunk:06	dir:uflex	
 uflex/uflexskel_driver	chunk:03	feat:want_rc	want_rc
 uflex/ulexskel_driver	chunk:03	feat:want_rc	want_rc
-uflex/ulpp_driver	chunk:05	dir:uflex	
+uflex/ulpp_driver	chunk:06	dir:uflex	
 udb/adapter_driver	chunk:05	dir:udb	
 udb/agent_driver	chunk:05	dir:udb	
 udb/breakpoint_driver	chunk:05	dir:udb	
@@ -285,10 +285,10 @@ udb/lib/looptime_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/memory_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/procprofile_driver	chunk:03	feat:want_rc	want_rc
 udb/lib/proctime_driver	chunk:03	feat:want_rc	want_rc
-udb/lib/structaliases_driver	chunk:03	feat:want_rc	want_rc
-udb/lib/structusage_driver	chunk:03	feat:want_rc	want_rc
-udb/lib/typechange_driver	chunk:03	feat:want_rc	want_rc
-udb/lib/varprofile_driver	chunk:03	feat:want_rc	want_rc
+udb/lib/structaliases_driver	chunk:04	feat:want_rc	want_rc
+udb/lib/structusage_driver	chunk:04	feat:want_rc	want_rc
+udb/lib/typechange_driver	chunk:04	feat:want_rc	want_rc
+udb/lib/varprofile_driver	chunk:04	feat:want_rc	want_rc
 udb/session_driver	chunk:05	dir:udb	
 udb/srcfile_driver	chunk:05	dir:udb	
 udb/stack_driver	chunk:05	dir:udb	
@@ -314,16 +314,16 @@ lib/stringbuff_driver	chunk:02	dir:lib
 unicon/grok	core	core	compare want_rc
 unicon/samp	core	core	compare want_rc
 unicon/tstfld	core	core	compare want_rc
-shell/dist/client	chunk:03	feat:want_rc	want_rc
-shell/dist/consumer	chunk:03	feat:want_rc	want_rc
-shell/dist/producer	chunk:03	feat:want_rc	want_rc
-shell/dist/queue_get	chunk:03	feat:want_rc	want_rc
-shell/dist/queue_put	chunk:03	feat:want_rc	want_rc
-shell/dist/s_file	chunk:03	feat:want_rc	want_rc
-shell/dist/s_file_consumer_test	chunk:03	feat:want_rc	want_rc
-shell/dist/service	chunk:03	feat:want_rc	want_rc
+shell/dist/client	chunk:04	feat:want_rc	want_rc
+shell/dist/consumer	chunk:04	feat:want_rc	want_rc
+shell/dist/producer	chunk:04	feat:want_rc	want_rc
+shell/dist/queue_get	chunk:04	feat:want_rc	want_rc
+shell/dist/queue_put	chunk:04	feat:want_rc	want_rc
+shell/dist/s_file	chunk:04	feat:want_rc	want_rc
+shell/dist/s_file_consumer_test	chunk:04	feat:want_rc	want_rc
+shell/dist/service	chunk:04	feat:want_rc	want_rc
 shell/dist/shell	chunk:06	dir:shell/dist	
-shell/dist/t_cat	chunk:03	feat:want_rc	want_rc
+shell/dist/t_cat	chunk:04	feat:want_rc	want_rc
 ide/ivib/attribtab_driver	chunk:02	dir:ide/ivib	
 ide/ivib/basiccanvascomponentui_driver	chunk:02	dir:ide/ivib	
 ide/ivib/buttongroupset_driver	chunk:02	dir:ide/ivib	
@@ -339,23 +339,23 @@ ide/ivib/canvascheckboxdialog_driver	chunk:02	dir:ide/ivib
 ide/ivib/canvascheckboxgroup_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvascheckboxmenuedit_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvascheckboxmenuitem_driver	chunk:02	dir:ide/ivib	
-ide/ivib/canvascheckboxui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascomponent_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascomponentdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascomponentui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascustom_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascustomdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvascustomui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditabletextlist_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditabletextlistdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditabletextlistui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditlist_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditlistdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaseditlistui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvashlineui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvashscrollbarui_driver	chunk:03	dir:ide/ivib	
-uflex/automatadfa_driver	chunk:03	feat:want_rc	want_rc
-uflex/flexgram_driver	chunk:05	dir:uflex	
+ide/ivib/canvascheckboxui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascomponent_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascomponentdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascomponentui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascustom_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascustomdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvascustomui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditabletextlist_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditabletextlistdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditabletextlistui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditlist_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditlistdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaseditlistui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvashlineui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvashscrollbarui_driver	chunk:02	dir:ide/ivib	
+uflex/automatadfa_driver	chunk:04	feat:want_rc	want_rc
+uflex/flexgram_driver	chunk:06	dir:uflex	
 xml/canonicalxmlformatter_driver	chunk:04	dir:xml	
 xml/htmldocument_driver	chunk:04	dir:xml	
 xml/htmlelement_driver	chunk:04	dir:xml	
@@ -364,127 +364,127 @@ xml/htmlparser_driver	chunk:04	dir:xml
 xml/webscraper_driver	chunk:04	dir:xml	
 gui/addressgui_driver	chunk:02	dir:gui	
 gui/border_driver	chunk:02	dir:gui	
-gui/button_driver	chunk:02	dir:gui	
-gui/buttongroup_driver	chunk:02	dir:gui	
-gui/checkbox_driver	chunk:02	dir:gui	
-gui/checkboxgroup_driver	chunk:02	dir:gui	
-gui/checkboxmenuitem_driver	chunk:02	dir:gui	
-gui/circulate_driver	chunk:02	dir:gui	
-gui/clipboard_driver	chunk:02	dir:gui	
-gui/component_driver	chunk:02	dir:gui	
-gui/componentscrollarea_driver	chunk:02	dir:gui	
-gui/dialog_driver	chunk:02	dir:gui	
-gui/dispatcher_driver	chunk:02	dir:gui	
-gui/displayscrollarea_driver	chunk:02	dir:gui	
-gui/drag_driver	chunk:02	dir:gui	
-gui/drawscrollarea_driver	chunk:02	dir:gui	
-gui/dropdown_driver	chunk:02	dir:gui	
-gui/editabletextlist_driver	chunk:02	dir:gui	
-gui/editlist_driver	chunk:02	dir:gui	
-gui/editspin_driver	chunk:02	dir:gui	
-gui/filedialog_driver	chunk:02	dir:gui	
-gui/font_dlg_driver	chunk:02	dir:gui	
-gui/guih_driver	chunk:02	dir:gui	
-gui/guiprocs_driver	chunk:02	dir:gui	
-gui/gui_utils_driver	chunk:02	dir:gui	
-gui/iconbutton_driver	chunk:02	dir:gui	
-gui/icon_driver	chunk:02	dir:gui	
-gui/image_driver	chunk:02	dir:gui	
-gui/label_driver	chunk:02	dir:gui	
-gui/linebasedscrollarea_driver	chunk:02	dir:gui	
-gui/line_driver	chunk:02	dir:gui	
-gui/list_driver	chunk:02	dir:gui	
-gui/listspin_driver	chunk:02	dir:gui	
-gui/logindialog_driver	chunk:02	dir:gui	
-gui/menubar_driver	chunk:02	dir:gui	
-gui/menubutton_driver	chunk:02	dir:gui	
-gui/menucomponent_driver	chunk:02	dir:gui	
-gui/menu_driver	chunk:02	dir:gui	
-gui/menuseparator_driver	chunk:02	dir:gui	
-gui/messagebox_driver	chunk:02	dir:gui	
-gui/migration_driver	chunk:02	dir:gui	
-gui/node_driver	chunk:02	dir:gui	
-gui/overlayitem_driver	chunk:02	dir:gui	
-gui/overlayset_driver	chunk:02	dir:gui	
-gui/panel_driver	chunk:02	dir:gui	
-gui/popupmenu_driver	chunk:02	dir:gui	
-gui/printdlg_driver	chunk:02	dir:gui	
-gui/progressbar_driver	chunk:02	dir:gui	
-gui/rangespin_driver	chunk:02	dir:gui	
-gui/scrollarea_driver	chunk:02	dir:gui	
-gui/scrollbar_driver	chunk:02	dir:gui	
-gui/selectablescrollarea_driver	chunk:02	dir:gui	
-gui/sizer_driver	chunk:02	dir:gui	
-gui/slider_driver	chunk:02	dir:gui	
-gui/spin_driver	chunk:02	dir:gui	
-gui/staticspin_driver	chunk:02	dir:gui	
-gui/stddlg_driver	chunk:02	dir:gui	
-gui/submenu_driver	chunk:02	dir:gui	
-gui/tabitem_driver	chunk:02	dir:gui	
-gui/tablecolumn_driver	chunk:02	dir:gui	
-gui/table_driver	chunk:02	dir:gui	
-gui/tabset_driver	chunk:02	dir:gui	
-gui/textbutton_driver	chunk:02	dir:gui	
-gui/textdisplay_driver	chunk:02	dir:gui	
-gui/textfield_driver	chunk:02	dir:gui	
-gui/textlist_driver	chunk:02	dir:gui	
-gui/textmenuitem_driver	chunk:02	dir:gui	
-gui/theme_driver	chunk:02	dir:gui	
-gui/ticker_driver	chunk:02	dir:gui	
-gui/toggle_driver	chunk:02	dir:gui	
-gui/toggleiconbutton_driver	chunk:02	dir:gui	
-gui/toggletextbutton_driver	chunk:02	dir:gui	
-gui/toolbar_driver	chunk:02	dir:gui	
-gui/tree_driver	chunk:02	dir:gui	
-gui/treetable_driver	chunk:02	dir:gui	
-gui/yesnodialog_driver	chunk:02	dir:gui	
-3d/animationcontroller_driver	chunk:04	dir:3d	
-3d/animationkeys_driver	chunk:04	dir:3d	
-3d/animationset_driver	chunk:04	dir:3d	
-3d/basicanimationobject3d_driver	chunk:04	dir:3d	
-3d/basicobject3d_driver	chunk:04	dir:3d	
-3d/bone_driver	chunk:04	dir:3d	
-3d/camera_driver	chunk:04	dir:3d	
-3d/face_driver	chunk:04	dir:3d	
-3d/graphics3dh_driver	chunk:04	dir:3d	
-3d/material_driver	chunk:04	dir:3d	
-3d/matrix_driver	chunk:04	dir:3d	
-3d/mesh_driver	chunk:04	dir:3d	
-3d/modelobject3d_driver	chunk:04	dir:3d	
-3d/node_driver	chunk:04	dir:3d	
-3d/quaternion_driver	chunk:04	dir:3d	
-3d/s3dparse_driver	chunk:04	dir:3d	
-3d/selection3D_driver	chunk:04	dir:3d	
-3d/skeleton_driver	chunk:04	dir:3d	
-3d/skinnedmodelobject3d_driver	chunk:04	dir:3d	
+gui/button_driver	chunk:03	dir:gui	
+gui/buttongroup_driver	chunk:03	dir:gui	
+gui/checkbox_driver	chunk:03	dir:gui	
+gui/checkboxgroup_driver	chunk:03	dir:gui	
+gui/checkboxmenuitem_driver	chunk:03	dir:gui	
+gui/circulate_driver	chunk:03	dir:gui	
+gui/clipboard_driver	chunk:03	dir:gui	
+gui/component_driver	chunk:03	dir:gui	
+gui/componentscrollarea_driver	chunk:03	dir:gui	
+gui/dialog_driver	chunk:03	dir:gui	
+gui/dispatcher_driver	chunk:03	dir:gui	
+gui/displayscrollarea_driver	chunk:03	dir:gui	
+gui/drag_driver	chunk:03	dir:gui	
+gui/drawscrollarea_driver	chunk:03	dir:gui	
+gui/dropdown_driver	chunk:03	dir:gui	
+gui/editabletextlist_driver	chunk:03	dir:gui	
+gui/editlist_driver	chunk:03	dir:gui	
+gui/editspin_driver	chunk:03	dir:gui	
+gui/filedialog_driver	chunk:03	dir:gui	
+gui/font_dlg_driver	chunk:03	dir:gui	
+gui/guih_driver	chunk:03	dir:gui	
+gui/guiprocs_driver	chunk:03	dir:gui	
+gui/gui_utils_driver	chunk:03	dir:gui	
+gui/iconbutton_driver	chunk:03	dir:gui	
+gui/icon_driver	chunk:03	dir:gui	
+gui/image_driver	chunk:03	dir:gui	
+gui/label_driver	chunk:03	dir:gui	
+gui/linebasedscrollarea_driver	chunk:03	dir:gui	
+gui/line_driver	chunk:03	dir:gui	
+gui/list_driver	chunk:03	dir:gui	
+gui/listspin_driver	chunk:03	dir:gui	
+gui/logindialog_driver	chunk:03	dir:gui	
+gui/menubar_driver	chunk:03	dir:gui	
+gui/menubutton_driver	chunk:03	dir:gui	
+gui/menucomponent_driver	chunk:03	dir:gui	
+gui/menu_driver	chunk:03	dir:gui	
+gui/menuseparator_driver	chunk:03	dir:gui	
+gui/messagebox_driver	chunk:03	dir:gui	
+gui/migration_driver	chunk:03	dir:gui	
+gui/node_driver	chunk:03	dir:gui	
+gui/overlayitem_driver	chunk:03	dir:gui	
+gui/overlayset_driver	chunk:03	dir:gui	
+gui/panel_driver	chunk:03	dir:gui	
+gui/popupmenu_driver	chunk:03	dir:gui	
+gui/printdlg_driver	chunk:03	dir:gui	
+gui/progressbar_driver	chunk:03	dir:gui	
+gui/rangespin_driver	chunk:03	dir:gui	
+gui/scrollarea_driver	chunk:03	dir:gui	
+gui/scrollbar_driver	chunk:03	dir:gui	
+gui/selectablescrollarea_driver	chunk:03	dir:gui	
+gui/sizer_driver	chunk:03	dir:gui	
+gui/slider_driver	chunk:03	dir:gui	
+gui/spin_driver	chunk:03	dir:gui	
+gui/staticspin_driver	chunk:03	dir:gui	
+gui/stddlg_driver	chunk:03	dir:gui	
+gui/submenu_driver	chunk:03	dir:gui	
+gui/tabitem_driver	chunk:03	dir:gui	
+gui/tablecolumn_driver	chunk:03	dir:gui	
+gui/table_driver	chunk:03	dir:gui	
+gui/tabset_driver	chunk:03	dir:gui	
+gui/textbutton_driver	chunk:03	dir:gui	
+gui/textdisplay_driver	chunk:03	dir:gui	
+gui/textfield_driver	chunk:03	dir:gui	
+gui/textlist_driver	chunk:03	dir:gui	
+gui/textmenuitem_driver	chunk:03	dir:gui	
+gui/theme_driver	chunk:03	dir:gui	
+gui/ticker_driver	chunk:03	dir:gui	
+gui/toggle_driver	chunk:03	dir:gui	
+gui/toggleiconbutton_driver	chunk:03	dir:gui	
+gui/toggletextbutton_driver	chunk:03	dir:gui	
+gui/toolbar_driver	chunk:03	dir:gui	
+gui/tree_driver	chunk:03	dir:gui	
+gui/treetable_driver	chunk:03	dir:gui	
+gui/yesnodialog_driver	chunk:03	dir:gui	
+3d/animationcontroller_driver	chunk:05	dir:3d	
+3d/animationkeys_driver	chunk:05	dir:3d	
+3d/animationset_driver	chunk:05	dir:3d	
+3d/basicanimationobject3d_driver	chunk:05	dir:3d	
+3d/basicobject3d_driver	chunk:05	dir:3d	
+3d/bone_driver	chunk:05	dir:3d	
+3d/camera_driver	chunk:05	dir:3d	
+3d/face_driver	chunk:05	dir:3d	
+3d/graphics3dh_driver	chunk:05	dir:3d	
+3d/material_driver	chunk:05	dir:3d	
+3d/matrix_driver	chunk:05	dir:3d	
+3d/mesh_driver	chunk:05	dir:3d	
+3d/modelobject3d_driver	chunk:05	dir:3d	
+3d/node_driver	chunk:05	dir:3d	
+3d/quaternion_driver	chunk:05	dir:3d	
+3d/s3dparse_driver	chunk:05	dir:3d	
+3d/selection3D_driver	chunk:05	dir:3d	
+3d/skeleton_driver	chunk:05	dir:3d	
+3d/skinnedmodelobject3d_driver	chunk:05	dir:3d	
 3d/viewer/subwin3d_driver	chunk:06	dir:3d/viewer	
-3d/terrain_driver	chunk:04	dir:3d	
-3d/util3d_driver	chunk:04	dir:3d	
+3d/terrain_driver	chunk:05	dir:3d	
+3d/util3d_driver	chunk:05	dir:3d	
 3d/vector_driver	chunk:05	dir:3d	
 3d/viewer/world_driver	chunk:06	dir:3d/viewer	
 3d/xparse_driver	chunk:05	dir:3d	
-uflex/dfa2auto	chunk:05	dir:uflex	
+uflex/dfa2auto	chunk:06	dir:uflex	
 uflex/main	chunk:05	feat:fixtures	fixtures
 unidep/main	chunk:06	dir:unidep	
 uscribe/main	chunk:05	dir:uscribe	
 progs/idxGen	chunk:05	dir:progs	
 gprogs/abook	chunk:06	dir:gprogs	
-monvis/tvs	chunk:03	feat:want_rc	want_rc
-unicon/merr	chunk:03	feat:want_rc	want_rc
-uflex/test/nummain	chunk:05	dir:uflex/test	
+monvis/tvs	chunk:04	feat:want_rc	want_rc
+unicon/merr	chunk:04	feat:want_rc	want_rc
+uflex/test/nummain	chunk:06	dir:uflex/test	
 gprogs/qmazer	chunk:06	dir:gprogs	
 unidoc/parlett/main	chunk:05	dir:unidoc/parlett	
 uflex/test/j0	chunk:05	feat:fixtures	fixtures
 uflex/test/k0	chunk:05	feat:fixtures	fixtures
-uflex/test/gomain	chunk:05	feat:fixtures	fixtures
-uflex/test/rustmain	chunk:05	feat:fixtures	fixtures
-uflex/test/toymain	chunk:05	feat:fixtures	fixtures
-uflex/test/cmain	chunk:05	feat:fixtures	fixtures
-uflex/test/timetst2	chunk:05	feat:fixtures	fixtures
-parser/showdb	chunk:05	feat:fixtures	fixtures
+uflex/test/gomain	chunk:06	feat:fixtures	fixtures
+uflex/test/rustmain	chunk:06	feat:fixtures	fixtures
+uflex/test/toymain	chunk:06	feat:fixtures	fixtures
+uflex/test/cmain	chunk:06	feat:fixtures	fixtures
+uflex/test/timetst2	chunk:06	feat:fixtures	fixtures
+parser/showdb	chunk:06	feat:fixtures	fixtures
 3d/viewer/u3dviewer	chunk:06	dir:3d/viewer	
-ide/ivib/ivib	chunk:03	dir:ide/ivib	
-ide/ui	chunk:04	dir:ide	
+ide/ivib/ivib	chunk:02	dir:ide/ivib	
+ide/ui	chunk:05	dir:ide	
 unidoc/parlett/class_driver	chunk:05	dir:unidoc/parlett	
 unidoc/parlett/classvar_driver	chunk:05	dir:unidoc/parlett	
 unidoc/parlett/comment_driver	chunk:05	dir:unidoc/parlett	
@@ -497,39 +497,61 @@ unidoc/parlett/other_driver	chunk:05	dir:unidoc/parlett
 unidoc/parlett/package_driver	chunk:05	dir:unidoc/parlett	
 unidoc/parlett/packageset_driver	chunk:05	dir:unidoc/parlett	
 shell/dist/Stream_driver	chunk:06	dir:shell/dist	
-ide/ivib/canvashsizerui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvashsliderui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasicon_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasiconbutton_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasiconbuttondialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasiconbuttonui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasicondialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasiconui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasimage_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasimagedialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasimageui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaslabel_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaslabeldialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvaslabelui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextbuttonui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextfield_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextfielddialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextfieldui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextlist_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextlistdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextlistui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastextmenuitem_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastoolbar_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastoolbardialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastoolbarui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastree_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastreedialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvastreeui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasvlineui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasvscrollbarui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasvsizerui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/canvasvsliderui_driver	chunk:03	dir:ide/ivib	
-ide/ivib/cdialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/checkboxgroupset_driver	chunk:03	dir:ide/ivib	
-ide/ivib/choicedialog_driver	chunk:03	dir:ide/ivib	
-ide/ivib/code_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvashsizerui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvashsliderui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasicon_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasiconbutton_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasiconbuttondialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasiconbuttonui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasicondialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasiconui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasimage_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasimagedialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasimageui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaslabel_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaslabeldialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaslabelui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextbuttonui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextfield_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextfielddialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextfieldui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextlist_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextlistdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextlistui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextmenuitem_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastoolbar_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastoolbardialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastoolbarui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastree_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastreedialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastreeui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasvlineui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasvscrollbarui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasvsizerui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasvsliderui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/cdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/checkboxgroupset_driver	chunk:02	dir:ide/ivib	
+ide/ivib/choicedialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/code_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaspanel_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaspaneldialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvaspanelui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasrangespin_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasrangespindialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasrangespinui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasscrollbar_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasscrollbardialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvassizer_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvassizerdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvasslider_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvassliderdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastabitem_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastable_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastablecolumn_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastabledialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastableui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastabset_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastabsetdialog_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastabsetui_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextbutton_driver	chunk:02	dir:ide/ivib	
+ide/ivib/canvastextbuttondialog_driver	chunk:02	dir:ide/ivib	
