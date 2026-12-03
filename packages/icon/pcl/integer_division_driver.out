@@ -1,0 +1,9 @@
+record divide_result record constructor divide_result 2
+procedure divide_floor procedure divide_floor 2
+procedure divide_ceiling procedure divide_ceiling 2
+procedure divide_truncate procedure divide_truncate 2
+procedure divide_round procedure divide_round 2
+procedure divide_euclidean procedure divide_euclidean 2
+procedure divide_balanced procedure divide_balanced 2
+procedure divide_error_check procedure divide_error_check 2
+procedure divide_with_procedure procedure divide_with_procedure 3

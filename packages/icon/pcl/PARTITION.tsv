@@ -1,9 +1,9 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
-# params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=none
-# shape: entries=9 features=1 ubiquitous=1(package) distinctive=0 core=1 clusters=8 chunks=1 sizes=8
+# params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
+# shape: entries=21 features=1 ubiquitous=1(package) distinctive=0 core=2 clusters=19 chunks=1 sizes=19
 entry	part	cluster	shells
 pcl_test	core	core	
-test_abbrev	chunk:01	family:test_abbrev	
+test_abbrev	core	core	
 test_icon_formatter	chunk:01	family:test_icon_formatter	
 test_icon_lexer	chunk:01	family:test_icon_lexer	
 test_integer_division	chunk:01	family:test_integer_division	
@@ -11,3 +11,15 @@ test_json	chunk:01	family:test_json
 test_maths	chunk:01	family:test_maths	
 test_sort_libraries	chunk:01	family:test_sort_libraries	
 test_statistics	chunk:01	family:test_statistics	
+abbrev_driver	chunk:01	family:abbrev_driver	
+icon_formatters_driver	chunk:01	family:icon_formatters_driver	
+icon_lexer_driver	chunk:01	family:icon_lexer_driver	
+integer_division_driver	chunk:01	family:integer_division_driver	
+json_driver	chunk:01	family:json_driver	
+logger_driver	chunk:01	family:logger_driver	
+maths_driver	chunk:01	family:maths_driver	
+options_parser_driver	chunk:01	family:options_parser_driver	
+simulated_annealing_driver	chunk:01	family:simulated_annealing_driver	
+sort_libraries_driver	chunk:01	family:sort_libraries_driver	
+statistics_driver	chunk:01	family:statistics_driver	
+testing_driver	chunk:01	family:testing_driver	
