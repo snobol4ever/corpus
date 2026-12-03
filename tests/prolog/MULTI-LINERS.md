@@ -4945,6 +4945,21 @@ main :- clause(user:t7, B), writeq(B), nl.
 a(x),b(y)
 ```
 
+## weak_import__user_calls_library
+
+```Prolog
+main :- delete([a,b,a], a, L), write(L), nl,
+        findall(P, permutation([1,2], P), Ps), write(Ps), nl,
+        length(Ps, N), write(N), nl.
+:- initialization(main).
+```
+
+```stdout
+[b]
+[[1,2],[2,1]]
+2
+```
+
 ## abolish_1
 
 ```Prolog
@@ -11826,6 +11841,23 @@ q2
 done
 ```
 
+## weak_import__library_keeps_its_own_callee
+
+```Prolog
+mk :- open('wi_user_select.pl', write, S),
+      write(S, 'select(_, _, _) :- write(user_select), nl, fail.'), nl(S), close(S).
+main :- mk, catch(consult('wi_user_select.pl'), E, (print_message(error, E))),
+        findall(P, permutation([1,2], P), Ps), write(perm(Ps)), nl,
+        ( select(1, [1,2], R) -> write(sel(R)) ; write(sel(no)) ), nl.
+:- initialization(main).
+```
+
+```stdout
+perm([[1,2],[2,1]])
+user_select
+sel(no)
+```
+
 ## assertz_retract_directive_1
 
 ```Prolog
@@ -14185,6 +14217,45 @@ no
 1
 ```
 
+## weak_import__consult_overrides_library
+
+```Prolog
+:- op(120, yfx, v).
+
+main :-
+    open('wi_user_delete.pl', write, S),
+    format(S, ":- op(120, yfx, v).~ndelete(X, X v Y, Y).~ndelete(X, Y v X, Y).~ndelete(X, Y v Z, Y v Z1) :- delete(X, Z, Z1).~ndelete(X, Y v Z, Y1 v Z) :- delete(X, Y, Y1).~n", []),
+    close(S),
+    true,
+    catch(consult('wi_user_delete.pl'), E, (write(caught(E)), nl)),
+    ( delete(b, a v b v c, R) -> write(after(R)) ; write(after(no)) ), nl.
+:- initialization(main).
+```
+
+```stdout
+after(a v c)
+```
+
+## weak_import__use_module_called_then_overridden
+
+```Prolog
+:- op(120, yfx, v).
+:- use_module(library(lists)).
+main :-
+    open('wi_user_delete.pl', write, S),
+    format(S, ":- op(120, yfx, v).~ndelete(X, X v Y, Y).~ndelete(X, Y v X, Y).~ndelete(X, Y v Z, Y v Z1) :- delete(X, Z, Z1).~ndelete(X, Y v Z, Y1 v Z) :- delete(X, Y, Y1).~n", []),
+    close(S),
+    delete([a,b],a,L0), write(L0), nl,
+    catch(consult('wi_user_delete.pl'), E, (write(caught(E)), nl)),
+    ( delete(b, a v b v c, R) -> write(after(R)) ; write(after(no)) ), nl.
+:- initialization(main).
+```
+
+```stdout
+[b]
+after(a v c)
+```
+
 ## dicts__dt01_read_dict_at_run_time
 
 ```Prolog
@@ -14603,6 +14674,20 @@ main :- assertz((u10a(X) :- X > 100)), retract((u10a(_) :- _ > 100)), (catch(u10
 
 ```stdout
 no
+```
+
+## weak_import__assert_overrides_library
+
+```Prolog
+main :-
+    catch((assertz(delete(1, 2, 3)) -> R = yes ; R = no), error(E, _), R = E), writeq(R), nl,
+    ( delete(1, 2, X) -> writeq(X) ; write(no) ), nl.
+:- initialization(main).
+```
+
+```stdout
+yes
+3
 ```
 
 ## ladder__rung05_negation_over_a_call_after_a_first_write_survives_a_retry
@@ -15038,6 +15123,26 @@ oe_sorted(G) :- with_output_to(string(S), G), split_string(S, '\n', '', L0), mso
 3 answers [a,b,c]
 ```
 
+## weak_import__autoloaded_import_is_kept
+
+```Prolog
+:- op(120, yfx, v).
+
+main :-
+    open('wi_user_delete.pl', write, S),
+    format(S, ":- op(120, yfx, v).~ndelete(X, X v Y, Y).~ndelete(X, Y v X, Y).~ndelete(X, Y v Z, Y v Z1) :- delete(X, Z, Z1).~ndelete(X, Y v Z, Y1 v Z) :- delete(X, Y, Y1).~n", []),
+    close(S),
+    G = delete([a,b],a,L0), call(G), write(L0), nl,
+    catch(consult('wi_user_delete.pl'), E, (write(caught(E)), nl)),
+    ( delete(b, a v b v c, R) -> write(after(R)) ; write(after(no)) ), nl.
+:- initialization(main).
+```
+
+```stdout
+[b]
+after(no)
+```
+
 ## functor_ite_univ_1
 
 ```Prolog
@@ -15324,6 +15429,32 @@ oe_sorted(G) :- with_output_to(string(S), G), split_string(S, '\n', '', L0), mso
 3 body d
 3 body e
 3 body f
+```
+
+## weak_import__consult_refuses_system_overrides_library
+
+```Prolog
+:- multifile user:message_hook/3.
+:- dynamic seen/1.
+user:message_hook(T, K, _) :- ( K == error ; K == warning ), \+ T = goal_failed(_,_), assertz(seen(K-T)), fail.
+:- op(120, yfx, v).
+:- use_module(library(lists)).
+mk(F, Txt) :- open(F, write, S), write(S, Txt), nl(S), close(S).
+main :- mk('wi_sys.pl', 'length(_, 42).'),
+        mk('wi_lib.pl', ':- op(120, yfx, v). delete(X, X v Y, Y). delete(X, Y v X, Y). delete(X, Y v Z, Y v Z1) :- delete(X, Z, Z1). delete(X, Y v Z, Y1 v Z) :- delete(X, Y, Y1).'),
+        catch(consult('wi_sys.pl'), E1, (write(threw(E1)), nl)),
+        catch(consult('wi_lib.pl'), E2, (write(threw(E2)), nl)),
+        forall(seen(K-T), ((T = error(Fm, _) -> write(K-Fm) ; write(K-T)), nl)),
+        length([a,b], N), write(n(N)), nl,
+        ( delete(b, a v b v c, R) -> write(after(R)) ; write(after(no)) ), nl.
+:- initialization(main).
+```
+
+```stdout
+error-permission_error(modify,static_procedure,length/2)
+warning-ignored_weak_import(user,lists:delete/3)
+n(2)
+after(a v c)
 ```
 
 ## zeta_layout__zl06_pl_catch_throw_arith
