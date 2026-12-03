@@ -473,7 +473,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 472,progs/heap_demo,progs/heap_demo.icn,unicon_uni__progs/heap_demo,unicon_uni,80,1,131072,4096,60,,unicon,,merged,,
 473,unicon/merr,unicon/merr.icn,unicon_uni__unicon/merr,unicon_uni,536,1,131072,4096,60,,unicon,,merged,,
 483,uflex/test/nummain,uflex/test/nummain.icn,unicon_uni__uflex/test/nummain,unicon_uni,6,0,131072,4096,60,,unicon,,,,
-474,gprogs/qmazer,gprogs/qmazer.icn,unicon_uni__gprogs/qmazer,unicon_uni,343,0,131072,4096,1800,,unicon,screen.dump,,,
+474,gprogs/qmazer,gprogs/qmazer.icn,unicon_uni__gprogs/qmazer,unicon_uni,343,0,131072,4096,1800,--no-randomize,unicon,screen.dump,,,
 475,unidoc/parlett/main,unidoc/parlett/main.icn,unicon_uni__unidoc/parlett/main,unicon_uni,51,0,131072,4096,60,,unicon,,,,
 476,uflex/test/j0,uflex/test/j0.icn,unicon_uni__uflex/test/j0,unicon_uni,40,0,131072,4096,60,,unicon,,,staged,
 477,uflex/test/k0,uflex/test/k0.icn,unicon_uni__uflex/test/k0,unicon_uni,7,0,131072,4096,60,,unicon,,,staged,
