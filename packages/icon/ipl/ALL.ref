@@ -22640,3 +22640,102 @@ pty 80x24 end
               X - Torna al DOS
 
                SCELTA >>
+#------------------------------------------------------------- 630 progs/listviz
+pty 80x24 step 1
+
+
+
+
+
+
+���������������������������������������������������������������������������
+
+       LIST V 2.0 -- Visualizzazione/elaborazione file  -- 26.12.1993
+
+          di Beppe Pavoletti  Via Trieste 12  I-15011 ACQUI TERME AL
+
+                  ���  Thursday, December 3, 2026  4:47 pm ������������
+
+
+            A - Visualizzazione file
+            B - Stampa su file o stampante
+            C - Elaborazione file
+            D - Ricerca di stringhe
+            E - Cambia la directory corrente
+
+              X - Torna al DOS
+
+               SCELTA >>
+pty 80x24 step 2
+
+
+
+���������������������������������������������������������������������������
+
+       LIST V 2.0 -- Visualizzazione/elaborazione file  -- 26.12.1993
+
+          di Beppe Pavoletti  Via Trieste 12  I-15011 ACQUI TERME AL
+
+                  ���  Thursday, December 3, 2026  4:47 pm ������������
+
+
+            A - Visualizzazione file
+            B - Stampa su file o stampante
+            C - Elaborazione file
+            D - Ricerca di stringhe
+            E - Cambia la directory corrente
+
+              X - Torna al DOS
+
+               SCELTA >>
+
+
+Passare alla directory
+pty 80x24 step 3
+
+
+
+
+
+
+���������������������������������������������������������������������������
+
+       LIST V 2.0 -- Visualizzazione/elaborazione file  -- 26.12.1993
+
+          di Beppe Pavoletti  Via Trieste 12  I-15011 ACQUI TERME AL
+
+                  ���  Thursday, December 3, 2026  4:47 pm ������������
+
+
+            A - Visualizzazione file
+            B - Stampa su file o stampante
+            C - Elaborazione file
+            D - Ricerca di stringhe
+            E - Cambia la directory corrente
+
+              X - Torna al DOS
+
+               SCELTA >>
+pty 80x24 end
+
+
+
+
+���������������������������������������������������������������������������
+
+       LIST V 2.0 -- Visualizzazione/elaborazione file  -- 26.12.1993
+
+          di Beppe Pavoletti  Via Trieste 12  I-15011 ACQUI TERME AL
+
+                  ���  Thursday, December 3, 2026  4:47 pm ������������
+
+
+            A - Visualizzazione file
+            B - Stampa su file o stampante
+            C - Elaborazione file
+            D - Ricerca di stringhe
+            E - Cambia la directory corrente
+
+              X - Torna al DOS
+
+               SCELTA >>
