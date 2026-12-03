@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=629 features=65 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=56 core=17 clusters=55 chunks=7 sizes=100,100,100,100,100,100,12
+# shape: entries=630 features=65 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=56 core=17 clusters=55 chunks=7 sizes=100,100,100,100,100,100,13
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:04	feat:list	aug_assign element_gen image keyword_ref list
@@ -465,7 +465,7 @@ progs/itrcfltr	chunk:05	feat:member	break coexpr_activate keyword_ref limitation
 progs/itrcsum	chunk:06	feat:bal	aug_assign bal break element_gen every_with_suspend fail get keyword_ref limitation many move next pos put return scan scan_with_tab sort suspend tab table trim upto while
 progs/iversion	chunk:04	feat:reads	any keyword_ref limitation next read reads scan scan_with_tab tab upto while writes
 progs/iwriter	chunk:03	feat:read	image read while
-progs/kross	chunk:06	feat:upto	read upto while
+progs/kross	chunk:07	feat:upto	read upto while
 progs/kwic	chunk:05	feat:member	element_gen every_with_suspend get global insert integer keyword_ref limitation many map member put repl return scan scan_with_tab section set sort static suspend tab table upto while
 progs/kwicprep	chunk:03	feat:fixtures	find fixtures keyword_ref next read scan scan_with_tab tab while
 progs/la	chunk:03	feat:read	read while
@@ -610,6 +610,7 @@ progs/lam	chunk:04	feat:match	element_gen global keyword_ref limitation list mat
 progs/lcfile	chunk:06	feat:map	map read while
 progs/lineseq	chunk:01	feat:writes	keyword_ref limitation writes
 progs/lister	chunk:06	dir:progs	
+progs/listviz	chunk:06	dir:progs	
 progs/longest	chunk:06	feat:aug_assign	aug_assign keyword_ref limitation
 progs/mapcolrs	chunk:03	feat:fixtures	aug_assign fixtures put read sort stop table while
 progs/midisig	chunk:04	feat:reads	aug_assign break case fail get image keyword_ref limitation move next put reads return scan stop table while
