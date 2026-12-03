@@ -1,0 +1,6 @@
+type e
+wait
+type .
+key Return
+wait
+type x
