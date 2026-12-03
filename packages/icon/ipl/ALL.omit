@@ -577,4 +577,3 @@ progs/verse: oracle produced EMPTY output when run bare, but a same-stem .dat co
 progs/versum: oracle timed out -- non-terminating or too slow for the grading timeout
 progs/weblinks: no weblinks.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
 progs/when: oracle produced EMPTY output -- refusing to mint a vacuous ref
-progs/yahtz: no yahtz.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
