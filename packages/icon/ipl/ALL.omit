@@ -550,7 +550,6 @@ procs/ximage.icn: a library graded through its driver ximage_driver, which is th
 procs/xrotate.icn: a library graded through its driver xrotate_driver, which is the entry procs/xrotate_driver (CONTRACT.tsv units=ref-beside, R-1269)
 procs/zipread.icn: a library graded through its driver zipread_driver, which is the entry procs/zipread_driver (CONTRACT.tsv units=ref-beside, R-1269)
 progs/daystil: oracle produced EMPTY output -- refusing to mint a vacuous ref
-progs/hcal4unx: no hcal4unx.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
 progs/hebcalen: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 progs/hotedit: out_files names hidden file(s) .mosaic-hotlist-default .mosaic-hotlist-backup -- the staging rule admits a bare name with no leading '.' (validate_out_files_cell), so the run cannot own them; excluded rather than refused (the whole build would stop)
 progs/htget: no htget.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
@@ -559,7 +558,6 @@ progs/isize: oracle produced EMPTY output -- refusing to mint a vacuous ref
 progs/iundecl: oracle produced EMPTY output -- refusing to mint a vacuous ref
 progs/krieg: no krieg.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
 progs/missile: no missile.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)
-progs/mr: oracle produced EMPTY output when run bare, but a same-stem .dat companion exists -- likely needs it as argv[1] (JCON addtest convention), and this builder has no argv-passing mechanism (ALL.in is stdin-only); needs an ALL.args extension or grading via the package's own dedicated runner, not a fact about the program's real output
 progs/newicon: oracle timed out -- non-terminating or too slow for the grading timeout
 progs/noise: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 progs/oldicon: no oldicon.ref beside it -- the package grades it through another unit (a library through its driver, an include through its includer) or not at all (CONTRACT.tsv units=ref-beside)

@@ -1145,7 +1145,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 1144,progs/gediff,ipl__progs/gediff,ipl,79,0,1,131072,4096,300,--stlimit --no-randomize,,merged,staged,,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,
 1145,progs/genfile,ipl__progs/genfile,ipl,47,0,0,131072,4096,300,--stlimit --no-randomize,,merged,staged,,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,1,0,
 1146,progs/getlines,ipl__progs/getlines,ipl,54,1,0,131072,4096,300,--stlimit --no-randomize,,,,,1,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,1,0,
-1147,progs/hcal4unx,ipl__progs/hcal4unx,ipl,950,0,0,131072,4096,300,--stlimit --no-randomize,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1147,progs/hcal4unx,ipl__progs/hcal4unx,ipl,950,0,0,131072,4096,300,--stlimit --no-randomize,,merged,,pty.dump,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 1148,progs/hebcalen,ipl__progs/hebcalen,ipl,615,0,1,131072,4096,300,--stlimit --no-randomize,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 1149,progs/hebeng,ipl__progs/hebeng,ipl,297,0,1,131072,4096,300,--stlimit --no-randomize,,merged,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 1150,progs/hotedit,ipl__progs/hotedit,ipl,101,0,0,131072,4096,300,--stlimit --no-randomize,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1172,7 +1172,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 1171,progs/longest,ipl__progs/longest,ipl,43,1,0,131072,4096,300,--stlimit --no-randomize,,merged,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,1,1,0,1,0,1,0,0,0,0,
 1172,progs/mapcolrs,ipl__progs/mapcolrs,ipl,57,0,0,131072,4096,300,--stlimit --no-randomize,,merged,staged,,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,1,0,
 1173,progs/midisig,ipl__progs/midisig,ipl,140,1,0,131072,4096,300,--stlimit --no-randomize,,merged,,,1,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,1,1,1,0,0,1,1,1,0,0,1,1,0,0,1,1,0,1,1,1,0,1,0,1,0,0,1,0,
-1174,progs/mr,ipl__progs/mr,ipl,429,0,0,131072,4096,300,--stlimit --no-randomize,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1174,progs/mr,ipl__progs/mr,ipl,429,0,0,131072,4096,300,--stlimit --no-randomize,,merged,staged,pty.dump,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mr_spool.mbox=progs/mr.fixtures/mr_spool.mbox
 1175,progs/mszip,ipl__progs/mszip,ipl,361,0,0,131072,4096,300,--stlimit --no-randomize,,merged,staged,,1,0,1,1,0,0,1,1,0,0,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,
 1176,progs/mtf3,ipl__progs/mtf3,ipl,536,0,0,131072,4096,300,--stlimit --no-randomize,,merged,staged,,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,0,1,1,0,1,0,1,0,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,
 1177,progs/newicon,ipl__progs/newicon,ipl,106,0,0,131072,4096,300,--stlimit --no-randomize,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
