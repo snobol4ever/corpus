@@ -20841,3 +20841,1693 @@ pty 80x24 end
 pty 80x24 end
 #------------------------------------------------------------ 625 progs/ranstars
 pty 80x24 end
+#--------------------------------------------------------------- 626 progs/yahtz
+pty 80x24 step 1
+
+
+
+
+
+
+
+
+
+===========================================================================
+Name of player #1:
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+
+
+
+
+
+
+
+
+
+===========================================================================
+Name of player #1: A
+Name of player #2:
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 3
+
+
+
+
+
+
+
+
+
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 4
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o   o|   |o    |   |o   o|
+         |     |   |  o  |   |  o  |   |  o  |   |     |
+         |o   o|   |    o|   |o   o|   |    o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         3         5         3         4
+===========================================================================
+                 Player = A     Round = 1
+          1 : Ones    = *               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones :
+
+
+pty 80x24 step 5
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o   o|   |o    |   |o   o|
+         |     |   |  o  |   |  o  |   |  o  |   |     |
+         |o   o|   |    o|   |o   o|   |    o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         3         5         3         4
+===========================================================================
+                 Player = A     Round = 1
+          1 : Ones    = *               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones (last chance) :
+
+
+pty 80x24 step 6
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o   o|   |o    |   |o   o|
+         |     |   |  o  |   |  o  |   |  o  |   |     |
+         |o   o|   |    o|   |o   o|   |    o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         3         5         3         4
+===========================================================================
+                 Player = A     Round = 1
+          1 : Ones    = *               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Tally to which category (1-13) :
+
+
+pty 80x24 step 7
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o   o|   |o    |   |o   o|
+         |     |   |  o  |   |  o  |   |  o  |   |     |
+         |o   o|   |    o|   |o   o|   |    o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         3         5         3         4
+===========================================================================
+                 Player = A     Round = 1
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Press <RETURN>
+
+
+pty 80x24 step 8
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o   o|   |o    |   |o   o|
+         |     |   |  o  |   |  o  |   |  o  |   |     |
+         |o   o|   |    o|   |o   o|   |    o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         3         5         3         4
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 9
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         |     |   |     |   |  o  |   |     |   |  o  |
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         4         5         4         1
+===========================================================================
+                 Player = A     Round = 2
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones :
+
+
+pty 80x24 step 10
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         |     |   |     |   |  o  |   |     |   |  o  |
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         4         5         4         1
+===========================================================================
+                 Player = A     Round = 2
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones (last chance) :
+
+
+pty 80x24 step 11
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         |     |   |     |   |  o  |   |     |   |  o  |
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         4         5         4         1
+===========================================================================
+                 Player = A     Round = 2
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = *               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Tally to which category (1-13) :
+
+
+pty 80x24 step 12
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         |     |   |     |   |  o  |   |     |   |  o  |
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         4         5         4         1
+===========================================================================
+                 Player = A     Round = 2
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Press <RETURN>
+
+
+pty 80x24 step 13
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         |     |   |     |   |  o  |   |     |   |  o  |
+         |o   o|   |o   o|   |o   o|   |o   o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             4         4         5         4         1
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 14
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o   o|   |     |   |o    |
+         |  o  |   |  o  |   |  o  |   |  o  |   |  o  |
+         |     |   |o   o|   |o   o|   |     |   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         5         5         1         3
+===========================================================================
+                 Player = A     Round = 3
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones :
+
+
+pty 80x24 step 15
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o   o|   |     |   |o    |
+         |  o  |   |  o  |   |  o  |   |  o  |   |  o  |
+         |     |   |o   o|   |o   o|   |     |   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         5         5         1         3
+===========================================================================
+                 Player = A     Round = 3
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Shake which ones (last chance) :
+
+
+pty 80x24 step 16
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o   o|   |     |   |o    |
+         |  o  |   |  o  |   |  o  |   |  o  |   |  o  |
+         |     |   |o   o|   |o   o|   |     |   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         5         5         1         3
+===========================================================================
+                 Player = A     Round = 3
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = *               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 0                  Subtotal = 0
+                                    Grand Total = 0
+Tally to which category (1-13) :
+
+
+pty 80x24 step 17
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o   o|   |     |   |o    |
+         |  o  |   |  o  |   |  o  |   |  o  |   |  o  |
+         |     |   |o   o|   |o   o|   |     |   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         5         5         1         3
+===========================================================================
+                 Player = A     Round = 3
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 3                  Subtotal = 0
+                                    Grand Total = 3
+Press <RETURN>
+
+
+pty 80x24 step 18
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o   o|   |     |   |o    |
+         |  o  |   |  o  |   |  o  |   |  o  |   |  o  |
+         |     |   |o   o|   |o   o|   |     |   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         5         5         1         3
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 19
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |     |   |o   o|
+         | o o |   |  o  |   |  o  |   |  o  |   |     |
+         |     |   |o   o|   |    o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         1         4
+===========================================================================
+                 Player = A     Round = 4
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 3                  Subtotal = 0
+                                    Grand Total = 3
+Shake which ones :
+
+
+pty 80x24 step 20
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |     |   |o   o|
+         | o o |   |  o  |   |  o  |   |  o  |   |     |
+         |     |   |o   o|   |    o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         1         4
+===========================================================================
+                 Player = A     Round = 4
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 3                  Subtotal = 0
+                                    Grand Total = 3
+Shake which ones (last chance) :
+
+
+pty 80x24 step 21
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |     |   |o   o|
+         | o o |   |  o  |   |  o  |   |  o  |   |     |
+         |     |   |o   o|   |    o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         1         4
+===========================================================================
+                 Player = A     Round = 4
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = *              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 3                  Subtotal = 0
+                                    Grand Total = 3
+Tally to which category (1-13) :
+
+
+pty 80x24 step 22
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |     |   |o   o|
+         | o o |   |  o  |   |  o  |   |  o  |   |     |
+         |     |   |o   o|   |    o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         1         4
+===========================================================================
+                 Player = A     Round = 4
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 7                  Subtotal = 0
+                                    Grand Total = 7
+Press <RETURN>
+
+
+pty 80x24 step 23
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |     |   |o   o|
+         | o o |   |  o  |   |  o  |   |  o  |   |     |
+         |     |   |o   o|   |    o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         1         4
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 24
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |o o o|   |o   o|
+         | o o |   |  o  |   |  o  |   |     |   |     |
+         |     |   |o   o|   |    o|   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         6         4
+===========================================================================
+                 Player = A     Round = 5
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 7                  Subtotal = 0
+                                    Grand Total = 7
+Shake which ones :
+
+
+pty 80x24 step 25
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |o o o|   |o   o|
+         | o o |   |  o  |   |  o  |   |     |   |     |
+         |     |   |o   o|   |    o|   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         6         4
+===========================================================================
+                 Player = A     Round = 5
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 7                  Subtotal = 0
+                                    Grand Total = 7
+Shake which ones (last chance) :
+
+
+pty 80x24 step 26
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |o o o|   |o   o|
+         | o o |   |  o  |   |  o  |   |     |   |     |
+         |     |   |o   o|   |    o|   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         6         4
+===========================================================================
+                 Player = A     Round = 5
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = *              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 7                  Subtotal = 0
+                                    Grand Total = 7
+Tally to which category (1-13) :
+
+
+pty 80x24 step 27
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |o o o|   |o   o|
+         | o o |   |  o  |   |  o  |   |     |   |     |
+         |     |   |o   o|   |    o|   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         6         4
+===========================================================================
+                 Player = A     Round = 5
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 12                 Subtotal = 0
+                                    Grand Total = 12
+Press <RETURN>
+
+
+pty 80x24 step 28
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |o   o|   |o    |   |o o o|   |o   o|
+         | o o |   |  o  |   |  o  |   |     |   |     |
+         |     |   |o   o|   |    o|   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         5         3         6         4
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 29
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o o o|   |o    |   |     |
+         |  o  |   |  o  |   |     |   |  o  |   | o o |
+         |o   o|   |    o|   |o o o|   |    o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         3         6         3         2
+===========================================================================
+                 Player = A     Round = 6
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 12                 Subtotal = 0
+                                    Grand Total = 12
+Shake which ones :
+
+
+pty 80x24 step 30
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o o o|   |o    |   |     |
+         |  o  |   |  o  |   |     |   |  o  |   | o o |
+         |o   o|   |    o|   |o o o|   |    o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         3         6         3         2
+===========================================================================
+                 Player = A     Round = 6
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 12                 Subtotal = 0
+                                    Grand Total = 12
+Shake which ones (last chance) :
+
+
+pty 80x24 step 31
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o o o|   |o    |   |     |
+         |  o  |   |  o  |   |     |   |  o  |   | o o |
+         |o   o|   |    o|   |o o o|   |    o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         3         6         3         2
+===========================================================================
+                 Player = A     Round = 6
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = *              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 12                 Subtotal = 0
+                                    Grand Total = 12
+Tally to which category (1-13) :
+
+
+pty 80x24 step 32
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o o o|   |o    |   |     |
+         |  o  |   |  o  |   |     |   |  o  |   | o o |
+         |o   o|   |    o|   |o o o|   |    o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         3         6         3         2
+===========================================================================
+                 Player = A     Round = 6
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 33
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o    |   |o o o|   |o    |   |     |
+         |  o  |   |  o  |   |     |   |  o  |   | o o |
+         |o   o|   |    o|   |o o o|   |    o|   |     |
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         3         6         3         2
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 34
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o o o|   |     |   |o   o|   |o    |
+         |     |   |     |   | o o |   |     |   |  o  |
+         |o o o|   |o o o|   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         6         2         4         3
+===========================================================================
+                 Player = A     Round = 7
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 35
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o o o|   |     |   |o   o|   |o    |
+         |     |   |     |   | o o |   |     |   |  o  |
+         |o o o|   |o o o|   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         6         2         4         3
+===========================================================================
+                 Player = A     Round = 7
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 36
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o o o|   |     |   |o   o|   |o    |
+         |     |   |     |   | o o |   |     |   |  o  |
+         |o o o|   |o o o|   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         6         2         4         3
+===========================================================================
+                 Player = A     Round = 7
+          1 : Ones    = 0               7 : 3oK     = *
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 37
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o o o|   |     |   |o   o|   |o    |
+         |     |   |     |   | o o |   |     |   |  o  |
+         |o o o|   |o o o|   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         6         2         4         3
+===========================================================================
+                 Player = A     Round = 7
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 38
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o o o|   |     |   |o   o|   |o    |
+         |     |   |     |   | o o |   |     |   |  o  |
+         |o o o|   |o o o|   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         6         2         4         3
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 39
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |     |   |     |   |o    |   |o o o|
+         |  o  |   |  o  |   | o o |   |  o  |   |     |
+         |    o|   |     |   |     |   |    o|   |o o o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         1         2         3         6
+===========================================================================
+                 Player = A     Round = 8
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 40
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |     |   |     |   |o    |   |o o o|
+         |  o  |   |  o  |   | o o |   |  o  |   |     |
+         |    o|   |     |   |     |   |    o|   |o o o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         1         2         3         6
+===========================================================================
+                 Player = A     Round = 8
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 41
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |     |   |     |   |o    |   |o o o|
+         |  o  |   |  o  |   | o o |   |  o  |   |     |
+         |    o|   |     |   |     |   |    o|   |o o o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         1         2         3         6
+===========================================================================
+                 Player = A     Round = 8
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = *
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 42
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |     |   |     |   |o    |   |o o o|
+         |  o  |   |  o  |   | o o |   |  o  |   |     |
+         |    o|   |     |   |     |   |    o|   |o o o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         1         2         3         6
+===========================================================================
+                 Player = A     Round = 8
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 43
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |     |   |     |   |o    |   |o o o|
+         |  o  |   |  o  |   | o o |   |  o  |   |     |
+         |    o|   |     |   |     |   |    o|   |o o o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         1         2         3         6
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 44
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |o   o|   |     |   |o   o|
+         | o o |   | o o |   |     |   | o o |   |  o  |
+         |     |   |     |   |o   o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         2         4         2         5
+===========================================================================
+                 Player = A     Round = 9
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 45
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |o   o|   |     |   |o   o|
+         | o o |   | o o |   |     |   | o o |   |  o  |
+         |     |   |     |   |o   o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         2         4         2         5
+===========================================================================
+                 Player = A     Round = 9
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 46
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |o   o|   |     |   |o   o|
+         | o o |   | o o |   |     |   | o o |   |  o  |
+         |     |   |     |   |o   o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         2         4         2         5
+===========================================================================
+                 Player = A     Round = 9
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = *
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 47
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |o   o|   |     |   |o   o|
+         | o o |   | o o |   |     |   | o o |   |  o  |
+         |     |   |     |   |o   o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         2         4         2         5
+===========================================================================
+                 Player = A     Round = 9
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 48
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |o   o|   |     |   |o   o|
+         | o o |   | o o |   |     |   | o o |   |  o  |
+         |     |   |     |   |o   o|   |     |   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             2         2         4         2         5
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 49
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |     |   |o   o|   |o    |
+         |  o  |   |  o  |   | o o |   |  o  |   |  o  |
+         |     |   |     |   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         1         2         5         3
+===========================================================================
+                 Player = A     Round = 10
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 50
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |     |   |o   o|   |o    |
+         |  o  |   |  o  |   | o o |   |  o  |   |  o  |
+         |     |   |     |   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         1         2         5         3
+===========================================================================
+                 Player = A     Round = 10
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 51
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |     |   |o   o|   |o    |
+         |  o  |   |  o  |   | o o |   |  o  |   |  o  |
+         |     |   |     |   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         1         2         5         3
+===========================================================================
+                 Player = A     Round = 10
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = *
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 52
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |     |   |o   o|   |o    |
+         |  o  |   |  o  |   | o o |   |  o  |   |  o  |
+         |     |   |     |   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         1         2         5         3
+===========================================================================
+                 Player = A     Round = 10
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 53
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |     |   |     |   |     |   |o   o|   |o    |
+         |  o  |   |  o  |   | o o |   |  o  |   |  o  |
+         |     |   |     |   |     |   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             1         1         2         5         3
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 54
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o    |   |     |   |o    |   |o    |
+         |     |   |  o  |   | o o |   |  o  |   |  o  |
+         |o o o|   |    o|   |     |   |    o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         3         2         3         3
+===========================================================================
+                 Player = A     Round = 11
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 55
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o    |   |     |   |o    |   |o    |
+         |     |   |  o  |   | o o |   |  o  |   |  o  |
+         |o o o|   |    o|   |     |   |    o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         3         2         3         3
+===========================================================================
+                 Player = A     Round = 11
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 56
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o    |   |     |   |o    |   |o    |
+         |     |   |  o  |   | o o |   |  o  |   |  o  |
+         |o o o|   |    o|   |     |   |    o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         3         2         3         3
+===========================================================================
+                 Player = A     Round = 11
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = *
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 57
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o    |   |     |   |o    |   |o    |
+         |     |   |  o  |   | o o |   |  o  |   |  o  |
+         |o o o|   |    o|   |     |   |    o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         3         2         3         3
+===========================================================================
+                 Player = A     Round = 11
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 58
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o o o|   |o    |   |     |   |o    |   |o    |
+         |     |   |  o  |   | o o |   |  o  |   |  o  |
+         |o o o|   |    o|   |     |   |    o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             6         3         2         3         3
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 59
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |o    |   |o   o|   |o   o|   |o    |
+         |  o  |   |  o  |   |     |   |     |   |  o  |
+         |    o|   |    o|   |o   o|   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         3         4         4         3
+===========================================================================
+                 Player = A     Round = 12
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 60
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |o    |   |o   o|   |o   o|   |o    |
+         |  o  |   |  o  |   |     |   |     |   |  o  |
+         |    o|   |    o|   |o   o|   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         3         4         4         3
+===========================================================================
+                 Player = A     Round = 12
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 61
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |o    |   |o   o|   |o   o|   |o    |
+         |  o  |   |  o  |   |     |   |     |   |  o  |
+         |    o|   |    o|   |o   o|   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         3         4         4         3
+===========================================================================
+                 Player = A     Round = 12
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = *
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 62
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |o    |   |o   o|   |o   o|   |o    |
+         |  o  |   |  o  |   |     |   |     |   |  o  |
+         |    o|   |    o|   |o   o|   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         3         4         4         3
+===========================================================================
+                 Player = A     Round = 12
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = 0
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Press <RETURN>
+
+
+pty 80x24 step 63
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o    |   |o    |   |o   o|   |o   o|   |o    |
+         |  o  |   |  o  |   |     |   |     |   |  o  |
+         |    o|   |    o|   |o   o|   |o   o|   |    o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             3         3         4         4         3
+===========================================================================
+It's A's turn
+
+
+
+
+
+
+
+
+
+
+
+A, please press <RETURN> to begin.
+
+pty 80x24 step 64
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         |  o  |   |  o  |   | o o |   |     |   |  o  |
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         5         2         6         5
+===========================================================================
+                 Player = A     Round = 13
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = 0
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones :
+
+
+pty 80x24 step 65
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         |  o  |   |  o  |   | o o |   |     |   |  o  |
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         5         2         6         5
+===========================================================================
+                 Player = A     Round = 13
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = 0
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Shake which ones (last chance) :
+
+
+pty 80x24 step 66
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         |  o  |   |  o  |   | o o |   |     |   |  o  |
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         5         2         6         5
+===========================================================================
+                 Player = A     Round = 13
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = 0
+                                       13 : Chance  = *
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 0
+                                    Grand Total = 18
+Tally to which category (1-13) :
+
+
+pty 80x24 step 67
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         |  o  |   |  o  |   | o o |   |     |   |  o  |
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         5         2         6         5
+===========================================================================
+                 Player = A     Round = 13
+          1 : Ones    = 0               7 : 3oK     = 0
+          2 : Twos    = 0               8 : 4oK     = 0
+          3 : Threes  = 3               9 : FullH   = 0
+          4 : Fours   = 4              10 : SmStr   = 0
+          5 : Fives   = 5              11 : LgStr   = 0
+          6 : Sixes   = 6              12 : Yahtzee = 0
+                                       13 : Chance  = 23
+         Bonus = 0
+         Subtotal = 18                 Subtotal = 23
+                                    Grand Total = 41
+Press <RETURN>
+
+
+pty 80x24 step 68
+
+
+            1         2         3         4         5
+         +-----+   +-----+   +-----+   +-----+   +-----+
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         |  o  |   |  o  |   | o o |   |     |   |  o  |
+         |o   o|   |o   o|   |     |   |o o o|   |o   o|
+         +-----+   +-----+   +-----+   +-----+   +-----+
+             5         5         2         6         5
+===========================================================================
+Final Score Summary
+Player A              Top =    18 Bottom =    23  Total =    41
+<press return>
