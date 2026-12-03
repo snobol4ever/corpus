@@ -1,8 +1,8 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=none
-# shape: entries=92 features=1 ubiquitous=1(package) distinctive=0 core=2 clusters=1 chunks=2 sizes=60,30
+# shape: entries=92 features=2 ubiquitous=1(package) distinctive=1 core=1 clusters=2 chunks=2 sizes=60,31
 entry	part	cluster	shells
-fig10_10	core	core	
+fig10_10	chunk:01	family:fig	
 fig10_6	chunk:01	family:fig	
 fig10_7	chunk:01	family:fig	
 fig11_10	chunk:01	family:fig	
@@ -59,12 +59,12 @@ fig24_2	chunk:01	family:fig
 fig24_3	chunk:01	family:fig	
 fig24_5	chunk:01	family:fig	
 fig24_6	chunk:01	family:fig	
-fig24_6_7_10_chess	core	core	
+fig24_6_7_10_chess	chunk:02	family:fig____chess	
 fig25_1	chunk:01	family:fig	
 fig25_11	chunk:01	family:fig	
 fig25_12	chunk:01	family:fig	
-fig25_15	chunk:01	family:fig	
-fig25_2	chunk:02	family:fig	
+fig25_15	chunk:02	family:fig	
+fig25_2	core	core	compare
 fig25_4	chunk:02	family:fig	
 fig25_5	chunk:02	family:fig	
 fig25_6	chunk:02	family:fig	
