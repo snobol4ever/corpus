@@ -92,7 +92,7 @@ procedure main(args)
    idxCandidates := set();
 
    logging := \opt["v"] | \opt["V"];
-   if \opt["help"] | \opt["?"] then usage()
+   if \opt["help"] | \opt["?"] then usage();
 
    \opt["idxOnly"] | writeNewFile := 1;
    idxDir := \opt["Dir"];
@@ -177,7 +177,7 @@ procedure waitFor(nMess, secs)
    if \endTime then {
       while n < nMess do {
          (1000 * (endTime - now)) <<@
-            if nMess < (n +:= 1) then return # we got the required number of messages
+            if nMess < (n +:= 1) then return; # we got the required number of messages
          if 0 >= (endTime - (now := &now)) then return &fail  # timeout
       }
    } else { # No timeout: just wait
@@ -539,7 +539,7 @@ procedure nextParagraph(p: paragraph)
                            if 0 = (squiggly -:= 1) then {
                               # insert an artificial "end of iconline/textit etc."
                               wordNumber +:= 1;
-                              word := "%end-" || float
+                              word := "%end-" || float;
                               /p.words[word] := [];
                               if \diags then {
                                  write("Inserting ", word ," at ", wordNumber)
@@ -562,7 +562,7 @@ procedure nextParagraph(p: paragraph)
 
             notWord := cset(notWord);
             if (*notWord > 0) & (*(notWord -- whitespace) > 0) then wordNumber +:= 1;
-            if member(notWord, "%") then break  # rest of line is a comment
+            if member(notWord, "%") then break;  # rest of line is a comment
 
             word := tab(many(texWord)) | "";
             # check for an edge case: if the last character is \ and the next is a %
@@ -595,7 +595,7 @@ procedure nextParagraph(p: paragraph)
                      }
                   }
                };
-               wordNumber +:= 1
+               wordNumber +:= 1;
                /(p.words[word]) := [];
                put(p.words[word], occurrence(lineNumber, wordNumber))
             }
@@ -799,7 +799,7 @@ procedure postIndex(filename: string, waiter)
                      eflt := para.words[endfloat][n].line;
                      every lineno := (sflt + 1) to eflt do {
                         /opList[sflt] := set();
-                        opList[sflt] ++:= \opList[lineno]
+                        opList[sflt] ++:= \opList[lineno];
                         \opList[lineno] := set()
                      }
                   }
@@ -851,7 +851,7 @@ procedure postIndex(filename: string, waiter)
          every insert(idxTerms, !fileTerms)
          #           idxTerms ++:= fileTerms
       }
-   }
+   };
 
    @> \waiter;   # If someone is waiting, tell them a file has been finished
 end
@@ -882,7 +882,7 @@ procedure filtered(line :string)
    # Not currently ignoring things
    line ? {
       tab(many(whitespace));
-      if match("%") then return # success
+      if match("%") then return; # success
       if match(!begstr) then {(\nesting[&current] +:= 1) | (nesting[&current] := 1)};
       if \nesting[&current] then return  # success
    };
