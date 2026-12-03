@@ -12490,6 +12490,36 @@ main.
 3
 ```
 
+## thread_t0__main_is_the_one_thread
+
+```Prolog
+:- initialization(main, main).
+p(G) :- ( catch(G, E, (print_message(error, E), fail)) -> write(yes) ; write(no) ), nl.
+main :-
+    thread_self(T), writeq(T), nl,
+    ( current_prolog_flag(threads, F) -> writeq(F) ; write(no_flag) ), nl,
+    p(is_thread(main)), p(is_thread(T)), p(is_thread(nope)), p(is_thread(42)),
+    ( thread_property(main, status(S)) -> writeq(S) ; write(none) ), nl,
+    ( thread_property(main, alias(A)) -> writeq(A) ; write(none) ), nl,
+    ( thread_property(main, detached(D)) -> writeq(D) ; write(none) ), nl,
+    ( thread_property(T, id(I)) -> writeq(I) ; write(none) ), nl,
+    ( thread_property(X, status(running)), X == main -> write(enum_ok) ; write(enum_no) ), nl.
+```
+
+```stdout
+main
+true
+yes
+yes
+no
+no
+running
+main
+false
+1
+enum_ok
+```
+
 ## catch_functor_directive_replace_1
 
 ```Prolog
