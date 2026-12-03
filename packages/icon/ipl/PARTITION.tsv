@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=632 features=65 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=56 core=17 clusters=55 chunks=7 sizes=100,100,100,100,100,100,15
+# shape: entries=633 features=66 ubiquitous=9(package write every procedure local alternation to_by assign gen_with_alternation) distinctive=57 core=18 clusters=55 chunks=7 sizes=100,100,100,100,100,100,15
 entry	part	cluster	shells
 gprocs/autopost_driver	chunk:01	feat:type	image read stop type
 gprocs/barchart_driver	chunk:04	feat:list	aug_assign element_gen image keyword_ref list
@@ -605,6 +605,7 @@ progs/ihelp	chunk:04	feat:until	break case element_gen find fixtures limitation 
 progs/iiencode	chunk:04	feat:reads	aug_assign case coexpr_activate fixtures keyword_ref limitation map move next reads return scan scan_with_tab static tab while
 progs/inter	chunk:05	feat:insert	element_gen fixtures insert set sort stop
 progs/iprint	chunk:04	feat:match	aug_assign break case element_gen find get global integer keyword_ref limitation match move next put read repeat repl return scan scan_with_tab section static stop tab trim while writes
+progs/iprofile	core	core	in_files
 progs/knapsack	chunk:03	feat:every_with_suspend	case element_gen every_with_suspend global integer keyword_ref list put return stop suspend while
 progs/lam	chunk:04	feat:match	element_gen global keyword_ref limitation list match put read scan section stop while writes
 progs/lcfile	chunk:06	feat:map	map read while

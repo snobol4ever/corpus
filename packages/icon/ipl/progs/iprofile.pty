@@ -1,0 +1,1 @@
+iprofile is a termcap full-screen display: its traced input is the fixture iprofile.trace (the stderr trace of an icont -t target, 20 lines), read through the command it is given (cat iprofile.trace >&2), on the pseudo-terminal of 24 by 80
