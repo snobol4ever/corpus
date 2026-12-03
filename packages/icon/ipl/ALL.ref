@@ -22531,3 +22531,13 @@ pty 80x24 step 68
 Final Score Summary
 Player A              Top =    18 Bottom =    23  Total =    41
 <press return>
+#-------------------------------------------------------------- 627 progs/hebeng
+sorry, ./hebeng only runs under Macintosh ProIcon
+#-------------------------------------------------------------- 628 progs/banner
+pty 80x24 end
+H   H  EEEEE  L      L       OOO
+H   H  E      L      L      O   O
+HHHHH  EEE    L      L      O   O
+H   H  E      L      L      O   O
+H   H  E      L      L      O   O
+H   H  EEEEE  LLLLL  LLLLL   OOO
