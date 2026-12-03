@@ -15063,17 +15063,18 @@ one two three four five
 117  missing main procedure
 118  co-expression expected
 119  set expected
-120  two csets or two sets expected
+120  two csets, two sets, or two tables expected
 121  function not supported
 122  set or table expected
 123  invalid type
 124  table expected
 125  list, record, or set expected
 126  list or record expected
-131  external expected
-132  incorrect external type
-133  invalid external value
-134  malformed external value
+127  pattern expected
+128  unevaluated variable or function call expected
+129  unable to convert unevaluated variable to pattern
+130  incorrect number of arguments
+131  string is not a class name
 140  window expected
 141  program terminated by window manager
 142  attempt to read/write on closed window
@@ -15082,6 +15083,34 @@ one two three four five
 145  bad window attribute
 146  incorrect number of arguments to drawing function
 147  window attribute cannot be read or written as requested
+148  graphics is not enabled in this virtual machine
+150  drawing a 3D object while in 2D mode
+151  pushed/popped too many matrices
+152  modelview or projection expected
+153  texture not in correct format
+154  must have an even number of texture coordinates
+155  3D graphics is not enabled in this virtual machine
+160  nonexistent variable name
+161  cannot convert unevaluated variable to pattern
+162  uninitialized pattern
+163  object, method, or method parameter problem in unevaluated expression
+164  unsupported unevaluated expression
+165  null pattern argument where name was expected
+166  unable to produce pattern image, possible malformed pattern
+170  string or integer expected
+171  UDP socket expected
+172  signal handler procedure must take one argument
+173  cannot open directory for writing
+174  invalid file operation
+175  network connection expected
+180  invalid mutex
+181  invalid condition variable
+182  illegal recursion in initial clause
+183  concurrent threads are not enabled in this virtual machine
+184  structure cannot have more than one mutex at the same time
+185  converting an active co-expression to a thread is not yet supported
+190  dbm database expected
+191  cannot open dbm database
 201  division by zero
 202  remaindering by zero
 203  integer overflow
@@ -15098,7 +15127,8 @@ one two three four five
 214  input/output error
 215  attempt to refresh &main
 216  external function not found
-300  interrupted
+217  unsafe inter-program variable assignment
+218  invalid file name
 301  evaluation stack overflow
 302  memory violation
 303  inadequate space for evaluation stack
@@ -15107,6 +15137,7 @@ one two three four five
 306  inadequate space in string region
 307  inadequate space in block region
 308  system stack overflow in co-expression
+309  pattern stack overflow
 402  program not compiled with debugging option
 500  program malfunction
 #---------------------------------------------------------------- 454 progs/iseq
@@ -16941,9 +16972,9 @@ File literat.icn; Line 826
 string expected
 offending value: &null
 Traceback:
-main()
-menue("MENUE",list_2 = ["iNPUT","tURN OVER ITEMS","aDRESS FILE",...,"dEL","AlPHA","eND"],list_3 = ["i","t","a",...,"d","l","e"]) from line 1070 in literat.icn
-{&null == "\r"} from line 826 in literat.icn
+   main()
+   menue("MENUE",list_2 = ["iNPUT","tURN OVER ITEMS","aDRESS FILE",...,"dEL","AlPHA","eND"],list_3 = ["i","t","a",...,"d","l","e"]) from line 1070 in literat.icn
+   {&null == "\r"} from line 826 in literat.icn
 #------------------------------------------------------------------ 479 progs/ll
 2147483648
 0
@@ -20378,8 +20409,8 @@ File strpsgml.icn; Line 82
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null((variable = '<'),(variable = '>'),(variable = "<p>Hello, <b>wor..."),&null,&null,(variable = &null)) from line 82 in strpsgml.icn
+   main(list_1 = [])
+   &null((variable = '<'),(variable = '>'),(variable = "<p>Hello, <b>wor..."),&null,&null,(variable = &null)) from line 82 in strpsgml.icn
 #------------------------------------------------------------- 588 progs/textcvt
 Converting textcvt.in -> textcvt.out -- done.
 #----------------------------------------------------------- 589 gprogs/autotile
