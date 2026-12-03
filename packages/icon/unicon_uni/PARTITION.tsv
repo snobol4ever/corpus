@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=484 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=5 sizes=100,100,100,100,78
+# shape: entries=483 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=5 sizes=100,100,100,100,77
 entry	part	cluster	shells
 gprogs/kaleid	chunk:05	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:03	dir:gui/guidemos	
@@ -9,7 +9,7 @@ gui/guidemos/dndtest	chunk:03	dir:gui/guidemos
 gui/guidemos/dyncomps	chunk:03	dir:gui/guidemos	
 gui/guidemos/editlisttest	core	core	fixtures
 gui/guidemos/editor	chunk:03	dir:gui/guidemos	
-gui/guidemos/fillpanel	chunk:04	dir:gui/guidemos	
+gui/guidemos/fillpanel	chunk:03	dir:gui/guidemos	
 gui/guidemos/getweb	chunk:02	feat:want_rc	want_rc
 gui/guidemos/imageview	chunk:04	dir:gui/guidemos	
 gui/guidemos/leak	chunk:04	dir:gui/guidemos	
@@ -242,7 +242,7 @@ parser/parsedprocedure_driver	chunk:04	dir:parser
 parser/parsedprogram_driver	chunk:04	dir:parser	
 parser/parsedrecord_driver	chunk:04	dir:parser	
 parser/parser_driver	chunk:04	dir:parser	
-parser/preproce_driver	chunk:05	dir:parser	
+parser/preproce_driver	chunk:04	dir:parser	
 parser/unigram_driver	chunk:05	dir:parser	
 parser/unilex_driver	chunk:05	dir:parser	
 parser/ytab_h_driver	chunk:05	dir:parser	
@@ -470,7 +470,6 @@ uscribe/main	chunk:05	dir:uscribe
 progs/idxGen	chunk:05	dir:progs	
 gprogs/abook	chunk:05	dir:gprogs	
 monvis/tvs	chunk:03	feat:want_rc	want_rc
-progs/heap_demo	chunk:03	feat:want_rc	want_rc
 unicon/merr	chunk:03	feat:want_rc	want_rc
 uflex/test/nummain	chunk:05	dir:uflex/test	
 gprogs/qmazer	chunk:05	dir:gprogs	
