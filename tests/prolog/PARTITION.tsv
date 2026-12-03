@@ -1,11 +1,11 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=762 features=39 ubiquitous=3(write nl directive) distinctive=36 core=39 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,23
+# shape: entries=769 features=39 ubiquitous=3(write nl directive) distinctive=36 core=40 clusters=75 chunks=8 sizes=100,100,100,100,100,100,100,29
 entry	part	cluster	shells
 runtime_consult__a_directive_of_a_file_consulted_at_run_time_runs_as_at_compile_time	chunk:08	family:runtime_consult	
 write_family_writeln_1	chunk:01	family:ladder	
-clause_source_record__csr_consult_dcg_listing	chunk:07	family:clause_source_record	
-clause_source_record__csr_listing_consulted	chunk:07	family:clause_source_record	
+clause_source_record__csr_consult_dcg_listing	chunk:08	family:clause_source_record	
+clause_source_record__csr_listing_consulted	chunk:08	family:clause_source_record	
 linker__ancestor	chunk:08	family:linker	
 directive_32	chunk:08	family:rung22_write_canonical	
 format_directive_1	chunk:05	feat:format	format
@@ -50,10 +50,10 @@ batch_grader__bg10_pl_hello	chunk:07	family:batch_grader
 batch_grader__bg11_pl_two_lines	chunk:07	family:batch_grader	
 dg_failing_directive_warns_1	chunk:01	family:ladder	
 directive_24	chunk:06	family:rung20_numbervars	
-directive_25	chunk:06	family:rung20_numbervars	
-directive_26	chunk:06	family:rung20_numbervars	
-directive_27	chunk:06	family:rung20_numbervars	
-directive_28	chunk:06	family:rung20_numbervars	
+directive_25	chunk:07	family:rung20_numbervars	
+directive_26	chunk:07	family:rung20_numbervars	
+directive_27	chunk:07	family:rung20_numbervars	
+directive_28	chunk:07	family:rung20_numbervars	
 directive_29	chunk:07	family:rung21_char_type	
 directive_39	chunk:07	family:rung23_arith_ext	
 directive_40	chunk:07	family:rung23_arith_ext	
@@ -149,8 +149,8 @@ clpr_chr__cc06_store	chunk:04	feat:findall	findall if_then_else
 clpr_chr__cq08_var_order	chunk:02	feat:unify	if_then_else unify
 directive_13	chunk:07	family:probe_plz	
 directive_16	chunk:08	family:rung01	
-directive_35	chunk:06	family:rung23	
-directive_36	chunk:06	family:rung23	
+directive_35	chunk:07	family:rung23	
+directive_36	chunk:07	family:rung23	
 directive_49	chunk:07	family:rung24_string_io	
 directive_51	chunk:07	family:rung24_string_io	
 directive_52	chunk:07	family:rung24_string_io	
@@ -159,7 +159,7 @@ directive_58	chunk:07	family:rung25_term_string
 directive_60	chunk:07	family:rung25_term_string	
 directive_61	chunk:07	family:rung26	
 directive_62	chunk:07	family:rung26	
-directive_63	chunk:07	family:rung26	
+directive_63	chunk:08	family:rung26	
 directive_64	chunk:07	family:rung26_copy_concat	
 directive_65	chunk:07	family:rung26_copy_concat	
 directive_67	chunk:07	family:rung26_copy_concat	
@@ -358,6 +358,7 @@ lifo__lifo_variable_across_excursion	chunk:02	feat:unify	unify
 list_directive_1	chunk:03	feat:list_cons	list_cons
 rung04_cut_with_disjunction	chunk:03	feat:cut	cut
 swi_modclause__mc02_clause_user_qualified_head	chunk:05	feat:clause	clause writeq
+weak_import__user_calls_library	chunk:04	feat:findall	findall
 abolish_1	chunk:06	feat:abolish	abolish
 bagof_setof_caret_existential_1	chunk:07	feat:setof	setof
 bagof_setof_setof_sorts_dedups_1	chunk:07	feat:setof	setof
@@ -377,7 +378,7 @@ rung11_findall_findall_arith__rung11_findall_findall_arith	chunk:04	feat:findall
 streamio_stream_property_1	chunk:03	feat:if_then_else	if_then_else
 termio_current_op_1	chunk:04	feat:findall	findall
 catch_directive_2	chunk:04	feat:catch	catch
-clpr_chr__cc05_wake	chunk:07	feat:number	findall number unify
+clpr_chr__cc05_wake	chunk:08	feat:number	findall number unify
 cut_directive_10	chunk:03	feat:cut	cut
 cut_directive_4	chunk:03	feat:cut	cut
 cut_directive_7	chunk:03	feat:cut	cut
@@ -396,7 +397,7 @@ simple_assign_13	chunk:02	feat:unify	unify
 simple_assign_14	chunk:02	feat:unify	unify
 simple_assign_15	chunk:02	feat:unify	unify
 simple_assign_16	chunk:02	feat:unify	unify
-simple_program_93	chunk:07	feat:succ	succ
+simple_program_93	chunk:08	feat:succ	succ
 simple_program_94	chunk:08	feat:succ	succ
 swi_qq__qq03_string_dedent_margin	chunk:05	feat:writeq	unify writeq
 swi_qq__qq04_term_string_user_syntax	chunk:05	feat:writeq	catch writeq
@@ -434,7 +435,7 @@ clause_source_record__csr_consult_static	chunk:03	feat:if_then_else	if_then_else
 dicts__dt02_dict_subterm_positions	chunk:05	feat:writeq	unify writeq
 directive_replace_3	chunk:02	feat:unify	unify
 timelimit__tl03_cpu_loops_interrupted	chunk:04	feat:between	between catch
-assertz_directive_4	chunk:05	feat:assertz	assertz
+assertz_directive_4	chunk:06	feat:assertz	assertz
 cut_directive_1	chunk:03	feat:cut	cut
 rung44_setof_group__rung44_setof_group	chunk:07	feat:bagof	bagof
 scrip_test_palindrome	chunk:03	feat:cut	cut
@@ -482,16 +483,16 @@ term_construction_univ_decompose_1	chunk:07	feat:univ	unify univ
 throw_ite_directive_1	chunk:08	feat:throw	if_then_else throw
 type_test_atom_1	chunk:06	feat:atom	atom if_then_else
 type_test_nonvar_1	chunk:08	feat:nonvar	if_then_else nonvar
-type_test_number_1	chunk:07	feat:number	if_then_else number
+type_test_number_1	chunk:08	feat:number	if_then_else number
 type_test_var_1	chunk:06	feat:var	if_then_else var
 unify_atom_atom_differ_1	chunk:02	feat:unify	if_then_else unify
 unify_atom_atom_same_1	chunk:02	feat:unify	if_then_else unify
 unify_compound_arity_differ_1	chunk:02	feat:unify	if_then_else unify
 write_family_format_3_atom_sink_1	chunk:06	feat:atom	atom format
 assert_assert_then_call_1	chunk:04	feat:call	assertz call
-assert_assert_unbound_arg_call_1	chunk:05	feat:assertz	assertz if_then_else
-assert_assertz_rule_1	chunk:05	feat:assertz	assertz if_then_else
-assertz_ite_2	chunk:05	feat:assertz	assertz if_then_else
+assert_assert_unbound_arg_call_1	chunk:06	feat:assertz	assertz if_then_else
+assert_assertz_rule_1	chunk:06	feat:assertz	assertz if_then_else
+assertz_ite_2	chunk:06	feat:assertz	assertz if_then_else
 bagof_setof_bagof_fails_on_empty_1	chunk:07	feat:bagof	bagof if_then_else
 between_ite_directive_1	chunk:04	feat:between	between if_then_else
 call_n_call_of_variable_goal_1	chunk:04	feat:call	call unify
@@ -600,7 +601,7 @@ abolish_retractall_vs_abolish_1	chunk:06	feat:assertz	assertz catch findall
 asserta_order_1	core	core	asserta assertz findall
 catch_throw_directive_1	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
 catch_throw_directive_3	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
-catch_throw_directive_6	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
+catch_throw_directive_6	chunk:05	feat:catch_with_throw	catch catch_with_throw throw
 clause_reflect_1	chunk:05	feat:clause	assertz clause findall
 clause_reflect_enumerate_clauses_on_backtracking_1	chunk:05	feat:clause	assertz clause findall
 clause_reflect_fails_on_no_match_1	chunk:05	feat:clause	assertz clause if_then_else
@@ -610,12 +611,12 @@ lifo__lifo_record_after_excursion	chunk:04	feat:between	between if_then_else uni
 lifo__lifo_soft_cut	chunk:04	feat:findall	findall if_then_else unify
 repeat_repeat_bounded_by_counter_1	chunk:06	feat:assertz	assertz findall if_then_else
 rung45_reflect_clause_findall__rung45_reflect_clause_findall	chunk:05	feat:clause	assertz clause findall
-catch_throw_directive_4	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
+catch_throw_directive_4	chunk:05	feat:catch_with_throw	catch catch_with_throw throw
 lifo__lifo_db_walk_in_disjunction	chunk:07	feat:retract	findall retract unify
 swi_cause1__c1a01_ite_cut_fail_else_then_goal	chunk:07	feat:arg	arg cut forall if_then_else unify
 write_canonical_writeq_format_1	core	core	format write_canonical writeq
 catch_cut_list_1	chunk:03	feat:list_cons	catch cut list_cons
-catch_throw_directive_2	chunk:04	feat:catch_with_throw	catch catch_with_throw throw
+catch_throw_directive_2	chunk:05	feat:catch_with_throw	catch catch_with_throw throw
 forall_ite_directive_1	chunk:06	feat:forall	forall if_then_else unify
 lifo__lifo_soft_cut_det_condition	chunk:04	feat:findall	findall if_then_else unify
 lifo__lifo_throw_through_clauses	chunk:05	feat:catch_with_throw	catch catch_with_throw throw
@@ -623,6 +624,7 @@ last_call_nreverse_large_1	chunk:04	feat:between	between findall list_cons
 lifo__lifo_ite_join_depths	chunk:04	feat:findall	findall if_then_else unify
 op_ite_directive_replace_2	chunk:06	feat:op	if_then_else op unify
 swi_cause1__c1a03_ite_cut_fail_else_then_two_clause_call	chunk:07	feat:arg	arg cut forall if_then_else unify
+weak_import__library_keeps_its_own_callee	chunk:04	feat:findall	catch findall if_then_else
 assertz_retract_directive_1	chunk:05	feat:assert_then_retract	assert_then_retract assertz retract
 findall_directive_replace_1	chunk:06	feat:findall_with_var_goal	findall findall_with_var_goal unify
 call_directive_replace_3	core	core	call succ unify
@@ -694,7 +696,7 @@ retract_erase_first_match_1	chunk:05	feat:assert_then_retract	assert_then_retrac
 retract_fails_on_no_match_1	chunk:05	feat:assert_then_retract	assert_then_retract assertz if_then_else retract
 retract_resatisfiable_on_backtracking_1	chunk:05	feat:assert_then_retract	assert_then_retract assertz findall retract
 retract_retract_then_findall_1	chunk:05	feat:assert_then_retract	assert_then_retract assertz findall retract
-planner_finish__pf_disj	chunk:06	feat:forall	between forall if_then_else unify
+planner_finish__pf_disj	chunk:04	feat:between	between forall if_then_else unify
 swi_cause1__c1a02_ite_cut_fail_else_then_goal_under_between	core	core	arg between cut forall if_then_else unify
 between_ite_naf_1	chunk:04	feat:between	between if_then_else negation unify
 ladder__rung10_trim_counter_retract_assert_loop	chunk:05	feat:assert_then_retract	assert_then_retract assertz between retract
@@ -707,6 +709,8 @@ ladder__rung09_call_cleanup_after_a_choice_point_under_findall	chunk:05	feat:cat
 timelimit__tl05_completes_and_cancelled	chunk:06	feat:var	between catch if_then_else negation var
 findall_bagof_setof_1	core	core	bagof findall if_then_else setof
 ite_univ_list_1	chunk:07	feat:univ	if_then_else list_cons unify univ
+weak_import__consult_overrides_library	chunk:06	feat:op	catch format if_then_else op
+weak_import__use_module_called_then_overridden	chunk:06	feat:op	catch format if_then_else op
 dicts__dt01_read_dict_at_run_time	chunk:06	feat:var	catch if_then_else unify var writeq
 forall_catch_assertz_1	chunk:06	feat:abolish	abolish assertz catch forall
 one_engine__oe7_mono_prefix	chunk:06	feat:forall	assertz findall forall format
@@ -723,6 +727,7 @@ clause_source_record__csr_clause_info	chunk:05	feat:clause	clause findall if_the
 lifo__lifo_catch_findall	chunk:05	feat:catch_with_throw	catch catch_with_throw findall negation throw
 lifo__lifo_nested_conditions_throw	chunk:05	feat:catch_with_throw	catch catch_with_throw if_then_else throw unify
 retract_retract_clause_with_body_1	chunk:05	feat:assert_then_retract	assert_then_retract assertz catch if_then_else retract
+weak_import__assert_overrides_library	chunk:05	feat:writeq	assertz catch if_then_else unify writeq
 ladder__rung05_negation_over_a_call_after_a_first_write_survives_a_retry	chunk:05	feat:negation	if_then_else list_cons negation unify writeq
 findall_bagof_setof_2	core	core	bagof findall if_then_else setof unify
 one_engine__oe1_incr_once	chunk:04	feat:call	call findall forall format unify
@@ -732,17 +737,19 @@ one_engine__oe4_incr_reeval	chunk:06	feat:forall	assertz findall forall format u
 ladder__rung10_assertz_retract_with_pending_choice_points_keeps_the_predicate_entry	chunk:05	feat:assert_then_retract	assert_then_retract assertz if_then_else retract unify
 one_engine__oe5_incr_wfs	chunk:06	feat:forall	assertz forall format if_then_else unify
 xsb_constraintlib__constraintlib_step3	core	core	catch if_then_else nonvar unify var writeq
-xpce__xpce_p_reader	core	core	forall if_then_else op unify writeq
+xpce__xpce_p_reader	chunk:06	feat:op	forall if_then_else op unify writeq
 termops_directive_1	core	core	arg copy_term functor succ unify univ
 lifo__lifo_ite_throw_arms	chunk:05	feat:catch_with_throw	catch catch_with_throw cut if_then_else throw unify
 ladder__rung10_trim_queue_fill_and_drain	chunk:05	feat:assert_then_retract	assert_then_retract assertz between cut findall retract
 ladder__rung09_swi_arg_atomic_concat_functor_formal_terms	chunk:07	feat:arg	arg catch cut functor if_then_else var
 one_engine__oe3_subs_once	core	core	findall forall format if_then_else unify var
+weak_import__autoloaded_import_is_kept	core	core	call catch format if_then_else op unify
 functor_ite_univ_1	core	core	arg atom functor if_then_else unify univ
 xpce__p_expand	core	core	call catch if_then_else op unify univ
 copy_term_call_cut_replace_1	chunk:06	feat:copy_term	call copy_term cut if_then_else unify var
 sentences__sentences	core	core	dcg findall forall format if_then_else unify
 one_engine__oe6_dyn_variant	core	core	assert_then_retract assertz findall forall format retract unify
+weak_import__consult_refuses_system_overrides_library	core	core	assertz catch forall if_then_else negation op unify
 zeta_layout__zl06_pl_catch_throw_arith	chunk:05	feat:catch_with_throw	catch catch_with_throw cut if_then_else list_cons throw unify
 xpce__p_flags	core	core	atom catch cut forall if_then_else unify writeq
 clause_source_record__csr_static_clause_property	chunk:05	feat:assert_then_retract	assert_then_retract assertz catch clause forall if_then_else retract
