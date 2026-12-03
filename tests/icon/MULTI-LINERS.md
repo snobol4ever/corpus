@@ -5839,9 +5839,9 @@ File tbinc_g.icn; Line 3
 string expected
 offending value: &null
 Traceback:
-main()
-tbinc_g(&null) from line 7 in tbinc_main.icn
-{&null || "a"} from line 3 in tbinc_g.icn
+   main()
+   tbinc_g(&null) from line 7 in tbinc_main.icn
+   {&null || "a"} from line 3 in tbinc_g.icn
 ```
 
 ## ladder__rung48_thread_wait
