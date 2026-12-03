@@ -497,3 +497,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 496,unidoc/parlett/other_driver,unidoc/parlett/other_driver.icn,unicon_uni__unidoc/parlett/other_driver,unicon_uni,6,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 497,unidoc/parlett/package_driver,unidoc/parlett/package_driver.icn,unicon_uni__unidoc/parlett/package_driver,unicon_uni,5,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 498,unidoc/parlett/packageset_driver,unidoc/parlett/packageset_driver.icn,unicon_uni__unidoc/parlett/packageset_driver,unicon_uni,5,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
+499,shell/dist/Stream_driver,shell/dist/Stream_driver.icn,unicon_uni__shell/dist/Stream_driver,unicon_uni,12,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
