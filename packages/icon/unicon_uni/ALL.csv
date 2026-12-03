@@ -464,7 +464,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 463,3d/viewer/world_driver,3d/viewer/world_driver.icn,unicon_uni__3d/viewer/world_driver,unicon_uni,5,0,131072,4096,600,--no-randomize,unicon,,,,
 464,3d/xparse_driver,3d/xparse_driver.icn,unicon_uni__3d/xparse_driver,unicon_uni,18,0,131072,4096,600,--no-randomize,unicon,,,,
 466,uflex/dfa2auto,uflex/dfa2auto.icn,unicon_uni__uflex/dfa2auto,unicon_uni,807,0,131072,4096,60,,unicon,,,,
-465,uflex/main,uflex/main.icn,unicon_uni__uflex/main,unicon_uni,256,0,131072,4096,60,,unicon,,,,
+465,uflex/main,uflex/main.icn,unicon_uni__uflex/main,unicon_uni,256,0,131072,4096,60,,unicon,,,folder,
 467,unidep/main,unidep/main.icn,unicon_uni__unidep/main,unicon_uni,167,0,131072,4096,60,,unicon,,,,
 468,uscribe/main,uscribe/main.icn,unicon_uni__uscribe/main,unicon_uni,1414,0,131072,4096,60,,unicon,,merged,,
 469,progs/idxGen,progs/idxGen.icn,unicon_uni__progs/idxGen,unicon_uni,955,0,131072,4096,60,,unicon,,,,
