@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=483 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=5 sizes=100,100,100,100,77
+# shape: entries=494 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=5 sizes=100,100,100,100,88
 entry	part	cluster	shells
 gprogs/kaleid	chunk:05	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:03	dir:gui/guidemos	
@@ -485,3 +485,14 @@ parser/showdb	chunk:05	feat:fixtures	fixtures
 3d/viewer/u3dviewer	chunk:05	dir:3d/viewer	
 ide/ivib/ivib	chunk:03	dir:ide/ivib	
 ide/ui	chunk:04	dir:ide	
+unidoc/parlett/class_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/classvar_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/comment_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/file_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/filepos_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/groffoutputter_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/htmloutputter_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/method_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/other_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/package_driver	chunk:05	dir:unidoc/parlett	
+unidoc/parlett/packageset_driver	chunk:05	dir:unidoc/parlett	
