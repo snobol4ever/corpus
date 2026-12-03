@@ -12,8 +12,8 @@ general/checkc	core	core	coexpr_activate element_gen every_with_suspend fail int
 general/checkfpc	core	core	aug_assign integer move repl return scan scan_with_tab tab trim type upto
 general/ck	chunk:01	feat:move	aug_assign integer move return scan scan_with_tab tab type upto
 general/coerce	chunk:01	feat:move	element_gen limitation move return scan writes
-general/coexpr	core	core	coexpr_activate create element_gen every_with_suspend record return sort stop suspend table while
-general/collate	chunk:01	feat:map	element_gen every_with_suspend insert map repl return set sort static suspend
+general/coexpr	chunk:01	feat:create	coexpr_activate create element_gen every_with_suspend record return sort stop suspend table while
+general/collate	chunk:01	feat:want_rc	element_gen every_with_suspend insert map repl return set sort static suspend want_rc
 general/concord	core	core	aug_assign get insert many map next read set sort table upto while
 general/convert_driver	chunk:01	dir:general	
 general/core_driver	chunk:01	feat:set	aug_assign element_gen record set table
@@ -40,9 +40,9 @@ general/genqueen	chunk:01	feat:next	every_with_suspend fail global integer list 
 general/hello	chunk:01	feat:get	get limitation
 general/hexcvt_driver	chunk:01	dir:general	
 general/ilib	core	core	aug_assign break element_gen get insert limitation member put return seq set sort table while writes
-general/image	chunk:01	feat:create	coexpr_activate create insert integer limitation record return set table type writes
+general/image	core	core	coexpr_activate create insert integer limitation record return set table type want_rc writes
 general/indices_driver	chunk:01	feat:aug_assign	aug_assign element_gen return
-general/io	core	core	break case element_gen fail limitation many map pos read reads return scan scan_with_tab sort stop tab type upto while writes
+general/io	core	core	break case element_gen fail limitation many map pos read reads return scan scan_with_tab sort stop tab type upto want_rc while writes
 general/iobig	chunk:01	feat:create	aug_assign coexpr_activate create element_gen limitation repl stop suspend while
 general/kross	chunk:01	feat:upto	read upto while
 general/kwds	chunk:01	feat:map	case delete fail insert limitation map member return set static type
@@ -95,7 +95,7 @@ general/spellnum	chunk:01	feat:put	element_gen integer put
 general/statics	chunk:01	feat:static	aug_assign static
 general/string	core	core	any aug_assign bal find global integer many match record repl swap upto
 general/string1	chunk:01	feat:type	element_gen limitation scan type writes
-general/strings_driver	chunk:01	feat:repl	aug_assign limitation repl return
+general/strings_driver	chunk:01	feat:want_rc	aug_assign limitation repl return want_rc
 general/struct	core	core	aug_assign delete element_gen get global insert limitation list member pop push put record set sort swap table type writes
 general/subjpos	chunk:01	feat:swap	return scan swap writes
 general/substring	chunk:01	feat:fail	element_gen fail writes

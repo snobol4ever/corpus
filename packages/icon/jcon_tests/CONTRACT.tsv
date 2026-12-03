@@ -1,3 +1,5 @@
 # CONTRACT.tsv -- this package's own run contract, read by SCRIP scripts/util_build_package_suite.py (key<TAB>value<TAB>evidence).
 stderr	merged	JCON's own addtest harness runs ./prog <in >out 2>&1 and its .std refs are both streams; test_icon_jcon_suite.sh grades > out 2>&1 the same way (CEO-445, hq_P 2026-09-09)
 units	ref-beside	test_icon_jcon_suite.sh grades every .ref beside its .icn, flat; a library (link2, load1, load2) is graded through its driver and tpp1-5 are includes (CONTAINERS.tsv)
+oracle	unicon	the refs of this package are cut by unicon 13.3 (the one-oracle ruling, skill unicon R2; recut 2026-12-02 by developer_16 for the row icon-recut-by-unicon)
+unmarked_compile_args	--dialect=unicon	the one-oracle ruling (skill unicon R1, CTO-473): an unmarked program of this package is graded in the Unicon state, as unicon 13.3 compiles it (the recut of 2026-12-02)

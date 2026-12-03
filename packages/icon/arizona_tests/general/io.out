@@ -89,10 +89,10 @@ hello world
 $ ls io.[ids][tca][dnt]
 io.icn
 
-file(echo hello world)
+file(/usr/bin/echo hello world)
 > hello world
 
-file(sed 's/^/=()= /' io.icn)
+file(/usr/bin/sed 's/^/=()= /' io.icn)
 > =()= #SRC: JCON
 > =()= 
 > =()= #  I/O test -- writes ./tmp1 and ./tmp2 as well as stdout
@@ -104,9 +104,9 @@ file(sed 's/^/=()= /' io.icn)
 > =()=          n := open("/dev/null", "w") | stop("no /dev/null")];
 > =()=    L := sort(L);
 
-file(ls io.i?n io.d?t io.s?d)
-ls: cannot access 'io.d?t': No such file or directory
-ls: cannot access 'io.s?d': No such file or directory
+/usr/bin/ls: cannot access 'io.d?t': No such file or directory
+/usr/bin/ls: cannot access 'io.s?d': No such file or directory
+file(/usr/bin/ls io.i?n io.d?t io.s?d)
 > io.icn
 
 "printf 'ab\ncd\r\nef\rgh'"
@@ -114,13 +114,12 @@ ls: cannot access 'io.s?d': No such file or directory
 "cd"
 "ef"
 "gh"
-"ab"
-"cd\r"
-"ef\rgh"
 
-file(tr aeiou oaeui)
---- closing output pipe
-unca ipun o medneght draory
-twu ruods devargad en o yalluw wuud
-ond tha muma roths uitgroba
---- done closing output pipe
+Run-time error 209
+File io.icn; Line 201
+invalid second argument to open
+offending value: "up"
+Traceback:
+   main()
+   tpipe() from line 82 in io.icn
+   open("printf 'ab\ncd\r\ne...","up") from line 201 in io.icn
