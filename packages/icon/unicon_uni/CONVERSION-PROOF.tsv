@@ -485,3 +485,5 @@ ide/ui.icn	same-code
 monvis/tvs.icn	same-code
 progs/heap_demo.icn	same-code
 unicon/merr.icn	same-code
+gprogs/abook.icn	same-code
+gprogs/qmazer.icn	same-code
