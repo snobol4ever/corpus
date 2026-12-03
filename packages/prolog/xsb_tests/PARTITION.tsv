@@ -23,7 +23,7 @@ attv_tests_general	chunk:04	feat:unify	unify
 attv_tests_ret_attv	chunk:04	feat:unify	unify
 attv_tests_trie_assert_attv	chunk:05	feat:nonvar	assert nonvar unify
 attv_tests_trie_intern_attv	chunk:05	feat:nonvar	nonvar unify
-basic_tests_ensure_loaded_tst	chunk:02	feat:stage	stage
+basic_tests_ensure_loaded_tst	chunk:01	feat:stage	stage
 basic_tests_gpp_test	chunk:05	family:basic_tests_gpp_test	
 basic_tests_interp	chunk:03	feat:writeq	cut unify writeq
 basic_tests_tcyl11	chunk:05	family:basic_tests_tcyl	
@@ -214,7 +214,7 @@ incremental_tests_test_table_errors	chunk:05	family:incremental_tests_test_table
 incremental_tests_test_visitors	chunk:05	feat:functor	cut functor if_then_else
 incremental_tests_test_wfs_mult_upd	chunk:04	feat:assert_then_retract	assert_then_retract unify
 incremental_tests_test_wfs_update	chunk:04	feat:assert_then_retract	assert_then_retract
-io_tests_fmt_io	chunk:01	feat:if_then_else	if_then_else unify
+io_tests_fmt_io	chunk:02	feat:stage	if_then_else stage unify
 io_tests_io_basics	chunk:01	feat:if_then_else	if_then_else
 io_tests_test_proc_files	chunk:04	feat:negation	negation stage unify
 neg_tests_ldynstrat0	chunk:01	feat:if_then_else	if_then_else

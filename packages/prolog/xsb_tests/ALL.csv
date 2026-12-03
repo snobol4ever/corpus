@@ -211,7 +211,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 210,incremental_tests_test_visitors,xsb_tests__incremental_tests_test_visitors,xsb_tests,88,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,0,1,1,0,0,0
 211,incremental_tests_test_wfs_mult_upd,xsb_tests__incremental_tests_test_wfs_mult_upd,xsb_tests,108,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,1
 212,incremental_tests_test_wfs_update,xsb_tests__incremental_tests_test_wfs_update,xsb_tests,189,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,1
-213,io_tests_fmt_io,xsb_tests__io_tests_fmt_io,xsb_tests,101,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,1,1,0,0,0
+213,io_tests_fmt_io,xsb_tests__io_tests_fmt_io,xsb_tests,101,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,1,1,0,0,0
 214,io_tests_io_basics,xsb_tests__io_tests_io_basics,xsb_tests,49,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,0,0
 215,io_tests_test_proc_files,xsb_tests__io_tests_test_proc_files,xsb_tests,42,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,1,0,0,0
 216,neg_tests_ldynstrat0,xsb_tests__neg_tests_ldynstrat0,xsb_tests,21,0,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,0,0
