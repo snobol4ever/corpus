@@ -34,3 +34,11 @@ THE DRIVERS:
 - `winsnap_driver` (events): the grading vehicle for gprocs/winsnap.icn: winsnap() asks for a file name in its dialog; winsnap_driver.events types snap.gif and Return, and the image written is opened again and read back.
 - `wipe_driver`: the grading vehicle for gprocs/wipe.icn: wipe() in each of its seven directions, a pixel read after each.
 - `xutils_driver` (events): the grading vehicle for gprocs/xutils.icn: Quit() on an empty queue fails, on a queue holding a quit event returns the window; Done() waits for the q of xutils_driver.events and exits.
+
+THE DRIVERS OF THE EIGHTEEN GRAPHICS LIBRARIES WITH NO ENTRY (officer_03 2026-12-03, the chairman's EXCLUSIONS.tsv verdict DRIVER-OWED; the criterion
+`gprocs_drivers_are_entries.sh` of its row reads each name as an entry of this package or a line of EXCLUDED.tsv). Each is `NAME_driver.icn` beside
+`gprocs/NAME.icn`, cut on the graphics build of the oracle and run twice on the screen road: `NAME_driver.display` (an empty file) gives the program
+a display and reads no screen; `drag`, `select` and `drawlab` wait on the mouse and carry `NAME_driver.events`, their answer the text and then the
+screen (out_files screen.dump). `bitplane` and `xformimg` end on the oracle's error (rc 1, ALL.rc); their answers are the oracle's own.
+`xplane_driver` reaches bitplane through the compatibility file xplane.icn. `interact_driver` drives list_win() alone; the editors and dialogs of
+interact.icn beyond it are not run here.

@@ -1,0 +1,10 @@
+#  rgbrec_driver.icn -- the grading vehicle for gprocs/rgbrec.icn: rgbrec() of colour names and of a hex string, the fields written.
+link rgbrec
+procedure main()
+   local r;
+   every s := "#ff8000" | "#00ff00" | "#0000ff" do {
+      r := rgbrec(s);
+      write(s, " ", r.r, " ", r.g, " ", r.b) };
+   r := rgbrec("#zzzzzz");
+   write("bad: ", r.r);
+end

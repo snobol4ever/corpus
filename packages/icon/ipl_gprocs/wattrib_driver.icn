@@ -1,0 +1,9 @@
+#  wattrib_driver.icn -- the grading vehicle for gprocs/wattrib.icn: Width, Height and LineWidth of a window of known size.
+link wattrib
+link wopen
+procedure main()
+   WOpen("size=50,40", "linewidth=3") | stop("no window");
+   write("width: ", Width(&window));
+   write("height: ", Height(&window));
+   write("linewidth: ", LineWidth(&window));
+end
