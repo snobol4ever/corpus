@@ -20,7 +20,7 @@ class U3DViewer : Dialog(view_model3d, mFile, miLoadModel, miQuit,
    end
 
    method init_dialog()
-      world.w3d := view_model3d.cwin
+      world.w3d := view_model3d.cwin;
       \(world.w3d) | write("Window is null!!");
    end
 
