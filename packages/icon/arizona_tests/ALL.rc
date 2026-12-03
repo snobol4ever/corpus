@@ -1,2 +1,6 @@
 general/checkc	3
 general/errors	1
+general/collate	1
+general/image	1
+general/io	1
+general/strings_driver	1

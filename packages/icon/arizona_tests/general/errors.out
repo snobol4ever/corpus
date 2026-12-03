@@ -23,7 +23,7 @@ member(x,x) | monitor(&line) ----> 9
 error in line 11:
    &error = -5
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = set_1(0)
 (set([]) ++ 'a') | monitor(&line) ----> 11
 
@@ -114,7 +114,7 @@ error in line 38:
 error in line 40:
    &error = -18
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = list_4(0)
 (&cset ++ []) | monitor(&line) ----> 40
 
@@ -191,7 +191,7 @@ r[r] | monitor(&line) ----> 63
 error in line 65:
    &error = -29
    &errornumber = 120
-   &errortext = "two csets or two sets expected"
+   &errortext = "two csets, two sets, or two tables expected"
    &errorvalue = list_5(0)
 ([] ** "abc") | monitor(&line) ----> 65
 
@@ -376,72 +376,66 @@ error in line 126:
    &errortext = "cset expected"
    &errorvalue = list_11(0)
 trim(&lcase,[]) | monitor(&line) ----> 126
-
-error in line 128:
-   &error = -56
-   &errornumber = 101
-   &errortext = "integer expected or out of range"
-   &errorvalue = list_12(0)
-list([]) | monitor(&line) ----> 128
+list([]) | monitor(&line) ----> list_12(0)
 
 error in line 130:
-   &error = -57
+   &error = -56
    &errornumber = 205
    &errortext = "invalid value"
    &errorvalue = 0
 reads(f,0) | monitor(&line) ----> 130
 
 error in line 132:
-   &error = -58
+   &error = -57
    &errornumber = 105
    &errortext = "file expected"
    &errorvalue = "f"
 read("f") | monitor(&line) ----> 132
 
 error in line 134:
-   &error = -59
+   &error = -58
    &errornumber = 104
    &errortext = "cset expected"
    &errorvalue = list_13(0)
 bal([],,,"") | monitor(&line) ----> 134
 
 error in line 136:
-   &error = -60
+   &error = -59
    &errornumber = 101
    &errortext = "integer expected or out of range"
    &errorvalue = "a"
 pos("a") | monitor(&line) ----> 136
 
 error in line 138:
-   &error = -61
+   &error = -60
    &errornumber = 101
    &errortext = "integer expected or out of range"
    &errorvalue = "a"
 138
 
 error in line 140:
-   &error = -62
+   &error = -61
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 % "a") | monitor(&line) ----> 140
 
 error in line 145:
-   &error = -63
+   &error = -62
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 * "a") | monitor(&line) ----> 145
 
 error in line 147:
-   &error = -64
+   &error = -63
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 / "a") | monitor(&line) ----> 147
 
 error in line 149:
-   &error = -65
+   &error = -64
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
@@ -449,84 +443,84 @@ error in line 149:
 (-36 ^ -9) | monitor(&line) ----> 0
 
 error in line 153:
-   &error = -66
+   &error = -65
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 < "a") | monitor(&line) ----> 153
 
 error in line 155:
-   &error = -67
+   &error = -66
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = &null
 (0 > &null) | monitor(&line) ----> 155
 
 error in line 157:
-   &error = -68
+   &error = -67
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 <= "a") | monitor(&line) ----> 157
 
 error in line 159:
-   &error = -69
+   &error = -68
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 > "a") | monitor(&line) ----> 159
 
 error in line 161:
-   &error = -70
+   &error = -69
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 = "a") | monitor(&line) ----> 161
 
 error in line 163:
-   &error = -71
+   &error = -70
    &errornumber = 102
    &errortext = "numeric expected"
    &errorvalue = "a"
 (2 ~= "a") | monitor(&line) ----> 163
 
 error in line 165:
-   &error = -72
+   &error = -71
    &errornumber = 108
    &errortext = "list expected"
    &errorvalue = "abc"
 (list(10)) ||| "abc" | monitor(&line) ----> 165
 
 error in line 170:
-   &error = -73
+   &error = -72
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = "a"
 (x :=: "a") | monitor(&line) ----> 170
 
 error in line 172:
-   &error = -74
+   &error = -73
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = "b"
 (x <-> "b") | monitor(&line) ----> 172
 
 error in line 174:
-   &error = -75
+   &error = -74
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = 4
 ((x & 2 & 3 & 4) := 3) | monitor(&line) ----> 174
 
 error in line 176:
-   &error = -76
+   &error = -75
    &errornumber = 111
    &errortext = "variable expected"
    &errorvalue = 1
 ((1 <- y) & &fail) | monitor(&line) ----> 176
 
 error in line 178:
-   &error = -77
+   &error = -76
    &errornumber = 206
    &errortext = "negative first argument to real exponentiation"
 (-36. ^ -9.) | monitor(&line) ----> 178

@@ -106,10 +106,10 @@ $ ls io.[ids][tca][dnt]
 io.dat
 io.icn
 
-file(echo hello world)
+file(/usr/bin/echo hello world)
 > hello world
 
-file(sed 's/^/=()= /' io.icn)
+file(/usr/bin/sed 's/^/=()= /' io.icn)
 > =()= #SRC: JCON
 > =()= 
 > =()= #  I/O test -- writes ./tmp1 and ./tmp2 as well as stdout
@@ -121,12 +121,12 @@ file(sed 's/^/=()= /' io.icn)
 > =()=    	m := open("/etc/passwd") | stop("no /etc/passwd"),
 > =()= 	n := open("/dev/null" | stop("no /dev/null"), "w")];
 
-file(ls io.i?n io.d?t io.s?d)
-ls: cannot access 'io.s?d': No such file or directory
+/usr/bin/ls: cannot access 'io.s?d': No such file or directory
+file(/usr/bin/ls io.i?n io.d?t io.s?d)
 > io.dat
 > io.icn
 
-file(tr aeiou oaeui)
+file(/usr/bin/tr aeiou oaeui)
 --- closing output pipe
 unca ipun o medneght draory
 twu ruods devargad en o yalluw wuud

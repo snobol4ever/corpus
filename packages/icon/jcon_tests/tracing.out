@@ -103,27 +103,27 @@ tracing.icn  :   64  | | vproc resumed
 tracing.icn  :   73  | | vproc suspended (variable = 4)
 tracing.icn  :   64  | | vproc resumed
 tracing.icn  :   74  | | vproc failed
-tracing.icn  :   66  | | vproc(1,list_7 = [2,3,4])
+tracing.icn  :   67  | | vproc(1,list_7 = [2,3,4])
 tracing.icn  :   73  | | vproc suspended (variable = 2)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   73  | | vproc suspended (variable = 3)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   73  | | vproc suspended (variable = 4)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   74  | | vproc failed
-tracing.icn  :   66  | | vproc(1,list_8 = [2,3])
+tracing.icn  :   67  | | vproc(1,list_8 = [2,3])
 tracing.icn  :   73  | | vproc suspended (variable = 2)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   73  | | vproc suspended (variable = 3)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   74  | | vproc failed
-tracing.icn  :   66  | | vproc(1,list_9 = [2])
+tracing.icn  :   67  | | vproc(1,list_9 = [2])
 tracing.icn  :   73  | | vproc suspended (variable = 2)
-tracing.icn  :   66  | | vproc resumed
+tracing.icn  :   67  | | vproc resumed
 tracing.icn  :   74  | | vproc failed
-tracing.icn  :   66  | | vproc(1,list_10 = [])
+tracing.icn  :   67  | | vproc(1,list_10 = [])
 tracing.icn  :   72  | | vproc returned 1
-tracing.icn  :   66  | | vproc(&null,list_11 = [])
+tracing.icn  :   67  | | vproc(&null,list_11 = [])
 tracing.icn  :   72  | | vproc returned &null
 tracing.icn  :   68  | varargs returned &null
 tracing.icn  :   13  main failed

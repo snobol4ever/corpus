@@ -7,19 +7,19 @@
 "a"
 &null
 "&error"
-"T[\"abc\"]"
-"T[\"abc\"]"
-"L[1]"
-"L[2]"
-"L[3]"
-"L[200]"
-"L[191]"
-"L[1]"
-"L[2]"
-"L[3]"
-"L[200]"
-"L[191]"
-"complex.r"
+"table_1[\"abc\"]"
+"table_1[\"abc\"]"
+"list_2[1]"
+"list_2[2]"
+"list_2[3]"
+"list_2[200]"
+"list_2[191]"
+"list_3[1]"
+"list_3[2]"
+"list_3[3]"
+"list_3[200]"
+"list_3[191]"
+"record complex_1.r"
 
 ----------------------------------------------------------------------
 co-expression_1(1)
@@ -88,7 +88,7 @@ main local identifiers:
    l0 = list_4 = []
    l1 = list_5 = ['ABCDEFGHIKLMNOPQ...']
    l2 = list_6 = ["supercalifragili...","expialidocious"]
-   l3 = list_7 = [1.618033989,2.718281828,3.141592654]
+   l3 = list_7 = [1.618033988749895,2.718281828459045,3.141592653589793]
    l4 = list_8 = [1,2,3,4]
    l5 = list_9 = [1,2,3,4,5]
    l6 = list_10 = [1,2,3,4,5,6]
