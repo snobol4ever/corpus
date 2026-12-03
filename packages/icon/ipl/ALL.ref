@@ -22810,3 +22810,28 @@ getch:
                             getse:
                                   ef  "ef"
                                           done
+#------------------------------------------------------------ 633 progs/iprofile
+pty 80x24 end
+procedure name     source file         line    number of invocations/resumptions
+
+*fib               target.icn          3       3
+                                       8       6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                       - "Profile," by Richard Goerwitz -
+Hope you enjoyed using profile!

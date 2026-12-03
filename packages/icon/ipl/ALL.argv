@@ -85,3 +85,4 @@ progs/huffstuf	-o	fixture.txt
 progs/ranstars	-m	5	-t	8	-s	+
 progs/envelope	envelope	-l	cat	-p
 progs/banner	banner	hello
+progs/iprofile	sed	-n	w/dev/stderr	iprofile.trace
