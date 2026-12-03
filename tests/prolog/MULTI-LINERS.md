@@ -10127,6 +10127,41 @@ partition([],_,[],[]).
 [0,2,4,6,7,8,10,11,11,17,18,18,21,27,27,28,28,28,29,31,32,33,37,39,40,46,47,51,53,53,55,59,61,63,65,66,74,74,75,81,82,83,85,85,90,92,94,95,99,99]
 ```
 
+## xsb_gensym__gensym_step1
+
+```Prolog
+:- import prepare/1, gennum/1, gensym/2 from gensym.
+t(G) :- ( catch(G, error(E, _), (write(caught(E)), nl, fail)) -> write(G), nl ; write(failed(G)), nl ).
+:- prepare(100).
+:- t(gennum(_)).
+:- t(gensym(abc, _)).
+:- t(gensym(foo, _)).
+:- gensym:gensym(abc, X), write(q(X)), nl.
+:- t(prepare(5)).
+:- t(gennum(_)).
+:- t(gensym(abc, _)).
+:- t(prepare(0)).
+:- t(gensym(x, _)).
+:- t(prepare(-1)).
+:- t(prepare(a)).
+:- t(gennum(_)).
+```
+
+```stdout
+gennum(101)
+gensym(abc,abc102)
+gensym(foo,foo103)
+q(abc104)
+prepare(5)
+gennum(6)
+gensym(abc,abc7)
+prepare(0)
+gensym(x,x1)
+failed(prepare(-1))
+failed(prepare(a))
+gennum(2)
+```
+
 ## clause_source_record__csr_comment_positions
 
 ```Prolog
