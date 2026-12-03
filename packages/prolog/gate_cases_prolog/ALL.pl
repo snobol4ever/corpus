@@ -4248,3 +4248,253 @@ r(_).
 p(0) :- !.
 p(N) :- N > 0, once(between(1,2,X)), N1 is N - 1, p(N1).
 main :- ( p(50000) -> write(ok) ; write(no) ), nl.
+%- 344 test_gate_pl_a_dict_expression_in_a_plunit_test_body_is_evaluated_inside_the_test_as_swipl__w
+:- use_module(library(plunit)).
+:- begin_tests(dot_in_body).
+test(get) :- X = _{k:1}.k, writeq(get-X), nl.
+test(put) :- D = _{a:1}.put(b, 2), get_dict(b, D, V), writeq(put-V), nl.
+test(raise, error(_)) :- X = [a(x):1, b:2].a, writeq(never(X)), nl.
+test(after) :- writeq(after-ran), nl.
+test(nested) :- D = _{p:_{q:7}}, X = D.p.q, writeq(nested-X), nl.
+:- end_tests(dot_in_body).
+
+:- initialization(run_tests).
+%- 345 test_gate_pl_a_dict_expression_inside_a_control_construct_of_a_test_body_answers_as_swipl__w
+:- use_module(library(plunit)).
+dict(_{a:1}).
+dict(_{a:3}).
+:- begin_tests(dot_in_control).
+test(bagof) :- bagof(A, M^(dict(M), A = M.a), As), writeq(bagof-As), nl.
+test(setof) :- setof(A, M^(dict(M), A = M.a), S), writeq(setof-S), nl.
+test(forall) :- forall(dict(M), (X = M.a, X > 0)), writeq(forall-ok), nl.
+test(negation) :- \+ (dict(M), M.a > 5), writeq(negation-ok), nl.
+test(ite) :- ( dict(M), M.a =:= 3 -> writeq(ite-found) ; writeq(ite-none) ), nl.
+test(disj) :- findall(V, (dict(M), (M.a =:= 1 -> V = one ; V = M.a)), Vs), writeq(disj-Vs), nl.
+:- end_tests(dot_in_control).
+
+:- initialization(run_tests).
+%- 346 test_gate_pl_det_declarations_and_the_dollar_guard_report_their_culprit_as_swipl__v2
+:- use_module(library(plunit)).
+:- begin_tests(u).
+nd(X) :- nd2(X), garbage_collect.
+nd2(X) :- nd3(X).
+nd3(1).
+nd3(2).
+nd3(2).
+end.
+d(X) :- $nd(X), end.
+d1 :- $nd3(X), u(X).
+u(_).
+pt(N, G) :- catch((G -> R = yes ; R = no), error(E, _), R = err(E)), \+ \+ ( numbervars(N-R, 0, _), write_term(N-R, [quoted(true), numbervars(true)]), nl ).
+test(a) :- pt(goal_det, d(1)), pt(goal_nondet, d(2)), pt(goal_fail, d(3)), pt(goal_var, d1).
+:- end_tests(u).
+
+:- initialization(run_tests).
+%- 347 test_gate_pl_library_main_argv_options_and_a_module_qualified_current_predicate_answer_as_swipl__w
+:- use_module(library(plunit)).
+:- use_module(library(main)).
+:- use_module(library(optparse)).
+t(N, G) :- catch((G -> R = yes ; R = no), error(E, _), R = E), writeq(N-R), nl.
+tv(N, G, V) :- catch((G -> R = V ; R = no), error(E, _), R = E), writeq(N-R), nl.
+foo.
+:- begin_tests(g).
+opt_type(v, verbose, boolean).
+opt_type(n, count, integer).
+test(g) :- M = plunit_g, t(own, current_predicate(M:opt_type/3)), t(lit, current_predicate(plunit_g:opt_type/3)),
+    t(user_visible, current_predicate(M:foo/0)), t(user_q, current_predicate(user:foo/0)), t(missing, current_predicate(M:nope/0)),
+    t(other_unit, current_predicate(plunit_u:opt_type/3)), t(user_opt_type, current_predicate(user:opt_type/3)),
+    t(arity_enum, findall(A, current_predicate(M:opt_type/A), [3])), t(not_atom, current_predicate(1:foo/0)), t(bad_pi, current_predicate(M:foo)),
+    argv_options(['-v', '-n', '3', a], P, O), writeq(guided-(P-O)), nl.
+:- end_tests(g).
+:- begin_tests(h).
+opt_type(x, y, boolean).
+test(h) :- argv_options(['-x', c], P, O), writeq(guided_other_unit-(P-O)), nl.
+:- end_tests(h).
+:- begin_tests(u).
+test(u) :- t(u_own, current_predicate(plunit_u:opt_type/3)), argv_options(['--name=arg', '--pi=3.14', a1], P, O), writeq(unguided-(P-O)), nl.
+:- end_tests(u).
+go :- run_tests, argv_options([b, '--no-x'], P, O), writeq(user_unguided-(P-O)), nl,
+    tv(optparse, opt_parse([[opt(verbose), type(boolean), default(false), shortflags([v]), longflags([verbose])]], ['-v', f], Opts, Pos), Opts-Pos).
+
+:- initialization(go).
+%- 348 test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w1
+:- use_module(library(plunit)).
+f(a, X) => X = 1.
+f(b, X) => X = 2.
+g(-K, X) => X = K.
+h(Y, X), Y == z => X = zz.
+h(_, X) => X = other.
+:- meta_predicate pt(+, 0, ?).
+pt(N, G, X) :- catch((G -> R = ok(X) ; R = no), error(E, C), R = err(E, C)), \+ \+ ( numbervars(N-R, 0, _), write_term(N-R, [quoted(true), numbervars(true)]), nl ).
+:- begin_tests(u).
+k(a, X) => X = 1.
+k(-N, X) => X = N.
+m(Y, X), Y == z => X = zz.
+m(_, X) => X = other.
+test(a) :- pt(user_f, f(a, X1), X1), pt(user_f2, f(b, X2), X2), pt(user_g, g(-a, X3), X3), pt(user_h1, h(z, X4), X4), pt(user_h2, h(q, X5), X5),
+           pt(user_nomatch, f(c, _), _), pt(user_unbound, f(_, _), _).
+test(b) :- pt(unit_k, k(a, Y1), Y1), pt(unit_k2, k(-b, Y2), Y2), pt(unit_m1, m(z, Y3), Y3), pt(unit_m2, m(q, Y4), Y4), pt(unit_nomatch, k(c, _), _).
+:- end_tests(u).
+
+:- initialization(run_tests).
+%- 349 test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w2
+:- module(tm, []).
+:- use_module(library(plunit)).
+f(a, X) => X = 1.
+g(-K, X) => X = K.
+h(Y, X), Y == z => X = zz.
+h(_, X) => X = other.
+:- meta_predicate pt(+, 0, ?).
+pt(N, G, X) :- catch((G -> R = ok(X) ; R = no), error(E, C), R = err(E, C)), \+ \+ ( numbervars(N-R, 0, _), write_term(N-R, [quoted(true), numbervars(true)]), nl ).
+:- begin_tests(u).
+test(a) :- pt(mod_f, f(a, X1), X1), pt(mod_g, g(-a, X2), X2), pt(mod_h1, h(z, X3), X3), pt(mod_h2, h(q, X4), X4), pt(mod_nomatch, f(b, _), _).
+:- end_tests(u).
+
+:- initialization(run_tests).
+%- 350 test_gate_pl_swi_a_clause_asserted_from_a_runtime_term_inside_a_plunit_unit_lands_in_the_unit_predicate_answers_as_swipl__u
+:- use_module(library(plunit)).
+:- begin_tests(mq).
+:- dynamic tmp/2, cnt/1.
+test(a) :- C1 = tmp(5, 6), assertz(C1), tmp(5, X1), format("W:~q~n", [X1]).
+test(b) :- C2 = (tmp(7, V) :- V = 8), assertz(C2), tmp(7, X2), format("W:~q~n", [X2]).
+test(c) :- C3 = tmp(9, 10), asserta(C3, Ref), tmp(9, Y3), erase(Ref), findall(Z, tmp(9, Z), L3), format("W:~q ~q~n", [Y3, L3]).
+test(d) :- C4 = tmp(5, 6), retract(C4), findall(X-Y, tmp(X, Y), L4), format("W:~q~n", [L4]).
+test(e) :- H5 = tmp(7, _), retractall(H5), findall(X-Y, tmp(X, Y), L5), format("W:~q~n", [L5]).
+test(f) :- H6 = cnt(_), assertz(cnt(1)), clause(H6, B6), format("W:~q~n", [B6]).
+test(g) :- forall(member(N, [1, 2, 3]), (C7 = cnt(N), assertz(C7))), findall(M, cnt(M), L7), format("W:~q~n", [L7]).
+test(h) :- H = cnt(1), ( retract(H) -> format("W:retracted~n") ; format("W:none~n") ), findall(M, cnt(M), L), format("W:~q~n", [L]).
+test(i) :- Cl = (cnt(77) :- true), assertz(Cl, R), clause(H, B, R), erase(R), format("W:~q ~q ~q~n", [H, B, H =@= cnt(77)]).
+:- end_tests(mq).
+
+main :- run_tests.
+:- initialization(main).
+%- 351 test_gate_pl_swi_an_unknown_procedure_called_from_a_plunit_unit_is_module_qualified_in_its_existence_error_answers_as_swipl__u
+:- use_module(library(plunit)).
+helper_deep :- undefined_deep(1).
+helper_ok(X) :- X = 1.
+:- begin_tests(uq).
+p_a :- Goal = call(does_not_exist, a, b, c), Goal.
+p_b :- Goal = call(call8:does_not_exist, a, b, c, d), Goal.
+p_c :- this_should_not_be_defined(_).
+p_d :- helper_deep.
+p_e :- call(user:nonexistent_u).
+p_g :- G = helper_ok(Y), G, format("W:~q~n", [Y]).
+p_h :- Goal = undefined_in_g(1), Goal.
+p_i :- Goal = (helper_ok(Z), write_unknown(Z)), Goal.
+p_j :- Goal = helper_deep, Goal.
+q(G) :- catch(G, error(existence_error(procedure, PI), _), format("W:~q~n", [PI])).
+test(a) :- q(p_a).
+test(b) :- q(p_b).
+test(c) :- q(p_c).
+test(d) :- q(p_d).
+test(e) :- q(p_e).
+test(g) :- q(p_g).
+test(h) :- q(p_h).
+test(i) :- q(p_i).
+test(j) :- q(p_j).
+:- end_tests(uq).
+
+main :- run_tests.
+:- initialization(main).
+%------------------ 352 test_gate_pl_swi_shim_runs_a_forall_test_per_instance__w
+:- begin_tests(fa).
+gen(1). gen(2).
+test(two, [forall(gen(X))]) :- X > 0.
+test(none, [forall(fail)]) :- true.
+test(after) :- true.
+:- end_tests(fa).
+
+main :- run_tests.
+:- initialization(main).
+%- 353 test_gate_pl_a_ball_propagates_past_the_remaining_clauses_of_a_dynamic_predicate__unit
+:- begin_tests(bigint,
+	       [ condition(current_prolog_flag(bounded, false))
+	       ]).
+
+:- dynamic
+    gmp_clause/2.
+
+fac(1,1) :- !.
+fac(X,N) :-
+    X > 1,
+    X2 is X - 1,
+    fac(X2, N0),
+    N is N0 * X.
+
+oefac(X, Fac) :-                        % produce large pos and neg ints
+    fac(X, F0),
+    odd_even_neg(X, F0, Fac).
+
+odd_even_neg(X, V0, V) :-
+    (   X mod 2 =:= 0
+    ->  V = V0
+    ;   V is -V0
+    ).
+
+:- if(current_prolog_flag(bounded, false)). % GMP implies rational
+
+ratp(C, X, X ) :-
+    C =< 0,
+    !.
+ratp(Count, In, Out) :-
+    succ(Count0, Count),
+    T is In + (In rdiv 2),
+    ratp(Count0, T, Out).
+
+dec(X, Y) :-
+    Y is X - 1.
+
+unbound(_).
+
+:- endif.
+test(t1) :- Clause = (gmp_clause(X,Y) :- X is Y + 3), assert(Clause, Ref), clause(H,B,Ref).
+test(probe) :- catch(length(_, -1), E, true), E = error(domain_error(not_less_than_zero, -1), _).
+:- end_tests(bigint).
+
+main :- run_tests.
+:- initialization(main).
+%---------- 354 test_gate_pl_swi_shim_calls_a_condition_it_does_not_recognise__w
+:- begin_tests(cond).
+test(neg_fail, [condition(\+ fail)]) :- true.
+test(conj, [condition((X = 1, X > 0))]) :- true.
+test(neg_true, [condition(\+ true)]) :- true.
+test(raises, [condition(no_such_pred_xyz)]) :- true.
+test(dup, [condition(fail)]) :- true.
+test(dup, [condition(true)]) :- true.
+:- end_tests(cond).
+
+main :- run_tests.
+:- initialization(main).
+%------------- 355 test_gate_pl_swi_shim_grades_all_by_each_plunit_comparison__w
+:- begin_tests(al).
+p(1). p(2).
+q(1,a). q(2,b).
+test(unify, all(X = [1,2])) :- p(X).
+test(pair, all(A-B = [1-a,2-b])) :- q(A,B).
+test(ident, all(X == [1,2])) :- p(X).
+test(variant, all(X =@= [f(_),f(_)])) :- p(_), X = f(_).
+test(arith, all(X =:= [1.0,2.0])) :- p(X).
+test(wrong, all(X = [1])) :- p(X).
+test(after) :- true.
+test(bare_ident, X == 2) :- X = 2.
+test(bare_wrong, X == 2) :- X = 1.
+test(bare_arith, X =:= 2.0) :- X = 2.
+test(bare_unify, X = f(_)) :- X = f(1).
+test(bare_variant, X =@= f(_)) :- X = f(_).
+test(listed_wrong, [X == 3]) :- X = 1.
+:- end_tests(al).
+
+main :- run_tests.
+:- initialization(main).
+%------- 356 test_gate_pl_swi_shim_grades_an_error_expectation_as_plunit_does__w
+:- begin_tests(ball).
+test(real, [error(instantiation_error)]) :- atom_length(_, _).
+test(ball, [error(instantiation_error)]) :- throw(b).
+test(after) :- true.
+test(exact, [error(type_error(integer, foo))]) :- atom_length(abc, foo).
+test(pattern, [error(type_error(integer, _))]) :- atom_length(abc, foo).
+test(wrong, [error(type_error(atom, foo))]) :- atom_length(abc, foo).
+:- end_tests(ball).
+
+main :- run_tests.
+:- initialization(main).

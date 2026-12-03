@@ -15,3 +15,6 @@ test(bare_unify, X = f(_)) :- X = f(1).
 test(bare_variant, X =@= f(_)) :- X = f(_).
 test(listed_wrong, [X == 3]) :- X = 1.
 :- end_tests(al).
+
+main :- run_tests.
+:- initialization(main).

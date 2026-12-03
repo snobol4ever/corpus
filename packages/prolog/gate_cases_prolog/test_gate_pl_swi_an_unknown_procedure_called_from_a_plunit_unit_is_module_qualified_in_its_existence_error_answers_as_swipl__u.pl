@@ -22,3 +22,6 @@ test(h) :- q(p_h).
 test(i) :- q(p_i).
 test(j) :- q(p_j).
 :- end_tests(uq).
+
+main :- run_tests.
+:- initialization(main).

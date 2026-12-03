@@ -41,3 +41,6 @@ unbound(_).
 test(t1) :- Clause = (gmp_clause(X,Y) :- X is Y + 3), assert(Clause, Ref), clause(H,B,Ref).
 test(probe) :- catch(length(_, -1), E, true), E = error(domain_error(not_less_than_zero, -1), _).
 :- end_tests(bigint).
+
+main :- run_tests.
+:- initialization(main).

@@ -11,3 +11,6 @@ test(g) :- forall(member(N, [1, 2, 3]), (C7 = cnt(N), assertz(C7))), findall(M, 
 test(h) :- H = cnt(1), ( retract(H) -> format("W:retracted~n") ; format("W:none~n") ), findall(M, cnt(M), L), format("W:~q~n", [L]).
 test(i) :- Cl = (cnt(77) :- true), assertz(Cl, R), clause(H, B, R), erase(R), format("W:~q ~q ~q~n", [H, B, H =@= cnt(77)]).
 :- end_tests(mq).
+
+main :- run_tests.
+:- initialization(main).

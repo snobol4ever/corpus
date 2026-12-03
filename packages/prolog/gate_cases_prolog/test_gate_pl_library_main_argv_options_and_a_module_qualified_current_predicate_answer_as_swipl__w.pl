@@ -22,3 +22,5 @@ test(u) :- t(u_own, current_predicate(plunit_u:opt_type/3)), argv_options(['--na
 :- end_tests(u).
 go :- run_tests, argv_options([b, '--no-x'], P, O), writeq(user_unguided-(P-O)), nl,
     tv(optparse, opt_parse([[opt(verbose), type(boolean), default(false), shortflags([v]), longflags([verbose])]], ['-v', f], Opts, Pos), Opts-Pos).
+
+:- initialization(go).
