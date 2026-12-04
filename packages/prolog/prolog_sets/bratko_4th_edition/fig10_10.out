@@ -1,0 +1,5 @@
+Termination dump:
+predicate user:addavl/3 static 3
+predicate user:combine/6 static 3
+predicate user:max1/3 static 1
+predicate user:prolog_sets_drive/0 static 1

@@ -1,0 +1,3 @@
+Termination dump:
+predicate user:professions/1 static 1
+predicate user:sol/2 static 1

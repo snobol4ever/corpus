@@ -1,29 +1,5 @@
-PrologPuzzles/aa6.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-PrologPuzzles/archi.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/beds1.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/buffalo.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/costume.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/goat.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/gradepuzzle.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 PrologPuzzles/ifthen.pro: ORACLE-REFUSES: swipl reports 1 error line(s) loading or running it (first: ifthen.pro:31:28: Syntax error: Operator expected), so what it prints is not its answer
-PrologPuzzles/jobs1.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/lunch2.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/moremoney.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-PrologPuzzles/writers.pro: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 advent-of-code-prolog/aocdata.pl: NEEDS-NETWORK: the source names library(http/http_client)
-advent-of-code-prolog/day01.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/day02.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/day03.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/day04.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/day05.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/main.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-advent-of-code-prolog/utils.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig10_10.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig10_6.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig10_7.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig11_10.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig11_11.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig11_7.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 bratko_4th_edition/fig23_6.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 bratko_4th_edition/fig24_10.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
 bratko_4th_edition/fig24_2.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
