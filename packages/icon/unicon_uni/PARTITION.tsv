@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=671 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=27 chunks=7 sizes=100,100,100,100,100,100,65
+# shape: entries=675 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=28 chunks=7 sizes=100,100,100,100,100,100,69
 entry	part	cluster	shells
 gprogs/kaleid	chunk:07	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:05	dir:gui/guidemos	
@@ -173,8 +173,8 @@ unidoc/UniToken_driver	chunk:07	dir:unidoc
 uscribe/bib_driver	chunk:06	dir:uscribe	
 uscribe/config_driver	chunk:06	dir:uscribe	
 uscribe/directive_driver	chunk:06	dir:uscribe	
-uscribe/inline_driver	chunk:06	dir:uscribe	
-uscribe/labeltable_driver	chunk:06	dir:uscribe	
+uscribe/inline_driver	chunk:07	dir:uscribe	
+uscribe/labeltable_driver	chunk:07	dir:uscribe	
 uscribe/manifest_driver	chunk:07	dir:uscribe	
 uscribe/node_driver	chunk:07	dir:uscribe	
 uscribe/outputter_driver	chunk:07	dir:uscribe	
@@ -673,3 +673,7 @@ unicon/unilex_driver	chunk:06	dir:unicon
 unicon/unix_driver	chunk:06	dir:unicon	
 unicon/ytab_h_driver	chunk:06	dir:unicon	
 unicon/yyerror_driver	chunk:06	dir:unicon	
+udb/data_driver	chunk:06	dir:udb	
+udb/dta/atomic_agent_driver	chunk:07	dir:udb/dta	
+udb/dta/temporals_driver	chunk:07	dir:udb/dta	
+udb/exparser_driver	chunk:06	dir:udb	

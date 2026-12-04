@@ -674,3 +674,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 673,unicon/unix_driver,unicon/unix_driver.icn,unicon_uni__unicon/unix_driver,unicon_uni,6,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 674,unicon/ytab_h_driver,unicon/ytab_h_driver.icn,unicon_uni__unicon/ytab_h_driver,unicon_uni,136,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 675,unicon/yyerror_driver,unicon/yyerror_driver.icn,unicon_uni__unicon/yyerror_driver,unicon_uni,5,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
+676,udb/data_driver,udb/data_driver.icn,unicon_uni__udb/data_driver,unicon_uni,5,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
+677,udb/dta/atomic_agent_driver,udb/dta/atomic_agent_driver.icn,unicon_uni__udb/dta/atomic_agent_driver,unicon_uni,23,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
+678,udb/dta/temporals_driver,udb/dta/temporals_driver.icn,unicon_uni__udb/dta/temporals_driver,unicon_uni,17,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
+679,udb/exparser_driver,udb/exparser_driver.icn,unicon_uni__udb/exparser_driver,unicon_uni,5,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
