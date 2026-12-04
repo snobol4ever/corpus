@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:addedge/3 static 1
+predicate user:adjacent/3 static 1
+predicate user:node/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:spread/3 static 2
+predicate user:stree/2 static 1
