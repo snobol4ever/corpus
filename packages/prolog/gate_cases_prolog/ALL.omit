@@ -87,10 +87,8 @@ test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_fi
 test_gate_prolog_entrypoint_ruling__nodir: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__forever: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_cr: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_norun: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_sib: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_silent: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_tmp: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__window: the oracle could not open a display (every run is headless) -- its output is the refusal, no answer (NEEDS_DISPLAY)
