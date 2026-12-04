@@ -5351,3 +5351,23 @@ main :- load_files(m1:'a.P', [dialect(xsb)]),
         in(m1, v(V)), write(V), nl,
         ( catch(in(m1, h(_)), error(existence_error(_, _), _), fail) -> write(h_visible) ; write(h_hidden) ), nl,
         halt.
+%--------------- 389 test_gate_builder_mines_a_prolog_collection_by_swipl__quiet
+p(1).
+%---------------------- 390 test_gate_logtalk_population_is_named_and_sums__file
+:- dynamic(gated_off/0).
+:- if(true).
+gated_on.
+:- endif.
+:- if(fail).
+gated_off.
+:- endif.
+%-------------------------------------- 391 test_gate_pl_no_synthetic_main__bare
+main :- write(ran_main), nl.
+%--------------------------------- 392 test_gate_prolog_entrypoint_ruling__nodir
+main :- write(hello), nl.
+%--------- 393 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu
+:- begin_tests(hangu).
+test(a) :- true.
+test(b) :- loop.
+loop :- loop.
+:- end_tests(hangu).
