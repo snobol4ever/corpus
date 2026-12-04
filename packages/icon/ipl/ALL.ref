@@ -274,10 +274,9 @@ File colorway.icn; Line 233
 window expected
 offending value: &null
 Traceback:
-main()
-shortcuts("q") from line 28 in colorway_driver.icn
-bad keyword reference from line 233 in colorway.icn
-
+   main()
+   shortcuts("q") from line 28 in colorway_driver.icn
+   bad keyword reference from line 233 in colorway.icn
 #----------------------------------------------------- 11 gprocs/colrlist_driver
 colrlist("/dev/null") failed
 colrlist("no-such-colrlist-file.8f3a") failed
@@ -637,10 +636,9 @@ File evrecord.icn; Line 41
 window expected
 offending value: &null
 Traceback:
-main()
-evrecord("a") from line 12 in evrecord_driver.icn
-bad keyword reference from line 41 in evrecord.icn
-
+   main()
+   evrecord("a") from line 12 in evrecord_driver.icn
+   bad keyword reference from line 41 in evrecord.icn
 #----------------------------------------------------- 23 gprocs/fetchpat_driver
 fetchpat(missing, 0): fails
 fetchpat(missing, 1): fails
@@ -931,7 +929,7 @@ done
 Distance(0,0,3,4) = 5.0
 Distance(1,1,1,1) = 0.0
 Distance(-2,-3,4,5) = 10.0
-Distance(0.5,0.5,2.0,1.5) = 1.802775638
+Distance(0.5,0.5,2.0,1.5) = 1.802775637731995
 Distance(10,0,0,0) = 10.0
 PushWin([1,2,3]) -> &null 1 2 3 (size 4)
 PushWin([]) -> size 1
@@ -942,10 +940,9 @@ File gpxlib.icn; Line 96
 window expected
 offending value: &null
 Traceback:
-main()
-InBounds(0,0,100,100) from line 23 in gpxlib_driver.icn
-bad keyword reference from line 96 in gpxlib.icn
-
+   main()
+   InBounds(0,0,100,100) from line 23 in gpxlib_driver.icn
+   bad keyword reference from line 96 in gpxlib.icn
 #-------------------------------------------------------- 31 gprocs/gpxop_driver
 Zoom(0 0 0 0 0 0 0 0 
 Run-time error 140
@@ -953,10 +950,9 @@ File gpxop.icn; Line 229
 window expected
 offending value: &null
 Traceback:
-main()
-Zoom(list_2 = [0,0,0,...,0,0,0]) from line 15 in gpxop_driver.icn
-runerr(140,&null) from line 229 in gpxop.icn
-
+   main()
+   Zoom(list_2 = [0,0,0,...,0,0,0]) from line 15 in gpxop_driver.icn
+   runerr(140,&null) from line 229 in gpxop.icn
 #----------------------------------------------------- 32 gprocs/graphics_driver
 pack_modkeys("") = 0 -> ""
 pack_modkeys("c") = 65536 -> "c"
@@ -988,10 +984,9 @@ File gpxop.icn; Line 229
 window expected
 offending value: &null
 Traceback:
-main()
-Zoom(list_1 = [0,0,0,...,0,0,0]) from line 24 in graphics_driver.icn
-runerr(140,&null) from line 229 in gpxop.icn
-
+   main()
+   Zoom(list_1 = [0,0,0,...,0,0,0]) from line 24 in graphics_driver.icn
+   runerr(140,&null) from line 229 in gpxop.icn
 #----------------------------------------------------- 33 gprocs/grecords_driver
 point2(1,2) point2[2]: 1 2
 point2() point2[2]: &null &null
@@ -1179,10 +1174,9 @@ File imscolor.icn; Line 265
 window expected
 offending value: &null
 Traceback:
-main()
-pickpalette(&null,"c1",-1,0,10,10,&null) from line 42 in imscolor_driver.icn
-runerr(140,&null) from line 265 in imscolor.icn
-
+   main()
+   pickpalette(&null,"c1",-1,0,10,10,&null) from line 42 in imscolor_driver.icn
+   runerr(140,&null) from line 265 in imscolor.icn
 #----------------------------------------------------- 41 gprocs/imsutils_driver
 bits2hex("0000") = "0"
 bits2hex("1000") = "1"
@@ -1289,10 +1283,9 @@ File gpxop.icn; Line 229
 window expected
 offending value: &null
 Traceback:
-main()
-Zoom(list_2 = [1,1,0,...,2,5,5]) from line 26 in imutils_driver.icn
-runerr(140,&null) from line 229 in gpxop.icn
-
+   main()
+   Zoom(list_2 = [1,1,0,...,2,5,5]) from line 26 in imutils_driver.icn
+   runerr(140,&null) from line 229 in gpxop.icn
 #------------------------------------------------------ 43 gprocs/imxform_driver
 imxcreate(2,5): 00000 00000
 base: 1100 0110 0011 0001
@@ -2238,10 +2231,9 @@ File tieedit.icn; Line 311
 window expected
 offending value: &null
 Traceback:
-main()
-grid_shortcuts("\r") from line 54 in tieedit_driver.icn
-bad keyword reference from line 311 in tieedit.icn
-
+   main()
+   grid_shortcuts("\r") from line 54 in tieedit_driver.icn
+   bad keyword reference from line 311 in tieedit.icn
 #----------------------------------------------------- 74 gprocs/tieutils_driver
 imr2tie: 3;2;010101
 pat2tie pattern: 1010010110100101
@@ -2832,10 +2824,9 @@ File vmenu.icn; Line 147
 window expected
 offending value: &null
 Traceback:
-main()
-event_Vmenu_item(record Vmenu_item_rec_4(&null,"Open",procedure filecb,1,86,14,&null,12,14,6,record Vstd_pos_6(4),record Vstd_draw_10(11),record Vstd_5(12),&null),"k",&null) from line 79 in vmenu_driver.icn
-bad keyword reference from line 147 in vmenu.icn
-
+   main()
+   event_Vmenu_item(record Vmenu_item_rec_4,"k",&null) from line 79 in vmenu_driver.icn
+   bad keyword reference from line 147 in vmenu.icn
 #-------------------------------------------------------- 87 gprocs/vpane_driver
 init_Vpane returned no value
 resize_Vidget: 10 20 100 50
@@ -3148,10 +3139,9 @@ File vtext.icn; Line 297
 window expected
 offending value: &null
 Traceback:
-main()
-event_Vtext(record Vtext_rec_1(&null,"Name:",record Vcoupler_rec_1(10),"t1",10,&cset,"ho",&null,&null,&null,&null,&null,record Vstd_text_1(16),record Vstd_pos_1(4),&null),"\t",0,0) from line 54 in vtext_driver.icn
-bad keyword reference from line 297 in vtext.icn
-
+   main()
+   event_Vtext(record Vtext_rec_1,"\t",0,0) from line 54 in vtext_driver.icn
+   bad keyword reference from line 297 in vtext.icn
 #------------------------------------------------------- 96 gprocs/wifisd_driver
 embedded WIF: 316 characters
 wif2isd:
@@ -3295,14 +3285,13 @@ WRead(/dev/null): fails at end of file
 WClose(/dev/null) returns a file
 
 Run-time error 140
-File wopen.icn; Line 104
+File wopen.icn; Line 103
 window expected
 offending value: &null
 Traceback:
-main()
-WWrite(list_5 = [&output,"  written by WWr...",42," ",3.5]) from line 27 in wopen_driver.icn
-runerr(140,&null) from line 104 in wopen.icn
-
+   main()
+   WWrite(list_5 = [&output,"  written by WWr...",42," ",3.5]) from line 27 in wopen_driver.icn
+   runerr(140,&null) from line 103 in wopen.icn
 #------------------------------------------------------ 100 gprocs/xbfont_driver
 XBF_tokenlist:
   "times"
