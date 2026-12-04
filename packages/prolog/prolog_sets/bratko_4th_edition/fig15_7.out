@@ -1,4 +1,4 @@
-ERROR: /tmp/s4e/developer_05/mine_iwagwcxx/f/fig15_7.pl:22:6: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig15_7.pl:22:6: Syntax error: Operator expected
 Termination dump:
 predicate user:composed_fact/1 static 3
 predicate user:forward/0 static 1

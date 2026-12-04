@@ -1,32 +1,32 @@
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:13:10: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:14:5: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:15:5: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:16:5: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:17:8: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:20:13: Syntax error: Operator expected
-Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:58:
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:13:10: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:14:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:15:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:16:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:17:8: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:20:13: Syntax error: Operator expected
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:58:
 Warning:    Singleton variables: [Move,Pos1]
-Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:62:
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:62:
 Warning:    Singleton variables: [Move,Pos1]
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:65:22: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:71:17: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:84:14: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:88:14: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:96:8: Syntax error: Operator expected
-Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:102:
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:65:22: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:71:17: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:84:14: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:88:14: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:96:8: Syntax error: Operator expected
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:102:
 Warning:    Singleton variables: [S]
-Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:120:
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:120:
 Warning:    Singleton variables: [Pos]
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:122:13: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:139:17: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:156:14: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:160:8: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:164:11: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:173:16: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:176:18: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:184:11: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:186:11: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:217:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:122:13: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:139:17: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:156:14: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:160:8: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:164:11: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:173:16: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:176:18: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:184:11: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:186:11: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig24_10.pl:217:5: Syntax error: Operator expected
 Termination dump:
 predicate user:absdiff/3 static 1
 predicate user:coord/1 static 8

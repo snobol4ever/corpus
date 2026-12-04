@@ -1,9 +1,9 @@
-Warning: /tmp/s4e/developer_03/mine_st6nqm9p/f/def_mm.pl:134:
+Warning: /home/packages/prolog/prolog_sets/provers/leancop20/def_mm.pl:134:
 Warning:    Singleton variable in branch: C
 Warning:    Singleton variable in branch: D
-ERROR: /tmp/s4e/developer_03/mine_st6nqm9p/f/leancop20.pl:24:
+ERROR: /home/packages/prolog/prolog_sets/provers/leancop20/leancop20.pl:24:
 ERROR:    catch/3: Unknown procedure: lib/1
-Warning: /tmp/s4e/developer_03/mine_st6nqm9p/f/leancop20.pl:24:
+Warning: /home/packages/prolog/prolog_sets/provers/leancop20/leancop20.pl:24:
 Warning:    Goal (directive) failed: user:lib(iso)
 Termination dump:
 predicate user:assert_clauses/2 static 2

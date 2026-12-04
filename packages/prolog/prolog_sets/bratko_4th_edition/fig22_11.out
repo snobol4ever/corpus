@@ -1,4 +1,4 @@
-ERROR: /tmp/s4e/developer_17/mine_a8pkw89g/f/fig22_11.pl:20:65: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig22_11.pl:20:65: Syntax error: Operator expected
 Termination dump:
 predicate user:correspond/2 static 1
 predicate user:landmarks/2 static 3

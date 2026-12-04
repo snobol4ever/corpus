@@ -1,4 +1,4 @@
-ERROR: /tmp/s4e/developer_19/mine_govkng34/f/fig25_7.pl:21:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig25_7.pl:21:5: Syntax error: Operator expected
 Termination dump:
 predicate user:and/3 static 3
 predicate user:ebg/3 static 3

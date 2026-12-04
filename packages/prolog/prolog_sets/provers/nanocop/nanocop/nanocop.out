@@ -1,6 +1,6 @@
-ERROR: /tmp/s4e/developer_03/mine_3edijkvf/f/nanocop.pl:11:
+ERROR: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop.pl:11:
 ERROR:    catch/3: Unknown procedure: lib/1
-Warning: /tmp/s4e/developer_03/mine_3edijkvf/f/nanocop.pl:11:
+Warning: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop.pl:11:
 Warning:    Goal (directive) failed: user:lib(iso)
 Termination dump:
 predicate user:assert_clauses/5 static 1

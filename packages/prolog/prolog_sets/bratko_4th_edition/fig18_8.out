@@ -1,10 +1,10 @@
-ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:35:5: Syntax error: Operator expected
-Warning: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:41:
-Warning:    '/tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl':41:25: Illegal UTF-8 start
-ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:72:5: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:86:5: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:96:10: Syntax error: Operator expected
-ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:121:30: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:35:5: Syntax error: Operator expected
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:41:
+Warning:    '/home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl':41:25: Illegal UTF-8 start
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:72:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:86:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:96:10: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig18_8.pl:121:30: Syntax error: Operator expected
 Termination dump:
 predicate user:add_actions/6 static 1
 predicate user:add_effects/4 static 1

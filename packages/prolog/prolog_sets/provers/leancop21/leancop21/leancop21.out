@@ -1,8 +1,8 @@
-ERROR: /tmp/s4e/developer_03/mine_4tilqdt1/f/leancop21.pl:28:
+ERROR: /home/packages/prolog/prolog_sets/provers/leancop21/leancop21/leancop21.pl:28:
 ERROR:    catch/3: Unknown procedure: lib/1
-Warning: /tmp/s4e/developer_03/mine_4tilqdt1/f/leancop21.pl:28:
+Warning: /home/packages/prolog/prolog_sets/provers/leancop21/leancop21/leancop21.pl:28:
 Warning:    Goal (directive) failed: user:lib(iso)
-Warning: /tmp/s4e/developer_03/mine_4tilqdt1/f/def_mm.pl:134:
+Warning: /home/packages/prolog/prolog_sets/provers/leancop21/leancop21/def_mm.pl:134:
 Warning:    Singleton variable in branch: C
 Warning:    Singleton variable in branch: D
 Termination dump:
