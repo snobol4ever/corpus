@@ -9,6 +9,7 @@ ex_w1 - negative_loops(cycle)
 ex_w3 - negative_loops(dependent)
 s3_a - [ret(b,b,1),ret(a,a,1)]
 s3_c - [ret(b,b,1),ret(a,a,1)]
+s3_cy - [ret(cy(epsilon),cy(epsilon),1),ret(cy(zeta),cy(zeta),1),ret(cy(eta),cy(eta),1),ret(cy(theta),cy(theta),1),ret(cy(iota),cy(iota),1),ret(cy(kappa),cy(kappa),1),ret(cy(lambda),cy(lambda),1),ret(cy(mu),cy(mu),1),ret(cy(alpha),cy(alpha),1),ret(cy(beta),cy(beta),1),ret(cy(gamma),cy(gamma),1),ret(cy(delta),cy(delta),1)]
 s3_d - [ret(b,b,1),ret(a,a,1),ret(c,c,2),ret(t,t,3)]
 s3_e3 - [ret(w(1),w(1),1),ret(w(2),w(2),1),ret(w(A),w(3),2)]
 s3_w3 - [ret(w(1),w(1),1),ret(w(2),w(2),1)]
