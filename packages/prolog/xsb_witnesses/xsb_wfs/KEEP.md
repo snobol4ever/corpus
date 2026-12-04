@@ -48,3 +48,7 @@ Five witnesses, each `.ref` cut from XSB 5.0.0 twice by the plan's protocol, equ
 - `xr3_answer_abstract_declared` (step 32): `:- table l/1 as answer_abstract(1).` with no size flag gives the answers of the flag at 1.
 - `xr4_explain_u_val` (step 33): `explain_u_val/3` names `radial_restraint` (XSB 5.0.0's word; its manual says `bounded_rationality`) beside `negative_loops(cycle)` and `negative_loops(dependent)`.
 All four steps read RED on SCRIP 0715e4471 on this plan's road (xr1 prints `h_none` where XSB raises; the others run to the hard cap). They serve table_tests_test_brat_ansdepth, test_brat_ansdepth_i and test_euv.
+
+## 2026-12-04 (designer_05, row prolog-xsb-a-ground-table-completes-early-on-a-new-unconditional-answer: step 34)
+
+`xec1_early_completion.P` beside its `.ref` (ten lines, cut from XSB 5.0.0 twice, equal): a ground tabled call completes early on a NEW unconditional answer and prunes every choice point above its generator (the later clauses and the deriving body's own alternatives run no more: E1, E5, E8), while a conditional answer first (E2, E3) and a call with a variable (E7) run every clause. Officer_04's design and probes of 2026-12-03 12:3x CST. RED on SCRIP e12c81269: e1, e5 and e8 run the later clauses (e1_clause2_ran, e5_y(2), e5_y(3), e5_clause2_ran, e8_clause3_ran); the controls read as XSB. Step 34 of the plan.
