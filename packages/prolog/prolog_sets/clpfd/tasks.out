@@ -1,5 +1,4 @@
 Termination dump:
-predicate user:'__aux_maplist/3_task_start+0'/2 static 2
 predicate user:max_end/3 static 1
 predicate user:prolog_sets_drive/0 static 1
 predicate user:task_start/2 static 1
