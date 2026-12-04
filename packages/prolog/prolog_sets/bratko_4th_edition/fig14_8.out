@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:prolog_sets_drive/0 static 1
+predicate user:show/1 static 1
+predicate user:show/2 static 4
+predicate user:solve/2 static 3
+predicate user:solveall/2 static 2
+op(500,xfx,:)
+op(600,xfx,--->)

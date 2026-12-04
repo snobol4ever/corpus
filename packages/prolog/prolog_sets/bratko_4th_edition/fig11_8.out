@@ -1,0 +1,3 @@
+Termination dump:
+predicate user:depthfirst2/3 static 2
+predicate user:prolog_sets_drive/0 static 1
