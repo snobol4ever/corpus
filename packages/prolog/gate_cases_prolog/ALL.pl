@@ -5371,3 +5371,50 @@ test(a) :- true.
 test(b) :- loop.
 loop :- loop.
 :- end_tests(hangu).
+%- 394 test_gate_pl_a_pipe_stream_has_a_position_as_swipl_and_phrase_from_file_reads_standard_input_through_it__rev
+:- use_module(library(pure_input)).
+:- use_module(library(dcg/basics), [string_without/4]).
+:- use_module(library(dcg/high_order), [sequence/4]).
+lines(Lines) --> sequence(line, Lines).
+line(Line) --> string_without("\n", Line), "\n".
+:- phrase_from_file(lines(Lines), '/dev/stdin'), reverse(Lines, R), phrase(lines(R), Codes), format("~s", [Codes]).
+%------------------------ 395 test_gate_pl_consult_loads_the_named_file__bracket
+:- [t_foo].
+:- initialization(main).
+main :- t_foo(1,X), write(X), nl.
+%--------------------------- 396 test_gate_pl_consult_loads_the_named_file__conj
+:- consult(t_foo), t_foo(1,Y), write(Y), nl.
+%------------------------- 397 test_gate_pl_consult_loads_the_named_file__direct
+:- consult(t_foo).
+:- initialization(main).
+main :- t_foo(1,X), write(X), nl.
+%-------------------------- 398 test_gate_pl_consult_loads_the_named_file__twice
+:- [t_foo].
+:- [t_foo].
+:- initialization(main).
+main :- findall(X, t_foo(1,X), L), write(L), nl.
+%-- 399 test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__main
+:- dynamic(d/1).
+:- initialization(assertz(d(m1))).
+:- include(inc_a).
+:- include('inc_b.pl').
+a(3).
+:- ensure_loaded(once).
+:- ensure_loaded(once).
+main :- findall(X, a(X), L), write(L), nl, findall(Y, e(Y), M), write(M), nl, findall(Z, d(Z), N), write(N), nl.
+:- initialization(main).
+%-------------------------------------- 400 test_gate_pl_prelude_libs_cost__data
+:- initialization(main).
+main :- open('data.pl', read, _, [alias(in)]), close(in), X = f(sum, chain, element, label, transpose), write(X), nl.
+%---------------------------------------- 401 test_gate_pl_source_path_switch__m
+:- consult('$D/h.pl').
+main :- predicate_property(hp, file(H)), write(helper(H)), nl, predicate_property(foo, file(F)), write(main(F)), nl.
+foo.
+:- initialization(main).
+%- 402 test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__main
+:- use_module(sub/m, [hello/0]).
+:- initialization(main, main).
+main :- hello, m:hello.
+%- 403 test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plain
+:- initialization(main).
+main :- consult(plainfacts), forall(f(X), (write(f(X)), nl)), halt.

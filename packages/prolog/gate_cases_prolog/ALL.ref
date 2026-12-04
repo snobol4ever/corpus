@@ -4462,3 +4462,33 @@ predicate user:main/0 static 1
 %--------- 393 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu
 Termination dump:
 predicate prolog:assertion_failed/2 dynamic 0
+%- 394 test_gate_pl_a_pipe_stream_has_a_position_as_swipl_and_phrase_from_file_reads_standard_input_through_it__rev
+three
+two words
+one
+%------------------------ 395 test_gate_pl_consult_loads_the_named_file__bracket
+2
+%--------------------------- 396 test_gate_pl_consult_loads_the_named_file__conj
+2
+%------------------------- 397 test_gate_pl_consult_loads_the_named_file__direct
+2
+%-------------------------- 398 test_gate_pl_consult_loads_the_named_file__twice
+[2]
+%-- 399 test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__main
+[1,2,3]
+[1]
+[m1,i2]
+%-------------------------------------- 400 test_gate_pl_prelude_libs_cost__data
+f(sum,chain,element,label,transpose)
+%---------------------------------------- 401 test_gate_pl_source_path_switch__m
+ERROR: test_gate_pl_source_path_switch__m.pl:1:
+ERROR:    expand_file_name/2: variable `'D'' does not exist
+Warning: test_gate_pl_source_path_switch__m.pl:1:
+Warning:    Goal (directive) failed: user:consult('$D/h.pl')
+Warning: test_gate_pl_source_path_switch__m.pl:4: Initialization goal failed
+%- 402 test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__main
+hello_from_m
+hello_from_m
+%- 403 test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plain
+f(1)
+f(2)
