@@ -4847,3 +4847,44 @@ Q = _5008
 W = [_5008]
 yes
 no
+%------------------------------------------------- 118 projog_concepts_prolog_io
+?- open('io_test.tmp', write, Z), put_char(b), set_output(Z), write(a(1,2,3,[a,b])), put_char('.'), close(Z)
+bZ = <stream>(0x59cd04e11f60)
+yes
+no
+?- open('io_test.tmp', read, Z), set_input(Z), read(Y), close(Z)
+Z = <stream>(0x59cd04e121e0)
+Y = a(1,2,3,[a,b])
+yes
+no
+?- a(1, X, 3, [a,b])
+error(existence_error(procedure,a/4))
+?- current_input(X)
+X = <stream>(0x7e46f8d2e560)
+yes
+no
+?- open('directory_that_doesnt_exist/some_file.xyz','read',Z)
+error(existence_error(source_sink,directory_that_doesnt_exist/some_file.xyz))
+?- get_char(X)
+X = end_of_file
+yes
+no
+?- current_input(X)
+X = <stream>(0x7e46f8d2e560)
+yes
+no
+?- current_input(X)
+X = <stream>(0x7e46f8d2e560)
+yes
+no
+?- open('io_test.tmp', read, W), see(W), current_input(X), get_char(Y), seen, current_input(Z)
+W = <stream>(0x59cd0508dec0)
+X = <stream>(0x59cd0508dec0)
+Y = a
+Z = <stream>(0x7e46f8d2e560)
+yes
+no
+?- tell('io_test.tmp'), put_char(x), told, see('io_test.tmp'), get_char(Y), seen
+Y = x
+yes
+no
