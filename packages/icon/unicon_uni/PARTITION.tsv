@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=553 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=25 chunks=6 sizes=100,100,100,100,100,47
+# shape: entries=563 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=26 chunks=6 sizes=100,100,100,100,100,57
 entry	part	cluster	shells
 gprogs/kaleid	chunk:06	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:04	dir:gui/guidemos	
@@ -464,7 +464,7 @@ gui/yesnodialog_driver	chunk:03	dir:gui
 3d/viewer/world_driver	chunk:06	dir:3d/viewer	
 3d/xparse_driver	chunk:05	dir:3d	
 uflex/dfa2auto	chunk:06	dir:uflex	
-uflex/main	chunk:05	feat:fixtures	fixtures
+uflex/main	chunk:06	feat:fixtures	fixtures
 unidep/main	chunk:06	dir:unidep	
 uscribe/main	chunk:05	dir:uscribe	
 progs/idxGen	chunk:05	dir:progs	
@@ -474,8 +474,8 @@ unicon/merr	chunk:04	feat:want_rc	want_rc
 uflex/test/nummain	chunk:06	dir:uflex/test	
 gprogs/qmazer	chunk:06	dir:gprogs	
 unidoc/parlett/main	chunk:05	dir:unidoc/parlett	
-uflex/test/j0	chunk:05	feat:fixtures	fixtures
-uflex/test/k0	chunk:05	feat:fixtures	fixtures
+uflex/test/j0	chunk:06	feat:fixtures	fixtures
+uflex/test/k0	chunk:06	feat:fixtures	fixtures
 uflex/test/gomain	chunk:06	feat:fixtures	fixtures
 uflex/test/rustmain	chunk:06	feat:fixtures	fixtures
 uflex/test/toymain	chunk:06	feat:fixtures	fixtures
@@ -555,3 +555,13 @@ ide/ivib/canvastabsetdialog_driver	chunk:02	dir:ide/ivib
 ide/ivib/canvastabsetui_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvastextbutton_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvastextbuttondialog_driver	chunk:02	dir:ide/ivib	
+ulsp/completion_driver	chunk:05	dir:ulsp	
+ulsp/database_driver	chunk:05	dir:ulsp	
+ulsp/definition_driver	chunk:05	dir:ulsp	
+ulsp/file_handler_driver	chunk:06	dir:ulsp	
+ulsp/folding_driver	chunk:06	dir:ulsp	
+ulsp/formatting_driver	chunk:06	dir:ulsp	
+ulsp/hover_driver	chunk:06	dir:ulsp	
+ulsp/server_driver	chunk:06	dir:ulsp	
+ulsp/signature_driver	chunk:06	dir:ulsp	
+ulsp/symbols_driver	chunk:06	dir:ulsp	
