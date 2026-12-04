@@ -1,27 +1,49 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=23 features=1 ubiquitous=1(package) distinctive=0 core=2 clusters=2 chunks=3 sizes=2,1,18
+# shape: entries=45 features=2 ubiquitous=1(package) distinctive=1 core=3 clusters=4 chunks=1 sizes=42
 entry	part	cluster	shells
-ports/arduino-nano-esp32/main/program	core	core	
-ports/rpi4/hello	core	core	
-ports/rpi4/repl	chunk:03	dir:ports/rpi4	
+library/abnf	core	core	dump
+library/actors/tasks	core	core	dump
+library/actors/threads	core	core	dump
+library/aggregate	chunk:01	feat:dump	dump
+library/arithmetic	chunk:01	feat:dump	dump
+library/assoc	chunk:01	feat:dump	dump
+library/atts	chunk:01	feat:dump	dump
+library/charsio	chunk:01	feat:dump	dump
+library/clpz	chunk:01	feat:dump	dump
+library/concurrent	chunk:01	feat:dump	dump
+library/curl	chunk:01	feat:dump	dump
+library/debug	chunk:01	feat:dump	dump
+library/dif	chunk:01	feat:dump	dump
+library/error	chunk:01	feat:dump	dump
+library/filesex	chunk:01	feat:dump	dump
+library/format	chunk:01	feat:dump	dump
+library/freeze	chunk:01	feat:dump	dump
+library/gensym	chunk:01	feat:dump	dump
+library/gsl	chunk:01	feat:dump	dump
+library/http	chunk:01	feat:dump	dump
+library/janus	chunk:01	feat:dump	dump
+library/json	chunk:01	feat:dump	dump
+ports/arduino-nano-esp32/main/program	chunk:01	dir:ports/arduino-nano-esp32/main	
+ports/rpi4/hello	chunk:01	dir:ports/rpi4	
+ports/rpi4/repl	chunk:01	dir:ports/rpi4	
 samples/antbee	chunk:01	dir:samples	
 samples/blocks	chunk:01	dir:samples	
-samples/chess	chunk:02	dir:samples	
-samples/factorial	chunk:03	dir:samples	
-samples/fft	chunk:03	dir:samples	
-samples/fib	chunk:03	dir:samples	
-samples/fib_fast	chunk:03	dir:samples	
-samples/fib_tabled	chunk:03	dir:samples	
-samples/freestanding	chunk:03	dir:samples	
-samples/hanoi	chunk:03	dir:samples	
-samples/indexing_shared_arg	chunk:03	dir:samples	
-samples/main	chunk:03	dir:samples	
-samples/nested_var_bug	chunk:03	dir:samples	
-samples/puzzle	chunk:03	dir:samples	
-samples/qsort	chunk:03	dir:samples	
-samples/queens11	chunk:03	dir:samples	
-samples/queens4	chunk:03	dir:samples	
-samples/sieve	chunk:03	dir:samples	
-samples/sudoku	chunk:03	dir:samples	
-samples/test_index	chunk:03	dir:samples	
+samples/chess	chunk:01	dir:samples	
+samples/factorial	chunk:01	dir:samples	
+samples/fft	chunk:01	dir:samples	
+samples/fib	chunk:01	dir:samples	
+samples/fib_fast	chunk:01	dir:samples	
+samples/fib_tabled	chunk:01	dir:samples	
+samples/freestanding	chunk:01	dir:samples	
+samples/hanoi	chunk:01	dir:samples	
+samples/indexing_shared_arg	chunk:01	dir:samples	
+samples/main	chunk:01	dir:samples	
+samples/nested_var_bug	chunk:01	dir:samples	
+samples/puzzle	chunk:01	dir:samples	
+samples/qsort	chunk:01	dir:samples	
+samples/queens11	chunk:01	dir:samples	
+samples/queens4	chunk:01	dir:samples	
+samples/sieve	chunk:01	dir:samples	
+samples/sudoku	chunk:01	dir:samples	
+samples/test_index	chunk:01	dir:samples	

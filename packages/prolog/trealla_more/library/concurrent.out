@@ -1,0 +1,33 @@
+ERROR: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:40:32: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:45:
+ERROR:    catch/3: Unknown procedure: concurrent:help/2
+ERROR:      However, there are definitions for:
+ERROR:            concurrent:help/0
+Warning: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:45:
+Warning:    Goal (directive) failed: concurrent:help(future_all(+list,-term),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:46:
+ERROR:    catch/3: Unknown procedure: concurrent:help/2
+ERROR:      However, there are definitions for:
+ERROR:            concurrent:help/0
+Warning: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:46:
+Warning:    Goal (directive) failed: concurrent:help(future_any(+list,-term),[iso(false)])
+Warning: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:93:
+Warning:    Singleton variable in branch: Rest
+Warning: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:107:
+Warning:    Singleton variable in branch: Rest
+ERROR: /tmp/s4e/developer_07/mine_6jr2veff/f/concurrent.pl:116:21: Syntax error: Operator expected
+Termination dump:
+predicate concurrent:'$concurrent_count'/1 dynamic 1
+predicate concurrent:'$future'/1 dynamic 0
+predicate concurrent:'$future_result'/2 dynamic 0
+predicate concurrent:await/2 static 3
+predicate concurrent:await_any_/2 static 1
+predicate concurrent:await_one_/2 static 1
+predicate concurrent:callgoal_/2 static 1
+predicate concurrent:future/3 static 1
+predicate concurrent:future_all/2 static 1
+predicate concurrent:future_any/2 static 1
+predicate concurrent:future_cancel/1 static 4
+predicate concurrent:future_done/1 static 4
+predicate concurrent:strip_prefix_/3 static 2
+predicate user:trealla_more_drive/0 static 1

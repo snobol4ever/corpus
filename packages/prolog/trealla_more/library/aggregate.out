@@ -1,0 +1,10 @@
+Termination dump:
+predicate aggregate:aggregate/3 static 1
+predicate aggregate:aggregate_all/3 static 1
+predicate aggregate:sys_aggr_compute/4 static 2
+predicate aggregate:sys_aggr_fini/3 static 8
+predicate aggregate:sys_aggr_init/3 static 10
+predicate aggregate:sys_aggr_next/4 static 8
+predicate aggregate:sys_max/3 static 5
+predicate aggregate:sys_min/3 static 5
+predicate user:trealla_more_drive/0 static 1

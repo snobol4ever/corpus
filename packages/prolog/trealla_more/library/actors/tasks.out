@@ -1,0 +1,76 @@
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:77:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:77:
+Warning:    Goal (directive) failed: tasks:help(task_actor_spawn(+callable,-integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:78:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:78:
+Warning:    Goal (directive) failed: tasks:help(task_actor_spawn(+callable,-integer,+list),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:79:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:79:
+Warning:    Goal (directive) failed: tasks:help(task_actor_self(-integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:80:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:80:
+Warning:    Goal (directive) failed: tasks:help(task_actor_send(+integer,+term),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:81:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:82:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:83:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:83:
+Warning:    Goal (directive) failed: tasks:help(task_actor_link(+integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:84:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:84:
+Warning:    Goal (directive) failed: tasks:help(task_actor_unlink(+integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:156:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:156:
+Warning:    Goal (directive) failed: tasks:help(task_supervisor_start(+list,-integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:157:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:157:
+Warning:    Goal (directive) failed: tasks:help(task_supervisor_start(+list,-integer,+list),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:158:
+ERROR:    catch/3: Unknown procedure: tasks:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tasks:help/0
+Warning: /tmp/s4e/developer_07/mine_xpqmlyc4/f/tasks.pl:158:
+Warning:    Goal (directive) failed: tasks:help(task_supervisor_stop(+integer),[iso(false)])
+Termination dump:
+predicate tasks:'$task_actor_body'/1 static 1
+predicate tasks:'$task_actor_link'/2 dynamic 0
+predicate tasks:'$task_actor_reason'/2 dynamic 0
+predicate tasks:'$task_sup_init'/3 static 1
+predicate tasks:'$task_sup_loop'/4 static 1
+predicate tasks:'$task_sup_msg'/5 static 3
+predicate tasks:'$task_sup_recent'/2 static 1
+predicate tasks:task_actor_link/1 static 1
+predicate tasks:task_actor_recv/1 static 1
+predicate tasks:task_actor_recv/2 static 1
+predicate tasks:task_actor_self/1 static 1
+predicate tasks:task_actor_send/2 static 1
+predicate tasks:task_actor_spawn/2 static 1
+predicate tasks:task_actor_spawn/3 static 1
+predicate tasks:task_actor_unlink/1 static 1
+predicate tasks:task_supervisor_start/2 static 1
+predicate tasks:task_supervisor_start/3 static 1
+predicate tasks:task_supervisor_stop/1 static 1
+predicate user:trealla_more_drive/0 static 1

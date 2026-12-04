@@ -1,29 +1,7 @@
-library/abnf.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: abnf.pl:62:
-library/actors/tasks.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: tasks.pl:77:
-library/actors/threads.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: threads.pl:103:
-library/aggregate.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/arithmetic.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: arithmetic.pl:11:
-library/assoc.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/atts.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 library/builtins.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: builtins.pl:1:
-library/charsio.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 library/clpb.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: clpb.pl:49:
-library/clpz.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: clpz.pl:117:
-library/concurrent.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: concurrent.pl:40:32: Syntax error: Operator expected
-library/curl.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: curl.pl:8:
-library/debug.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: debug.pl:30:
-library/dif.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: dif.pl:8:
-library/error.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/filesex.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/format.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: format.pl:24:
 library/freestanding/socket.pl: NEEDS-NETWORK: the source names library(socket)
-library/freeze.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: freeze.pl:6:
-library/gensym.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: gensym.pl:6:
-library/gsl.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: gsl.pl:113:
-library/http.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: Warning: http.pl:91:
 library/iso_ext.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: iso_ext.pl:1:
-library/janus.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: janus.pl:205:
-library/json.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: json.pl:43:
 library/lambda.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: lambda.pl:43:
 library/lists.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: lists.pl:23:19: Syntax error: Operator expected
 library/ordsets.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
