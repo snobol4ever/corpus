@@ -320,3 +320,10 @@ predicate user:number_atom/2 static 1
 predicate user:print_houses/1 static 2
 predicate user:right_of/3 static 2
 predicate user:yap_flag/2 static 1
+%------------------------------------------------------------------- 18 nreverse
+Termination dump:
+predicate user:append/3 static 2
+predicate user:main/0 static 1
+predicate user:nreverse/2 static 2
+predicate user:number_atom/2 static 1
+predicate user:yap_flag/2 static 1
