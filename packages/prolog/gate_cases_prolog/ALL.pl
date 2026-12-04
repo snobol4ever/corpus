@@ -5313,3 +5313,41 @@ main :- catch((current_prolog_flag(max_integer, A) -> (write(max_integer(A)), nl
 :- initialization((between(1, 40, _), write(xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx), nl, fail ; true)).
 %- 370 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__window
 :- initialization((write('[ModalShowX11Window] Cannot open display'), nl, halt)).
+%- 384 test_gate_pl_a_loaded_clause_creates_its_dynamic_predicate_and_a_dot_P_file_loads_as_named__w
+:- initialization(main).
+t(N, G) :- catch((call(G) -> R = yes ; R = no), error(E, _), (E =.. [F|_], R = err(F))), write(N-R), nl.
+main :- load_files('ld.pl', []), t(new_program, new_program), findall(X, query(X), L), write(L), nl, findall(B, rule(p, B), Bs), write(Bs), nl,
+        t(again, new_program), findall(X, query(X), L2), write(L2), nl, halt.
+%- 385 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__b
+:- use_module(u).
+main :- findall(X, bar(X), L), write(imp(L)), nl, findall(Y, helper(Y), M), write(helper(M)), nl.
+:- initialization(main).
+%- 386 test_gate_pl_a_module_qualified_assert_or_retract_of_a_loaded_modules_dynamic_predicate_reaches_the_modules_own_clauses_as_swipl__main
+:- use_module('m1.pl').
+:- initialization(main).
+s(L, G) :- ( catch(G, _, fail) -> R = yes ; R = no ), write(L), write(' '), write(R), nl.
+main :-
+    tirage(A), write(A), nl,
+    assert('ia.pl':guess([0,1], [0,2])), tirage(B), write(B), nl, cnt(N1), write(N1), nl,
+    assertz('ia.pl':guess([2,3], [1,1])), tirage(C), write(C), nl,
+    asserta('ia.pl':guess([9,9], [9,9])), tirage(C2), write(C2), nl,
+    retract('ia.pl':guess([9,9], _)), tirage(C3), write(C3), nl,
+    retractall('ia.pl':guess(_, _)), tirage(D), write(D), nl,
+    assert('ia.pl':guess([5], [6])), tirage(E), write(E), nl,
+    assertz('ia.pl':(rr(X) :- X > 1)), s(rule_5, hasr(5)), s(rule_0, hasr(0)),
+    halt.
+%- 387 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_sib
+:- [helper].
+:- initialization((h(X), write(X), nl)).
+%- 388 test_gate_pl_an_xsb_import_loads_the_module_beside_the_file_and_its_header_as_swipl__w
+:- use_module(library(lists)).
+:- initialization(main).
+in(M, G) :- M:G.
+main :- load_files(m1:'a.P', [dialect(xsb)]),
+        findall(X, in(m1, g(X)), L0), msort(L0, L1), write(L1), nl,
+        in(m1, k(L2)), write(L2), nl,
+        in(m1, r(L3)), write(L3), nl,
+        in(m1, p(P)), write(P), nl,
+        in(m1, v(V)), write(V), nl,
+        ( catch(in(m1, h(_)), error(existence_error(_, _), _), fail) -> write(h_visible) ; write(h_hidden) ), nl,
+        halt.

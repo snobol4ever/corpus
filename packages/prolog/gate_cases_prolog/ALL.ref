@@ -364,6 +364,7 @@ a-no
 empty-yes
 %- 61 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__a
 local([1])
+helper([2,3])
 %- 62 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__c
 mf([1])
 %- 63 test_gate_pl_a_memory_limit_is_a_catchable_resource_error_for_length_numlist_and_the_trail_arena_answers_as_swipl__t
@@ -500,6 +501,7 @@ ab      is 2
 %- 85 test_gate_pl_a_rule_clause_assert_retract_loop_reuses_the_code_pool_pages_and_leaves_no_stale_site_block__s
 done
 %- 86 test_gate_pl_a_run_time_clause_calling_a_predicate_created_by_assert_sees_every_clause__w
+[a,b,c]
 [a,b,c]
 [a,b,c]
 [a,b,c]
@@ -2794,11 +2796,11 @@ lazy-yes
 pff-yes
 pff_fail-no
 %-------------- 265 test_gate_pl_set_stream_position_round_trips_and_refuses__sp
-binary_roundtrip-ball(error(existence_error(source_sink,terms.pl),context(system:open/4,No such file or directory)))
-instantiation-ball(error(existence_error(source_sink,terms.pl),context(system:open/4,No such file or directory)))
-domain-ball(error(existence_error(source_sink,terms.pl),context(system:open/4,No such file or directory)))
-permission-ball(error(existence_error(source_sink,terms.pl),context(system:open/4,No such file or directory)))
-no_such_stream-ball(error(existence_error(stream,no_such_alias),context(system:set_stream_position/2,_4556)))
+same(97==97)
+instantiation-ball(error(instantiation_error,context(stream_position/3,_4088)))
+domain-ball(error(domain_error(stream_position,foo),context(stream_position/3,_4212)))
+permission-failed
+no_such_stream-ball(error(existence_error(stream,no_such_alias),context(system:set_stream_position/2,_4368)))
 %----------------------------------- 266 test_gate_pl_sort_4_answers_as_swipl__g
 yes(sort(0,@>,[a-1,b-2,a-3,c-0],[c-0,b-2,a-3,a-1]))
 yes(sort(1,@>,[a-1,b-2,a-3,c-0],[c-0,b-2,a-1]))
@@ -4414,3 +4416,33 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 %- 370 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__window
 [ModalShowX11Window] Cannot open display
+%- 384 test_gate_pl_a_loaded_clause_creates_its_dynamic_predicate_and_a_dot_P_file_loads_as_named__w
+new_program-yes
+[p,q]
+[[]]
+again-yes
+[p,q]
+%- 385 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__b
+imp([2,3])
+helper([2,3])
+%- 386 test_gate_pl_a_module_qualified_assert_or_retract_of_a_loaded_modules_dynamic_predicate_reaches_the_modules_own_clauses_as_swipl__main
+none
+[[[0,1],[0,2]]]
+1
+[[[0,1],[0,2]],[[2,3],[1,1]]]
+[[[9,9],[9,9]],[[0,1],[0,2]],[[2,3],[1,1]]]
+[[[0,1],[0,2]],[[2,3],[1,1]]]
+none
+[[[5],[6]]]
+rule_5 yes
+rule_0 no
+%- 387 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_sib
+driver_ran
+5
+%- 388 test_gate_pl_an_xsb_import_loads_the_module_beside_the_file_and_its_header_as_swipl__w
+[1,2]
+[1,2]
+[1,2]
+[a-c,a-d,b-c,b-d]
+yes
+h_hidden
