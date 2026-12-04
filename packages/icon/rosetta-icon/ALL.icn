@@ -11265,16 +11265,16 @@ end
 import Utils
 
 procedure main(A)
-    sma1 := closure(SMA,[],3)
-    sma2 := closure(SMA,[],4)
-    every every n := !A do write(left(sma1(n),20), sma2(n))
+    sma1 := closure(SMA,[],3);
+    sma2 := closure(SMA,[],4);
+    every every n := !A do write(left(sma1(n),20), sma2(n));
 end
 
 procedure SMA(stream,P,n)
-    put(stream, n)
-    if *stream > P then pop(stream)
-    every (avg := 0.0) +:= !stream
-    return avg / *stream
+    put(stream, n);
+    if *stream > P then pop(stream);
+    every (avg := 0.0) +:= !stream;
+    return avg / *stream;
 end
 #---------------------------------------------------------- 438 binary-strings-1
 s := "\x00" # strings can contain any value, even nulls
@@ -11847,13 +11847,13 @@ every dir := !["./","/"] do {
 import Utils   # To get CSV procedures
 
 procedure main(A)
-    f := open(A[1]) | &input
-    i := 1
-    write(!f)   # header line(?)
+    f := open(A[1]) | &input;
+    i := 1;
+    write(!f);   # header line(?)
     every csv := parseCSV(!f) do {
-        csv[i+:=1] *:= 100
+        csv[i+:=1] *:= 100;
         write(encodeCSV(csv))
-        }
+        };
 end
 #------------------------------------------------- 469 csv-to-html-translation-2
 <TABLE>
@@ -12253,12 +12253,12 @@ end
 import Utils
 
 procedure main(A)
-    mult := multiplier(get(A),get(A))   # first 2 args define function
-    every write(mult(!A))     # remaining are passed to new function
+    mult := multiplier(get(A),get(A));   # first 2 args define function
+    every write(mult(!A));     # remaining are passed to new function
 end
 
 procedure multiplier(n1,n2)
-    return makeProc { repeat inVal := n1 * n2 * (inVal@&source)[1] }
+    return makeProc { repeat inVal := n1 * n2 * (inVal@&source)[1] };
 end
 #---------------------------------------------------------------- 493 fizzbuzz-6
 # idiomatic buffer builder, 2nd alternative
@@ -12534,77 +12534,77 @@ import Collections
 
 procedure main(A)
     every line := !&input do {
-        every (t := table(0))[!line] +:= 1           # Frequency table
-        heap := Heap(sort(t), field, "<")            # Initial priority queue
+        every (t := table(0))[!line] +:= 1;           # Frequency table
+        heap := Heap(sort(t), field, "<");            # Initial priority queue
         while heap.size() > 1 do {                   # Tree construction
-            every (p1|p2) := heap.get()
+            every (p1|p2) := heap.get();
             heap.add([&null, p1[2]+p2[2], p1, p2])
-            }
-        codes := treeWalk(heap.get(),"")             # Get codes from tree
-        write("Huffman encoding:")                   # Display codes
+            };
+        codes := treeWalk(heap.get(),"");             # Get codes from tree
+        write("Huffman encoding:");                   # Display codes
         every pair := !sort(codes) do
             write("\t'",\pair[1],"'-> ",pair[2])
-        }
+        };
 end
 
 procedure field(node)  # selector function for Heap
-    return node[2]  # field to use for priority ordering
+    return node[2];  # field to use for priority ordering
 end
 
 procedure treeWalk(node, prefix, codeMap)
-    /codeMap := table("")
+    /codeMap := table("");
     if /node[1] then {  # interior node
-        treeWalk(node[3], prefix||"0", codeMap)
+        treeWalk(node[3], prefix||"0", codeMap);
         treeWalk(node[4], prefix||"1", codeMap)
         }
-    else codeMap[node[1]] := prefix
-    return codeMap
+    else codeMap[node[1]] := prefix;
+    return codeMap;
 end
 #----------------------------------------------- 513 i-before-e-except-after-c-1
 import Utils     # To get the FindFirst class
 
 procedure main(a)
-    showCounts := "--showcounts" == !a
-    totals := table(0)
-    phrases := ["cei","cie","ei","ie"]  # Longer phrases first
-    ff := FindFirst(phrases)
+    showCounts := "--showcounts" == !a;
+    totals := table(0);
+    phrases := ["cei","cie","ei","ie"];  # Longer phrases first
+    ff := FindFirst(phrases);
 
     every map(!&input) ?
-        while totals[2(tab(ff.locate()), ff.moveMatch(), move(-1))] +:= 1
+        while totals[2(tab(ff.locate()), ff.moveMatch(), move(-1))] +:= 1;
 
-    eiP := totals["cei"] > 2* totals["cie"]
-    ieP := (totals["ie"]+totals["cei"]) > 2* totals["ei"]
-    write("phrase is ",((\ieP & \eiP),"plausible")|"not plausible")
-    write("ie is ",(\ieP,"plausible")|"not plausible")
-    write("ei is ",(\eiP,"plausible")|"not plausible")
+    eiP := totals["cei"] > 2* totals["cie"];
+    ieP := (totals["ie"]+totals["cei"]) > 2* totals["ei"];
+    write("phrase is ",((\ieP & \eiP),"plausible")|"not plausible");
+    write("ie is ",(\ieP,"plausible")|"not plausible");
+    write("ei is ",(\eiP,"plausible")|"not plausible");
 
-    if \showCounts then every write(phrase := !phrases,": ",totals[phrase])
+    if \showCounts then every write(phrase := !phrases,": ",totals[phrase]);
 end
 #----------------------------------------------- 514 i-before-e-except-after-c-2
 import Utils     # To get the FindFirst class
 
 procedure main(a)
-    WS := " \t"
-    showCounts := "--showcounts" == !a
-    phrases := ["cei","cie","ei","ie"]
-    ff := FindFirst(phrases)
-    totals := table(0)
+    WS := " \t";
+    showCounts := "--showcounts" == !a;
+    phrases := ["cei","cie","ei","ie"];
+    ff := FindFirst(phrases);
+    totals := table(0);
 
     every map(!&input) ? {
-        w := (tab(many(WS)),tab(upto(WS)))             # word
-        (tab(many(WS)),tab(upto(WS)))                  # Skip part of speech
-        n := integer((tab(many(WS)),tab(upto(WS)|0))) | next   # frequency?
+        w := (tab(many(WS)),tab(upto(WS)));             # word
+        (tab(many(WS)),tab(upto(WS)));                  # Skip part of speech
+        n := integer((tab(many(WS)),tab(upto(WS)|0))) | next;   # frequency?
 
         \w ? while totals[2(tab(ff.locate()), ff.moveMatch(), move(-1))] +:= n
-        }
+        };
 
-    eiP := totals["cei"] > 2* totals["cie"]
-    ieP := (totals["ie"]+totals["cei"]) > 2* totals["ei"]
-    write("phrase is ",((\ieP & \eiP),"plausible")|"not plausible")
-    write("ie is ",(\ieP,"plausible")|"not plausible")
-    write("ei is ",(\eiP,"plausible")|"not plausible")
+    eiP := totals["cei"] > 2* totals["cie"];
+    ieP := (totals["ie"]+totals["cei"]) > 2* totals["ei"];
+    write("phrase is ",((\ieP & \eiP),"plausible")|"not plausible");
+    write("ie is ",(\ieP,"plausible")|"not plausible");
+    write("ei is ",(\eiP,"plausible")|"not plausible");
 
-    if \showCounts then every write(phrase := !phrases,": ",totals[phrase])
+    if \showCounts then every write(phrase := !phrases,": ",totals[phrase]);
 end
 #---------------------------------------------- 515 increment-a-numerical-string
 s := "123"  # s is a string
@@ -12669,26 +12669,26 @@ end
 import Utils
 
 procedure main(A)
-    freq := table(0)
+    freq := table(0);
     every 1 to (\A[2] | 100000)\1 do {
-        s_of_n := s_of_n_creator(\A[1] | 3)
-        every sample := s_of_n(0 to 9)
+        s_of_n := s_of_n_creator(\A[1] | 3);
+        every sample := s_of_n(0 to 9);
         every freq[!sample] +:= 1
-        }
-    every write(i := 0 to 9,": ",right(freq[i],6))
+        };
+    every write(i := 0 to 9,": ",right(freq[i],6));
 end
 
 procedure s_of_n_creator(n)
-    items := []
-    itemCnt := 0.0
+    items := [];
+    itemCnt := 0.0;
     return makeProc {
                repeat {
-                   item := (items@&source)[1]
-                   itemCnt +:= 1
+                   item := (items@&source)[1];
+                   itemCnt +:= 1;
                    if *items < n then put(items, item)
                    else if ?0 < (n/itemCnt) then ?items := item
                    }
-               }
+               };
 end
 #-------------------------------------------------------------- 521 langtons-ant
 link graphics,printf
@@ -12747,16 +12747,16 @@ end
 import Collections    # For the Heap (dense priority queue) class
 
 procedure main(a)
-    write(lici(a))
+    write(lici(a));
 end
 
 procedure lici(a)
-    every (result := "") ||:= Heap(a,,cmp).gen()
-    return result
+    every (result := "") ||:= Heap(a,,cmp).gen();
+    return result;
 end
 
 procedure cmp(a,b)
-   return (a||b) > (b||a)
+   return (a||b) > (b||a);
 end
 #------------------------------------------------- 523 last-friday-of-each-month
 procedure main(A)
@@ -12907,28 +12907,28 @@ global showMice
 import Utils	# To get 'Args' singleton class
 
 procedure main(A)
-   Args(A)
-   if \Args().get("help","yes") then helpMesg()
-   showMice := Args().get("showmice","yes") # Show movements of all mice
-   mh := Args().get("rows") | 32            # Maze height (rows)
-   mw := Args().get("cols") | 48            # Maze width (columns)
+   Args(A);
+   if \Args().get("help","yes") then helpMesg();
+   showMice := Args().get("showmice","yes"); # Show movements of all mice
+   mh := Args().get("rows") | 32;            # Maze height (rows)
+   mw := Args().get("cols") | 48;            # Maze width (columns)
 
-   mz := DisplayMaze(GenerateMaze(mh,mw))   # Build and show maze
+   mz := DisplayMaze(GenerateMaze(mh,mw));   # Build and show maze
 
-   QMouse(mz.maze,findStart(mz.maze),&null,0)   # Start first quantum mouse
-   waitForCompletion() # block until all quantum mice have finished
+   QMouse(mz.maze,findStart(mz.maze),&null,0);   # Start first quantum mouse
+   waitForCompletion(); # block until all quantum mice have finished
 
    # Mark the best path into the maze and display it.
-   if showPath(mz.maze) then DisplayMazeSolution(mz) else write("No path found!")
+   if showPath(mz.maze) then DisplayMazeSolution(mz) else write("No path found!");
 end
 
 procedure helpMesg()
-    write(&errout,"Usage: qSolve [--showmice] [--cols=C] [--rows=R]")
-    write(&errout,"\twhere:")
-    write(&errout,"\t\t--showmice # displays all mice paths as they search")
-    write(&errout,"\t\t--cols=C   # sets maze width to C (default 16) columns")
-    write(&errout,"\t\t--rows=R   # sets maze height to R (default 12) rows")
-    stop()
+    write(&errout,"Usage: qSolve [--showmice] [--cols=C] [--rows=R]");
+    write(&errout,"\twhere:");
+    write(&errout,"\t\t--showmice # displays all mice paths as they search");
+    write(&errout,"\t\t--cols=C   # sets maze width to C (default 16) columns");
+    write(&errout,"\t\t--rows=R   # sets maze height to R (default 12) rows");
+    stop();
 end
 
 # A "Quantum-mouse" for traversing mazes. Each mouse lives for just one cell, but
@@ -12962,75 +12962,75 @@ class QMouse(maze, loc, parent, len, val)
    method visit(r,c)
        critical region[r,c]: if EMPTY = iand(maze[r,c],SEEN) then {
            if /bestMouse | (len <= bestMouse.getLen()) then { # Keep going?
-               mark(maze, r,c)
-               unlock(region[r,c])
+               mark(maze, r,c);
+               unlock(region[r,c]);
                return Position(r,c)
                }
-           }
+           };
    end
 
 initially (m, l, p, n)
     initial {   # Construct critical region mutexes and completion condvar
-        qMice := mutex(set())
-        qMiceEmpty := condvar()
-        bestMouseLock := mutex()
-        region := list(*m)            # Minimize critical region size
-        every r := 1 to *m do region[r] := list(*m[1])
+        qMice := mutex(set());
+        qMiceEmpty := condvar();
+        bestMouseLock := mutex();
+        region := list(*m);            # Minimize critical region size
+        every r := 1 to *m do region[r] := list(*m[1]);
         every !!region := mutex()
-        }
-    maze := m
-    loc := l
-    parent := p
-    len := n+1
-    val := maze[loc.r,loc.c] | fail   # Fail if outside maze
-    insert(qMice, self)
+        };
+    maze := m;
+    loc := l;
+    parent := p;
+    len := n+1;
+    val := maze[loc.r,loc.c] | fail;   # Fail if outside maze
+    insert(qMice, self);
     thread {
         if atEnd() then {
             critical bestMouseLock:
                 if /bestMouse | (len < bestMouse.getLen()) then bestMouse := self
             }
         else {         # Spawn more mice to look for finish
-            QMouse(maze, goNorth(), self, len)
-            QMouse(maze, goSouth(), self, len)
-            QMouse(maze, goEast(), self, len)
+            QMouse(maze, goNorth(), self, len);
+            QMouse(maze, goSouth(), self, len);
+            QMouse(maze, goEast(), self, len);
             QMouse(maze, goWest(), self, len)
-            }
+            };
 
-        delete(qMice, self)
+        delete(qMice, self);
         if *qMice=0 then signal(qMiceEmpty)
-        }
+        };
 end
 
 procedure mark(maze, r,c)
-    ior(maze[r,c],SEEN)
-    if \showMice then markCell(r,c,"grey",5)
-    return Position(r,c)
+    ior(maze[r,c],SEEN);
+    if \showMice then markCell(r,c,"grey",5);
+    return Position(r,c);
 end
 
 procedure clearMaze(maze)  # Clear out dregs from maze creation
     every r := 1 to *maze & c := 1 to *maze[1] do  # remove breadcrumbs
-        maze[r,c] := iand(maze[r,c],NORTH+EAST+SOUTH+WEST+START+FINISH)
+        maze[r,c] := iand(maze[r,c],NORTH+EAST+SOUTH+WEST+START+FINISH);
 end
 
 procedure findStart(maze)  # Anywhere in maze
-    clearMaze(maze)                                # Remove breadcrumbs
+    clearMaze(maze);                                # Remove breadcrumbs
     every r := 1 to *maze & c := 1 to *maze[1] do  # Locate START cell
-        if EMPTY ~= iand(maze[r,c],START) then return mark(maze, r,c)
+        if EMPTY ~= iand(maze[r,c],START) then return mark(maze, r,c);
 end
 
 procedure showPath(maze)
     if path := \bestMouse then {   # Mark it in maze
        repeat {
-           loc := path.getLoc()
-           maze[loc.r,loc.c] +:= PATH
+           loc := path.getLoc();
+           maze[loc.r,loc.c] +:= PATH;
            path := \path.getParent() | break
-           }
+           };
        return
-       }
+       };
 end
 
 procedure waitForCompletion()
-   critical qMiceEmpty: while *qMice > 0 do wait(qMiceEmpty)
+   critical qMiceEmpty: while *qMice > 0 do wait(qMiceEmpty);
 end
 #--------------------------------------------------------- 543 memory-allocation
     t := table() # The table's memory is allocated
@@ -13429,14 +13429,14 @@ import Utils   # For Closure class
 import Collections      # For Heap (dense priority queue) class
 
 procedure main()
-   pq := Heap(, Closure("[]",Arg,1) )
-   pq.add([3, "Clear drains"])
-   pq.add([4, "Feed cat"])
-   pq.add([5, "Make tea"])
-   pq.add([1, "Solve RC tasks"])
-   pq.add([2, "Tax return"])
+   pq := Heap(, Closure("[]",Arg,1) );
+   pq.add([3, "Clear drains"]);
+   pq.add([4, "Feed cat"]);
+   pq.add([5, "Make tea"]);
+   pq.add([1, "Solve RC tasks"]);
+   pq.add([2, "Tax return"]);
 
-   while task := pq.get() do write(task[1]," -> ",task[2])
+   while task := pq.get() do write(task[1]," -> ",task[2]);
 end
 #------------------------------------------------------- 563 program-termination
 exit(i)          # terminates the program setting an exit code of i
