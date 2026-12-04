@@ -1,0 +1,2 @@
+# ALL.mask -- line masks for prolog_chr_swi (FORMAT: entry<TAB>python-regex<TAB>reason; a PART: row masks the text of its capture group only)
+bench_ta	PART:(_[0-9]+)	a fresh variable of swipl's CHR compiler error line (_157900, a different number in every run): the machine's own name, masked in both streams; the rest of the refusal is graded whole
