@@ -1,0 +1,6 @@
+Termination dump:
+predicate user:anc1/2 static 2
+predicate user:anc2/2 static 2
+predicate user:anc3/2 static 2
+predicate user:anc4/2 static 2
+predicate user:prolog_sets_drive/0 static 1

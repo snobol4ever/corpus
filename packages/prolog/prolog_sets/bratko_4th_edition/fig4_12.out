@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:del/3 static 2
+predicate user:noattack/3 static 2
+predicate user:permutation/2 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:safe/1 static 2
+predicate user:solution/1 static 1

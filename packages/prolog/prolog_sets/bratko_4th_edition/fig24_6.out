@@ -1,0 +1,44 @@
+ERROR: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:17:
+ERROR:    catch/3: Unknown procedure: undefined/1
+ERROR:      However, there are definitions for:
+ERROR:            undefined/0
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:17:
+Warning:    Goal (directive) failed: user:undefined(fail)
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:64:
+Warning:    Singleton variables: [Rule]
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:139:
+Warning:    Singleton variables: [BG]
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:141:
+Warning:    Singleton variables: [BG,HG]
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:143:
+Warning:    Singleton variables: [BG,HG,UMC]
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:146:
+Warning:    Singleton variables: [L]
+Warning: /tmp/s4e/developer_19/mine_s_02hzm3/f/fig24_6.pl:148:
+Warning:    Singleton variables: [Y]
+Termination dump:
+predicate user:bettergoal/2 static 1
+predicate user:holdinggoal/2 static 1
+predicate user:holds/3 static 4
+predicate user:member/2 static 2
+predicate user:move/4 static 2
+predicate user:playgame/1 static 1
+predicate user:playgame/2 static 1
+predicate user:playmove/4 static 3
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sat/4 static 1
+predicate user:sat1/4 static 3
+predicate user:satall/4 static 2
+predicate user:satisfiable/3 static 1
+predicate user:strategy/2 static 1
+predicate user:subtree/3 static 2
+predicate user:themmoveconstr/2 static 1
+predicate user:usmoveconstr/2 static 1
+op(140,fx,not)
+op(160,xfy,and)
+op(180,xfy,or)
+op(185,fx,if)
+op(190,xfx,then)
+op(200,xfy,:)
+op(200,xfy,::)
+op(220,xfy,..)

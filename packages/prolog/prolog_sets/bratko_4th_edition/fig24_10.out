@@ -1,0 +1,59 @@
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:13:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:14:5: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:15:5: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:16:5: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:17:8: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:20:13: Syntax error: Operator expected
+Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:58:
+Warning:    Singleton variables: [Move,Pos1]
+Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:62:
+Warning:    Singleton variables: [Move,Pos1]
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:65:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:71:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:84:14: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:88:14: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:96:8: Syntax error: Operator expected
+Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:102:
+Warning:    Singleton variables: [S]
+Warning: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:120:
+Warning:    Singleton variables: [Pos]
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:122:13: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:139:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:156:14: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:160:8: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:164:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:173:16: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:176:18: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:184:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:186:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_5r7zhdhk/f/fig24_10.pl:217:5: Syntax error: Operator expected
+Termination dump:
+predicate user:absdiff/3 static 1
+predicate user:coord/1 static 8
+predicate user:diagngb/2 static 1
+predicate user:dist/3 static 1
+predicate user:end_of_game/1 static 1
+predicate user:horngb/2 static 1
+predicate user:in/1 static 1
+predicate user:inway/3 static 3
+predicate user:kings_close/1 static 1
+predicate user:legalmove/3 static 1
+predicate user:manhdist/3 static 1
+predicate user:mate/1 static 1
+predicate user:max/3 static 1
+predicate user:move/4 static 3
+predicate user:n/2 static 1
+predicate user:newroomsmaller/2 static 1
+predicate user:ngb/2 static 1
+predicate user:okapproachedcsquare/2 static 1
+predicate user:okcsquaremdist/2 static 1
+predicate user:ordered/3 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:room/2 static 1
+predicate user:roomgt2/1 static 1
+predicate user:show/1 static 2
+predicate user:showmove/1 static 1
+predicate user:stalemate/1 static 1
+predicate user:true/1 static 1
+predicate user:verngb/2 static 1
+predicate user:writepiece/2 static 1
