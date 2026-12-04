@@ -28,3 +28,14 @@ primes:yes
 trigger_no_active_occurrence:yes
 %----------------------------------------------------------------- 15 test_zebra
 zebra:yes
+%------------------------------------------------------------------- 16 bench_ta
+Warning: bench_ta.pl:141:
+Warning:    Singleton variables: [ID]
+================================================================================
+CHR compiler ERROR: invalid syntax "_157900".
+    `--> Invalid identifier _157900 in pragma passive in rule number 12 at bench_ta.pl:141.
+================================================================================
+ERROR: bench_ta.pl:385: ta:main ta:clock/1: Unknown procedure: ta:geq/2
+ERROR:   However, there are definitions for:
+ERROR:         get/1
+ERROR:         get/2
