@@ -11,10 +11,10 @@ in file              FatalErrorEffects__TEST_FatalErrorEffects_stack_overflow_pr
 in line              4
 in statement         4
 stmts executed       58213
-execution time msec  7
-stmt / microsec      8
-stmt / millisec      8316
-stmt / second        8316000
+execution time msec  11
+stmt / microsec      5
+stmt / millisec      5292
+stmt / second        5292000
 REGENERATIONS        0
 memory used (bytes)  943168
 memory left (bytes)  105400
@@ -22,13 +22,38 @@ memory left (bytes)  105400
 
 
 
-stack overflow in garbage collection
-in statement         4
-stmts executed       58213
-execution time msec  8
-stmt / microsec      7
-stmt / millisec      7276
-stmt / second        7276000
-REGENERATIONS        0
-memory used (bytes)  943168
-memory left (bytes)  106200
+dump of natural variables
+
+X = 58210
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 100
+&ERRTEXT = 'stack overflow'
+&ERRTYPE = 246
+&FILE = 'FatalErrorEffects__TEST_FatalErrorEffects_stack_overflow_prints_no_dump.sno'
+&FNCLEVEL = 58209
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'FatalErrorEffects__TEST_FatalErrorEffects_stack_overflow_prints_no_dump.sno'
+&LASTLINE = 4
+&LASTNO = 4
+&LINE = 4
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 58213
+&STLIMIT = 2147483647
+&STNO = 4
+&TRACE = 0
+&TRIM = 1
+
+
+
