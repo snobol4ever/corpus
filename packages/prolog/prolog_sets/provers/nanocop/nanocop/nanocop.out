@@ -1,0 +1,29 @@
+ERROR: /tmp/s4e/developer_03/mine_3edijkvf/f/nanocop.pl:11:
+ERROR:    catch/3: Unknown procedure: lib/1
+Warning: /tmp/s4e/developer_03/mine_3edijkvf/f/nanocop.pl:11:
+Warning:    Goal (directive) failed: user:lib(iso)
+Termination dump:
+predicate user:assert_clauses/5 static 1
+predicate user:assert_matrix/1 static 2
+predicate user:bma/3 static 4
+predicate user:bma/5 static 6
+predicate user:bmatrix/2 static 1
+predicate user:bmatrix/9 static 8
+predicate user:delete2/3 static 3
+predicate user:lit/4 dynamic 0
+predicate user:pathlim/0 dynamic 0
+predicate user:positiveC/2 static 2
+predicate user:positiveM/2 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:prove/2 static 1
+predicate user:prove/4 static 2
+predicate user:prove/8 static 3
+predicate user:prove2/3 static 1
+predicate user:prove_ec/6 static 1
+predicate user:univar/3 static 2
+op(500,fy,all)
+op(500,fy,ex)
+op(500,fy,~)
+op(500,xfy,:)
+op(1110,xfy,=>)
+op(1130,xfy,<=>)

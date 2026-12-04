@@ -1,0 +1,8 @@
+ERROR: /tmp/s4e/developer_03/mine_t18imcp8/f/leancop_tlimit.pl:11:
+ERROR:    '<meta-call>'/1: Unknown procedure: nodbgcomp/0
+Warning: /tmp/s4e/developer_03/mine_t18imcp8/f/leancop_tlimit.pl:11:
+Warning:    Goal (directive) failed: user:(nodbgcomp,(dynamic time_limit/1))
+Termination dump:
+predicate user:leancop_tlimit/4 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:time_up/0 static 1
