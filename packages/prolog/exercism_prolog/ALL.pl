@@ -6831,7 +6831,7 @@ pending :-
 
 % BONUS TESTS
 bonus :-
-    current_prolog_flag(argv, ['--bonus'|_]).
+    true.
 
 :- begin_tests(palindrome_products_bonus, [condition(bonus)]).
 
@@ -7716,7 +7716,7 @@ pending :-
 
 % BONUS TESTS
 bonus :-
-    current_prolog_flag(argv, ['--bonus'|_]).
+    true.
 
 :- begin_tests(pythagorean_triplet_bonus, [condition(bonus)]).
 
@@ -10681,7 +10681,7 @@ pending :-
 
 % BONUS TESTS
 bonus :-
-    current_prolog_flag(argv, ['--bonus'|_]).
+    true.
 
 :- begin_tests(triangle_bonus, [condition(bonus)]).
 

@@ -986,7 +986,8 @@ PASS palindrome_products:empty_result_for_largest_if_no_palindrome_in_the_range
 PASS palindrome_products:error_result_for_smallest_if_min_is_more_than_max
 PASS palindrome_products:error_result_for_largest_if_min_is_more_than_max
 PASS palindrome_products:smallest_product_does_not_use_the_smallest_factor
-EMPTY palindrome_products_bonus
+PASS palindrome_products_bonus:find_the_smallest_palindrome_from_four_digit_factors
+PASS palindrome_products_bonus:find_the_largest_palindrome_from_four_digit_factors
 %------------------------------------------------------------ 63 pangram/pangram
 PASS pangram:empty_sentence
 PASS pangram:perfect_lower_case
@@ -1129,7 +1130,7 @@ PASS pythagorean_triplet:triplets_whose_sum_is_1000
 PASS pythagorean_triplet:no_matching_triplets_for_1001
 PASS pythagorean_triplet:returns_all_matching_triplets
 PASS pythagorean_triplet:several_matching_triplets
-EMPTY pythagorean_triplet_bonus
+PASS pythagorean_triplet_bonus:triplets_for_large_number
 %-------------------------------------------------- 73 queen-attack/queen_attack
 PASS create_tests:create_in_center
 PASS create_tests:valid_position
@@ -1563,7 +1564,9 @@ PASS scalene_triangle:first_and_last_sides_are_equal
 PASS scalene_triangle:second_and_last_sides_are_equal
 PASS scalene_triangle:may_not_violate_triangle_inequality
 PASS scalene_triangle:small_scalene_triangle_with_floating_point_values
-EMPTY triangle_bonus
+PASS triangle_bonus:all_sides_are_equal_but_mixed_types
+PASS triangle_bonus:sides_are_a_mix
+PASS triangle_bonus:no_sides_are_equal_mixed
 %--------------------------------------------------- 103 twelve-days/twelve_days
 PASS twelve_days:first_day_a_partridge_in_a_pear_tree
 PASS twelve_days:second_day_two_turtle_doves
