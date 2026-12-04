@@ -603,7 +603,3 @@ xml/xmldocument.icn: a library graded through its driver xmldocument_driver, whi
 xml/xmlelement.icn: a library graded through its driver xmlelement_driver, which is the entry xml/xmlelement_driver
 xml/xmlformatter.icn: a library graded through its driver xmlformatter_driver, which is the entry xml/xmlformatter_driver
 xml/xmlparser.icn: a library graded through its driver xmlparser_driver, which is the entry xml/xmlparser_driver
-udb/data_driver: the oracle's translator refused it: icont: cannot resolve reference to file '../unicon/tokens.u'
-udb/dta/atomic_agent_driver: the oracle's translator refused it: File atomic_agent.icn; Line 10 # $include: cannot open "../defaults.icn"
-udb/dta/temporals_driver: the oracle's translator refused it: File temporals.icn; Line 10 # $include: cannot open "../defaults.icn"
-udb/exparser_driver: the oracle's translator refused it: icont: cannot resolve reference to file '../unicon/tokens.u'
