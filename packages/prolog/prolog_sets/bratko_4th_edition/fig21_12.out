@@ -1,0 +1,11 @@
+Termination dump:
+predicate user:ako/2 static 11
+predicate user:backliteral/3 static 4
+predicate user:ex/1 static 2
+predicate user:isa/2 static 2
+predicate user:nex/1 static 5
+predicate user:prolog_predicate/1 static 4
+predicate user:prolog_sets_drive/0 static 1
+predicate user:start_clause/1 static 1
+predicate user:support/2 static 8
+predicate user:touch/2 static 1

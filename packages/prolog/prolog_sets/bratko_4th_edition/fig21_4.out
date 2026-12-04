@@ -1,0 +1,11 @@
+Termination dump:
+predicate user:complete/1 static 1
+predicate user:consistent/1 static 1
+predicate user:depth_first/3 static 2
+predicate user:induce/1 static 1
+predicate user:iter_deep/2 static 1
+predicate user:max_clause_length/1 static 1
+predicate user:max_proof_length/1 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:refine/4 static 2
+predicate user:refine_hyp/2 static 1

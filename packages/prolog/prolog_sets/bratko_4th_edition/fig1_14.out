@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:expert/2 static 7
+predicate user:no_conflict/6 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:schedule/9 static 1
+predicate user:session/4 static 1
+predicate user:time/1 static 2

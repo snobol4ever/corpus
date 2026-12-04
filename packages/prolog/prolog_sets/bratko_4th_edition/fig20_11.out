@@ -1,0 +1,16 @@
+Termination dump:
+predicate user:best/2 static 2
+predicate user:candidate/3 static 1
+predicate user:choose_cond/3 static 1
+predicate user:count_pos/3 static 2
+predicate user:filter/3 static 1
+predicate user:learn/1 static 1
+predicate user:learn/3 static 2
+predicate user:learn_conj/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:remove/3 static 3
+predicate user:satisfy/2 static 1
+predicate user:score/4 static 1
+predicate user:suitable/3 static 1
+predicate user:writelist/1 static 2
+op(300,xfx,<==)
