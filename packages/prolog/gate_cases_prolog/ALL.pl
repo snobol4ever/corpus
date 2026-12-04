@@ -5281,3 +5281,35 @@ main :- q1, findall(R, reverse([a,b], R), L), write(L), nl, ( last([x,y,z], E) -
 :- setup_call_cleanup(open('one.pl', write, S), write(S, "one :- write(one_ran), nl.\n:- initialization(one).\n"), close(S)).
 :- setup_call_cleanup(open('two.pl', write, S), write(S, "two :- write(two_ran), nl.\n:- initialization(two).\n"), close(S)).
 :- consult([quiet, one, two]).
+%- 376 test_gate_pl_a_float_is_written_at_its_dialects_precision_xsb_15_gnu_17_swi_shortest__gnu
+:- initialization(main).
+t(X) :- write(X), write(' '), writeq(X), nl.
+main :- X1 is 1/3, t(X1), X2 is -2/3, t(X2), t(2.0), X3 is 0.1+0.2, t(X3), t(1.0e17), t(1.5e-7), t(1.0e22), t(123456789012345680.0), t(1.0e-300), t(0.5), t(100.0),
+    t(1.0e15), t(1.0e16), t(3.0e-5), t(0.001), X4 is 10.0**20, t(X4), X5 is sqrt(2.0), t(X5), X6 is -1.0*0.0, t(X6).
+%- 377 test_gate_pl_a_float_is_written_at_its_dialects_precision_xsb_15_gnu_17_swi_shortest__swi
+:- initialization(main, main).
+t(X) :- write(X), write(' '), writeq(X), nl.
+main :- X1 is 1/3, t(X1), X2 is -2/3, t(X2), t(2.0), X3 is 0.1+0.2, t(X3), t(1.0e17), t(1.5e-7), t(1.0e22), t(123456789012345680.0), t(1.0e-300), t(0.5), t(100.0),
+    t(1.0e15), t(1.0e16), t(3.0e-5), t(0.001), X4 is 10.0**20, t(X4), X5 is sqrt(2.0), t(X5), X6 is -1.0*0.0, t(X6).
+%- 378 test_gate_pl_slash_on_two_integers_is_a_float_in_xsb_and_gnu_and_an_exact_integer_in_swi__gnu
+:- initialization(main).
+t(E) :- X is E, write(X), ( integer(X) -> write(' int') ; write(' float') ), nl.
+main :- t(4/2), t(7/2), t(-6/3), t(0/5), t(6/(-3)), t(4.0/2), t(9//2), t(9 mod 4), t(-9 rem 4), t(truncate(7/2)).
+%- 379 test_gate_pl_slash_on_two_integers_is_a_float_in_xsb_and_gnu_and_an_exact_integer_in_swi__swi
+:- initialization(main, main).
+t(E) :- X is E, write(X), ( integer(X) -> write(' int') ; write(' float') ), nl.
+main :- t(4/2), t(7/2), t(-6/3), t(0/5), t(6/(-3)), t(4.0/2), t(9//2), t(9 mod 4), t(-9 rem 4), t(truncate(7/2)).
+%- 380 test_gate_pl_the_integer_flags_answer_from_the_dialects_row_xsb_and_gnu_bounded_swi_unbounded__gnu
+:- initialization(main).
+main :- catch((current_prolog_flag(max_integer, A) -> (write(max_integer(A)), nl) ; (write(max_integer(failed)), nl)), E1, (E1 = error(R1, _), write(max_integer(caught(R1))), nl)),
+        catch((current_prolog_flag(min_integer, B) -> (write(min_integer(B)), nl) ; (write(min_integer(failed)), nl)), E2, (E2 = error(R2, _), write(min_integer(caught(R2))), nl)),
+        current_prolog_flag(bounded, C), write(bounded(C)), nl, current_prolog_flag(integer_rounding_function, D), write(rounding(D)), nl.
+%- 381 test_gate_pl_the_integer_flags_answer_from_the_dialects_row_xsb_and_gnu_bounded_swi_unbounded__swi
+:- initialization(main, main).
+main :- catch((current_prolog_flag(max_integer, A) -> (write(max_integer(A)), nl) ; (write(max_integer(failed)), nl)), E1, (E1 = error(R1, _), write(max_integer(caught(R1))), nl)),
+        catch((current_prolog_flag(min_integer, B) -> (write(min_integer(B)), nl) ; (write(min_integer(failed)), nl)), E2, (E2 = error(R2, _), write(min_integer(caught(R2))), nl)),
+        current_prolog_flag(bounded, C), write(bounded(C)), nl, current_prolog_flag(integer_rounding_function, D), write(rounding(D)), nl.
+%- 382 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__forever
+:- initialization((between(1, 40, _), write(xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx), nl, fail ; true)).
+%- 370 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__window
+:- initialization((write('[ModalShowX11Window] Cannot open display'), nl, halt)).
