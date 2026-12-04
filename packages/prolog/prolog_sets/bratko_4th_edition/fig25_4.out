@@ -1,0 +1,9 @@
+Termination dump:
+predicate user:abduce/2 static 1
+predicate user:abduce/5 static 5
+predicate user:abducible/1 static 5
+predicate user:fuse/1 dynamic 1
+predicate user:no_current/1 dynamic 2
+predicate user:not_working/1 dynamic 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:switch/1 dynamic 2

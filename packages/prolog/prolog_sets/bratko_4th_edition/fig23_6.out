@@ -1,0 +1,18 @@
+Termination dump:
+predicate user:determiner/6 static 2
+predicate user:intrans_verb/4 static 1
+predicate user:noun/4 static 2
+predicate user:noun_phrase/5 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:proper_noun/3 static 3
+predicate user:rel_clause/5 static 2
+predicate user:sentence/3 static 1
+predicate user:test1/1 static 1
+predicate user:test2/1 static 1
+predicate user:test3/1 static 1
+predicate user:test4/1 static 1
+predicate user:test5/1 static 1
+predicate user:trans_verb/5 static 2
+predicate user:verb_phrase/4 static 2
+op(100,xfy,and)
+op(150,xfy,=>)

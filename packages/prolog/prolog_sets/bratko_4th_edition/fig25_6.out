@@ -1,0 +1,13 @@
+Termination dump:
+predicate user:feels_sorry_for/2 dynamic 2
+predicate user:gives/3 dynamic 2
+predicate user:go/3 dynamic 1
+predicate user:likes/2 static 3
+predicate user:move/2 dynamic 2
+predicate user:move_list/2 dynamic 2
+predicate user:needs/2 static 1
+predicate user:operational/1 static 4
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sad/1 static 1
+predicate user:would_comfort/2 dynamic 1
+predicate user:would_please/2 dynamic 1

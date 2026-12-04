@@ -1,0 +1,14 @@
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:14:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:19:30: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:24:47: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:29:35: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:34:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:40:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_vf65qbtd/f/fig25_14.pl:45:3: Syntax error: Operator expected
+Termination dump:
+predicate user:clause/1 dynamic 0
+predicate user:delete/3 static 4
+predicate user:done/3 dynamic 0
+predicate user:in/2 static 2
+predicate user:prolog_sets_drive/0 static 1
+op(120,yfx,v)

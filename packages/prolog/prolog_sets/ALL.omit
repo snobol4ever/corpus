@@ -1,30 +1,5 @@
 PrologPuzzles/ifthen.pro: ORACLE-REFUSES: swipl reports 1 error line(s) loading or running it (first: ifthen.pro:31:28: Syntax error: Operator expected), so what it prints is not its answer
 advent-of-code-prolog/aocdata.pl: NEEDS-NETWORK: the source names library(http/http_client)
-bratko_4th_edition/fig23_6.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig24_10.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-bratko_4th_edition/fig24_2.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig24_3.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig24_5.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig24_6.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-bratko_4th_edition/fig24_6_7_10_chess.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig24_7.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-bratko_4th_edition/fig25_1.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_11.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_14.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-bratko_4th_edition/fig25_15.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_2.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_3.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_4.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_5.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_6.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig25_7.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
-bratko_4th_edition/fig2_12.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_10.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_12.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_14.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_16.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_4.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
-bratko_4th_edition/fig4_7.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 bratko_4th_edition/fig4_8.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing
 bratko_4th_edition/fig5_4.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing; swipl reports an error loading it
 bratko_4th_edition/fig6_2.pl: NO-OUTPUT: no main and no entry predicate named in a way the driver can call (a predicate library: its queries are in its comments or its book); alone it prints nothing

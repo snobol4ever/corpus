@@ -1,0 +1,10 @@
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:9:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:13:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:22:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:27:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:34:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:41:18: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:48:18: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_19/mine_dxdopllz/f/fig24_7.pl:54:18: Syntax error: Operator expected
+Termination dump:
+predicate user:prolog_sets_drive/0 static 1

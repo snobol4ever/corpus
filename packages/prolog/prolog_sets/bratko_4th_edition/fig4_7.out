@@ -1,0 +1,11 @@
+Termination dump:
+predicate user:before/2 static 1
+predicate user:list/1 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:rest_schedule/3 static 3
+predicate user:sail/2 static 1
+predicate user:schedule/3 static 1
+predicate user:time_diff/3 static 1
+predicate user:timetable/1 static 18
+op(50,xfx,:)
+op(100,xfx,at)
