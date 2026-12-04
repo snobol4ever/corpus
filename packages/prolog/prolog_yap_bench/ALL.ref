@@ -241,3 +241,82 @@ Fib(3): 3
 Tak(3.0,2.0,1.0): 2.0
 %-------------------------------------------------------------- 10 spectral_norm
 1.274219991
+%--------------------------------------------------------------------- 11 append
+Termination dump:
+predicate user:append_/3 static 2
+predicate user:generate/2 static 1
+predicate user:generate/3 static 2
+predicate user:main/0 static 1
+predicate user:number_atom/2 static 1
+predicate user:unix/1 static 2
+predicate user:yap_flag/2 static 1
+%---------------------------------------------------------------------- 12 hanoi
+Termination dump:
+predicate user:han/4 static 2
+predicate user:main/0 static 1
+predicate user:number_atom/2 static 1
+predicate user:unix/1 static 2
+predicate user:yap_flag/2 static 1
+%--------------------------------------------------------------- 13 k_nucleotide
+Termination dump:
+predicate user:generate_counts/3 static 1
+predicate user:ignore_sequence/4 static 2
+predicate user:is_lower/1 static 1
+predicate user:load_sequence/2 static 1
+predicate user:load_sequence_/4 static 2
+predicate user:main/0 static 1
+predicate user:make_count_table/4 static 1
+predicate user:make_freq_table_/4 static 2
+predicate user:mct_i_loop_/6 static 2
+predicate user:mct_j_loop_/5 static 2
+predicate user:number_atom/2 static 1
+predicate user:print_count/2 static 1
+predicate user:print_freq_table_/1 static 2
+predicate user:print_frequencies/2 static 1
+predicate user:process_sequence/4 static 3
+predicate user:sub_list_/4 static 2
+predicate user:sum_counts_/3 static 2
+predicate user:to_upper/2 static 1
+predicate user:to_upper_/3 static 3
+predicate user:yap_flag/2 static 1
+%------------------------------------------------------------------- 14 pidigits
+Termination dump:
+predicate user:comp/3 static 1
+predicate user:cons/3 static 1
+predicate user:main/0 static 1
+predicate user:next/2 static 1
+predicate user:number_atom/2 static 1
+predicate user:pidigits/1 static 1
+predicate user:pidigits_/5 static 1
+predicate user:prod/3 static 1
+predicate user:safe/3 static 1
+predicate user:unix/1 static 2
+predicate user:yap_flag/2 static 1
+%---------------------------------------------------------------------- 15 query
+Termination dump:
+predicate user:area/2 static 25
+predicate user:density/2 static 1
+predicate user:number_atom/2 static 1
+predicate user:pop/2 static 25
+predicate user:q/0 static 1
+predicate user:query/0 static 2
+predicate user:query/1 static 1
+predicate user:test/0 static 1
+predicate user:yap_flag/2 static 1
+%------------------------------------------------------------------------ 16 tak
+Termination dump:
+predicate user:main/0 static 1
+predicate user:number_atom/2 static 1
+predicate user:tak/4 static 2
+predicate user:unix/1 static 2
+predicate user:yap_flag/2 static 1
+%---------------------------------------------------------------------- 17 zebra
+Termination dump:
+predicate user:houses/1 static 1
+predicate user:main/0 static 1
+predicate user:my_member/2 static 2
+predicate user:next_to/3 static 3
+predicate user:number_atom/2 static 1
+predicate user:print_houses/1 static 2
+predicate user:right_of/3 static 2
+predicate user:yap_flag/2 static 1
