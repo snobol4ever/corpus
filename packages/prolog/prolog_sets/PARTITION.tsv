@@ -1,22 +1,47 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=18 features=3 ubiquitous=2(language package) distinctive=1 core=3 clusters=2 chunks=1 sizes=15
+# shape: entries=43 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=3 chunks=1 sizes=40
 entry	part	cluster	shells
-PrologPuzzles/aa1	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/anagram	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/canibmm	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/coins0	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/disorder	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/flashlight	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/flashlight2	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/flip	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/jazz	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/knightN	core	core	compare
-PrologPuzzles/magic	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/message	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/sudoku	core	core	compare
-PrologPuzzles/sudokuSolver	core	core	compare
-PrologPuzzles/words	chunk:01	dir:PrologPuzzles	
-PrologPuzzles/zebra	chunk:01	dir:PrologPuzzles	
+PrologPuzzles/aa1	chunk:01	feat:language	language
+PrologPuzzles/anagram	chunk:01	feat:language	language
+PrologPuzzles/canibmm	chunk:01	feat:language	language
+PrologPuzzles/coins0	chunk:01	feat:language	language
+PrologPuzzles/disorder	chunk:01	feat:language	language
+PrologPuzzles/flashlight	chunk:01	feat:language	language
+PrologPuzzles/flashlight2	chunk:01	feat:language	language
+PrologPuzzles/flip	chunk:01	feat:language	language
+PrologPuzzles/jazz	chunk:01	feat:language	language
+PrologPuzzles/knightN	core	core	compare language
+PrologPuzzles/magic	chunk:01	feat:language	language
+PrologPuzzles/message	chunk:01	feat:language	language
+PrologPuzzles/sudoku	core	core	compare language
+PrologPuzzles/sudokuSolver	core	core	compare language
+PrologPuzzles/words	chunk:01	feat:language	language
+PrologPuzzles/zebra	chunk:01	feat:language	language
+bratko_4th_edition/fig11_8	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig12_3	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig12_6	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig12_9	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig13_1	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig13_10	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig13_4	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig14_12	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig14_8	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_10	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_12	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_6	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_7	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_8	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig15_9	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig16_4	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig16_5	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig17_2	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig17_4	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig17_6	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig17_7	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig18_2	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig18_5	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig18_8	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig19_1	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig25_12	chunk:01	feat:compare	compare
 eliza/elisa	chunk:01	feat:compare	compare

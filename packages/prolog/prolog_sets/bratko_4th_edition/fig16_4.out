@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:delete/3 static 2
+predicate user:member/2 static 2
+predicate user:predecessor/2 static 3
+predicate user:prob/3 static 8
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sum_probs/3 static 2
+op(900,fy,not)

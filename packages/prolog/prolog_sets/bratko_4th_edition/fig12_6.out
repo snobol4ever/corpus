@@ -1,0 +1,19 @@
+ERROR: /tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl:49:1: Syntax error: Operator expected
+Warning: /tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl:53:
+Warning:    '/tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl':53:20: Illegal UTF-8 start
+Termination dump:
+predicate user:dif/3 static 1
+predicate user:goal/1 static 1
+predicate user:mandist/3 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:s/3 static 1
+predicate user:score/3 static 10
+predicate user:seq/2 static 1
+predicate user:seq/3 static 2
+predicate user:showpos/1 static 1
+predicate user:showsol/1 static 2
+predicate user:start1/1 static 1
+predicate user:start2/1 static 1
+predicate user:start3/1 static 1
+predicate user:swap/4 static 2
+predicate user:totdist/3 static 2

@@ -1,0 +1,10 @@
+Termination dump:
+predicate user:adjacent/2 static 1
+predicate user:can/2 static 1
+predicate user:effects/2 static 1
+predicate user:inconsistent/2 static 6
+predicate user:n/2 static 7
+predicate user:prolog_sets_drive/0 static 1
+predicate user:robot/1 static 3
+predicate user:state0/1 static 1
+op(100,fx,~)

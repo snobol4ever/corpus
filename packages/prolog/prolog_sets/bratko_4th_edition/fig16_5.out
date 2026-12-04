@@ -1,0 +1,10 @@
+ERROR: /tmp/s4e/developer_05/mine_8z7ibd7m/f/fig16_5.pl:15:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_8z7ibd7m/f/fig16_5.pl:16:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_8z7ibd7m/f/fig16_5.pl:17:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_8z7ibd7m/f/fig16_5.pl:19:16: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_8z7ibd7m/f/fig16_5.pl:21:15: Syntax error: Operator expected
+Termination dump:
+predicate user:p/2 static 2
+predicate user:p/3 static 3
+predicate user:parent/2 static 4
+predicate user:prolog_sets_drive/0 static 1

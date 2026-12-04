@@ -1,0 +1,22 @@
+ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:35:5: Syntax error: Operator expected
+Warning: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:41:
+Warning:    '/tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl':41:25: Illegal UTF-8 start
+ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:72:5: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:86:5: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:96:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_05/mine_77qsqzht/f/fig18_8.pl:121:30: Syntax error: Operator expected
+Termination dump:
+predicate user:add_actions/6 static 1
+predicate user:add_effects/4 static 1
+predicate user:collect_vars/2 static 2
+predicate user:expand/4 static 1
+predicate user:extract_plan/2 static 2
+predicate user:graphplan/4 static 1
+predicate user:includes/3 static 1
+predicate user:mutex/2 static 4
+predicate user:mutex_constr/1 static 2
+predicate user:mutex_constr1/2 static 1
+predicate user:plan/3 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:satisfied/2 static 1
+op(100,fx,~)
