@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=631 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=26 chunks=7 sizes=100,100,100,100,100,100,25
+# shape: entries=653 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=26 chunks=7 sizes=100,100,100,100,100,100,47
 entry	part	cluster	shells
 gprogs/kaleid	chunk:07	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:05	dir:gui/guidemos	
@@ -147,17 +147,17 @@ progs/uget	chunk:04	feat:want_rc	want_rc
 progs/ush	chunk:06	dir:progs	
 progs/uwc	chunk:06	dir:progs	
 udb/lib/memory_alloc	chunk:07	dir:udb/lib	
-uflex/test/hello	chunk:06	dir:uflex/test	
+uflex/test/hello	chunk:07	dir:uflex/test	
 ulsp/launch-lsp	chunk:04	feat:want_rc	want_rc
 unicon/i	chunk:04	feat:want_rc	want_rc
 unicon/iol2htm	chunk:07	dir:unicon	
 unicon/lump	chunk:07	dir:unicon	
 unidoc/UniDoc	chunk:04	feat:want_rc	want_rc
 util/ivibmigrate	chunk:07	dir:util	
-xml/createdemo	chunk:04	dir:xml	
-xml/globaldemo	chunk:04	dir:xml	
-xml/testpatterns	chunk:04	dir:xml	
-xml/testxml	chunk:04	dir:xml	
+xml/createdemo	chunk:05	dir:xml	
+xml/globaldemo	chunk:05	dir:xml	
+xml/testpatterns	chunk:05	dir:xml	
+xml/testxml	chunk:05	dir:xml	
 gui/guidemos/explorer	core	core	fixtures
 gui/guidemos/ttexplorer	core	core	fixtures
 unidep/filearg_driver	chunk:07	dir:unidep	
@@ -204,18 +204,18 @@ ide/templates_driver	chunk:05	dir:ide
 ide/uproject_driver	chunk:05	dir:ide	
 ide/utags_driver	chunk:04	feat:want_rc	want_rc
 ide/verifymake_driver	chunk:05	dir:ide	
-xml/attlist_driver	chunk:04	dir:xml	
-xml/attributedef_driver	chunk:04	dir:xml	
-xml/cdata_driver	chunk:04	dir:xml	
-xml/comment_driver	chunk:04	dir:xml	
-xml/contentspec_driver	chunk:04	dir:xml	
-xml/defaulterrorhandler_driver	chunk:04	dir:xml	
-xml/defaultresolver_driver	chunk:04	dir:xml	
-xml/doctype_driver	chunk:04	dir:xml	
-xml/document_driver	chunk:04	dir:xml	
-xml/element_driver	chunk:04	dir:xml	
-xml/elementdecl_driver	chunk:04	dir:xml	
-xml/entitydef_driver	chunk:04	dir:xml	
+xml/attlist_driver	chunk:05	dir:xml	
+xml/attributedef_driver	chunk:05	dir:xml	
+xml/cdata_driver	chunk:05	dir:xml	
+xml/comment_driver	chunk:05	dir:xml	
+xml/contentspec_driver	chunk:05	dir:xml	
+xml/defaulterrorhandler_driver	chunk:05	dir:xml	
+xml/defaultresolver_driver	chunk:05	dir:xml	
+xml/doctype_driver	chunk:05	dir:xml	
+xml/document_driver	chunk:05	dir:xml	
+xml/element_driver	chunk:05	dir:xml	
+xml/elementdecl_driver	chunk:05	dir:xml	
+xml/entitydef_driver	chunk:05	dir:xml	
 xml/errorhandler_driver	chunk:05	dir:xml	
 xml/externalid_driver	chunk:05	dir:xml	
 xml/formatter_driver	chunk:05	dir:xml	
@@ -247,28 +247,28 @@ parser/unigram_driver	chunk:06	dir:parser
 parser/unilex_driver	chunk:06	dir:parser	
 parser/ytab_h_driver	chunk:06	dir:parser	
 uflex/automata_driver	chunk:04	feat:want_rc	want_rc
-uflex/convert_driver	chunk:06	dir:uflex	
-uflex/dfadebug_driver	chunk:06	dir:uflex	
-uflex/flexgram_tab_driver	chunk:06	dir:uflex	
-uflex/test/cgram.tab_driver	chunk:06	dir:uflex/test	
-uflex/test/go.tab_driver	chunk:06	dir:uflex/test	
-uflex/test/k0tok_driver	chunk:06	dir:uflex/test	
-uflex/test/punygram.tab_driver	chunk:06	dir:uflex/test	
-uflex/test/rustgram.tab_driver	chunk:06	dir:uflex/test	
-uflex/test/y_tab_driver	chunk:06	dir:uflex/test	
-uflex/tree_driver	chunk:06	dir:uflex	
-uflex/uflex-lex_driver	chunk:06	dir:uflex	
+uflex/convert_driver	chunk:07	dir:uflex	
+uflex/dfadebug_driver	chunk:07	dir:uflex	
+uflex/flexgram_tab_driver	chunk:07	dir:uflex	
+uflex/test/cgram.tab_driver	chunk:07	dir:uflex/test	
+uflex/test/go.tab_driver	chunk:07	dir:uflex/test	
+uflex/test/k0tok_driver	chunk:07	dir:uflex/test	
+uflex/test/punygram.tab_driver	chunk:07	dir:uflex/test	
+uflex/test/rustgram.tab_driver	chunk:07	dir:uflex/test	
+uflex/test/y_tab_driver	chunk:07	dir:uflex/test	
+uflex/tree_driver	chunk:07	dir:uflex	
+uflex/uflex-lex_driver	chunk:07	dir:uflex	
 uflex/uflexskel_driver	chunk:04	feat:want_rc	want_rc
 uflex/ulexskel_driver	chunk:04	feat:want_rc	want_rc
-uflex/ulpp_driver	chunk:06	dir:uflex	
-udb/adapter_driver	chunk:05	dir:udb	
-udb/agent_driver	chunk:05	dir:udb	
-udb/breakpoint_driver	chunk:05	dir:udb	
-udb/coexp_driver	chunk:05	dir:udb	
-udb/console_driver	chunk:05	dir:udb	
-udb/dap_message_driver	chunk:05	dir:udb	
-udb/defaults_driver	chunk:05	dir:udb	
-udb/evaluator_driver	chunk:05	dir:udb	
+uflex/ulpp_driver	chunk:07	dir:uflex	
+udb/adapter_driver	chunk:06	dir:udb	
+udb/agent_driver	chunk:06	dir:udb	
+udb/breakpoint_driver	chunk:06	dir:udb	
+udb/coexp_driver	chunk:06	dir:udb	
+udb/console_driver	chunk:06	dir:udb	
+udb/dap_message_driver	chunk:06	dir:udb	
+udb/defaults_driver	chunk:06	dir:udb	
+udb/evaluator_driver	chunk:06	dir:udb	
 udb/externals_driver	chunk:06	dir:udb	
 udb/help_driver	chunk:06	dir:udb	
 udb/icode_driver	chunk:06	dir:udb	
@@ -321,9 +321,9 @@ shell/dist/queue_get	chunk:04	feat:want_rc	want_rc
 shell/dist/queue_put	chunk:04	feat:want_rc	want_rc
 shell/dist/s_file	chunk:04	feat:want_rc	want_rc
 shell/dist/s_file_consumer_test	chunk:04	feat:want_rc	want_rc
-shell/dist/service	chunk:04	feat:want_rc	want_rc
+shell/dist/service	chunk:05	feat:want_rc	want_rc
 shell/dist/shell	chunk:07	dir:shell/dist	
-shell/dist/t_cat	chunk:04	feat:want_rc	want_rc
+shell/dist/t_cat	chunk:05	feat:want_rc	want_rc
 ide/ivib/attribtab_driver	chunk:02	dir:ide/ivib	
 ide/ivib/basiccanvascomponentui_driver	chunk:02	dir:ide/ivib	
 ide/ivib/buttongroupset_driver	chunk:02	dir:ide/ivib	
@@ -354,8 +354,8 @@ ide/ivib/canvaseditlistdialog_driver	chunk:02	dir:ide/ivib
 ide/ivib/canvaseditlistui_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvashlineui_driver	chunk:02	dir:ide/ivib	
 ide/ivib/canvashscrollbarui_driver	chunk:02	dir:ide/ivib	
-uflex/automatadfa_driver	chunk:04	feat:want_rc	want_rc
-uflex/flexgram_driver	chunk:06	dir:uflex	
+uflex/automatadfa_driver	chunk:05	feat:want_rc	want_rc
+uflex/flexgram_driver	chunk:07	dir:uflex	
 xml/canonicalxmlformatter_driver	chunk:05	dir:xml	
 xml/htmldocument_driver	chunk:05	dir:xml	
 xml/htmlelement_driver	chunk:05	dir:xml	
@@ -375,28 +375,28 @@ gui/component_driver	chunk:03	dir:gui
 gui/componentscrollarea_driver	chunk:03	dir:gui	
 gui/dialog_driver	chunk:03	dir:gui	
 gui/dispatcher_driver	chunk:03	dir:gui	
-gui/displayscrollarea_driver	chunk:03	dir:gui	
-gui/drag_driver	chunk:03	dir:gui	
-gui/drawscrollarea_driver	chunk:03	dir:gui	
-gui/dropdown_driver	chunk:03	dir:gui	
-gui/editabletextlist_driver	chunk:03	dir:gui	
-gui/editlist_driver	chunk:03	dir:gui	
-gui/editspin_driver	chunk:03	dir:gui	
-gui/filedialog_driver	chunk:03	dir:gui	
-gui/font_dlg_driver	chunk:03	dir:gui	
-gui/guih_driver	chunk:03	dir:gui	
-gui/guiprocs_driver	chunk:03	dir:gui	
-gui/gui_utils_driver	chunk:03	dir:gui	
-gui/iconbutton_driver	chunk:03	dir:gui	
-gui/icon_driver	chunk:03	dir:gui	
-gui/image_driver	chunk:03	dir:gui	
-gui/label_driver	chunk:03	dir:gui	
-gui/linebasedscrollarea_driver	chunk:03	dir:gui	
-gui/line_driver	chunk:03	dir:gui	
-gui/list_driver	chunk:03	dir:gui	
-gui/listspin_driver	chunk:03	dir:gui	
-gui/logindialog_driver	chunk:03	dir:gui	
-gui/menubar_driver	chunk:03	dir:gui	
+gui/displayscrollarea_driver	chunk:04	dir:gui	
+gui/drag_driver	chunk:04	dir:gui	
+gui/drawscrollarea_driver	chunk:04	dir:gui	
+gui/dropdown_driver	chunk:04	dir:gui	
+gui/editabletextlist_driver	chunk:04	dir:gui	
+gui/editlist_driver	chunk:04	dir:gui	
+gui/editspin_driver	chunk:04	dir:gui	
+gui/filedialog_driver	chunk:04	dir:gui	
+gui/font_dlg_driver	chunk:04	dir:gui	
+gui/guih_driver	chunk:04	dir:gui	
+gui/guiprocs_driver	chunk:04	dir:gui	
+gui/gui_utils_driver	chunk:04	dir:gui	
+gui/iconbutton_driver	chunk:04	dir:gui	
+gui/icon_driver	chunk:04	dir:gui	
+gui/image_driver	chunk:04	dir:gui	
+gui/label_driver	chunk:04	dir:gui	
+gui/linebasedscrollarea_driver	chunk:04	dir:gui	
+gui/line_driver	chunk:04	dir:gui	
+gui/list_driver	chunk:04	dir:gui	
+gui/listspin_driver	chunk:04	dir:gui	
+gui/logindialog_driver	chunk:04	dir:gui	
+gui/menubar_driver	chunk:04	dir:gui	
 gui/menubutton_driver	chunk:04	dir:gui	
 gui/menucomponent_driver	chunk:04	dir:gui	
 gui/menu_driver	chunk:04	dir:gui	
@@ -447,41 +447,41 @@ gui/yesnodialog_driver	chunk:04	dir:gui
 3d/camera_driver	chunk:05	dir:3d	
 3d/face_driver	chunk:05	dir:3d	
 3d/graphics3dh_driver	chunk:05	dir:3d	
-3d/material_driver	chunk:05	dir:3d	
-3d/matrix_driver	chunk:05	dir:3d	
-3d/mesh_driver	chunk:05	dir:3d	
-3d/modelobject3d_driver	chunk:05	dir:3d	
-3d/node_driver	chunk:05	dir:3d	
-3d/quaternion_driver	chunk:05	dir:3d	
-3d/s3dparse_driver	chunk:05	dir:3d	
-3d/selection3D_driver	chunk:05	dir:3d	
-3d/skeleton_driver	chunk:05	dir:3d	
-3d/skinnedmodelobject3d_driver	chunk:05	dir:3d	
+3d/material_driver	chunk:06	dir:3d	
+3d/matrix_driver	chunk:06	dir:3d	
+3d/mesh_driver	chunk:06	dir:3d	
+3d/modelobject3d_driver	chunk:06	dir:3d	
+3d/node_driver	chunk:06	dir:3d	
+3d/quaternion_driver	chunk:06	dir:3d	
+3d/s3dparse_driver	chunk:06	dir:3d	
+3d/selection3D_driver	chunk:06	dir:3d	
+3d/skeleton_driver	chunk:06	dir:3d	
+3d/skinnedmodelobject3d_driver	chunk:06	dir:3d	
 3d/viewer/subwin3d_driver	chunk:07	dir:3d/viewer	
-3d/terrain_driver	chunk:05	dir:3d	
-3d/util3d_driver	chunk:05	dir:3d	
-3d/vector_driver	chunk:05	dir:3d	
+3d/terrain_driver	chunk:06	dir:3d	
+3d/util3d_driver	chunk:06	dir:3d	
+3d/vector_driver	chunk:06	dir:3d	
 3d/viewer/world_driver	chunk:07	dir:3d/viewer	
-3d/xparse_driver	chunk:05	dir:3d	
-uflex/dfa2auto	chunk:06	dir:uflex	
+3d/xparse_driver	chunk:06	dir:3d	
+uflex/dfa2auto	chunk:07	dir:uflex	
 uflex/main	chunk:06	feat:fixtures	fixtures
 unidep/main	chunk:07	dir:unidep	
 uscribe/main	chunk:06	dir:uscribe	
 progs/idxGen	chunk:06	dir:progs	
 gprogs/abook	chunk:07	dir:gprogs	
-monvis/tvs	chunk:04	feat:want_rc	want_rc
-unicon/merr	chunk:04	feat:want_rc	want_rc
-uflex/test/nummain	chunk:06	dir:uflex/test	
+monvis/tvs	chunk:05	feat:want_rc	want_rc
+unicon/merr	chunk:05	feat:want_rc	want_rc
+uflex/test/nummain	chunk:07	dir:uflex/test	
 gprogs/qmazer	chunk:07	dir:gprogs	
 unidoc/parlett/main	chunk:06	dir:unidoc/parlett	
 uflex/test/j0	chunk:06	feat:fixtures	fixtures
 uflex/test/k0	chunk:06	feat:fixtures	fixtures
-uflex/test/gomain	chunk:06	feat:fixtures	fixtures
-uflex/test/rustmain	chunk:06	feat:fixtures	fixtures
-uflex/test/toymain	chunk:06	feat:fixtures	fixtures
-uflex/test/cmain	chunk:06	feat:fixtures	fixtures
-uflex/test/timetst2	chunk:06	feat:fixtures	fixtures
-parser/showdb	chunk:06	feat:fixtures	fixtures
+uflex/test/gomain	chunk:07	feat:fixtures	fixtures
+uflex/test/rustmain	chunk:07	feat:fixtures	fixtures
+uflex/test/toymain	chunk:07	feat:fixtures	fixtures
+uflex/test/cmain	chunk:07	feat:fixtures	fixtures
+uflex/test/timetst2	chunk:07	feat:fixtures	fixtures
+parser/showdb	chunk:07	feat:fixtures	fixtures
 3d/viewer/u3dviewer	chunk:07	dir:3d/viewer	
 ide/ivib/ivib	chunk:02	dir:ide/ivib	
 ide/ui	chunk:05	dir:ide	
@@ -595,7 +595,7 @@ lib/propertydb_driver	chunk:02	dir:lib
 lib/pushback_driver	chunk:02	dir:lib	
 lib/quotedprintablehandler_driver	chunk:02	dir:lib	
 lib/rfc822parser_driver	chunk:02	dir:lib	
-lib/rfc822pr_driver	chunk:04	feat:want_rc	want_rc
+lib/rfc822pr_driver	chunk:05	feat:want_rc	want_rc
 lib/scan_util_driver	chunk:02	dir:lib	
 lib/scrollarea_driver	chunk:02	dir:lib	
 lib/scrollbar_driver	chunk:02	dir:lib	
@@ -633,3 +633,25 @@ lib/utf8_driver	chunk:02	dir:lib
 lib/utilities_driver	chunk:02	dir:lib	
 lib/vgamem_driver	chunk:02	dir:lib	
 lib/webup_driver	chunk:02	dir:lib	
+ide/ivib/canvasline_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslinedialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslist_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslistdialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslistspin_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslistspindialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslistspinui_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvaslistui_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenu_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenubar_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenubardialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenubarui_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenubutton_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenubuttonui_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenucomponent_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenucomponentdialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenuseparator_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasmenuseparatoredit_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasoverlayitem_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasoverlayset_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasoverlaysetdialog_driver	chunk:03	dir:ide/ivib	
+ide/ivib/canvasoverlaysetui_driver	chunk:03	dir:ide/ivib	
