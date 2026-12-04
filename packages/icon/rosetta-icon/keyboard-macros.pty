@@ -1,0 +1,1 @@
+the program reads each key with getch() and executes it (1 and 2 turn italics on and off, ^D exits); getch without kbhit reads the terminal in its line mode, so the road types the keys and a still point is the answer: the screen after the keys, never a clock

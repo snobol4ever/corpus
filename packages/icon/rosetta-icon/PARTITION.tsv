@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=730 features=65 ubiquitous=6(package write every procedure alternation assign) distinctive=59 core=26 clusters=86 chunks=8 sizes=100,100,100,100,100,100,100,4
+# shape: entries=732 features=65 ubiquitous=6(package write every procedure alternation assign) distinctive=59 core=26 clusters=86 chunks=8 sizes=100,100,100,100,100,100,100,6
 entry	part	cluster	shells
 100-doors-1	chunk:06	feat:table	table to_by
 100-doors-2	chunk:03	feat:integer	integer to_by
@@ -98,7 +98,7 @@ draw-a-clock-2-fixed-time	chunk:07	family:draw-a-clock--fixed-time
 draw-a-pixel	chunk:07	family:draw-a-pixel	
 duffinian-numbers	chunk:06	feat:insert	aug_assign element_gen insert limitation return seq set to_by writes
 dutch-national-flag-problem	chunk:04	feat:repl	aug_assign break element_gen find gen_with_alternation integer map repl return scan swap to_by
-entropy	chunk:06	feat:table	aug_assign element_gen gen_with_alternation return table
+entropy	chunk:07	feat:table	aug_assign element_gen gen_with_alternation return table
 equilibrium-index	chunk:06	feat:every_with_suspend	aug_assign element_gen every_with_suspend fail gen_with_alternation limitation local suspend to_by writes
 euler-method	chunk:07	feat:until	aug_assign return to_by until
 evaluate-binomial-coefficients-1	chunk:07	family:evaluate-binomial-coefficients	
@@ -351,8 +351,8 @@ verify-distribution-uniformity-naive	chunk:02	feat:create	aug_assign coexpr_acti
 video-display-modes	chunk:07	family:video-display-modes	
 vigen-re-cipher-1	chunk:04	feat:find	aug_assign case find gen_with_alternation keyword_ref map return section to_by want_rc
 visualize-a-tree	chunk:03	feat:section	aug_assign element_gen gen_with_alternation section
-window-creation-x11	chunk:07	family:window-creation-x	
-window-management	chunk:07	family:window-management	
+window-creation-x11	chunk:08	family:window-creation-x	
+window-management	chunk:08	family:window-management	
 window-management-short-delay	chunk:08	family:window-management-short-delay	
 word-frequency	chunk:04	feat:sort	aug_assign element_gen gen_with_alternation keyword_ref limitation many map scan scan_with_tab sort tab table upto want_rc while
 write-language-name-in-3d-ascii	chunk:04	feat:repl	element_gen keyword_ref limitation many pos repl scan scan_with_tab tab until upto writes
@@ -720,7 +720,7 @@ roman-numerals-encode-1	chunk:05	feat:element_gen	element_gen gen_with_alternati
 rot-13	chunk:02	feat:read	aug_assign gen_with_alternation keyword_ref map move read return scan static
 semiprime	chunk:05	feat:element_gen	element_gen return
 soundex	chunk:04	feat:repl	aug_assign case element_gen find keyword_ref local map repl return section static to_by upto while
-string-comparison	chunk:05	feat:map	case map scan
+string-comparison	chunk:06	feat:map	case map scan
 strip-a-set-of-characters-from-a-string	chunk:06	feat:pos	aug_assign gen_with_alternation keyword_ref limitation many pos return scan scan_with_tab tab to_by upto while
 strip-block-comments-1	chunk:05	feat:find	aug_assign find gen_with_alternation keyword_ref limitation move return scan scan_with_tab tab while
 strip-block-comments-2	chunk:06	feat:pos	every_with_suspend fail find keyword_ref limitation move pos return scan scan_with_tab static suspend tab while writes
@@ -732,3 +732,5 @@ word-wrap	chunk:07	feat:trim	aug_assign element_gen every_with_suspend gen_with_
 write-entire-file	chunk:05	feat:limitation	limitation
 write-float-arrays-to-a-text-file	chunk:06	feat:put	element_gen gen_with_alternation limitation put to_by
 identity-matrix	chunk:04	feat:stop	integer keyword_ref stop want_rc
+keyboard-input-keypress-check	chunk:07	feat:to_by	to_by
+keyboard-macros	chunk:05	feat:global	global limitation return table while writes
