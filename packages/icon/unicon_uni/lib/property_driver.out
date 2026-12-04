@@ -1,0 +1,3 @@
+procedure useSimpleProperties procedure lang__useSimpleProperties 0
+class SProperty procedure lang__SProperty 0
+class Property procedure lang__Property 5

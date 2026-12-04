@@ -1,0 +1,7 @@
+class Time procedure util__Time -1
+procedure get_current_time procedure util__get_current_time 1
+procedure init_time procedure util__init_time 0
+procedure month_to_num procedure util__month_to_num 1
+procedure sleep procedure util__sleep 1
+procedure milliseconds procedure util__milliseconds 0
+procedure microseconds procedure util__microseconds 0

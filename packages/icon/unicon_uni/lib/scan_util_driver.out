@@ -1,0 +1,15 @@
+procedure snapshot procedure util__snapshot 1
+procedure scanlocus procedure util__scanlocus 2
+procedure tabSkip procedure util__tabSkip 1
+procedure WS procedure util__WS 0
+procedure ws procedure util__ws 0
+procedure matchVar procedure util__matchVar 0
+procedure findFirst procedure util__findFirst 1
+class FindFirst procedure util__FindFirst 1
+procedure tabPast procedure util__tabPast 1
+procedure matchString procedure util__matchString 0
+procedure matchCSet procedure util__matchCSet 0
+procedure isEscapeSeq procedure util__isEscapeSeq 2
+procedure skipTo procedure util__skipTo 1
+procedure skipOver procedure util__skipOver 1
+procedure sbal procedure util__sbal 1

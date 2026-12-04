@@ -1,0 +1,4 @@
+class UTF8 procedure UTF8__UTF8 0
+class __UTF8Object procedure UTF8____UTF8Object 2
+class UTF8Set procedure UTF8__UTF8Set 0
+class __UTF8SetObject procedure UTF8____UTF8SetObject 1
