@@ -1,0 +1,5 @@
+Termination dump:
+predicate user:getletters/3 static 3
+predicate user:getrest/2 static 3
+predicate user:getsentence/1 static 1
+predicate user:prolog_sets_drive/0 static 1

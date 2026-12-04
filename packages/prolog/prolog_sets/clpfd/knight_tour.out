@@ -1,0 +1,14 @@
+Termination dump:
+predicate user:'__aux_maplist/2_same_length+1'/2 static 2
+predicate user:format_/4 static 1
+predicate user:format_string/5 static 2
+predicate user:n_k_next/3 static 1
+predicate user:n_tour/2 static 1
+predicate user:n_x_y_k/4 static 1
+predicate user:num_to_dom/3 static 1
+predicate user:print_tour/1 static 1
+predicate user:print_tour/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:successors/3 static 2
+predicate user:tour_enumeration/2 static 1
+predicate user:vs_enumeration/5 static 1

@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=141 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=10 chunks=3 sizes=60,60,18
+# shape: entries=165 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=10 chunks=3 sizes=60,60,42
 entry	part	cluster	shells
 PrologPuzzles/aa1	chunk:02	feat:language	language
 PrologPuzzles/aa6	chunk:02	feat:language	language
@@ -21,21 +21,21 @@ PrologPuzzles/jazz	chunk:02	feat:language	language
 PrologPuzzles/jobs1	chunk:02	feat:language	language
 PrologPuzzles/knightN	core	core	compare language
 PrologPuzzles/lunch2	chunk:02	feat:language	language
-PrologPuzzles/magic	chunk:02	feat:language	language
-PrologPuzzles/message	chunk:02	feat:language	language
-PrologPuzzles/moremoney	chunk:02	feat:language	language
+PrologPuzzles/magic	chunk:03	feat:language	language
+PrologPuzzles/message	chunk:03	feat:language	language
+PrologPuzzles/moremoney	chunk:03	feat:language	language
 PrologPuzzles/sudoku	core	core	compare language
 PrologPuzzles/sudokuSolver	core	core	compare language
-PrologPuzzles/words	chunk:02	feat:language	language
-PrologPuzzles/writers	chunk:02	feat:language	language
-PrologPuzzles/zebra	chunk:02	feat:language	language
-advent-of-code-prolog/day01	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/day02	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/day03	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/day04	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/day05	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/main	chunk:02	dir:advent-of-code-prolog	
-advent-of-code-prolog/utils	chunk:02	dir:advent-of-code-prolog	
+PrologPuzzles/words	chunk:03	feat:language	language
+PrologPuzzles/writers	chunk:03	feat:language	language
+PrologPuzzles/zebra	chunk:03	feat:language	language
+advent-of-code-prolog/day01	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/day02	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/day03	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/day04	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/day05	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/main	chunk:03	dir:advent-of-code-prolog	
+advent-of-code-prolog/utils	chunk:03	dir:advent-of-code-prolog	
 bratko_4th_edition/fig10_10	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig10_6	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig10_7	chunk:01	dir:bratko_4th_edition	
@@ -117,8 +117,32 @@ bratko_4th_edition/fig4_14	chunk:02	dir:bratko_4th_edition
 bratko_4th_edition/fig4_16	chunk:02	dir:bratko_4th_edition	
 bratko_4th_edition/fig4_4	chunk:02	dir:bratko_4th_edition	
 bratko_4th_edition/fig4_7	chunk:02	dir:bratko_4th_edition	
-clpfd/magic_square	chunk:02	dir:clpfd	
-clpfd/n_factorial	chunk:02	dir:clpfd	
+bratko_4th_edition/fig4_8	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig5_4	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig6_2	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig6_3	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig6_4	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig6_6	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig7_4	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig7_5	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig7_6	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_10	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_13	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_15	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_17	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_2	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_20	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_21	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_22	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_23	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_3	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/fig9_7	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/frequent	chunk:02	dir:bratko_4th_edition	
+bratko_4th_edition/time	chunk:02	dir:bratko_4th_edition	
+clpfd/knight_tour	chunk:03	dir:clpfd	
+clpfd/magic_hexagon	chunk:03	dir:clpfd	
+clpfd/magic_square	chunk:03	dir:clpfd	
+clpfd/n_factorial	chunk:03	dir:clpfd	
 clpfd/n_queens	chunk:03	dir:clpfd	
 clpfd/sendmory	chunk:03	dir:clpfd	
 clpfd/sudoku	chunk:03	dir:clpfd	
@@ -127,13 +151,13 @@ eliza/elisa	chunk:03	feat:compare	compare
 provers/leancop20/def_mm	chunk:03	dir:provers/leancop20	
 provers/leancop20/leancop20	chunk:03	dir:provers/leancop20	
 provers/leancop20/leancop_tlimit	chunk:03	dir:provers/leancop20	
-provers/leancop21/leancop21/def_mm	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop21	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop21_sic	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop21_swi	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop_main	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop_proof	chunk:02	dir:provers/leancop21/leancop21	
-provers/leancop21/leancop21/leancop_tptp2	chunk:02	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/def_mm	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21_sic	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21_swi	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_main	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_proof	chunk:03	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_tptp2	chunk:03	dir:provers/leancop21/leancop21	
 provers/leancop_swi/leancop_swi	chunk:03	dir:provers/leancop_swi	
 provers/leancop_swi/nnf_mm	chunk:03	dir:provers/leancop_swi	
 provers/leantap/leantap	chunk:03	dir:provers/leantap	

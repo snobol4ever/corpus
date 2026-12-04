@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:connected/1 static 1
+predicate user:covers/2 static 1
+predicate user:hasacycle/1 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:stree/2 static 1
+predicate user:subset/2 static 3
+predicate user:tree/1 static 1
