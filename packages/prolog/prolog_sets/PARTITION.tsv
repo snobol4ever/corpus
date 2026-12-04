@@ -1,23 +1,47 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=92 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=9 chunks=2 sizes=60,29
+# shape: entries=116 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=10 chunks=2 sizes=60,53
 entry	part	cluster	shells
 PrologPuzzles/aa1	chunk:01	feat:language	language
+PrologPuzzles/aa6	chunk:01	feat:language	language
 PrologPuzzles/anagram	chunk:01	feat:language	language
-PrologPuzzles/canibmm	chunk:01	feat:language	language
-PrologPuzzles/coins0	chunk:01	feat:language	language
-PrologPuzzles/disorder	chunk:01	feat:language	language
-PrologPuzzles/flashlight	chunk:01	feat:language	language
-PrologPuzzles/flashlight2	chunk:01	feat:language	language
-PrologPuzzles/flip	chunk:01	feat:language	language
-PrologPuzzles/jazz	chunk:01	feat:language	language
+PrologPuzzles/archi	chunk:01	feat:language	language
+PrologPuzzles/beds1	chunk:01	feat:language	language
+PrologPuzzles/buffalo	chunk:02	feat:language	language
+PrologPuzzles/canibmm	chunk:02	feat:language	language
+PrologPuzzles/coins0	chunk:02	feat:language	language
+PrologPuzzles/costume	chunk:02	feat:language	language
+PrologPuzzles/disorder	chunk:02	feat:language	language
+PrologPuzzles/flashlight	chunk:02	feat:language	language
+PrologPuzzles/flashlight2	chunk:02	feat:language	language
+PrologPuzzles/flip	chunk:02	feat:language	language
+PrologPuzzles/goat	chunk:02	feat:language	language
+PrologPuzzles/gradepuzzle	chunk:02	feat:language	language
+PrologPuzzles/jazz	chunk:02	feat:language	language
+PrologPuzzles/jobs1	chunk:02	feat:language	language
 PrologPuzzles/knightN	core	core	compare language
-PrologPuzzles/magic	chunk:01	feat:language	language
-PrologPuzzles/message	chunk:01	feat:language	language
+PrologPuzzles/lunch2	chunk:02	feat:language	language
+PrologPuzzles/magic	chunk:02	feat:language	language
+PrologPuzzles/message	chunk:02	feat:language	language
+PrologPuzzles/moremoney	chunk:02	feat:language	language
 PrologPuzzles/sudoku	core	core	compare language
 PrologPuzzles/sudokuSolver	core	core	compare language
 PrologPuzzles/words	chunk:02	feat:language	language
+PrologPuzzles/writers	chunk:02	feat:language	language
 PrologPuzzles/zebra	chunk:02	feat:language	language
+advent-of-code-prolog/day01	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/day02	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/day03	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/day04	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/day05	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/main	chunk:02	dir:advent-of-code-prolog	
+advent-of-code-prolog/utils	chunk:02	dir:advent-of-code-prolog	
+bratko_4th_edition/fig10_10	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig10_6	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig10_7	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig11_10	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig11_11	chunk:01	dir:bratko_4th_edition	
+bratko_4th_edition/fig11_7	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig11_8	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig12_3	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig12_6	chunk:01	dir:bratko_4th_edition	

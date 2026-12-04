@@ -1,0 +1,9 @@
+Termination dump:
+predicate user:bad/1 static 1
+predicate user:final/1 static 1
+predicate user:initial/1 static 1
+predicate user:move/2 static 4
+predicate user:opp/2 static 2
+predicate user:path/3 static 2
+predicate user:prettyprint/1 static 1
+predicate user:start/0 static 1

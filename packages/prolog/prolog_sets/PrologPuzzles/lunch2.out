@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:all_prop/2 static 1
+predicate user:comb/3 static 1
+predicate user:intersection_2/1 static 1
+predicate user:list_comb/3 static 1
+predicate user:mem1/2 static 2
+predicate user:rest/3 static 1
+predicate user:start/1 static 1
