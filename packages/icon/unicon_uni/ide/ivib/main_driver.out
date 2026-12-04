@@ -1,0 +1,7 @@
+class Clear procedure Clear 1
+class Prefs procedure Prefs 1
+class CustomToolBar procedure CustomToolBar 0
+class ObjectActionListener procedure ObjectActionListener 2
+class Main procedure Main 147
+class Preferences procedure Preferences 78
+procedure init_globals procedure init_globals 0
