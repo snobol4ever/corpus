@@ -1,0 +1,2 @@
+record errmsg record constructor errmsg 2
+procedure init_errtab procedure init_errtab 0

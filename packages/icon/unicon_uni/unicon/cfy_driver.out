@@ -1,0 +1,9 @@
+record recdecl record constructor recdecl 3
+procedure cfy procedure cfy 2
+procedure cfy_baseclass_inits_get procedure cfy_baseclass_inits_get 2
+procedure cfy_classname procedure cfy_classname 1
+procedure cfy_ctor_has_initially procedure cfy_ctor_has_initially 1
+procedure cfy_is_classrec procedure cfy_is_classrec 1
+procedure cfy_match_nonws procedure cfy_match_nonws 2
+procedure cfy_numargs procedure cfy_numargs 1
+procedure cfy_recdecl_parse procedure cfy_recdecl_parse 1
