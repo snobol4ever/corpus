@@ -1,0 +1,18 @@
+record ufile record constructor ufile 6
+record ubndl record constructor ubndl 5
+record ucls record constructor ucls 4
+procedure ca_add_import procedure ca_add_import 2
+procedure ca_add_link procedure ca_add_link 2
+procedure ca_add_class procedure ca_add_class 2
+procedure ca_add_method procedure ca_add_method 3
+procedure ca_add_pkg procedure ca_add_pkg 2
+procedure ca_add_proc procedure ca_add_proc 2
+procedure ca_assoc procedure ca_assoc 2
+procedure ca_dbg_dump procedure ca_dbg_dump 0
+procedure ca_import_rslv procedure ca_import_rslv 1
+procedure ca_linkref_rslv procedure ca_linkref_rslv 1
+procedure ca_init procedure ca_init 0
+procedure ca_write procedure ca_write 2
+procedure get_classinfo_for_bundle procedure get_classinfo_for_bundle 1
+procedure lkup_class_old procedure lkup_class_old 1
+procedure lkup_class procedure lkup_class 2
