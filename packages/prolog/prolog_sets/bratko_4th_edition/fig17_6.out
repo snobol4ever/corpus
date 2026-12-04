@@ -1,8 +1,8 @@
-Warning: /tmp/s4e/developer_05/mine_43l_5sud/f/fig17_6.pl:11:
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:11:
 Warning:    Singleton variables: [Condition]
-Warning: /tmp/s4e/developer_05/mine_43l_5sud/f/fig17_6.pl:23:
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:23:
 Warning:    Singleton variables: [State]
-ERROR: /tmp/s4e/developer_05/mine_43l_5sud/f/fig17_6.pl:32:5: Syntax error: Operator expected
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:32:5: Syntax error: Operator expected
 Termination dump:
 predicate user:achieves/2 static 1
 predicate user:addnew/3 static 4

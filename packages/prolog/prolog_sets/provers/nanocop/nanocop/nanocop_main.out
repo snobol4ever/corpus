@@ -1,10 +1,10 @@
-ERROR: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:18:
+ERROR: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop_main.pl:18:
 ERROR:    '<meta-call>'/1: Unknown procedure: nodbgcomp/0
-Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:18:
+Warning: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop_main.pl:18:
 Warning:    Goal (directive) failed: user:(nodbgcomp,set_flag(print_depth,10000),set_flag(variable_names,off),(getenv('TPTP',_6162)->_6308=_6162;_6308=''),retract_all(axiom_path(_6432)),assert(axiom_path(_6308)),[nanocop])
-Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:31:
+Warning: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop_main.pl:31:
 Warning:    Singleton variables: [Matrix]
-Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:46:
+Warning: /home/packages/prolog/prolog_sets/provers/nanocop/nanocop/nanocop_main.pl:46:
 Warning:    Singleton variables: [Matrix]
 Termination dump:
 predicate user:axiom_path/1 dynamic 0

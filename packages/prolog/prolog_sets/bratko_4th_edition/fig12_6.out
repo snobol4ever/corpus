@@ -1,6 +1,6 @@
-ERROR: /tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl:49:1: Syntax error: Operator expected
-Warning: /tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl:53:
-Warning:    '/tmp/s4e/developer_05/mine_8v5rf9ya/f/fig12_6.pl':53:20: Illegal UTF-8 start
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig12_6.pl:49:1: Syntax error: Operator expected
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig12_6.pl:53:
+Warning:    '/home/packages/prolog/prolog_sets/bratko_4th_edition/fig12_6.pl':53:20: Illegal UTF-8 start
 Termination dump:
 predicate user:dif/3 static 1
 predicate user:goal/1 static 1
