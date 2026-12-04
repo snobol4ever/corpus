@@ -1,0 +1,27 @@
+ERROR: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:11:
+ERROR:    catch/3: Unknown procedure: arithmetic:help/2
+ERROR:      However, there are definitions for:
+ERROR:            arithmetic:help/0
+Warning: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:11:
+Warning:    Goal (directive) failed: arithmetic:help(rational_numerator_denominator(+rational,-integer,-integer),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:17:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:23:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:29:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:72:
+ERROR:    catch/3: Unknown procedure: arithmetic:help/2
+ERROR:      However, there are definitions for:
+ERROR:            arithmetic:help/0
+Warning: /tmp/s4e/developer_07/mine_wlnx7_ib/f/arithmetic.pl:72:
+Warning:    Goal (directive) failed: arithmetic:help(number_to_rational(+number,-rational),[iso(false)])
+Termination dump:
+predicate arithmetic:logb_/2 static 1
+predicate arithmetic:lsb/2 static 1
+predicate arithmetic:msb/2 static 1
+predicate arithmetic:number_to_rational/2 static 3
+predicate arithmetic:parts_/3 static 1
+predicate arithmetic:popcount/2 static 1
+predicate arithmetic:rat_iter_/5 static 3
+predicate arithmetic:rat_start_/3 static 1
+predicate arithmetic:rational_numerator_denominator/3 static 1
+predicate arithmetic:scalb_/3 static 1
+predicate user:trealla_more_drive/0 static 1

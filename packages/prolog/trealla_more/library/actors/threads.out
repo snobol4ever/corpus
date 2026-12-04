@@ -1,0 +1,78 @@
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:103:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:103:
+Warning:    Goal (directive) failed: threads:help(actor_spawn(+callable,-thread),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:104:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:104:
+Warning:    Goal (directive) failed: threads:help(actor_spawn(+callable,-thread,+list),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:105:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:105:
+Warning:    Goal (directive) failed: threads:help(actor_self(-thread),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:106:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:106:
+Warning:    Goal (directive) failed: threads:help(actor_send(+thread,+term),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:107:20: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:108:20: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:109:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:109:
+Warning:    Goal (directive) failed: threads:help(actor_link(+thread),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:110:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:110:
+Warning:    Goal (directive) failed: threads:help(actor_unlink(+thread),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:159:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:159:
+Warning:    Goal (directive) failed: threads:help(supervisor_start(+list,-thread),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:160:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:160:
+Warning:    Goal (directive) failed: threads:help(supervisor_start(+list,-thread,+list),[iso(false)])
+ERROR: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:161:
+ERROR:    catch/3: Unknown procedure: threads:help/2
+ERROR:      However, there are definitions for:
+ERROR:            threads:help/0
+Warning: /tmp/s4e/developer_07/mine_z06df9vn/f/threads.pl:161:
+Warning:    Goal (directive) failed: threads:help(supervisor_stop(+thread),[iso(false)])
+Termination dump:
+predicate threads:'$actor_body'/1 static 1
+predicate threads:'$actor_died'/0 static 1
+predicate threads:'$actor_link'/2 dynamic 0
+predicate threads:'$actor_reason'/2 dynamic 0
+predicate threads:'$actor_try_spawn'/4 static 1
+predicate threads:'$sup_init'/3 static 1
+predicate threads:'$sup_loop'/4 static 1
+predicate threads:'$sup_msg'/5 static 3
+predicate threads:'$sup_recent'/2 static 1
+predicate threads:actor_link/1 static 1
+predicate threads:actor_recv/1 static 1
+predicate threads:actor_recv/2 static 1
+predicate threads:actor_self/1 static 1
+predicate threads:actor_send/2 static 1
+predicate threads:actor_spawn/2 static 1
+predicate threads:actor_spawn/3 static 1
+predicate threads:actor_unlink/1 static 1
+predicate threads:supervisor_start/2 static 1
+predicate threads:supervisor_start/3 static 1
+predicate threads:supervisor_stop/1 static 1
+predicate user:trealla_more_drive/0 static 1

@@ -1,0 +1,36 @@
+ERROR: /tmp/s4e/developer_07/mine_4m9egpg6/f/json.pl:43:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_07/mine_4m9egpg6/f/json.pl:43:
+Warning:    Goal (directive) failed: json:use_module(library(dcgs))
+Termination dump:
+predicate json:escape_char/2 static 8
+predicate json:json_array/3 static 2
+predicate json:json_boolean/3 static 2
+predicate json:json_character/3 static 3
+predicate json:json_characters/3 static 2
+predicate json:json_chars/3 static 1
+predicate json:json_digit/3 static 2
+predicate json:json_digits/4 static 2
+predicate json:json_element/3 static 1
+predicate json:json_elements/4 static 2
+predicate json:json_exponent/3 static 2
+predicate json:json_exponent_signifier/2 static 2
+predicate json:json_fraction/3 static 2
+predicate json:json_hex/3 static 13
+predicate json:json_integer/3 static 2
+predicate json:json_member/4 static 1
+predicate json:json_members/4 static 2
+predicate json:json_number/3 static 1
+predicate json:json_object/3 static 2
+predicate json:json_onenine/3 static 9
+predicate json:json_sign/3 static 2
+predicate json:json_sign_noplus/3 static 2
+predicate json:json_string/3 static 1
+predicate json:json_value/3 static 6
+predicate json:json_ws/2 static 1
+predicate json:json_ws_empty/2 static 1
+predicate json:json_ws_greedy/2 static 2
+predicate json:json_ws_lazy/2 static 2
+predicate json:json_ws_nonempty/2 static 4
+predicate json:parsing/2 static 1
+predicate user:trealla_more_drive/0 static 1
