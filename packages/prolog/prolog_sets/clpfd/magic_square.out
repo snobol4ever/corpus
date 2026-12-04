@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:'__aux_maplist/2_same_length+1'/2 static 2
+predicate user:'__aux_maplist/2_sum_eq+1'/2 static 2
+predicate user:diagonal/4 static 1
+predicate user:magic_square/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:square_diagonal/2 static 1
+predicate user:sum_eq/2 static 1

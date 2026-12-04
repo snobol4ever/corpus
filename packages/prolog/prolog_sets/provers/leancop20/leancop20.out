@@ -1,0 +1,35 @@
+Warning: /tmp/s4e/developer_03/mine_st6nqm9p/f/def_mm.pl:134:
+Warning:    Singleton variable in branch: C
+Warning:    Singleton variable in branch: D
+ERROR: /tmp/s4e/developer_03/mine_st6nqm9p/f/leancop20.pl:24:
+ERROR:    catch/3: Unknown procedure: lib/1
+Warning: /tmp/s4e/developer_03/mine_st6nqm9p/f/leancop20.pl:24:
+Warning:    Goal (directive) failed: user:lib(iso)
+Termination dump:
+predicate user:assert_clauses/2 static 2
+predicate user:assert_clauses2/3 static 2
+predicate user:def/3 static 3
+predicate user:def/8 static 6
+predicate user:def_nnf/5 static 1
+predicate user:delete2/3 static 3
+predicate user:dnf/2 static 5
+predicate user:lit/3 dynamic 0
+predicate user:make_matrix/3 static 1
+predicate user:mat/2 static 4
+predicate user:member2/2 static 2
+predicate user:mreorder/3 static 2
+predicate user:mreorder2/4 static 2
+predicate user:pathlim/0 dynamic 0
+predicate user:prolog_sets_drive/0 static 1
+predicate user:prove/1 static 1
+predicate user:prove/2 static 2
+predicate user:prove/5 static 2
+predicate user:prove2/2 static 1
+predicate user:union2/3 static 4
+predicate user:univar/3 static 2
+op(500,fy,all)
+op(500,fy,ex)
+op(500,fy,~)
+op(500,xfy,:)
+op(1110,xfy,=>)
+op(1130,xfy,<=>)

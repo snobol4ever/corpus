@@ -1,0 +1,43 @@
+ERROR: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:18:
+ERROR:    '<meta-call>'/1: Unknown procedure: nodbgcomp/0
+Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:18:
+Warning:    Goal (directive) failed: user:(nodbgcomp,set_flag(print_depth,10000),set_flag(variable_names,off),(getenv('TPTP',_6162)->_6308=_6162;_6308=''),retract_all(axiom_path(_6432)),assert(axiom_path(_6308)),[nanocop])
+Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:31:
+Warning:    Singleton variables: [Matrix]
+Warning: /tmp/s4e/developer_03/mine_uykaoyz_/f/nanocop_main.pl:46:
+Warning:    Singleton variables: [Matrix]
+Termination dump:
+predicate user:axiom_path/1 dynamic 0
+predicate user:basic_equal_axioms/1 static 1
+predicate user:collect_func/2 static 2
+predicate user:collect_predfunc/3 static 2
+predicate user:fml2cop/2 static 2
+predicate user:fof2cop/5 static 1
+predicate user:leancop_equal/2 static 1
+predicate user:leancop_tptp2/2 static 1
+predicate user:leancop_tptp2/5 static 1
+predicate user:nanocop_main/3 static 1
+predicate user:op_tptp2/4 static 17
+predicate user:output_result/5 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:subst_axiom/6 static 2
+predicate user:subst_func_axioms/2 static 2
+predicate user:subst_pred_axioms/2 static 2
+predicate user:union1/3 static 3
+op(299,fx,$)
+op(300,xf,!)
+op(400,xfx,=)
+op(500,fy,!)
+op(500,fy,?)
+op(500,fy,all)
+op(500,fy,ex)
+op(500,fy,~)
+op(500,xfy,:)
+op(1000,xfy,&)
+op(1000,xfy,~&)
+op(1100,xfy,'|')
+op(1100,xfy,'~|')
+op(1110,xfy,<=)
+op(1110,xfy,=>)
+op(1130,xfy,<=>)
+op(1130,xfy,<~>)

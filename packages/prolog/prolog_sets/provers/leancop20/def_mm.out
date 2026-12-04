@@ -1,0 +1,20 @@
+Termination dump:
+predicate user:def/3 static 3
+predicate user:def/8 static 6
+predicate user:def_nnf/5 static 1
+predicate user:delete2/3 static 3
+predicate user:dnf/2 static 5
+predicate user:make_matrix/3 static 1
+predicate user:mat/2 static 4
+predicate user:member2/2 static 2
+predicate user:mreorder/3 static 2
+predicate user:mreorder2/4 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:union2/3 static 4
+predicate user:univar/3 static 2
+op(500,fy,all)
+op(500,fy,ex)
+op(500,fy,~)
+op(500,xfy,:)
+op(1110,xfy,=>)
+op(1130,xfy,<=>)

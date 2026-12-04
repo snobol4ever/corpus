@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=43 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=3 chunks=1 sizes=40
+# shape: entries=68 features=4 ubiquitous=2(package dump) distinctive=2 core=3 clusters=9 chunks=2 sizes=60,5
 entry	part	cluster	shells
 PrologPuzzles/aa1	chunk:01	feat:language	language
 PrologPuzzles/anagram	chunk:01	feat:language	language
@@ -43,5 +43,30 @@ bratko_4th_edition/fig18_2	chunk:01	dir:bratko_4th_edition
 bratko_4th_edition/fig18_5	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig18_8	chunk:01	dir:bratko_4th_edition	
 bratko_4th_edition/fig19_1	chunk:01	dir:bratko_4th_edition	
-bratko_4th_edition/fig25_12	chunk:01	feat:compare	compare
-eliza/elisa	chunk:01	feat:compare	compare
+bratko_4th_edition/fig25_12	chunk:02	feat:compare	compare
+clpfd/magic_square	chunk:01	dir:clpfd	
+clpfd/n_factorial	chunk:01	dir:clpfd	
+clpfd/n_queens	chunk:01	dir:clpfd	
+clpfd/sendmory	chunk:01	dir:clpfd	
+clpfd/sudoku	chunk:01	dir:clpfd	
+clpfd/tasks	chunk:01	dir:clpfd	
+eliza/elisa	chunk:02	feat:compare	compare
+provers/leancop20/def_mm	chunk:01	dir:provers/leancop20	
+provers/leancop20/leancop20	chunk:01	dir:provers/leancop20	
+provers/leancop20/leancop_tlimit	chunk:01	dir:provers/leancop20	
+provers/leancop21/leancop21/def_mm	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21_sic	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop21_swi	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_main	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_proof	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop21/leancop21/leancop_tptp2	chunk:01	dir:provers/leancop21/leancop21	
+provers/leancop_swi/leancop_swi	chunk:02	dir:provers/leancop_swi	
+provers/leancop_swi/nnf_mm	chunk:02	dir:provers/leancop_swi	
+provers/leantap/leantap	chunk:01	dir:provers/leantap	
+provers/leantap/leantest	chunk:01	dir:provers/leantap	
+provers/leantap/nnf	chunk:01	dir:provers/leantap	
+provers/leantap/unify	chunk:01	dir:provers/leantap	
+provers/nanocop/nanocop/nanocop	chunk:01	dir:provers/nanocop/nanocop	
+provers/nanocop/nanocop/nanocop_main	chunk:01	dir:provers/nanocop/nanocop	
+provers/nanocop/nanocop/nanocop_tptp2	chunk:02	dir:provers/nanocop/nanocop	
