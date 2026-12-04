@@ -1,0 +1,2 @@
+procedure init_parser procedure mail__init_parser 0
+class RFC822Parser procedure mail__RFC822Parser 0
