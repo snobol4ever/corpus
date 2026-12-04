@@ -1,32 +1,32 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=45 features=2 ubiquitous=1(package) distinctive=1 core=3 clusters=4 chunks=1 sizes=42
+# shape: entries=64 features=3 ubiquitous=2(package dump) distinctive=1 core=1 clusters=5 chunks=2 sizes=60,3
 entry	part	cluster	shells
-library/abnf	core	core	dump
-library/actors/tasks	core	core	dump
-library/actors/threads	core	core	dump
-library/aggregate	chunk:01	feat:dump	dump
-library/arithmetic	chunk:01	feat:dump	dump
-library/assoc	chunk:01	feat:dump	dump
-library/atts	chunk:01	feat:dump	dump
-library/charsio	chunk:01	feat:dump	dump
-library/clpz	chunk:01	feat:dump	dump
-library/concurrent	chunk:01	feat:dump	dump
-library/curl	chunk:01	feat:dump	dump
-library/debug	chunk:01	feat:dump	dump
-library/dif	chunk:01	feat:dump	dump
-library/error	chunk:01	feat:dump	dump
-library/filesex	chunk:01	feat:dump	dump
-library/format	chunk:01	feat:dump	dump
-library/freeze	chunk:01	feat:dump	dump
-library/gensym	chunk:01	feat:dump	dump
-library/gsl	chunk:01	feat:dump	dump
-library/http	chunk:01	feat:dump	dump
-library/janus	chunk:01	feat:dump	dump
-library/json	chunk:01	feat:dump	dump
-ports/arduino-nano-esp32/main/program	chunk:01	dir:ports/arduino-nano-esp32/main	
-ports/rpi4/hello	chunk:01	dir:ports/rpi4	
-ports/rpi4/repl	chunk:01	dir:ports/rpi4	
+library/abnf	chunk:01	dir:library	
+library/actors/tasks	chunk:01	dir:library/actors	
+library/actors/threads	chunk:01	dir:library/actors	
+library/aggregate	chunk:01	dir:library	
+library/arithmetic	chunk:01	dir:library	
+library/assoc	chunk:01	dir:library	
+library/atts	chunk:01	dir:library	
+library/charsio	chunk:01	dir:library	
+library/clpz	chunk:01	dir:library	
+library/concurrent	chunk:01	dir:library	
+library/curl	chunk:01	dir:library	
+library/debug	chunk:01	dir:library	
+library/dif	chunk:01	dir:library	
+library/error	chunk:01	dir:library	
+library/filesex	chunk:01	dir:library	
+library/format	chunk:01	dir:library	
+library/freeze	chunk:01	dir:library	
+library/gensym	chunk:01	dir:library	
+library/gsl	chunk:01	dir:library	
+library/http	chunk:01	dir:library	
+library/janus	chunk:01	dir:library	
+library/json	chunk:01	dir:library	
+ports/arduino-nano-esp32/main/program	chunk:02	dir:ports/arduino-nano-esp32/main	
+ports/rpi4/hello	chunk:02	dir:ports/rpi4	
+ports/rpi4/repl	chunk:02	dir:ports/rpi4	
 samples/antbee	chunk:01	dir:samples	
 samples/blocks	chunk:01	dir:samples	
 samples/chess	chunk:01	dir:samples	
@@ -47,3 +47,22 @@ samples/queens4	chunk:01	dir:samples
 samples/sieve	chunk:01	dir:samples	
 samples/sudoku	chunk:01	dir:samples	
 samples/test_index	chunk:01	dir:samples	
+library/lambda	chunk:01	dir:library	
+library/lists	core	core	want_rc
+library/ordsets	chunk:01	dir:library	
+library/pairs	chunk:01	dir:library	
+library/pio	chunk:01	dir:library	
+library/random	chunk:01	dir:library	
+library/rbtrees	chunk:01	dir:library	
+library/reif	chunk:01	dir:library	
+library/si	chunk:01	dir:library	
+library/sockets	chunk:01	dir:library	
+library/tabling	chunk:01	dir:library	
+library/time	chunk:01	dir:library	
+library/tty	chunk:01	dir:library	
+library/ugraphs	chunk:01	dir:library	
+library/uri	chunk:01	dir:library	
+library/uuid	chunk:01	dir:library	
+library/when	chunk:01	dir:library	
+library/yall	chunk:01	dir:library	
+samples/nrev	chunk:01	dir:samples	

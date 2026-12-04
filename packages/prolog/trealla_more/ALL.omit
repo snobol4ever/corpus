@@ -2,31 +2,13 @@ library/builtins.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engin
 library/clpb.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: clpb.pl:49:
 library/freestanding/socket.pl: NEEDS-NETWORK: the source names library(socket)
 library/iso_ext.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: iso_ext.pl:1:
-library/lambda.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: lambda.pl:43:
-library/lists.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: lists.pl:23:19: Syntax error: Operator expected
-library/ordsets.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/pairs.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/pio.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: pio.pl:17:
 library/plplot.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: plplot.pl:159:
 library/quads.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: quads.pl:188:
-library/random.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 library/raylib.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: raylib.pl:874:
-library/rbtrees.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: rbtrees.pl:68:10: Syntax error: Operator expected
-library/reif.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/si.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 library/socket.pl: NEEDS-NETWORK: the source names tcp_socket(
-library/sockets.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 library/sqlite3.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: sqlite3.pl:6:
 library/syslog.pl: NEEDS-NETWORK: the source names library(socket)
-library/tabling.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: tabling.pl:18:
 library/tftp.pl: NEEDS-NETWORK: the source names library(socket)
-library/time.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: time.pl:10:
-library/tty.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: tty.pl:64:
-library/ugraphs.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/uri.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-library/uuid.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: uuid.pl:37:
-library/when.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: when.pl:7:
-library/yall.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 ports/rpi4/blink.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: blink.pl:13: Initialization goal raised exception:
 ports/rpi4/bounce.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: bounce.pl:8: Initialization goal raised exception:
 ports/rpi4/program.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
@@ -42,7 +24,6 @@ samples/http_server.pl: NEEDS-ITS-OWN-SYSTEM: its main, called once by the drive
 samples/nfactorial.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: nfactorial.pl:1:
 samples/npuzzle.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: npuzzle.pl:1:
 samples/nqueens.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: nqueens.pl:1:
-samples/nrev.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 samples/nsudoku.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: nsudoku.pl:1:
 samples/repl.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: repl.pl:6:
 samples/skynet_mixed.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: skynet_mixed.pl:101:
