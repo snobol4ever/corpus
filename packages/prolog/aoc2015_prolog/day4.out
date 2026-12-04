@@ -1,0 +1,19 @@
+Termination dump:
+predicate user:lowest_zero_hash5/2 static 1
+predicate user:lowest_zero_hash6/2 static 1
+predicate user:slx_answer/1 static 2
+predicate user:slx_ball/2 static 2
+predicate user:slx_bind/1 static 2
+predicate user:slx_bump/1 static 1
+predicate user:slx_drive/0 static 1
+predicate user:slx_end/1 static 4
+predicate user:slx_loop/0 static 1
+predicate user:slx_n/1 dynamic 0
+predicate user:slx_named/1 static 1
+predicate user:slx_one/4 static 1
+predicate user:slx_raised/1 static 1
+predicate user:slx_run/4 static 3
+predicate user:slx_sep/0 static 2
+predicate user:slx_show/1 static 1
+predicate user:slx_step/1 static 3
+flag double_quotes chars
