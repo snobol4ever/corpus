@@ -14,6 +14,20 @@ mv(1,2). mv(2,1). mv(3,1).
 r(f(X)) :- r(X).
 r(1).
 fl(a) :- u_not(e(_)).
+:- table cy/1.
+cy(X) :- cmv(X,Y), tnot(cy(Y)).
+cmv(alpha,beta).
+cmv(beta,gamma).
+cmv(gamma,delta).
+cmv(delta,epsilon).
+cmv(epsilon,zeta).
+cmv(zeta,eta).
+cmv(eta,theta).
+cmv(theta,iota).
+cmv(iota,kappa).
+cmv(kappa,lambda).
+cmv(lambda,mu).
+cmv(mu,alpha).
 s3(N,G,A) :- (call(G), fail ; true), ( get_residual_sccs(G,A,S) -> true ; S = none ), numbervars(S), writeln(N-S).
 s5(N,G,A) :- (call(G), fail ; true), ( get_residual_sccs(G,A,S,D,Sg) -> true ; S = none, D = none, Sg = none ), numbervars(S), writeln(N-scc(S,D,Sg)).
 ex(N,G,A) :- (call(G), fail ; true), forall(explain_u_val(G,A,T), writeln(N-T)).
@@ -22,6 +36,7 @@ test :- s3(s3_c,c,c), fail.
 test :- s3(s3_d,d,d), fail.
 test :- s3(s3_w3,w(_),w(3)), fail.
 test :- s3(s3_e3,e(_),e(3)), fail.
+test :- s3(s3_cy,cy(zeta),cy(zeta)), fail.
 test :- s5(s5_a,a,a), fail.
 test :- s5(s5_c,c,c), fail.
 test :- s5(s5_d,d,d), fail.
