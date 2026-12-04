@@ -4,6 +4,7 @@
   &allocated: integer
       &ascii: &ascii  [size 128]
       &clock: nn:nn:nn
+      &clock: UTC+n CST
         &col: [failed]
 &collections: 0
 &collections: 0
@@ -14,13 +15,14 @@
     &current: co-expression_1(1)
        &date: nnnn/nn/nn
    &dateline: ' ,:admy'  [size 7]
+   &dateline: ' '  [size 1]
      &digits: &digits  [size 10]
        &dump: 0
-          &e: 2.718281828
-      &error: 745
-&errornumber: 140
-  &errortext: window expected
- &errorvalue: &null
+          &e: 2.718281828459045
+      &error: 747
+&errornumber: [failed]
+  &errortext: &null
+ &errorvalue: [failed]
      &errout: &errout
        &fail: [failed]
    &features: string
@@ -39,15 +41,15 @@
    &mrelease: -5
        &null: &null
      &output: &output
-        &phi: 1.618033989
-         &pi: 3.141592654
+        &phi: 1.618033988749895
+         &pi: 3.141592653589793
         &pos: 1
-   &progname: kwds
+   &progname: ./kwds
      &random: 0
       &rdrag: -9
     &regions: 0
-    &regions: 500000
-    &regions: 500000
+    &regions: 247154278
+    &regions: 247154278
      &resize: -10
         &row: [failed]
      &rpress: -3
@@ -62,6 +64,8 @@
       &trace: 0
       &ucase: &ucase  [size 26]
     &version: string
-     &window: &null
+    &version: string
+    &version: string
+     &window: [failed]
           &x: [failed]
           &y: [failed]
