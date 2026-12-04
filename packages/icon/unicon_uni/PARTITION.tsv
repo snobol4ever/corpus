@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=653 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=26 chunks=7 sizes=100,100,100,100,100,100,47
+# shape: entries=657 features=4 ubiquitous=1(package) distinctive=3 core=6 clusters=27 chunks=7 sizes=100,100,100,100,100,100,51
 entry	part	cluster	shells
 gprogs/kaleid	chunk:07	dir:gprogs	
 gui/guidemos/componentscrollareatest	chunk:05	dir:gui/guidemos	
@@ -446,7 +446,7 @@ gui/yesnodialog_driver	chunk:04	dir:gui
 3d/bone_driver	chunk:05	dir:3d	
 3d/camera_driver	chunk:05	dir:3d	
 3d/face_driver	chunk:05	dir:3d	
-3d/graphics3dh_driver	chunk:05	dir:3d	
+3d/graphics3dh_driver	chunk:06	dir:3d	
 3d/material_driver	chunk:06	dir:3d	
 3d/matrix_driver	chunk:06	dir:3d	
 3d/mesh_driver	chunk:06	dir:3d	
@@ -464,7 +464,7 @@ gui/yesnodialog_driver	chunk:04	dir:gui
 3d/viewer/world_driver	chunk:07	dir:3d/viewer	
 3d/xparse_driver	chunk:06	dir:3d	
 uflex/dfa2auto	chunk:07	dir:uflex	
-uflex/main	chunk:06	feat:fixtures	fixtures
+uflex/main	chunk:07	feat:fixtures	fixtures
 unidep/main	chunk:07	dir:unidep	
 uscribe/main	chunk:06	dir:uscribe	
 progs/idxGen	chunk:06	dir:progs	
@@ -474,8 +474,8 @@ unicon/merr	chunk:05	feat:want_rc	want_rc
 uflex/test/nummain	chunk:07	dir:uflex/test	
 gprogs/qmazer	chunk:07	dir:gprogs	
 unidoc/parlett/main	chunk:06	dir:unidoc/parlett	
-uflex/test/j0	chunk:06	feat:fixtures	fixtures
-uflex/test/k0	chunk:06	feat:fixtures	fixtures
+uflex/test/j0	chunk:07	feat:fixtures	fixtures
+uflex/test/k0	chunk:07	feat:fixtures	fixtures
 uflex/test/gomain	chunk:07	feat:fixtures	fixtures
 uflex/test/rustmain	chunk:07	feat:fixtures	fixtures
 uflex/test/toymain	chunk:07	feat:fixtures	fixtures
@@ -655,3 +655,7 @@ ide/ivib/canvasoverlayitem_driver	chunk:03	dir:ide/ivib
 ide/ivib/canvasoverlayset_driver	chunk:03	dir:ide/ivib	
 ide/ivib/canvasoverlaysetdialog_driver	chunk:03	dir:ide/ivib	
 ide/ivib/canvasoverlaysetui_driver	chunk:03	dir:ide/ivib	
+shell/dist/ush	chunk:05	feat:want_rc	want_rc
+uflex/test/foo	chunk:07	feat:compare	compare want_rc
+parser/unigram.action_driver	chunk:06	dir:parser	
+progs/umake_driver	chunk:06	dir:progs	

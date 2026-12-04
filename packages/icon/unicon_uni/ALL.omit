@@ -429,7 +429,6 @@ parser/parsedprogram.icn: a library graded through its driver parsedprogram_driv
 parser/parsedrecord.icn: a library graded through its driver parsedrecord_driver, which is the entry parser/parsedrecord_driver
 parser/parser.icn: a library graded through its driver parser_driver, which is the entry parser/parser_driver
 parser/preproce.icn: a library graded through its driver preproce_driver, which is the entry parser/preproce_driver
-parser/unigram.action.icn: LIBRARY: no procedure main
 parser/unigram.icn: a library graded through its driver unigram_driver, which is the entry parser/unigram_driver
 parser/unigram.prefix.icn: LIBRARY: no procedure main
 parser/unigram.suffix.icn: LIBRARY: no procedure main
@@ -440,12 +439,10 @@ progs/deen.icn: NEEDS-NETWORK: a graded run starts with no de-en.txt, so its fir
 progs/env.icn: READS-THE-ENVIRONMENT: its answer holds TMPDIR of the process that runs it
 progs/mapStrings.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Usage: mapStrings [oldString=newString]... <infile >outfile
 progs/uigmp.icn: NEEDS-NETWORK: the source names import net
-progs/umake.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Run-time error 117 in startup code
 progs/uping.icn: NEEDS-NETWORK: the source names import net
 progs/uprof.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Usage: uprof [-l] [-o outfile] prog args
 progs/ussh.icn: NEEDS-NETWORK: the source names import net
 shell/dist/Stream.icn: LIBRARY: no procedure main
-shell/dist/ush.icn: EXCLUDED.tsv NOT_A_UNIT_TEST: CTO-513 (measured by the cto 2026-11-18, verified on upstream by developer_12: the whole ref, shell/dist/ush.out, is the one line "ush: load shell failed", which is ush.icn lines 66 and 67, load("shell", ...) failing and stop; upstream uni/shell/dist/Makefile lines 39 to 54 build shell into bin before ush and grade ush by its script test_queue.ush against ush.comparison; the cut ran ush with no shell icode beside it, so the ref is the oracle's staging, not the program's work, and SCRIP could equal it only by faking load; waits on the event monitors, step M2, when its seat cuts ush again on unicon 13.3 with shell built beside it and test_queue.ush as its input)
 udb/adapter.icn: a library graded through its driver adapter_driver, which is the entry udb/adapter_driver
 udb/agent.icn: a library graded through its driver agent_driver, which is the entry udb/agent_driver
 udb/breakpoint.icn: a library graded through its driver breakpoint_driver, which is the entry udb/breakpoint_driver
@@ -496,7 +493,6 @@ uflex/flexgram.icn: a library graded through its driver flexgram_driver, which i
 uflex/flexgram_tab.icn: a library graded through its driver flexgram_tab_driver, which is the entry uflex/flexgram_tab_driver
 uflex/nfa2dfa.icn: OWED: no NFA input in the tree. nfa2dfa reads one line per NFA state (labels A..Z, a..z, # $ ! @ % * +, its words the edges), and nothing in the tree writes or ships that file (automatadfa does the same in-process). MEASURED 2026-12-02: calcscan.l gives run-time error 103 at nfa2dfa.icn line 383 (string expected); the output of uflex -automaton gives error 114 at line 412 (invalid type to subscript). Owed until an NFA input exists.
 uflex/test/cgram.tab.icn: a library graded through its driver cgram.tab_driver, which is the entry uflex/test/cgram.tab_driver
-uflex/test/foo.icn: LIBRARY: no procedure main
 uflex/test/go.tab.icn: a library graded through its driver go.tab_driver, which is the entry uflex/test/go.tab_driver
 uflex/test/k0tok.icn: a library graded through its driver k0tok_driver, which is the entry uflex/test/k0tok_driver
 uflex/test/punygram.tab.icn: a library graded through its driver punygram.tab_driver, which is the entry uflex/test/punygram.tab_driver
@@ -607,3 +603,7 @@ xml/xmldocument.icn: a library graded through its driver xmldocument_driver, whi
 xml/xmlelement.icn: a library graded through its driver xmlelement_driver, which is the entry xml/xmlelement_driver
 xml/xmlformatter.icn: a library graded through its driver xmlformatter_driver, which is the entry xml/xmlformatter_driver
 xml/xmlparser.icn: a library graded through its driver xmlparser_driver, which is the entry xml/xmlparser_driver
+udb/data_driver: the oracle's translator refused it: icont: cannot resolve reference to file '../unicon/tokens.u'
+udb/dta/atomic_agent_driver: the oracle's translator refused it: File atomic_agent.icn; Line 10 # $include: cannot open "../defaults.icn"
+udb/dta/temporals_driver: the oracle's translator refused it: File temporals.icn; Line 10 # $include: cannot open "../defaults.icn"
+udb/exparser_driver: the oracle's translator refused it: icont: cannot resolve reference to file '../unicon/tokens.u'
