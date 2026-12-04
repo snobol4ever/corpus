@@ -4446,3 +4446,19 @@ driver_ran
 [a-c,a-d,b-c,b-d]
 yes
 h_hidden
+%--------------- 389 test_gate_builder_mines_a_prolog_collection_by_swipl__quiet
+Termination dump:
+predicate user:p/1 static 1
+%---------------------- 390 test_gate_logtalk_population_is_named_and_sums__file
+Termination dump:
+predicate user:gated_off/0 dynamic 0
+predicate user:gated_on/0 static 1
+%-------------------------------------- 391 test_gate_pl_no_synthetic_main__bare
+Termination dump:
+predicate user:main/0 static 1
+%--------------------------------- 392 test_gate_prolog_entrypoint_ruling__nodir
+Termination dump:
+predicate user:main/0 static 1
+%--------- 393 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu
+Termination dump:
+predicate prolog:assertion_failed/2 dynamic 0
