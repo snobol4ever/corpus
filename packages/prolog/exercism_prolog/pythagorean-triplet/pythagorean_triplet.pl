@@ -55,7 +55,7 @@ pending :-
 
 % BONUS TESTS
 bonus :-
-    current_prolog_flag(argv, ['--bonus'|_]).
+    true.
 
 :- begin_tests(pythagorean_triplet_bonus, [condition(bonus)]).
 

@@ -85,7 +85,7 @@ pending :-
 
 % BONUS TESTS
 bonus :-
-    current_prolog_flag(argv, ['--bonus'|_]).
+    true.
 
 :- begin_tests(palindrome_products_bonus, [condition(bonus)]).
 
