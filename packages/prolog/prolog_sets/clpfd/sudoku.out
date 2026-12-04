@@ -1,6 +1,4 @@
 Termination dump:
-predicate user:'__aux_maplist/2_all_distinct+0'/1 static 2
-predicate user:'__aux_maplist/2_same_length+1'/2 static 2
 predicate user:blocks/3 static 2
 predicate user:problem/2 static 1
 predicate user:prolog_sets_drive/0 static 1
