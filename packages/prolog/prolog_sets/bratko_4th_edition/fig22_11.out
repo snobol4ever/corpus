@@ -1,0 +1,6 @@
+ERROR: /tmp/s4e/developer_17/mine_a8pkw89g/f/fig22_11.pl:20:65: Syntax error: Operator expected
+Termination dump:
+predicate user:correspond/2 static 1
+predicate user:landmarks/2 static 3
+predicate user:legalstate/1 static 1
+predicate user:prolog_sets_drive/0 static 1

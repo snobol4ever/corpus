@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:battery/3 static 1
+predicate user:conn/1 static 1
+predicate user:conn/2 static 2
+predicate user:diode/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:resistor/3 static 1
