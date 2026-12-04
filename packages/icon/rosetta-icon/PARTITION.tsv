@@ -2,9 +2,9 @@
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
 # shape: entries=730 features=65 ubiquitous=6(package write every procedure alternation assign) distinctive=59 core=26 clusters=86 chunks=8 sizes=100,100,100,100,100,100,100,4
 entry	part	cluster	shells
-100-doors-1	chunk:07	feat:table	table to_by
+100-doors-1	chunk:06	feat:table	table to_by
 100-doors-2	chunk:03	feat:integer	integer to_by
-100-doors-3	chunk:07	feat:table	table to_by
+100-doors-3	chunk:06	feat:table	table to_by
 24-game	core	core	any aug_assign case element_gen every_with_suspend fail gen_with_alternation get keyword_ref limitation next pos put read repeat return scan scan_with_tab stop suspend tab to_by trim type while writes
 24-game-solve	core	core	any break case coexpr_activate element_gen every_with_suspend fail find gen_with_alternation get image insert keyword_ref limitation many map member next pos put read repeat return scan scan_with_tab set static suspend tab to_by trim type while writes
 99-bottles-of-beer	chunk:06	feat:case	case gen_with_alternation integer limitation static table to_by writes
@@ -15,7 +15,7 @@ accumulator-factory	chunk:06	feat:coexpr_activate	aug_assign coexpr_activate key
 ackermann-function	chunk:06	feat:static	return static table to_by writes
 additive-primes	chunk:07	feat:break	aug_assign break gen_with_alternation limitation move return scan while writes
 almost-prime-1	chunk:02	feat:seq	every_with_suspend gen_with_alternation limitation seq suspend to_by writes
-amb	chunk:02	feat:fail	aug_assign element_gen fail limitation return
+amb	chunk:03	feat:fail	aug_assign element_gen fail limitation return
 animation-2-three-frames	chunk:07	family:animation--three-frames	
 anti-primes	chunk:02	feat:seq	gen_with_alternation limitation put return seq to_by writes
 append-a-record-to-the-end-of-a-text-file	chunk:06	feat:coexpr_activate	coexpr_activate element_gen gen_with_alternation
@@ -27,9 +27,9 @@ arithmetic-integer	chunk:02	feat:read	integer read want_rc writes
 arithmetic-rational-1	chunk:03	feat:integer	integer return to_by want_rc
 array-concatenation	chunk:05	feat:writes	element_gen writes
 assertions-2	chunk:04	feat:stop	stop to_by want_rc
-associative-array-creation	chunk:07	feat:table	local table
+associative-array-creation	chunk:06	feat:table	local table
 associative-array-iteration	chunk:04	feat:sort	element_gen limitation map sort table writes
-associative-array-merging	chunk:07	feat:table	gen_with_alternation local table
+associative-array-merging	chunk:06	feat:table	gen_with_alternation local table
 attractive-numbers	chunk:02	feat:seq	aug_assign gen_with_alternation limitation return seq writes
 averages-arithmetic-mean	chunk:05	feat:element_gen	aug_assign element_gen gen_with_alternation
 averages-median	chunk:04	feat:sort	return sort
@@ -62,7 +62,7 @@ color-of-a-screen-pixel	chunk:07	family:color-of-a-screen-pixel
 colour-bars-display-1	chunk:07	family:colour-bars-display	
 colour-pinstripe-display	chunk:07	family:colour-pinstripe-display	
 combinations-1	chunk:06	feat:put	aug_assign element_gen gen_with_alternation limitation put return to_by
-combinations-and-permutations	chunk:06	feat:aug_assign	aug_assign return to_by
+combinations-and-permutations	chunk:07	feat:aug_assign	aug_assign return to_by
 comma-quibbling	chunk:07	feat:while	gen_with_alternation return while
 compare-a-list-of-strings-1	chunk:03	feat:fail	fail gen_with_alternation return to_by writes
 compiler-lexical-analyzer	core	core	any aug_assign case coexpr_activate create gen_with_alternation global keyword_ref limitation local move pop pos push reads repeat return scan static stop suspend until upto while writes
@@ -98,7 +98,7 @@ draw-a-clock-2-fixed-time	chunk:07	family:draw-a-clock--fixed-time
 draw-a-pixel	chunk:07	family:draw-a-pixel	
 duffinian-numbers	chunk:06	feat:insert	aug_assign element_gen insert limitation return seq set to_by writes
 dutch-national-flag-problem	chunk:04	feat:repl	aug_assign break element_gen find gen_with_alternation integer map repl return scan swap to_by
-entropy	chunk:07	feat:table	aug_assign element_gen gen_with_alternation return table
+entropy	chunk:06	feat:table	aug_assign element_gen gen_with_alternation return table
 equilibrium-index	chunk:06	feat:every_with_suspend	aug_assign element_gen every_with_suspend fail gen_with_alternation limitation local suspend to_by writes
 euler-method	chunk:07	feat:until	aug_assign return to_by until
 evaluate-binomial-coefficients-1	chunk:07	family:evaluate-binomial-coefficients	
@@ -123,7 +123,7 @@ five-weekends	chunk:04	feat:sort	element_gen find gen_with_alternation insert in
 fizzbuzz-1	chunk:07	feat:to_by	to_by
 fizzbuzz-2	chunk:07	feat:gen_with_alternation	gen_with_alternation to_by
 fizzbuzz-3	chunk:06	feat:case	case to_by
-fizzbuzz-4	chunk:06	feat:aug_assign	aug_assign to_by
+fizzbuzz-4	chunk:07	feat:aug_assign	aug_assign to_by
 fizzbuzz-5	chunk:07	feat:gen_with_alternation	gen_with_alternation to_by
 floyd-warshall-algorithm	chunk:04	feat:stop	aug_assign element_gen gen_with_alternation keyword_ref limitation local put record return scan section stop to_by while
 floyds-triangle	chunk:02	feat:create	coexpr_activate create gen_with_alternation integer seq to_by writes
@@ -137,7 +137,7 @@ generator-exponential-1	chunk:02	feat:create	aug_assign break coexpr_activate cr
 generic-swap	chunk:02	feat:swap	swap
 golden-ratio-convergence	chunk:05	feat:global	global local return
 gospers-hack	chunk:05	feat:repeat	every_with_suspend fail gen_with_alternation limitation repeat suspend writes
-gray-code	chunk:06	feat:aug_assign	aug_assign return to_by
+gray-code	chunk:07	feat:aug_assign	aug_assign return to_by
 greatest-element-of-a-list-1	chunk:06	feat:local	element_gen local return
 gui-maximum-window-dimensions	chunk:07	family:gui-maximum-window-dimensions	
 happy-numbers	chunk:02	feat:seq	aug_assign element_gen gen_with_alternation limitation local return seq to_by writes
@@ -292,7 +292,7 @@ stack	chunk:04	feat:pop	fail pop push return set table to_by
 statistics-basic	chunk:04	feat:repl	aug_assign gen_with_alternation get integer limitation list next put repl to_by want_rc while
 stem-and-leaf-plot	chunk:04	feat:sort	aug_assign element_gen gen_with_alternation integer keyword_ref limitation put sort while writes
 straddling-checkerboard	chunk:07	feat:delete	aug_assign case delete element_gen gen_with_alternation image keyword_ref limitation map move pos return scan section static stop table to_by until
-string-append	chunk:06	feat:aug_assign	aug_assign
+string-append	chunk:07	feat:aug_assign	aug_assign
 string-case	chunk:05	feat:map	keyword_ref map
 string-concatenation	chunk:07	family:string-concatenation	
 string-matching	chunk:07	feat:match	find gen_with_alternation image limitation match section writes
@@ -307,9 +307,9 @@ substring-top-and-tail-1	chunk:03	feat:section	section
 subtractive-generator	chunk:04	feat:get	aug_assign gen_with_alternation get limitation list put return scan static to_by
 sum-and-product-of-an-array	chunk:05	feat:element_gen	aug_assign element_gen
 sum-digits-of-an-integer	chunk:03	feat:integer	aug_assign integer limitation return while
-sum-multiples-of-3-and-5	chunk:03	feat:integer	integer return
+sum-multiples-of-3-and-5	chunk:04	feat:integer	integer return
 sum-of-a-series-1	chunk:06	feat:local	aug_assign gen_with_alternation limitation local
-sum-of-a-series-2	chunk:06	feat:aug_assign	aug_assign to_by
+sum-of-a-series-2	chunk:07	feat:aug_assign	aug_assign to_by
 sum-of-squares	chunk:02	feat:seq	aug_assign element_gen limitation local put return seq to_by
 symmetric-difference	chunk:07	feat:set	element_gen limitation return set writes
 tau-function	chunk:02	feat:seq	aug_assign limitation return seq to_by writes
@@ -428,16 +428,16 @@ summarize-and-say-sequence-2	chunk:06	feat:insert	aug_assign element_gen gen_wit
 amicable-pairs	chunk:02	feat:seq	aug_assign fail gen_with_alternation limitation return seq static table
 100-prisoners	chunk:05	feat:global	aug_assign break element_gen gen_with_alternation global insert limitation return scan set swap to_by
 almost-prime-2	chunk:04	feat:find	coexpr_activate compare find limitation return scan to_by want_rc
-anagrams	core	core	aug_assign compare element_gen find gen_with_alternation insert keyword_ref limitation return set table want_rc writes
+anagrams	chunk:06	feat:insert	aug_assign compare element_gen find gen_with_alternation insert keyword_ref limitation return set table want_rc writes
 anonymous-recursion-1	chunk:03	feat:type	coexpr_activate element_gen keyword_ref local return static table type
 arithmetic-complex-1	chunk:05	feat:keyword_ref	element_gen keyword_ref want_rc
 arithmetic-rational-3	chunk:03	feat:record	compare record to_by want_rc
 array-length	chunk:01	feat:compare	compare want_rc
-arrays	core	core	compare get keyword_ref list pop push put record return section to_by want_rc
+arrays	chunk:04	feat:pop	compare get keyword_ref list pop push put record return section to_by want_rc
 assertions-1	chunk:04	feat:stop	compare stop want_rc
 averages-mean-angle	chunk:05	feat:element_gen	aug_assign element_gen return want_rc
 averages-mean-time-of-day	chunk:07	feat:move	aug_assign element_gen integer move put return scan want_rc while
-averages-simple-moving-average-2	chunk:05	feat:pop	aug_assign element_gen pop put return want_rc
+averages-simple-moving-average-2	chunk:04	feat:pop	aug_assign compare element_gen pop put return want_rc
 binary-strings-1	chunk:02	feat:create	aug_assign compare create keyword_ref limitation section to_by want_rc
 caesar-cipher-2	chunk:05	feat:map	compare map table want_rc
 call-a-function	chunk:02	feat:create	coexpr_activate create limitation to_by want_rc
@@ -468,7 +468,7 @@ conditional-structures-9	chunk:01	feat:compare	compare want_rc
 count-the-coins-1	chunk:05	feat:limitation	aug_assign element_gen limitation return to_by want_rc
 create-a-file	chunk:04	feat:stop	compare gen_with_alternation stop want_rc
 create-an-html-table-2	chunk:01	feat:compare	compare want_rc
-csv-data-manipulation	chunk:05	feat:keyword_ref	aug_assign element_gen gen_with_alternation keyword_ref want_rc
+csv-data-manipulation	chunk:01	feat:compare	aug_assign compare element_gen gen_with_alternation keyword_ref want_rc
 csv-to-html-translation-2	chunk:01	feat:compare	compare want_rc
 delete-a-file	chunk:04	feat:stop	compare gen_with_alternation stop want_rc
 detect-division-by-zero	chunk:04	feat:stop	keyword_ref stop to_by want_rc
@@ -491,8 +491,8 @@ find-the-last-sunday-of-each-month	chunk:06	feat:next	aug_assign case element_ge
 find-the-missing-permutation-1	chunk:06	feat:insert	element_gen insert set
 find-the-missing-permutation-2	chunk:07	feat:delete	compare delete insert member want_rc
 find-the-missing-permutation-3	chunk:06	feat:member	member set
-first-class-functions-use-numbers-analogously	chunk:04	feat:get	coexpr_activate element_gen get keyword_ref repeat return to_by want_rc
-fizzbuzz-6	chunk:06	feat:aug_assign	aug_assign gen_with_alternation to_by want_rc
+first-class-functions-use-numbers-analogously	chunk:04	feat:get	coexpr_activate compare element_gen get keyword_ref repeat return to_by want_rc
+fizzbuzz-6	chunk:07	feat:aug_assign	aug_assign gen_with_alternation to_by want_rc
 flatten-a-list-3	chunk:01	feat:image	element_gen image return want_rc writes
 flow-control-structures-1	chunk:07	feat:break	break compare to_by want_rc
 flow-control-structures-2	chunk:06	feat:next	break compare next want_rc
@@ -511,17 +511,17 @@ hailstone-sequence-4	chunk:04	feat:integer	aug_assign element_gen gen_with_alter
 halt-and-catch-fire	chunk:05	feat:want_rc	want_rc
 honeycombs	core	core	aug_assign break coexpr_activate create element_gen find gen_with_alternation get integer keyword_ref limitation next put record return scan stop swap to_by until want_rc
 http-2	chunk:01	feat:compare	compare want_rc
-huffman-coding-2	chunk:04	feat:sort	aug_assign element_gen gen_with_alternation get keyword_ref limitation return sort table to_by want_rc while
-i-before-e-except-after-c-1	chunk:05	feat:map	aug_assign element_gen gen_with_alternation keyword_ref limitation map move scan scan_with_tab tab table want_rc while
-i-before-e-except-after-c-2	chunk:06	feat:many	aug_assign element_gen gen_with_alternation integer keyword_ref limitation many map move next scan scan_with_tab tab table upto want_rc while
+huffman-coding-2	chunk:04	feat:sort	aug_assign compare element_gen gen_with_alternation get keyword_ref limitation return sort table to_by want_rc while
+i-before-e-except-after-c-1	core	core	aug_assign compare element_gen gen_with_alternation keyword_ref limitation map move scan scan_with_tab tab table want_rc while
+i-before-e-except-after-c-2	core	core	aug_assign compare element_gen gen_with_alternation integer keyword_ref limitation many map move next scan scan_with_tab tab table upto want_rc while
 increment-a-numerical-string	chunk:01	feat:compare	aug_assign compare want_rc
 jensens-device-2	chunk:02	feat:create	aug_assign coexpr_activate compare create want_rc
-jensens-device-3	chunk:07	feat:coexpr_activate	aug_assign coexpr_activate compare to_by want_rc
+jensens-device-3	chunk:06	feat:coexpr_activate	aug_assign coexpr_activate compare to_by want_rc
 json-2	chunk:01	feat:compare	compare to_by want_rc
 knapsack-problem-continuous	chunk:07	feat:break	aug_assign break element_gen limitation record return
-knuths-algorithm-s	chunk:05	feat:repeat	aug_assign coexpr_activate gen_with_alternation keyword_ref limitation put repeat return scan table to_by want_rc
+knuths-algorithm-s	chunk:05	feat:repeat	aug_assign coexpr_activate compare gen_with_alternation keyword_ref limitation put repeat return scan table to_by want_rc
 langtons-ant	chunk:03	feat:list	aug_assign break case element_gen gen_with_alternation integer keyword_ref limitation list map next record repeat stop to_by
-largest-int-from-concatenated-ints	chunk:06	feat:aug_assign	aug_assign return want_rc
+largest-int-from-concatenated-ints	chunk:01	feat:compare	aug_assign compare return want_rc
 last-friday-of-each-month	chunk:06	feat:next	aug_assign case element_gen every_with_suspend gen_with_alternation next suspend to_by until want_rc
 list-comprehensions-1	chunk:02	feat:seq	compare seq want_rc
 list-comprehensions-2	chunk:02	feat:seq	compare gen_with_alternation limitation seq want_rc
@@ -536,12 +536,12 @@ loops-for-with-a-specified-step-1	chunk:06	feat:case	case compare element_gen ge
 loops-for-with-a-specified-step-2	chunk:01	feat:compare	compare want_rc
 loops-foreach-1	chunk:05	feat:element_gen	element_gen want_rc
 loops-foreach-2	chunk:01	feat:compare	compare element_gen want_rc
-loops-infinite-2	core	core	break compare fail gen_with_alternation keyword_ref to_by until want_rc while
-loops-n-plus-one-half-2	chunk:01	feat:compare	compare to_by want_rc writes
-loops-nested-2	chunk:01	feat:compare	compare want_rc
+loops-infinite-2	chunk:07	feat:until	break compare fail gen_with_alternation keyword_ref to_by until want_rc while
+loops-n-plus-one-half-2	chunk:02	feat:compare	compare to_by want_rc writes
+loops-nested-2	chunk:02	feat:compare	compare want_rc
 lychrel-numbers	chunk:06	feat:member	aug_assign element_gen gen_with_alternation global insert limitation member put return seq set static writes
 maze-solving-1	chunk:07	feat:until	keyword_ref limitation tab until want_rc
-maze-solving-3	chunk:07	feat:delete	aug_assign break delete fail gen_with_alternation get global insert keyword_ref limitation list record repeat return scan set stop to_by until want_rc while
+maze-solving-3	core	core	aug_assign break compare delete fail gen_with_alternation get global insert keyword_ref limitation list record repeat return scan set stop to_by until want_rc while
 memory-allocation	chunk:07	feat:table	compare keyword_ref table want_rc
 minesweeper-game	core	core	aug_assign case element_gen gen_with_alternation global integer keyword_ref limitation list local many map move read record repl return scan scan_with_tab section static stop swap tab to_by trim until while writes
 multiple-distinct-objects-1	chunk:04	feat:push	compare element_gen list push to_by want_rc
@@ -561,7 +561,7 @@ power-set-2	chunk:07	feat:set	element_gen set to_by want_rc writes
 power-set-3	chunk:07	feat:set	element_gen every_with_suspend scan set suspend writes
 pragmatic-directives	chunk:02	feat:compare	compare keyword_ref want_rc
 price-fraction	chunk:03	feat:record	element_gen fail record return to_by
-priority-queue	chunk:04	feat:get	get return want_rc while
+priority-queue	chunk:04	feat:get	compare get return want_rc while
 program-termination	chunk:04	feat:stop	compare stop to_by want_rc
 read-entire-file-1	core	core	aug_assign compare gen_with_alternation reads want_rc
 read-entire-file-2	chunk:02	feat:read	aug_assign compare element_gen gen_with_alternation keyword_ref limitation put read want_rc
@@ -575,8 +575,8 @@ shell-one-liner-2	chunk:02	feat:compare	compare want_rc
 show-the-epoch	chunk:06	feat:local	keyword_ref limitation local want_rc
 singly-linked-list-traversal	chunk:05	feat:repeat	repeat until want_rc
 sort-an-integer-array	chunk:04	feat:sort	compare sort want_rc
-sort-disjoint-sublist-1	chunk:05	feat:pop	element_gen pop put return set writes
-sort-disjoint-sublist-2	chunk:02	feat:compare	compare put want_rc
+sort-disjoint-sublist-1	chunk:04	feat:pop	element_gen pop put return set writes
+sort-disjoint-sublist-2	chunk:06	feat:put	compare put want_rc
 sorting-algorithms-bubble-sort-1	chunk:02	feat:swap	keyword_ref limitation local return swap to_by want_rc while
 sorting-algorithms-cocktail-sort	chunk:02	feat:swap	break gen_with_alternation keyword_ref local next repeat return swap to_by want_rc
 sorting-algorithms-comb-sort	chunk:02	feat:swap	aug_assign integer keyword_ref local next return swap to_by until want_rc
@@ -593,12 +593,12 @@ sorting-algorithms-sleep-sort	chunk:07	feat:delete	coexpr_activate create delete
 sorting-algorithms-stooge-sort	chunk:02	feat:swap	local return swap to_by want_rc
 special-variables	chunk:07	feat:any	any case compare fail integer keyword_ref scan to_by want_rc
 state-name-puzzle-1	chunk:06	feat:insert	aug_assign case element_gen insert keyword_ref limitation local map put set table to_by want_rc writes
-string-interpolation-included-	chunk:04	feat:find	compare find tab to_by want_rc while
+string-interpolation-included-	chunk:05	feat:find	compare find tab to_by want_rc while
 string-length	chunk:02	feat:compare	compare want_rc
 string-prepend-1	chunk:02	feat:compare	compare want_rc
 substring-top-and-tail-2	chunk:02	feat:compare	compare want_rc
 sum-of-a-series-3	chunk:02	feat:compare	aug_assign compare to_by want_rc
-system-time	chunk:04	feat:find	find keyword_ref to_by want_rc
+system-time	chunk:05	feat:find	find keyword_ref to_by want_rc
 time-a-function-2	chunk:02	feat:compare	compare want_rc
 top-rank-per-group	chunk:06	feat:insert	element_gen insert integer put record return section set to_by want_rc writes
 truncatable-primes	chunk:06	feat:member	break find gen_with_alternation integer limitation local member return section sort to_by until want_rc writes
@@ -606,7 +606,7 @@ truncate-a-file	chunk:02	feat:compare	compare want_rc
 variable-size-set	chunk:03	feat:list	compare list want_rc
 voronoi-diagram	chunk:04	feat:get	case element_gen gen_with_alternation get integer keyword_ref limitation next put record return scan stop to_by while
 walk-a-directory-non-recursively	chunk:02	feat:read	every_with_suspend find local read return suspend while
-wordle-comparison	chunk:04	feat:find	element_gen find gen_with_alternation keyword_ref limitation local return section static to_by writes
+wordle-comparison	chunk:05	feat:find	element_gen find gen_with_alternation keyword_ref limitation local return section static to_by writes
 zero-to-the-zero-power	chunk:05	feat:want_rc	want_rc
 zig-zag-matrix	chunk:03	feat:list	element_gen gen_with_alternation integer limitation list return to_by want_rc writes
 anonymous-recursion-2	chunk:03	feat:type	coexpr_activate keyword_ref local return type want_rc
@@ -616,7 +616,7 @@ averages-pythagorean-means-2	chunk:03	feat:fail	aug_assign element_gen fail loca
 averages-root-mean-square-2	chunk:03	feat:fail	aug_assign element_gen fail local return want_rc
 best-shuffle-1	chunk:02	feat:swap	element_gen scan swap to_by want_rc
 binary-search-1	chunk:03	feat:section	fail return section want_rc
-binary-strings-2	chunk:04	feat:find	aug_assign fail find local move return scan scan_with_tab tab want_rc while
+binary-strings-2	chunk:05	feat:find	aug_assign fail find local move return scan scan_with_tab tab want_rc while
 bitmap	chunk:05	feat:want_rc	return want_rc
 calendar---for-real-programmers-2	chunk:02	feat:create	create every_with_suspend return static suspend to_by want_rc while
 colour-bars-display-2	chunk:05	feat:want_rc	return want_rc
@@ -632,7 +632,7 @@ evaluate-binomial-coefficients-2	chunk:03	feat:fail	aug_assign fail gen_with_alt
 even-or-odd	chunk:05	feat:want_rc	return want_rc
 factorial-1	chunk:03	feat:fail	fail integer return want_rc
 factorial-2	chunk:03	feat:fail	aug_assign fail gen_with_alternation integer local return to_by want_rc
-fibonacci-n-step-number-sequences-2	chunk:05	feat:pop	aug_assign element_gen every_with_suspend pop put seq suspend want_rc
+fibonacci-n-step-number-sequences-2	chunk:04	feat:pop	aug_assign element_gen every_with_suspend pop put seq suspend want_rc
 flatten-a-list-1	chunk:07	feat:trim	return trim want_rc
 flatten-a-list-2	chunk:03	feat:type	aug_assign element_gen local put return type want_rc
 function-definition	chunk:05	feat:want_rc	return want_rc
@@ -660,7 +660,7 @@ primality-by-trial-division	chunk:03	feat:fail	fail gen_with_alternation integer
 repeat-a-string-2	chunk:04	feat:repl	aug_assign gen_with_alternation limitation repl return want_rc
 return-multiple-values	chunk:06	feat:insert	gen_with_alternation insert record return set suspend table want_rc
 roman-numerals-decode-2	chunk:05	feat:map	aug_assign case local map move return scan to_by want_rc while
-roman-numerals-encode-2	chunk:04	feat:find	element_gen fail find gen_with_alternation integer local map return static to_by want_rc
+roman-numerals-encode-2	chunk:05	feat:find	element_gen fail find gen_with_alternation integer local map return static to_by want_rc
 scope-modifiers	chunk:05	feat:global	global local static want_rc
 search-a-list-2	chunk:06	feat:every_with_suspend	every_with_suspend local suspend to_by want_rc
 self-describing-numbers-2	chunk:02	feat:seq	every_with_suspend fail return seq suspend to_by want_rc
@@ -681,7 +681,7 @@ align-columns	core	core	aug_assign element_gen gen_with_alternation global keywo
 anadromes	chunk:07	feat:delete	delete element_gen gen_with_alternation limitation list put stop table want_rc
 anagrams-deranged-anagrams	chunk:04	feat:get	element_gen fail gen_with_alternation get keyword_ref limitation put return table to_by while writes
 averages-mode	chunk:04	feat:sort	aug_assign element_gen every_with_suspend fail sort suspend table to_by
-averages-simple-moving-average-1	chunk:05	feat:pop	aug_assign coexpr_activate create element_gen keyword_ref local pop put return while
+averages-simple-moving-average-1	chunk:04	feat:pop	aug_assign coexpr_activate create element_gen keyword_ref local pop put return while
 balanced-brackets	core	core	aug_assign bal element_gen image return scan to_by
 best-shuffle-2	chunk:02	feat:swap	aug_assign break element_gen gen_with_alternation read return scan swap to_by while
 carmichael-3-strong-pseudoprimes	chunk:06	feat:every_with_suspend	element_gen every_with_suspend gen_with_alternation integer return suspend
@@ -722,7 +722,7 @@ semiprime	chunk:05	feat:element_gen	element_gen return
 soundex	chunk:04	feat:repl	aug_assign case element_gen find keyword_ref local map repl return section static to_by upto while
 string-comparison	chunk:05	feat:map	case map scan
 strip-a-set-of-characters-from-a-string	chunk:06	feat:pos	aug_assign gen_with_alternation keyword_ref limitation many pos return scan scan_with_tab tab to_by upto while
-strip-block-comments-1	chunk:04	feat:find	aug_assign find gen_with_alternation keyword_ref limitation move return scan scan_with_tab tab while
+strip-block-comments-1	chunk:05	feat:find	aug_assign find gen_with_alternation keyword_ref limitation move return scan scan_with_tab tab while
 strip-block-comments-2	chunk:06	feat:pos	every_with_suspend fail find keyword_ref limitation move pos return scan scan_with_tab static suspend tab while writes
 text-processing-1	chunk:02	feat:read	aug_assign gen_with_alternation integer keyword_ref limitation many read record return scan scan_with_tab stop tab to_by want_rc while
 text-processing-2	chunk:04	feat:sort	aug_assign element_gen gen_with_alternation insert integer keyword_ref limitation many next read scan scan_with_tab set sort stop tab want_rc while writes

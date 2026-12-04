@@ -56131,9 +56131,8 @@ Traceback:
    meanAngle(list_2 = []) from line 3 in averages-mean-time-of-day.icn
    {0.0 / 0} from line 23 in averages-mean-time-of-day.icn
 #------------------------------------------ 437 averages-simple-moving-average-2
-File averages-simple-moving-average-2.icn; Line 1 # "import": invalid declaration
-File averages-simple-moving-average-2.icn; Line 5 # "sma2": missing semicolon or operator
-File averages-simple-moving-average-2.icn; Line 11 # "if": missing semicolon or operator
+averages-simple-moving-average-2.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #---------------------------------------------------------- 438 binary-strings-1
 binary-strings-1.icn:1: # "s" invalid declaration
 #----------------------------------------------------------- 439 caesar-cipher-2
@@ -56229,8 +56228,8 @@ create-a-file.icn:1: # "every" invalid declaration
 #---------------------------------------------------- 467 create-an-html-table-2
 create-an-html-table-2.icn:1: # "<" invalid declaration
 #----------------------------------------------------- 468 csv-data-manipulation
-File csv-data-manipulation.icn; Line 1 # "import": invalid declaration
-File csv-data-manipulation.icn; Line 5 # "i": missing semicolon or operator
+csv-data-manipulation.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #------------------------------------------------- 469 csv-to-html-translation-2
 csv-to-html-translation-2.icn:1: # "<" invalid declaration
 #------------------------------------------------------------- 470 delete-a-file
@@ -56302,9 +56301,8 @@ find-the-missing-permutation-2.icn:1: # "every" invalid declaration
 #-------------------------------------------- 491 find-the-missing-permutation-3
 DBAC
 #----------------------------- 492 first-class-functions-use-numbers-analogously
-File first-class-functions-use-numbers-analogously.icn; Line 1 # "import": invalid declaration
-File first-class-functions-use-numbers-analogously.icn; Line 5 # "every": missing semicolon or operator
-File first-class-functions-use-numbers-analogously.icn; Line 10 # "end": missing semicolon or operator
+first-class-functions-use-numbers-analogously.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #---------------------------------------------------------------- 493 fizzbuzz-6
 
 Run-time error 102
@@ -56408,16 +56406,14 @@ Traceback:
 #-------------------------------------------------------------------- 511 http-2
 http-2.icn:1: # "|" invalid declaration
 #---------------------------------------------------------- 512 huffman-coding-2
-File huffman-coding-2.icn; Line 1 # "import": invalid declaration
-File huffman-coding-2.icn; Line 6 # "heap": missing right brace
-File huffman-coding-2.icn; Line 20 # "end": missing semicolon or operator
-File huffman-coding-2.icn; Line 24 # "if": missing semicolon or operator
+huffman-coding-2.icn:3: # "procedure" Unable to import (1) package "Collections"
+1 error
 #----------------------------------------------- 513 i-before-e-except-after-c-1
-File i-before-e-except-after-c-1.icn; Line 1 # "import": invalid declaration
-File i-before-e-except-after-c-1.icn; Line 5 # "totals": missing semicolon or operator
+i-before-e-except-after-c-1.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #----------------------------------------------- 514 i-before-e-except-after-c-2
-File i-before-e-except-after-c-2.icn; Line 1 # "import": invalid declaration
-File i-before-e-except-after-c-2.icn; Line 5 # "showCounts": missing semicolon or operator
+i-before-e-except-after-c-2.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #---------------------------------------------- 515 increment-a-numerical-string
 increment-a-numerical-string.icn:1: # "s" invalid declaration
 #---------------------------------------------------------- 516 jensens-device-2
@@ -56434,16 +56430,13 @@ Take all of the greaves (2.400000 kg) worth $45.000000
 Take (3.500000 kg) of the welt worth $63.378378
 Total value of a full knapsack is $349.378378
 #-------------------------------------------------------- 520 knuths-algorithm-s
-File knuths-algorithm-s.icn; Line 1 # "import": invalid declaration
-File knuths-algorithm-s.icn; Line 5 # "every": missing semicolon or operator
-File knuths-algorithm-s.icn; Line 15 # "itemCnt": missing semicolon or operator
+knuths-algorithm-s.icn:3: # "procedure" Unable to import (1) package "Utils"
+1 error
 #-------------------------------------------------------------- 521 langtons-ant
 screen 1024x768 md5 67842c488ac7d4d9eae8680dc24a2b34
 #---------------------------------------- 522 largest-int-from-concatenated-ints
-File largest-int-from-concatenated-ints.icn; Line 1 # "import": invalid declaration
-File largest-int-from-concatenated-ints.icn; Line 5 # "end": missing semicolon or operator
-File largest-int-from-concatenated-ints.icn; Line 9 # "return": missing semicolon or operator
-File largest-int-from-concatenated-ints.icn; Line 14 # "end": missing semicolon or operator
+largest-int-from-concatenated-ints.icn:3: # "procedure" Unable to import (1) package "Collections"
+1 error
 #------------------------------------------------- 523 last-friday-of-each-month
 File last-friday-of-each-month.icn; Line 3 # "end": missing semicolon or operator
 File last-friday-of-each-month.icn; Line 9 # "4": missing right brace or semicolon
@@ -56506,14 +56499,8 @@ Traceback:
    main(list_1 = [])
    &null((variable = 12),(variable = 16)) from line 4 in maze-solving-1.icn
 #------------------------------------------------------------ 542 maze-solving-3
-File maze-solving-3.icn; Line 3 # "import": invalid declaration
-File maze-solving-3.icn; Line 7 # "if": missing semicolon or operator
-File maze-solving-3.icn; Line 23 # "write": missing semicolon or operator
-File maze-solving-3.icn; Line 50 # "method": invalid declaration
-File maze-solving-3.icn; Line 102 # "if": missing semicolon or operator
-File maze-solving-3.icn; Line 109 # "end": missing semicolon or operator
-File maze-solving-3.icn; Line 113 # "every": missing semicolon or operator
-File maze-solving-3.icn; Line 121 # "maze": missing right brace
+maze-solving-3.icn:5: # "procedure" Unable to import (1) package "Utils"
+1 error
 #--------------------------------------------------------- 543 memory-allocation
 memory-allocation.icn:1: # "t" invalid declaration
 #---------------------------------------------------------- 544 minesweeper-game
@@ -56609,8 +56596,9 @@ pragmatic-directives.icn:1: # "&" invalid declaration
 0.8999999999999999 rescaled is 0.9399999999999999
 0.9999999999999999 rescaled is 1.0
 #------------------------------------------------------------ 562 priority-queue
-File priority-queue.icn; Line 1 # "import": invalid declaration
-File priority-queue.icn; Line 6 # "pq": missing semicolon or operator
+priority-queue.icn:2: # "import" Unable to import (1) package "Utils"
+priority-queue.icn:4: # "procedure" Unable to import (1) package "Collections"
+2 errors
 #------------------------------------------------------- 563 program-termination
 program-termination.icn:1: # "exit" invalid declaration
 #-------------------------------------------------------- 564 read-entire-file-1
