@@ -58091,3 +58091,34 @@ Usage: hanoi n
 
 #----------------------------------------------------------- 732 identity-matrix
 Argument must be a positive integer.
+#--------------------------------------------- 733 keyboard-input-keypress-check
+pty 80x24 end
+xYou entered x
+#----------------------------------------------------------- 734 keyboard-macros
+pty 80x24 step 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+<i><\i>
