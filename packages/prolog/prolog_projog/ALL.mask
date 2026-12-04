@@ -1,0 +1,2 @@
+# ALL.mask -- line masks for prolog_projog (FORMAT: entry<TAB>python-regex<TAB>reason; a PART: row masks the text of its capture group only)
+projog_concepts_prolog_io	PART:(<stream>\(0x[0-9a-f]+\))	the address of a stream the first query opens (<stream>(0x...), a different number in every run): the machine's own value, masked in both streams; the rest of the output is graded whole
