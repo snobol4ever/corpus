@@ -1120,3 +1120,490 @@ fill_array(N, V, Array) :-
    fill_array(N1, V, Array).
 
 % ------------------------------- %
+%--------------------------------------------------------------------- 11 append
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the three YAP builtins it calls, and its one command-line argument, fixed at 1000 (unix(argv(L)) in YAP).
+unix(argv([A])) :- atom_number(A, 1000), !.
+unix(argv(['1000'])).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+:- initialization(main).
+
+:- use_module(library(random)).
+
+generate(L, N) :-
+    generate(L, [], N).
+
+generate(L, L, 0) :- !.
+generate(L, X, N) :-
+    A is N - 1,
+    random(0, 1000000, B),
+    generate(L, [B|X], A).
+
+append_([],L,L).
+append_([X|L1],L2,[X|L3]) :-
+    append_(L1,L2,L3).
+
+main :-
+    unix( argv([H|_]) ), number_atom(N,H),
+
+    generate(List, N),
+
+    append_(List, [], _),
+
+    statistics,
+    statistics_jit,
+    halt.
+%---------------------------------------------------------------------- 12 hanoi
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the three YAP builtins it calls, and its one command-line argument, fixed at 10 (unix(argv(L)) in YAP).
+unix(argv([A])) :- atom_number(A, 10), !.
+unix(argv(['10'])).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+:- initialization(main).
+
+han(N,_,_,_) :- N =< 0.
+
+han(N,A,B,C) :- N > 0,
+	       N1 is N-1,
+	       han(N1,A,C,B),
+	       han(N1,C,B,A).
+
+main :-
+    unix( argv([H|_]) ),
+    number_atom(N,H),
+    han(N,4,5,6),
+
+    statistics,
+    statistics_jit.
+%--------------------------------------------------------------- 13 k_nucleotide
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the YAP builtins it may call (it takes no command-line argument).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+% ----------------------------------------------------------------------
+% The Computer Language Benchmarks Game
+% http://shootout.alioth.debian.org/
+%
+% contributed by Anthony Borla
+% modified to run with YAP by Glendon Holst
+% ----------------------------------------------------------------------
+
+:- yap_flag(unknown,error).
+
+:- use_module(library(readutil)).
+:- use_module(library(lists)).
+:- use_module(library(assoc)).
+
+:- initialization(main).
+
+main :-
+   current_input(Cin),
+   load_sequence(Cin, Seq),
+
+   FragmentLengths = [1, 2],
+   forall(member(E, FragmentLengths), (print_frequencies(Seq, E), nl)),
+
+   Fragments = ["GGT", "GGTA", "GGTATT", "GGTATTTTAATT", "GGTATTTTAATTTATAGT"],
+   forall(member(E, Fragments), print_count(Seq, E)),
+
+   statistics,
+   statistics_jit.
+
+% ------------------------------- %
+
+print_frequencies(Seq, KeyLen) :-
+   generate_counts(Seq, KeyLen, CountTable),
+   sum_counts_(CountTable, 0, SumCounts),
+   make_freq_table_(CountTable, SumCounts, [], FTable),
+   keysort(FTable, SFTable), reverse(SFTable, FreqTable),
+   print_freq_table_(FreqTable).
+
+% ------------- %
+
+sum_counts_([_-C|T], Acc, Sum) :- Acc1 is Acc + C, !, sum_counts_(T, Acc1, Sum).
+sum_counts_([], Acc, Acc).
+
+% ------------- %
+
+make_freq_table_([K-C|T], SumCounts, FTA, FreqTable) :-
+   F is C / SumCounts * 100.0, append([F-K], FTA, FTA1),
+   !, make_freq_table_(T, SumCounts, FTA1, FreqTable).
+make_freq_table_([], _, FTA, FTA).
+
+% ------------- %
+
+print_freq_table_([F-K|T]) :-
+   format('~w ~3f\n', [K, F]),
+   !, print_freq_table_(T).
+print_freq_table_([]).
+
+% ------------------------------- %
+
+print_count(Seq, Fragment) :-
+   length(Fragment, FragLen),
+   generate_counts(Seq, FragLen, CountTable),
+   atom_codes(FragKey, Fragment),
+   (
+      select(FragKey-Count, CountTable, _)
+   ;
+      Count = 0
+   ), !,
+   format('~d\t~s\n', [Count, Fragment]).
+
+% ------------- %
+
+generate_counts(Seq, Length, CountTable) :-
+   length(Seq, SeqLen), Last is SeqLen - Length + 1,
+   make_count_table(Length, Last, Seq, CountTable).
+
+% ------------------------------- %
+
+make_count_table(Length, Last, Seq, CountTable) :-
+   empty_assoc(A),
+   mct_i_loop_(0, Length, Last, Seq, A, ACT),
+   assoc_to_list(ACT, CountTable).
+
+% ------------- %
+
+mct_i_loop_(I, Length, Last, Seq, CTA, CountTable) :-
+   I < Length, !,
+   mct_j_loop_(Last, Length, Seq, CTA, CTA1),
+   I1 is I + 1, !,
+   Seq = [_|Ss], Last1 is Last - 1,
+   mct_i_loop_(I1, Length, Last1, Ss, CTA1, CountTable).
+mct_i_loop_(Length, Length, _, _, CTA, CTA).
+
+
+% ------------- %
+
+mct_j_loop_(Last, Length, Seq, CTA, CountTable) :-
+   Last > 0, !,
+   sub_list_(Seq, Length, KeyString, Rest), atom_codes(Key, KeyString),
+   (
+      get_assoc(Key, CTA, Value) ->
+      V1 is Value + 1, put_assoc(Key, CTA, V1, CTA1)
+   ;
+      put_assoc(Key, CTA, 1, CTA1)
+   ),
+   !, Last1 is Last - Length,
+   mct_j_loop_(Last1, Length, Rest, CTA1, CountTable).
+mct_j_loop_(Last, _, _, CTA, CTA) :- Last =< 0, !.
+
+% ------------------------------- %
+
+load_sequence(S, Seq) :- load_sequence_(S, fail, "", Seq).
+
+% ------------- %
+
+load_sequence_(S, Loading, Seq, RetSeq) :-
+   catch(read_line_to_codes(S, L), _, fail), is_list(L), !,
+   (
+      Loading ->
+      process_sequence(L, S, Seq, RetSeq)
+   ;
+      ignore_sequence(L, S, Seq, RetSeq)
+   ).
+load_sequence_(S, _, Seq, Seq).
+
+% ------------- %
+
+ignore_sequence([62,84,72,82,69,69|_], S, Seq, RetSeq) :- !,
+   load_sequence_(S, true, Seq, RetSeq).
+ignore_sequence(_, S, Seq, RetSeq) :- !,
+   load_sequence_(S, fail, Seq, RetSeq).
+
+process_sequence([62|_], _, Seq, Seq) :- !.
+process_sequence([59|_], S, Seq, RetSeq) :- !,
+   load_sequence_(S, true, Seq, RetSeq).
+
+process_sequence(L, S, Seq, RetSeq) :-
+   to_upper(L, UL),
+   append(Seq, UL, NewSeq),
+   !, load_sequence_(S, true, NewSeq, RetSeq).
+
+% ------------------------------- %
+
+to_upper(L, U) :- to_upper_(L, [], U).
+
+% ------------- %
+
+to_upper_([], UA, U) :- reverse(UA, U), !.
+
+to_upper_([C|T], UA, U) :-
+   is_lower(C), C1 is C - 32,
+   !, to_upper_(T, [C1|UA], U).
+
+to_upper_([C|T], UA, U) :-
+   !, to_upper_(T, [C|UA], U).
+
+% ------------- %
+
+is_lower(C) :- C >= 97, C =< 122.
+
+% ------------------------------- %
+
+forall(Gen, Proc) :- findall(_,(Gen, Proc), _).
+
+% ------------- %
+
+sub_list_([S|Seq], L, [S|Ks], Rs) :- L > 0, !,
+   L1 is L - 1,
+   sub_list_(Seq, L1, Ks, Rs).
+sub_list_(Rs, 0, [], Rs).
+
+% ------------------------------- %
+%------------------------------------------------------------------- 14 pidigits
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the three YAP builtins it calls, and its one command-line argument, fixed at 27 (unix(argv(L)) in YAP).
+unix(argv([A])) :- atom_number(A, 27), !.
+unix(argv(['27'])).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+% ----------------------------------------------------------------------
+% The Computer Language Benchmarks Game
+% http://shootout.alioth.debian.org/
+% Contributed by Anthony Borla
+% Modified to run with YAP by Glendon Holst
+% ----------------------------------------------------------------------
+
+:- yap_flag(unknown,error).
+
+:- initialization(main).
+
+main :-
+  transform_level(3),
+  unix( argv([H|_]) ), number_atom(N,H),
+  pidigits(N),
+
+  statistics,
+  statistics_jit.
+
+% ------------------------------- %
+
+pidigits(N) :- pidigits_(1, [1, 0, 0, 1], N, 0, 0).
+
+% ------------- %
+
+pidigits_(K, Z, N, Row, Col) :-
+  (N > 0 ->
+    next(Z, Y), safe(Z, Y, IsSafe),
+    (IsSafe ->
+      prod(Z, Y, RL), N1 is N - 1,
+      (Col =:= 10 ->
+        Cf is 1, Rf is 10 + Row, format('\t:~w\n~w', [Rf, Y])
+      ;
+        Cf is 1 + Col, Rf is Row, format('~w', [Y])),
+      !, pidigits_(K, RL, N1, Rf, Cf)
+    ;
+      cons(Z, K, RL), K1 is K + 1,
+      !, pidigits_(K1, RL, N, Row, Col))
+  ;
+    NS is 10 - Col, tab(NS), RC is Row + Col, format('\t:~w\n', [RC])).
+
+% ------------- %
+
+next([Q, R, S, T], RV) :- RV is (3 * Q + R) // (3 * S + T).
+
+safe([Q, R, S, T], N, RV) :-
+  V is ((4 * Q + R) // (4 * S + T)), (V =:= N -> RV = true ; RV = fail).
+
+comp([Q1, R1, S1, T1], [Q2, R2, S2, T2], [QO, RO, SO, TO]) :-
+  QO is Q1 * Q2 + R1 * S2, RO is Q1 * R2 + R1 * T2,
+  SO is S1 * Q2 + T1 * S2, TO is S1 * R2 + T1 * T2.
+
+prod(Z, N, RL) :- A2 is -10 * N, comp([10, A2, 0, 1], Z, RL).
+
+cons(Z, K, RL) :- A2 is 4 * K + 2, A4 is 2 * K + 1, comp(Z, [K, A2, 0, A4], RL).
+
+% ------------------------------- %
+%---------------------------------------------------------------------- 15 query
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the YAP builtins it may call (it takes no command-line argument).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+% generated: 17 November 1989
+% option(s): SOURCE_TRANSFORM_1
+%
+%   query
+%
+%   David H. D. Warren
+%
+%   query population and area database to find coun-
+%   tries of approximately equal population density
+
+q:-	statistics(runtime,[S|_]), 
+	query,
+	statistics(runtime,[S1|_]), Y is S1-S,
+	write('time : '), write(Y), nl,
+	true.
+
+test :- query.
+
+query :- query(_), fail.
+query.
+
+query([C1,D1,C2,D2]) :- 
+    density(C1,D1), 
+    density(C2,D2),
+    D1 > D2,
+    T1 is 20*D1,
+    T2 is 21*D2,
+    T1 < T2.
+
+density(C,D) :- 
+    pop(C,P),
+    area(C,A),
+    D is (P*100)//A.
+
+% populations in 100000's
+pop(china,	8250).
+pop(india,	5863).
+pop(ussr,	2521).
+pop(usa,	2119).
+pop(indonesia,	1276).
+pop(japan,	1097).
+pop(brazil,	1042).
+pop(bangladesh,	 750).
+pop(pakistan,	 682).
+pop(w_germany,	 620).
+pop(nigeria,	 613).
+pop(mexico,	 581).
+pop(uk,		 559).
+pop(italy,	 554).
+pop(france,	 525).
+pop(philippines, 415).
+pop(thailand,	 410).
+pop(turkey,	 383).
+pop(egypt,	 364).
+pop(spain,	 352).
+pop(poland,	 337).
+pop(s_korea,	 335).
+pop(iran,	 320).
+pop(ethiopia,	 272).
+pop(argentina,	 251).
+
+% areas in 1000's of square miles
+area(china,     3380).
+area(india,     1139).
+area(ussr,      8708).
+area(usa,       3609).
+area(indonesia,  570).
+area(japan,      148).
+area(brazil,    3288).
+area(bangladesh,  55).
+area(pakistan,   311).
+area(w_germany,   96).
+area(nigeria,    373).
+area(mexico,     764).
+area(uk,          86).
+area(italy,      116).
+area(france,     213).
+area(philippines, 90).
+area(thailand,   200).
+area(turkey,     296).
+area(egypt,      386).
+area(spain,      190).
+area(poland,     121).
+area(s_korea,     37).
+area(iran,       628).
+area(ethiopia,   350).
+area(argentina, 1080).
+%------------------------------------------------------------------------ 16 tak
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the three YAP builtins it calls, and its one command-line argument, fixed at 8 (unix(argv(L)) in YAP).
+unix(argv([A])) :- atom_number(A, 8), !.
+unix(argv(['8'])).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+:- initialization(main).
+
+tak(X,Y,Z,A) :- X =< Y, 
+                Z = A.
+
+tak(X,Y,Z,A) :- X > Y, 
+                X1 is X - 1, 
+                tak(X1,Y,Z,A1), 
+                Y1 is Y - 1, 
+                tak(Y1,Z,X,A2), 
+                Z1 is Z - 1, 
+                tak(Z1,X,Y,A3), 
+                tak(A1,A2,A3,A).
+
+main :-
+    unix( argv([H|_]) ),
+    number_atom(N,H),
+	R1 is N >> 3,
+	R2 is N / 2,
+    N2 is R2 - R1,
+    N3 is N - N2,
+    tak(N,N2,N3,_),
+    statistics,
+    statistics_jit.
+%---------------------------------------------------------------------- 17 zebra
+% YAP compatibility, the grader 2026-11-17: the program below is the YAP JIT example as YAP ships it; these lines give swipl and SCRIP
+% the YAP builtins it may call (it takes no command-line argument).
+number_atom(N, A) :- atom_number(A, N).
+yap_flag(F, V) :- set_prolog_flag(F, V).
+
+:- initialization(main).
+
+houses([house(_, _, _, _, _),
+	house(_, _, _, _, _),
+	house(_, _, _, _, _),
+	house(_, _, _, _, _),
+	house(_, _, _, _, _)]).
+
+
+right_of(A, B, [B, A | _]).
+
+right_of(A, B, [_ | Y]) :-
+	right_of(A, B, Y).
+
+
+next_to(A, B, [A, B | _]).
+
+next_to(A, B, [B, A | _]).
+
+next_to(A, B, [_ | Y]) :-
+	next_to(A, B, Y).
+
+
+my_member(X, [X|_]).
+
+my_member(X, [_|Y]) :-
+	my_member(X, Y).
+
+
+print_houses([]).
+
+print_houses([A|B]) :-
+	write(A), nl,
+	print_houses(B).
+
+main:-
+	houses(Houses),
+	my_member(house(red, english, _, _, _), Houses),
+	my_member(house(_, spanish, dog, _, _), Houses),
+	my_member(house(green, _, _, coffee, _), Houses),
+	my_member(house(_, ukrainian, _, tea, _), Houses),
+	right_of(house(green,_,_,_,_), house(ivory,_,_,_,_), Houses),
+	my_member(house(_, _, snails, _, winstons), Houses),
+	my_member(house(yellow, _, _, _, kools), Houses),
+	Houses = [_, _, house(_, _, _, milk, _), _,_],
+	Houses = [house(_, norwegian, _, _, _)|_],
+	next_to(house(_,_,_,_,chesterfields), house(_,_,fox,_,_), Houses),
+	next_to(house(_,_,_,_,kools), house(_,_,horse,_,_), Houses),
+	my_member(house(_, _, _, orange_juice, lucky_strikes), Houses),
+	my_member(house(_, japanese, _, _, parliaments), Houses),
+	next_to(house(_,norwegian,_,_,_), house(blue,_,_,_,_), Houses),
+	my_member(house(_, _, zebra, _, _), Houses),
+	my_member(house(_, _, _, water, _), Houses),
+        statistics.

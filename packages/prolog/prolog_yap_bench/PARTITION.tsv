@@ -1,14 +1,21 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=10 features=11 ubiquitous=7(package format cut if_then_else unify list_cons directive) distinctive=4 core=5 clusters=5 chunks=1 sizes=5
+# shape: entries=17 features=16 ubiquitous=6(package format cut unify list_cons directive) distinctive=10 core=7 clusters=5 chunks=2 sizes=8,2
 entry	part	cluster	shells
-binary_trees	chunk:01	family:binary_trees	
-fannkuch	core	core	nl write
-fasta	core	core	nl write
-mandelbrot	chunk:01	family:mandelbrot	
+binary_trees	chunk:01	feat:if_then_else	if_then_else
+fannkuch	core	core	if_then_else nl write
+fasta	core	core	if_then_else nl write
+mandelbrot	chunk:01	feat:if_then_else	if_then_else
 n_body	chunk:01	family:n_body	
-nsieve	chunk:01	family:nsieve	
-nsieve_bits	core	core	arg functor
-partial_sum	chunk:01	family:partial_sum	
-recursive	core	core	nl write
+nsieve	chunk:01	feat:if_then_else	if_then_else
+nsieve_bits	core	core	arg functor if_then_else
+partial_sum	chunk:02	family:partial_sum	
+recursive	chunk:02	feat:write	nl write
 spectral_norm	core	core	arg functor
+append	chunk:01	feat:dump	dump
+hanoi	chunk:01	feat:dump	dump
+k_nucleotide	core	core	call catch dump findall forall if_then_else nl
+pidigits	chunk:01	feat:dump	dump if_then_else
+query	core	core	call dump nl write
+tak	chunk:01	feat:dump	dump
+zebra	core	core	call dump nl write
