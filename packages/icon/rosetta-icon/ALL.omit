@@ -1,21 +1,9 @@
-abc-problem: oracle produced EMPTY output -- refusing to mint a vacuous ref
-align-columns: oracle produced EMPTY output -- refusing to mint a vacuous ref
-anadromes: oracle produced EMPTY output -- refusing to mint a vacuous ref
-anagrams-deranged-anagrams: oracle produced EMPTY output -- refusing to mint a vacuous ref
 animation-1: the oracle answers differently on two runs: an animation has no one picture; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its seeded three-tick form is rosetta-unicon animation-1-three-ticks)
 animation-2: the oracle answers differently on two runs: an animation has no one picture; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its three-frame form is the entry animation-2-three-frames)
-averages-mode: oracle produced EMPTY output -- refusing to mint a vacuous ref
-averages-simple-moving-average-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-balanced-brackets: oracle produced EMPTY output -- refusing to mint a vacuous ref
-best-shuffle-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
 brownian-tree: oracle produced EMPTY output -- refusing to mint a vacuous ref
 calendar---for-real-programmers-1: the oracle's translator refused it: File calendar---for-real-programmers-1.icn; Line 1 # "REALIZE.ICN": cannot open
 File calendar---for-real-programmers-1.icn; Line 3 # "LINK": invalid declaration
-carmichael-3-strong-pseudoprimes: oracle produced EMPTY output -- refusing to mint a vacuous ref
-catamorphism: oracle produced EMPTY output -- refusing to mint a vacuous ref
 colorful-numbers: no display program: Unicon text with a list comprehension, which this package's Icon oracle does not read (the coo's census 2026-11-16)
-command-line-arguments: oracle produced EMPTY output -- refusing to mint a vacuous ref
-compiler-virtual-machine-interpreter: oracle produced EMPTY output -- refusing to mint a vacuous ref
 constrained-random-points-on-a-circle: oracle produced EMPTY output -- refusing to mint a vacuous ref
 conways-game-of-life: oracle timed out -- non-terminating or too slow for the grading timeout
 copy-stdin-to-stdout: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -42,72 +30,28 @@ guess-the-number-with-feedback: the oracle's output passed the harness's bound (
 guess-the-number-with-feedback-player-: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 hello-world-line-printer: oracle produced EMPTY output -- refusing to mint a vacuous ref
 http-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-identity-matrix: oracle produced EMPTY output -- refusing to mint a vacuous ref
 image-noise: the oracle answers differently on two runs: its noise is drawn at random; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its seeded form is rosetta-unicon image-noise-seeded)
-input-loop: oracle produced EMPTY output -- refusing to mint a vacuous ref
 integer-comparison: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 integer-sequence: oracle timed out -- non-terminating or too slow for the grading timeout
-introspection: oracle produced EMPTY output -- refusing to mint a vacuous ref
-inverted-syntax: oracle produced EMPTY output -- refusing to mint a vacuous ref
-kernighans-large-earthquake-problem: oracle produced EMPTY output -- refusing to mint a vacuous ref
 keyboard-input-keypress-check: oracle produced EMPTY output -- refusing to mint a vacuous ref
 keyboard-input-obtain-a-y-or-n-response: oracle timed out -- non-terminating or too slow for the grading timeout
 keyboard-macros: oracle produced EMPTY output -- refusing to mint a vacuous ref
-letter-frequency: oracle produced EMPTY output -- refusing to mint a vacuous ref
-levenshtein-distance: oracle produced EMPTY output -- refusing to mint a vacuous ref
-longest-increasing-subsequence: oracle produced EMPTY output -- refusing to mint a vacuous ref
-longest-string-challenge-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-longest-string-challenge-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
 loops-infinite-1: oracle timed out -- non-terminating or too slow for the grading timeout
 ludic-numbers: oracle crashed (signal 11)
-luhn-test-of-credit-card-numbers: oracle produced EMPTY output -- refusing to mint a vacuous ref
 man-or-boy-test-1: oracle crashed (signal 11)
-middle-three-digits: oracle produced EMPTY output -- refusing to mint a vacuous ref
-miller-rabin-primality-test: oracle produced EMPTY output -- refusing to mint a vacuous ref
 monte-carlo-methods: oracle timed out -- non-terminating or too slow for the grading timeout
-move-to-front-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
-mutual-recursion: oracle produced EMPTY output -- refusing to mint a vacuous ref
-number-names-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 number-reversal-game: oracle timed out -- non-terminating or too slow for the grading timeout
-ordered-words: oracle produced EMPTY output -- refusing to mint a vacuous ref
-palindrome-detection-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-pascals-triangle: oracle produced EMPTY output -- refusing to mint a vacuous ref
 percentage-difference-between-images: its companion images Lenna100.jpg and Lenna50.jpg are not in the package; Open failed is an answer any broken engine earns, so it is not cut (the coo's census 2026-11-16)
-permutations: oracle produced EMPTY output -- refusing to mint a vacuous ref
-permutations-by-swapping: oracle produced EMPTY output -- refusing to mint a vacuous ref
 pi: oracle timed out -- non-terminating or too slow for the grading timeout
-pick-random-element-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 problem-of-apollonius: oracle produced EMPTY output -- refusing to mint a vacuous ref
-quickselect-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
 random-number-generator-device-: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-read-a-configuration-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
-read-a-file-line-by-line: oracle produced EMPTY output -- refusing to mint a vacuous ref
-remove-duplicate-elements: oracle produced EMPTY output -- refusing to mint a vacuous ref
-remove-lines-from-a-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
-rep-string: oracle produced EMPTY output -- refusing to mint a vacuous ref
-reverse-words-in-a-string: oracle produced EMPTY output -- refusing to mint a vacuous ref
-roman-numerals-encode-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-rot-13: oracle produced EMPTY output -- refusing to mint a vacuous ref
 secure-temporary-file: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-semiprime: oracle produced EMPTY output -- refusing to mint a vacuous ref
 seven-sided-dice-from-five-sided-dice: the oracle's translator refused it: File seven-sided-dice-from-five-sided-dice.icn; Line 1 # "distribution-checker.icn": cannot open
 File seven-sided-dice-from-five-sided-dice.icn; Line 9 # "end": missing semicolon or operator
 File seven-sided-dice-from-five-sided-dice.icn; Line 15 # "end": missing semicolon or operator
 simulated-annealing: oracle timed out -- non-terminating or too slow for the grading timeout
 sleep: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 sockets: oracle produced EMPTY output -- refusing to mint a vacuous ref
-soundex: oracle produced EMPTY output -- refusing to mint a vacuous ref
-string-comparison: oracle produced EMPTY output -- refusing to mint a vacuous ref
-strip-a-set-of-characters-from-a-string: oracle produced EMPTY output -- refusing to mint a vacuous ref
-strip-block-comments-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-strip-block-comments-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
-text-processing-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
-text-processing-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
-topological-sort: oracle produced EMPTY output -- refusing to mint a vacuous ref
-towers-of-hanoi: oracle produced EMPTY output -- refusing to mint a vacuous ref
 window-creation: its oracle answer is run-time error 140 at wopen.icn line 175 on stderr, which this package does not grade, so its graded answer would be screen none and exit 1, which any broken engine earns (the grader 2026-11-16, on the coo's census)
-word-wrap: oracle produced EMPTY output -- refusing to mint a vacuous ref
-write-entire-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
-write-float-arrays-to-a-text-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
 xiaolin-wus-line-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
 yin-and-yang: oracle produced EMPTY output -- refusing to mint a vacuous ref

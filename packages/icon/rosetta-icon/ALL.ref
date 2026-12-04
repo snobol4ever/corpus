@@ -678,13 +678,13 @@ bar
 	C -> c
 	D -> d
 	E -> e
-Keys: C D A E B
-Values: c d a e b
+Keys: E D C B A
+Values: e d c b a
 #-------------------------------------------------- 28 associative-array-merging
 color = red
+name = Rocket Skates
 price = 15.25
 year = 1974
-name = Rocket Skates
 #--------------------------------------------------------- 29 attractive-numbers
  4 6 8 9 10 12 14 15 18 20 21 22 25 26 27 28 30 32 33 34 35 38 39 42 44 45 46 48 49 50 51 52 55 57 58 62 63 65 66 68 69 70 72 74 75 76 77 78 80 82 85 86 87 91 92 93 94 95 98 99 102 105 106 108 110 111 112 114 115 116 117 118 119 120 
 #--------------------------------------------------- 30 averages-arithmetic-mean
@@ -52817,7 +52817,18 @@ Input String : "this is an example for huffman encoding"
   "u"    1 01111
   "x"    1 01011
 #------------------------------------------------------------ 156 humble-numbers
- 1
+ 1 2 3 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 25 27 28 30 32 35 36 40 42 45 48 49 50 54 56 60 63 64 70 72 75 80 81 84 90 96 98 100 105 108 112 120
+
+Out of the first 1000 humble numbers:
+
+  length       count      
+  -----  ----------------
+      1                 9
+      2                36
+      3                95
+      4               197
+      5               356
+      6               307
 #---------------------------------------------------------- 157 inverted-index-1
 Enter search terms (^z to quit) : End of search
 #-------------------------------------------- 158 isqrt-integer-square-root-of-x
@@ -53018,6 +53029,86 @@ bistrue("\x01",3) - fails
 bisfalse("\x01",3) - returns
 bistrue("\x01",10) - fails
 bisfalse("\x01",10) - fails
+bor( "\x01", "\x01" ) = "\x01"
+band( "\x01", "\x01" ) = "\x01"
+bxor( "\x01", "\x01" ) = "\x00"
+bor( "\x01", "\x02" ) = "\x03"
+band( "\x01", "\x02" ) = "\x00"
+bxor( "\x01", "\x02" ) = "\x03"
+bor( "\x01", "\x03" ) = "\x03"
+band( "\x01", "\x03" ) = "\x01"
+bxor( "\x01", "\x03" ) = "\x02"
+bor( "\x01", "\x04" ) = "\x05"
+band( "\x01", "\x04" ) = "\x00"
+bxor( "\x01", "\x04" ) = "\x05"
+bnot( "\x02" ) = "\xfd"
+bistrue("\x02",3) - fails
+bisfalse("\x02",3) - returns
+bistrue("\x02",10) - fails
+bisfalse("\x02",10) - fails
+bor( "\x02", "\x01" ) = "\x03"
+band( "\x02", "\x01" ) = "\x00"
+bxor( "\x02", "\x01" ) = "\x03"
+bor( "\x02", "\x02" ) = "\x02"
+band( "\x02", "\x02" ) = "\x02"
+bxor( "\x02", "\x02" ) = "\x00"
+bor( "\x02", "\x03" ) = "\x03"
+band( "\x02", "\x03" ) = "\x02"
+bxor( "\x02", "\x03" ) = "\x01"
+bor( "\x02", "\x04" ) = "\x06"
+band( "\x02", "\x04" ) = "\x00"
+bxor( "\x02", "\x04" ) = "\x06"
+bnot( "\x03" ) = "\xfc"
+bistrue("\x03",3) - fails
+bisfalse("\x03",3) - returns
+bistrue("\x03",10) - fails
+bisfalse("\x03",10) - fails
+bor( "\x03", "\x01" ) = "\x03"
+band( "\x03", "\x01" ) = "\x01"
+bxor( "\x03", "\x01" ) = "\x02"
+bor( "\x03", "\x02" ) = "\x03"
+band( "\x03", "\x02" ) = "\x02"
+bxor( "\x03", "\x02" ) = "\x01"
+bor( "\x03", "\x03" ) = "\x03"
+band( "\x03", "\x03" ) = "\x03"
+bxor( "\x03", "\x03" ) = "\x00"
+bor( "\x03", "\x04" ) = "\x07"
+band( "\x03", "\x04" ) = "\x00"
+bxor( "\x03", "\x04" ) = "\x07"
+bnot( "\x04" ) = "\xfb"
+bistrue("\x04",3) - returns
+bisfalse("\x04",3) - fails
+bistrue("\x04",10) - fails
+bisfalse("\x04",10) - fails
+bor( "\x04", "\x01" ) = "\x05"
+band( "\x04", "\x01" ) = "\x00"
+bxor( "\x04", "\x01" ) = "\x05"
+bor( "\x04", "\x02" ) = "\x06"
+band( "\x04", "\x02" ) = "\x00"
+bxor( "\x04", "\x02" ) = "\x06"
+bor( "\x04", "\x03" ) = "\x07"
+band( "\x04", "\x03" ) = "\x00"
+bxor( "\x04", "\x03" ) = "\x07"
+bor( "\x04", "\x04" ) = "\x04"
+band( "\x04", "\x04" ) = "\x04"
+bxor( "\x04", "\x04" ) = "\x00"
+bnot( "\x02\x00" ) = "\xfd\xff"
+bistrue("\x02\x00",3) - fails
+bisfalse("\x02\x00",3) - returns
+bistrue("\x02\x00",10) - returns
+bisfalse("\x02\x00",10) - fails
+bor( "\x02\x00", "\x01" ) = "\x02\x01"
+band( "\x02\x00", "\x01" ) = "\x00\x00"
+bxor( "\x02\x00", "\x01" ) = "\x02\x01"
+bor( "\x02\x00", "\x02" ) = "\x02\x02"
+band( "\x02\x00", "\x02" ) = "\x00\x00"
+bxor( "\x02\x00", "\x02" ) = "\x02\x02"
+bor( "\x02\x00", "\x03" ) = "\x02\x03"
+band( "\x02\x00", "\x03" ) = "\x00\x00"
+bxor( "\x02\x00", "\x03" ) = "\x02\x03"
+bor( "\x02\x00", "\x04" ) = "\x02\x04"
+band( "\x02\x00", "\x04" ) = "\x00\x00"
+bxor( "\x02\x00", "\x04" ) = "\x02\x04"
 #------------------------------------------------------- 177 long-multiplication
 18446744073709551616
 340282366920938463463374607431768211456
@@ -53184,7 +53275,7 @@ range(0, 0, 0)  --->
 	offending value: 0
 #------------------------------------------------------------------ 193 mad-libs
 Please provide words for the following:
-<name> : <noun> : <he or she> : 
+<noun> : <he or she> : <name> : 
 Your MadLib follows:
 <name> went for a walk in the park. There <he or she> found a <noun>. <name> decided to take it home.
 #------------------------------------------------------------ 194 mandelbrot-set
@@ -55070,6 +55161,14 @@ The stack is not empty
 #---------------------------------------------------------- 289 statistics-basic
 
 N=100
+
+Run-time error 106
+File statistics-basic.icn; Line 12
+procedure or integer expected
+offending value: &null
+Traceback:
+   main(list_1 = [])
+   &null() from line 12 in statistics-basic.icn
 #-------------------------------------------------------- 290 stem-and-leaf-plot
     0 |
 #--------------------------------------------------- 291 straddling-checkerboard
@@ -55108,29 +55207,29 @@ full trim:     'Hello, people of earth!'
 No zero-sum subsets of length 1
 A zero-sum subset of length 2 : [ archbishop gestapo ]
 A zero-sum subset of length 3 : [ centipede markham mycenae ]
-A zero-sum subset of length 4 : [ alliance balm deploy mycenae ]
-A zero-sum subset of length 5 : [ balm cobol efferent exorcism fiat ]
+A zero-sum subset of length 4 : [ bonnet elysee escritoire isis ]
+A zero-sum subset of length 5 : [ deploy filmy isis lindholm vein ]
 A zero-sum subset of length 6 : [ balm bonnet cobol diophantine filmy isis ]
-A zero-sum subset of length 7 : [ alliance balm cobol flatworm infra markham plugging ]
-A zero-sum subset of length 8 : [ balm centipede cobol elysee exorcism lindholm markham plugging ]
-A zero-sum subset of length 9 : [ alliance archbishop balm cobol flatworm markham plugging speakeasy vein ]
-A zero-sum subset of length 10 : [ alliance balm cobol diophantine efferent filmy isis markham plugging vein ]
-A zero-sum subset of length 11 : [ balm centipede cobol diophantine elysee markham mincemeat mycenae plugging speakeasy vein ]
-A zero-sum subset of length 12 : [ balm centipede cobol deploy diophantine elysee eradicate isis markham mincemeat plugging vein ]
-A zero-sum subset of length 13 : [ balm brute centipede cobol deploy diophantine efferent filmy isis markham mincemeat plugging vein ]
-A zero-sum subset of length 14 : [ alliance archbishop balm centipede cobol covariate deploy diophantine isis lindholm markham mincemeat plugging vein ]
-A zero-sum subset of length 15 : [ balm centipede cobol covariate deploy diophantine exorcism filmy isis lindholm markham mycenae plugging speakeasy vein ]
-A zero-sum subset of length 16 : [ balm centipede cobol deploy diophantine efferent elysee gestapo infra isis lindholm markham mincemeat plugging speakeasy vein ]
-A zero-sum subset of length 17 : [ alliance archbishop balm centipede cobol deploy diophantine eradicate flatworm infra isis lindholm markham plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 18 : [ archbishop balm centipede cobol departure deploy diophantine elysee filmy flatworm infra isis lindholm markham plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 19 : [ balm centipede cobol deploy diophantine elysee escritoire exorcism fiat flatworm infra isis lindholm markham mincemeat plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 20 : [ balm centipede cobol covariate deploy diophantine efferent elysee eradicate exorcism filmy flatworm infra isis lindholm markham plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 21 : [ archbishop balm centipede cobol deploy diophantine elysee escritoire exorcism fiat flatworm gestapo infra isis lindholm markham mincemeat plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 22 : [ alliance balm centipede cobol deploy diophantine elysee eradicate exorcism fiat filmy flatworm gestapo infra isis lindholm markham mycenae plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 23 : [ archbishop balm bonnet brute centipede cobol deploy diophantine efferent elysee eradicate exorcism filmy flatworm infra isis lindholm markham mycenae plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 24 : [ archbishop balm brute centipede cobol departure deploy diophantine efferent elysee exorcism filmy flatworm infra isis lindholm markham mincemeat moresby mycenae plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 25 : [ archbishop balm centipede cobol covariate deploy diophantine efferent elysee eradicate escritoire exorcism filmy flatworm infra isis lindholm markham mincemeat moresby mycenae plugging smokescreen speakeasy vein ]
-A zero-sum subset of length 26 : [ alliance archbishop balm centipede cobol covariate departure deploy diophantine elysee eradicate exorcism fiat filmy gestapo infra isis lindholm markham mincemeat moresby mycenae plugging smokescreen speakeasy vein ]
+A zero-sum subset of length 7 : [ alliance cobol covariate diophantine escritoire infra isis ]
+A zero-sum subset of length 8 : [ alliance cobol departure fiat filmy isis mycenae vein ]
+A zero-sum subset of length 9 : [ alliance balm cobol filmy infra isis lindholm moresby vein ]
+A zero-sum subset of length 10 : [ alliance balm brute cobol diophantine efferent filmy infra isis lindholm ]
+A zero-sum subset of length 11 : [ alliance balm bonnet cobol departure deploy diophantine filmy infra isis markham ]
+A zero-sum subset of length 12 : [ alliance archbishop brute cobol departure diophantine efferent escritoire filmy flatworm infra isis ]
+A zero-sum subset of length 13 : [ alliance archbishop brute cobol departure diophantine elysee filmy flatworm infra isis smokescreen vein ]
+A zero-sum subset of length 14 : [ alliance archbishop brute cobol departure diophantine eradicate escritoire filmy flatworm infra isis smokescreen speakeasy ]
+A zero-sum subset of length 15 : [ alliance brute centipede cobol departure diophantine escritoire filmy flatworm infra isis lindholm mincemeat smokescreen speakeasy ]
+A zero-sum subset of length 16 : [ alliance archbishop brute cobol departure diophantine efferent escritoire exorcism filmy flatworm gestapo infra isis speakeasy vein ]
+A zero-sum subset of length 17 : [ alliance balm brute cobol departure deploy diophantine elysee escritoire filmy flatworm gestapo infra isis mincemeat plugging speakeasy ]
+A zero-sum subset of length 18 : [ alliance archbishop balm brute centipede cobol departure diophantine elysee escritoire filmy flatworm gestapo infra isis mincemeat mycenae smokescreen ]
+A zero-sum subset of length 19 : [ alliance archbishop balm bonnet brute cobol departure diophantine escritoire exorcism filmy flatworm gestapo infra isis markham mincemeat smokescreen speakeasy ]
+A zero-sum subset of length 20 : [ alliance balm brute centipede cobol departure diophantine elysee escritoire exorcism filmy flatworm gestapo infra isis mincemeat mycenae smokescreen speakeasy vein ]
+A zero-sum subset of length 21 : [ alliance balm brute centipede cobol departure deploy diophantine eradicate escritoire exorcism filmy flatworm gestapo infra isis mincemeat moresby mycenae plugging speakeasy ]
+A zero-sum subset of length 22 : [ alliance archbishop balm brute cobol covariate departure deploy diophantine eradicate escritoire exorcism filmy flatworm gestapo infra isis mincemeat mycenae plugging smokescreen speakeasy ]
+A zero-sum subset of length 23 : [ alliance balm brute centipede cobol departure deploy diophantine elysee escritoire exorcism fiat filmy flatworm gestapo infra isis markham mincemeat mycenae plugging speakeasy vein ]
+A zero-sum subset of length 24 : [ alliance archbishop balm bonnet brute centipede cobol covariate departure diophantine elysee eradicate escritoire exorcism filmy flatworm gestapo infra isis lindholm mincemeat mycenae plugging speakeasy ]
+A zero-sum subset of length 25 : [ alliance archbishop balm bonnet brute centipede cobol departure diophantine elysee escritoire exorcism fiat filmy flatworm infra isis lindholm markham mincemeat mycenae plugging smokescreen speakeasy vein ]
+A zero-sum subset of length 26 : [ alliance archbishop balm bonnet centipede cobol departure diophantine efferent elysee eradicate escritoire exorcism fiat filmy flatworm gestapo infra isis lindholm mincemeat mycenae plugging smokescreen speakeasy vein ]
 A zero-sum subset of length 27 : [ alliance archbishop balm brute centipede cobol covariate deploy diophantine efferent elysee eradicate exorcism fiat filmy flatworm gestapo infra isis lindholm mincemeat moresby mycenae plugging smokescreen speakeasy vein ]
 No zero-sum subsets of length 28
 No zero-sum subsets of length 29
@@ -55171,9 +55270,9 @@ sum := 0, prod := 1
 #------------------------------------------------------------ 310 sum-of-squares
 5
 #------------------------------------------------------ 311 symmetric-difference
-a = { Serena Mary Bob John }
-b = { Jim Mary Bob John }
-(a\b) � (b\a) = { Serena Jim }
+a = { Bob Mary Serena John }
+b = { Bob Jim Mary John }
+(a\b) � (b\a) = { Jim Serena }
 (a\b) = { Serena }
 (b\a) = { Jim }
 #-------------------------------------------------------------- 312 tau-function
@@ -55202,7 +55301,33 @@ unary function=not3:
 
 binary function=and3:
        T  F  ?  
- T : 
+ T :   T  F  ?  
+ F :   F  F  F  
+ ? :   ?  F  ?  
+
+binary function=or3:
+       T  F  ?  
+ T :   T  T  T  
+ F :   T  F  ?  
+ ? :   T  ?  ?  
+
+binary function=xor3:
+       T  F  ?  
+ T :   F  T  ?  
+ F :   T  F  ?  
+ ? :   ?  ?  ?  
+
+binary function=eq3:
+       T  F  ?  
+ T :   T  F  ?  
+ F :   F  T  ?  
+ ? :   ?  ?  ?  
+
+binary function=ifthen3:
+       T  F  ?  
+ T :   T  F  ?  
+ F :   T  T  T  
+ ? :   T  ?  ?  
 #----------------------------------------------------------- 320 test-a-function
 test2: failed
 test3: failed
@@ -55961,12 +56086,12 @@ Iterations: 21
 Simple:   0.00%
 Smart:   29.80%
 #------------------------------------------------------------ 427 almost-prime-2
-File almost-prime-2.icn; Line 1 # "(": invalid declaration
+almost-prime-2.icn:1: # "(" invalid declaration
 #------------------------------------------------------------------ 428 anagrams
-File anagrams.icn; Line 3 # "end": missing semicolon or operator
-File anagrams.icn; Line 7 # "longestWSet": missing semicolon or operator
-File anagrams.icn; Line 28 # "write": missing semicolon or operator
-File anagrams.icn; Line 33 # "return": missing semicolon or operator
+anagrams.icn:15: # "}" syntax error (437;375)
+(use -M for assistance with this error)
+anagrams.icn:16: # ")" syntax error (438;365)
+(use -M for assistance with this error)
 #----------------------------------------------------- 429 anonymous-recursion-1
 
 #------------------------------------------------------ 430 arithmetic-complex-1
@@ -55976,44 +56101,43 @@ File arithmetic-complex-1.icn; Line 3
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null() from line 3 in arithmetic-complex-1.icn
+   main()
+   &null() from line 3 in arithmetic-complex-1.icn
 #----------------------------------------------------- 431 arithmetic-rational-3
-File arithmetic-rational-3.icn; Line 3 # "addrat": invalid declaration
+arithmetic-rational-3.icn:3: # ";" global, class, or link expected
 #-------------------------------------------------------------- 432 array-length
-File array-length.icn; Line 1 # "write": invalid declaration
+array-length.icn:1: # "write" invalid declaration
 #-------------------------------------------------------------------- 433 arrays
-File arrays.icn; Line 5 # "A0": missing semicolon or operator
+arrays.icn:32: # "," missing semicolon or operator
+arrays.icn:35: # "]" unclosed parenthesis
 #-------------------------------------------------------------- 434 assertions-1
-File assertions-1.icn; Line 1 # ".": invalid declaration
+assertions-1.icn:1: # "." invalid declaration
 #------------------------------------------------------- 435 averages-mean-angle
 
 Run-time error 204
 File averages-mean-angle.icn; Line 8
 real overflow, underflow, or division by zero
 Traceback:
-main(list_1 = [])
-meanAngle(list_1 = []) from line 2 in averages-mean-angle.icn
-{0.0 / 0} from line 8 in averages-mean-angle.icn
+   main(list_1 = [])
+   meanAngle(list_1 = []) from line 2 in averages-mean-angle.icn
+   {0.0 / 0} from line 8 in averages-mean-angle.icn
 #------------------------------------------------- 436 averages-mean-time-of-day
 
 Run-time error 204
 File averages-mean-time-of-day.icn; Line 23
 real overflow, underflow, or division by zero
 Traceback:
-main(list_1 = [])
-meanAngle(list_2 = []) from line 3 in averages-mean-time-of-day.icn
-{0.0 / 0} from line 23 in averages-mean-time-of-day.icn
+   main(list_1 = [])
+   meanAngle(list_2 = []) from line 3 in averages-mean-time-of-day.icn
+   {0.0 / 0} from line 23 in averages-mean-time-of-day.icn
 #------------------------------------------ 437 averages-simple-moving-average-2
 File averages-simple-moving-average-2.icn; Line 1 # "import": invalid declaration
 File averages-simple-moving-average-2.icn; Line 5 # "sma2": missing semicolon or operator
 File averages-simple-moving-average-2.icn; Line 11 # "if": missing semicolon or operator
 #---------------------------------------------------------- 438 binary-strings-1
-File binary-strings-1.icn; Line 1 # "s": invalid declaration
+binary-strings-1.icn:1: # "s" invalid declaration
 #----------------------------------------------------------- 439 caesar-cipher-2
-File caesar-cipher-2.icn; Line 1 # "(": invalid declaration
-File caesar-cipher-2.icn; Line 10 # unclosed quote
-File caesar-cipher-2.icn; Line 12 # unclosed quote
+caesar-cipher-2.icn:1: # "(" invalid declaration
 #----------------------------------------------------------- 440 call-a-function
 
 Run-time error 106
@@ -56021,21 +56145,20 @@ File call-a-function.icn; Line 5
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null() from line 5 in call-a-function.icn
+   main()
+   &null() from line 5 in call-a-function.icn
 #---------------------------------------------------- 441 check-that-file-exists
-File check-that-file-exists.icn; Line 1 # "every": invalid declaration
+check-that-file-exists.icn:1: # "every" invalid declaration
 #-------------------------------------------------- 442 closures-value-capture-1
 Randomly selecting L[3] = 9
 #-------------------------------------------------- 443 closures-value-capture-2
-File closures-value-capture-2.icn; Line 1 # "(": invalid declaration
+closures-value-capture-2.icn:1: # "(" invalid declaration
 #------------------------------------------------------------- 444 collections-1
-File collections-1.icn; Line 2 # "s": invalid declaration
-File collections-1.icn; Line 8 # "R": invalid declaration
+collections-1.icn:2: # "s" invalid declaration
 #------------------------------------------------------------- 445 collections-2
-File collections-2.icn; Line 1 # "s": invalid declaration
+collections-2.icn:1: # "s" invalid declaration
 #------------------------------------------------------------- 446 collections-3
-File collections-3.icn; Line 1 # "S": invalid declaration
+collections-3.icn:1: # "S" invalid declaration
 #------------------------------------------- 447 combinations-with-repetitions-2
 
 Run-time error 106
@@ -56043,23 +56166,19 @@ File combinations-with-repetitions-2.icn; Line 10
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null(list_1 = ["iced","jam","plain"],2) from line 10 in combinations-with-repetitions-2.icn
+   main()
+   &null(list_1 = ["iced","jam","plain"],2) from line 10 in combinations-with-repetitions-2.icn
 #------------------------------------------------------------------ 448 comments
 comments.icn:4: # "" missing semicolon
 #----------------------------------------------- 449 compare-a-list-of-strings-3
-File compare-a-list-of-strings-3.icn; Line 1 # "writes": invalid declaration
+compare-a-list-of-strings-3.icn:1: # "writes" invalid declaration
 #----------------------------------------------- 450 compare-a-list-of-strings-4
-File compare-a-list-of-strings-4.icn; Line 1 # "writes": invalid declaration
+compare-a-list-of-strings-4.icn:1: # "writes" invalid declaration
 #--------------------------------------------- 451 compare-length-of-two-strings
-
-Run-time error 103
-File compare-length-of-two-strings.icn; Line 4
-string expected
-offending value: list_3 = [list_4(2),list_5(2),list_7(2),list_6(2)]
-Traceback:
-main(list_2 = ["abcd","123456789","abcdef","1234567"])
-reverse(list_3 = [list_4(2),list_5(2),list_7(2),list_6(2)]) from line 4 in compare-length-of-two-strings.icn
+123456789 -> 9
+1234567 -> 7
+abcdef -> 6
+abcd -> 4
 #-------------------------------------------------- 452 compiler-syntax-analyzer
 
 Run-time error 107
@@ -56067,35 +56186,35 @@ File compiler-syntax-analyzer.icn; Line 234
 record expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-parse(record token_getter_1(co-expression_2(0),co-expression_3(1))) from line 43 in compiler-syntax-analyzer.icn
-stmt(record token_getter_1(co-expression_2(0),co-expression_3(1))) from line 110 in compiler-syntax-analyzer.icn
-accept(record token_getter_1(co-expression_2(0),co-expression_3(1)),"Keyword_if") from line 122 in compiler-syntax-analyzer.icn
-{&null . tok} from line 234 in compiler-syntax-analyzer.icn
+   main(list_1 = [])
+   parse(record token_getter_1) from line 43 in compiler-syntax-analyzer.icn
+   stmt(record token_getter_1) from line 110 in compiler-syntax-analyzer.icn
+   accept(record token_getter_1,"Keyword_if") from line 122 in compiler-syntax-analyzer.icn
+   {&null . tok} from line 234 in compiler-syntax-analyzer.icn
 #-------------------------------------------------- 453 conditional-structures-1
-File conditional-structures-1.icn; Line 1 # "if": invalid declaration
+conditional-structures-1.icn:1: # "if" invalid declaration
 #------------------------------------------------- 454 conditional-structures-10
-File conditional-structures-10.icn; Line 1 # "expr0": invalid declaration
+conditional-structures-10.icn:1: # "expr0" invalid declaration
 #------------------------------------------------- 455 conditional-structures-11
-File conditional-structures-11.icn; Line 1 # "2": invalid declaration
+conditional-structures-11.icn:1: # "2" invalid declaration
 #------------------------------------------------- 456 conditional-structures-12
-File conditional-structures-12.icn; Line 1 # "f": invalid declaration
+conditional-structures-12.icn:1: # "f" invalid declaration
 #-------------------------------------------------- 457 conditional-structures-2
-File conditional-structures-2.icn; Line 1 # "case": invalid declaration
+conditional-structures-2.icn:1: # "case" invalid declaration
 #-------------------------------------------------- 458 conditional-structures-3
-File conditional-structures-3.icn; Line 1 # "case": invalid declaration
+conditional-structures-3.icn:1: # "case" invalid declaration
 #-------------------------------------------------- 459 conditional-structures-4
-File conditional-structures-4.icn; Line 1 # "{": invalid declaration
+conditional-structures-4.icn:1: # "{" invalid declaration
 #-------------------------------------------------- 460 conditional-structures-5
-File conditional-structures-5.icn; Line 1 # "{": invalid declaration
+conditional-structures-5.icn:1: # "{" invalid declaration
 #-------------------------------------------------- 461 conditional-structures-6
-File conditional-structures-6.icn; Line 1 # "write": invalid declaration
+conditional-structures-6.icn:1: # "write" invalid declaration
 #-------------------------------------------------- 462 conditional-structures-7
-File conditional-structures-7.icn; Line 1 # "expr1": invalid declaration
+conditional-structures-7.icn:1: # "expr1" invalid declaration
 #-------------------------------------------------- 463 conditional-structures-8
-File conditional-structures-8.icn; Line 1 # "expr1": invalid declaration
+conditional-structures-8.icn:1: # "expr1" invalid declaration
 #-------------------------------------------------- 464 conditional-structures-9
-File conditional-structures-9.icn; Line 1 # "(": invalid declaration
+conditional-structures-9.icn:1: # "(" invalid declaration
 #--------------------------------------------------------- 465 count-the-coins-1
 
 Run-time error 106
@@ -56106,20 +56225,20 @@ Traceback:
 main()
 &null ! list_6 = [15,list_1(4)] from line 9 in count-the-coins-1.icn
 #------------------------------------------------------------- 466 create-a-file
-File create-a-file.icn; Line 1 # "every": invalid declaration
+create-a-file.icn:1: # "every" invalid declaration
 #---------------------------------------------------- 467 create-an-html-table-2
-File create-an-html-table-2.icn; Line 1 # "<": invalid declaration
+create-an-html-table-2.icn:1: # "<" invalid declaration
 #----------------------------------------------------- 468 csv-data-manipulation
 File csv-data-manipulation.icn; Line 1 # "import": invalid declaration
 File csv-data-manipulation.icn; Line 5 # "i": missing semicolon or operator
 #------------------------------------------------- 469 csv-to-html-translation-2
-File csv-to-html-translation-2.icn; Line 1 # "<": invalid declaration
+csv-to-html-translation-2.icn:1: # "<" invalid declaration
 #------------------------------------------------------------- 470 delete-a-file
-File delete-a-file.icn; Line 1 # "every": invalid declaration
+delete-a-file.icn:1: # "every" invalid declaration
 #--------------------------------------------------- 471 detect-division-by-zero
 Run-time error 201 : division by zero in line #3 - converted to failure
 #------------------------------------------ 472 determine-if-a-string-is-numeric
-File determine-if-a-string-is-numeric.icn; Line 1 # "write": invalid declaration
+determine-if-a-string-is-numeric.icn:1: # "write" invalid declaration
 #--------------------------------- 473 determine-if-only-one-instance-is-running
 
 Run-time error 209
@@ -56132,11 +56251,11 @@ open(":54321","na") from line 2 in determine-if-only-one-instance-is-running.icn
 #------------------------------------------------------------- 474 documentation
 documentation.icn:26: # "" missing semicolon
 #-------------------------------------------------------------- 475 empty-string
-File empty-string.icn; Line 1 # "s": invalid declaration
+empty-string.icn:1: # "s" invalid declaration
 #----------------------------------------------------- 476 enforced-immutability
 File enforced-immutability.icn; Line 1 # $define: syntax error
 #-------------------------------------------------------------- 477 enumerations
-File enumerations.icn; Line 1 # "fruits": invalid declaration
+enumerations.icn:1: # "fruits" invalid declaration
 #----------------------------------------------------- 478 environment-variables
 
 Run-time error 112
@@ -56144,16 +56263,16 @@ File environment-variables.icn; Line 3
 invalid type to size operation
 offending value: &null
 Traceback:
-main(list_1 = [])
-{*&null} from line 3 in environment-variables.icn
+   main(list_1 = [])
+   {*&null} from line 3 in environment-variables.icn
 #-------------------------------------------------- 479 evolutionary-algorithm-2
-File evolutionary-algorithm-2.icn; Line 1 # "(": invalid declaration
+evolutionary-algorithm-2.icn:1: # "(" invalid declaration
 #-------------------------------------------------- 480 evolutionary-algorithm-3
-File evolutionary-algorithm-3.icn; Line 1 # "(": invalid declaration
+evolutionary-algorithm-3.icn:1: # "(" invalid declaration
 #-------------------------------------------------- 481 evolutionary-algorithm-4
-File evolutionary-algorithm-4.icn; Line 1 # "(": invalid declaration
+evolutionary-algorithm-4.icn:1: # "(" invalid declaration
 #------------------------------------------------ 482 execute-a-system-command-2
-File execute-a-system-command-2.icn; Line 1 # "pid": invalid declaration
+execute-a-system-command-2.icn:1: # "pid" invalid declaration
 #------------------------------------------------------------- 483 execute-snusp
 File execute-snusp.icn; Line 21 # "local": invalid declaration
 File execute-snusp.icn; Line 22 # "local": missing semicolon or operator
@@ -56164,37 +56283,24 @@ File execute-snusp.icn; Line 129 # "end": missing semicolon or operator
 File execute-snusp.icn; Line 134 # "end": missing semicolon or operator
 File execute-snusp.icn; Line 139 # "write": missing semicolon or operator
 #--------------------------------------------------- 484 factors-of-an-integer-2
-File factors-of-an-integer-2.icn; Line 1 # "(": invalid declaration
+factors-of-an-integer-2.icn:1: # "(" invalid declaration
 #------------------------------------------------------ 485 fibonacci-sequence-1
 fibonacci-sequence-1.icn:3: # ";" unclosed parenthesis
 #---------------------------------------------------- 486 file-modification-time
-File file-modification-time.icn; Line 1 # "every": invalid declaration
+file-modification-time.icn:1: # "every" invalid declaration
 #----------------------------------------------------------------- 487 file-size
-File file-size.icn; Line 1 # "every": invalid declaration
+file-size.icn:1: # "every" invalid declaration
 #---------------------------------------- 488 find-the-last-sunday-of-each-month
 File find-the-last-sunday-of-each-month.icn; Line 3 # "end": missing semicolon or operator
 File find-the-last-sunday-of-each-month.icn; Line 9 # "4": missing right brace or semicolon
 File find-the-last-sunday-of-each-month.icn; Line 13 # "z": missing right brace
 #-------------------------------------------- 489 find-the-missing-permutation-1
-
-Run-time error 108
-File find-the-missing-permutation-1.icn; Line 4
-list expected
-offending value: "ABCD"
-Traceback:
-main()
-function set ! list_1 = ["ABCD","CABD","ACDB",...,"CBDA","DBCA","DCAB"] from line 4 in find-the-missing-permutation-1.icn
+The difference is : 
+DBAC 
 #-------------------------------------------- 490 find-the-missing-permutation-2
-File find-the-missing-permutation-2.icn; Line 1 # "every": invalid declaration
+find-the-missing-permutation-2.icn:1: # "every" invalid declaration
 #-------------------------------------------- 491 find-the-missing-permutation-3
-
-Run-time error 108
-File find-the-missing-permutation-3.icn; Line 4
-list expected
-offending value: "ABCD"
-Traceback:
-main()
-set("ABCD") from line 4 in find-the-missing-permutation-3.icn
+DBAC
 #----------------------------- 492 first-class-functions-use-numbers-analogously
 File first-class-functions-use-numbers-analogously.icn; Line 1 # "import": invalid declaration
 File first-class-functions-use-numbers-analogously.icn; Line 5 # "every": missing semicolon or operator
@@ -56206,8 +56312,8 @@ File fizzbuzz-6.icn; Line 6
 numeric expected
 offending value: ""
 Traceback:
-main()
-{"" ~= ""} from line 6 in fizzbuzz-6.icn
+   main()
+   {"" ~= ""} from line 6 in fizzbuzz-6.icn
 #---------------------------------------------------------- 494 flatten-a-list-3
 
 Run-time error 106
@@ -56215,47 +56321,52 @@ File flatten-a-list-3.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null(" [[1], 2, [[3,4]...") from line 2 in flatten-a-list-3.icn
+   main()
+   &null(" [[1], 2, [[3,4]...") from line 2 in flatten-a-list-3.icn
 #------------------------------------------------- 495 flow-control-structures-1
-File flow-control-structures-1.icn; Line 1 # "if": invalid declaration
+flow-control-structures-1.icn:1: # "if" invalid declaration
 #------------------------------------------------- 496 flow-control-structures-2
-File flow-control-structures-2.icn; Line 1 # "break": invalid declaration
+flow-control-structures-2.icn:1: # "break" invalid declaration
 #------------------------------------------------- 497 flow-control-structures-3
-File flow-control-structures-3.icn; Line 1 # "x": invalid declaration
+flow-control-structures-3.icn:1: # "x" invalid declaration
 #------------------------------------------------- 498 flow-control-structures-4
-File flow-control-structures-4.icn; Line 1 # "&": invalid declaration
+flow-control-structures-4.icn:1: # "&" invalid declaration
 #------------------------------------------------- 499 flow-control-structures-5
-File flow-control-structures-5.icn; Line 1 # "runerr": invalid declaration
+flow-control-structures-5.icn:1: # "runerr" invalid declaration
 #---------------------------------------------------------------------- 500 fork
 
-Run-time error 106
+Run-time error 500
 File fork.icn; Line 2
-procedure or integer expected
-offending value: &null
+program malfunction
 Traceback:
-main()
-&null() from line 2 in fork.icn
+   main()
+   runerr(500) from line 2 in fork.icn
+child
 #---------------------------------------------------- 501 function-composition-1
-File function-composition-1.icn; Line 1 # "x": invalid declaration
+function-composition-1.icn:1: # "x" invalid declaration
 #---------------------------------------------------- 502 function-composition-2
-
-Run-time error 103
-File function-composition-2.icn; Line 21
-string expected
-offending value: list_2 = [function sqrt,function abs]
-Traceback:
-main(list_1 = [])
-compose(list_2 = [function sqrt,function abs]) from line 2 in function-composition-2.icn
-reverse(list_2 = [function sqrt,function abs]) from line 21 in function-composition-2.icn
+-2 h=(sqrt,abs)-> 1.414213562373095
+-1 h=(sqrt,abs)-> 1.0
+0 h=(sqrt,abs)-> 0.0
+1 h=(sqrt,abs)-> 1.0
+2 h=(sqrt,abs)-> 1.414213562373095
+1 k=(integer,"sqrt",ord)-> 7
+@ k=(integer,"sqrt",ord)-> 8
+Q k=(integer,"sqrt",ord)-> 9
+1 m=("-",k) -> -7
 #-------------------------------------- 503 generate-lower-case-ascii-alphabet-1
-File generate-lower-case-ascii-alphabet-1.icn; Line 1 # "every": invalid declaration
+generate-lower-case-ascii-alphabet-1.icn:1: # "every" invalid declaration
 #------------------------------------------------- 504 greatest-common-divisor-1
-File greatest-common-divisor-1.icn; Line 3 # ")": missing semicolon or operator
+greatest-common-divisor-1.icn:3: # ")" missing semicolon or operator
 #---------------------------------------------- 505 greatest-element-of-a-list-2
-File greatest-element-of-a-list-2.icn; Line 1 # "(": invalid declaration
+greatest-element-of-a-list-2.icn:1: # "(" invalid declaration
 #------------------------------------------------ 506 greatest-subsequential-sum
-File greatest-subsequential-sum.icn; Line 3 # "L": missing semicolon or operator
+L12 := list(5)
+   L12[1] := 3
+   L12[2] := 5
+   L12[3] := 6
+   L12[4] := -2
+   L12[5] := -1
 #------------------------------------------------------ 507 hailstone-sequence-2
 
 Run-time error 106
@@ -56263,8 +56374,8 @@ File hailstone-sequence-2.icn; Line 3
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null((variable = 27)) from line 3 in hailstone-sequence-2.icn
+   main(list_1 = [])
+   &null((variable = 27)) from line 3 in hailstone-sequence-2.icn
 #------------------------------------------------------ 508 hailstone-sequence-4
 
 Run-time error 106
@@ -56272,21 +56383,30 @@ File hailstone-sequence-4.icn; Line 10
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-task2(27) from line 3 in hailstone-sequence-4.icn
-&null((variable = 27)) from line 10 in hailstone-sequence-4.icn
+   main(list_1 = [])
+   task2(27) from line 3 in hailstone-sequence-4.icn
+   &null((variable = 27)) from line 10 in hailstone-sequence-4.icn
 #------------------------------------------------------- 509 halt-and-catch-fire
 
 Run-time error 201
 File halt-and-catch-fire.icn; Line 2
 division by zero
 Traceback:
-main()
-{5 / 0} from line 2 in halt-and-catch-fire.icn
+   main()
+   {5 / 0} from line 2 in halt-and-catch-fire.icn
 #---------------------------------------------------------------- 510 honeycombs
-File honeycombs.icn; Line 61 # "now": invalid keyword
+
+Run-time error 121
+File honeycombs.icn; Line 89
+function not supported
+Traceback:
+   main(list_1 = [])
+   HoneyComb(4,5,30) from line 7 in honeycombs.icn
+   HexWidget(15,15,30,"V") from line 45 in honeycombs.icn
+   DrawCell(record HexWidgetData_1,"light yellow") from line 85 in honeycombs.icn
+   Fg("light yellow") from line 89 in honeycombs.icn
 #-------------------------------------------------------------------- 511 http-2
-File http-2.icn; Line 1 # "|": invalid declaration
+http-2.icn:1: # "|" invalid declaration
 #---------------------------------------------------------- 512 huffman-coding-2
 File huffman-coding-2.icn; Line 1 # "import": invalid declaration
 File huffman-coding-2.icn; Line 6 # "heap": missing right brace
@@ -56299,23 +56419,20 @@ File i-before-e-except-after-c-1.icn; Line 5 # "totals": missing semicolon or op
 File i-before-e-except-after-c-2.icn; Line 1 # "import": invalid declaration
 File i-before-e-except-after-c-2.icn; Line 5 # "showCounts": missing semicolon or operator
 #---------------------------------------------- 515 increment-a-numerical-string
-File increment-a-numerical-string.icn; Line 1 # "s": invalid declaration
+increment-a-numerical-string.icn:1: # "s" invalid declaration
 #---------------------------------------------------------- 516 jensens-device-2
-File jensens-device-2.icn; Line 1 # "write": invalid declaration
+jensens-device-2.icn:1: # "write" invalid declaration
 #---------------------------------------------------------- 517 jensens-device-3
-File jensens-device-3.icn; Line 1 # "write": invalid declaration
-File jensens-device-3.icn; unexpected end of file
+jensens-device-3.icn:1: # "write" invalid declaration
 #-------------------------------------------------------------------- 518 json-2
-File json-2.icn; Line 1 # "(": invalid declaration
+json-2.icn:1: # "(" invalid declaration
 #----------------------------------------------- 519 knapsack-problem-continuous
-
-Run-time error 103
-File knapsack-problem-continuous.icn; Line 6
-string expected
-offending value: list_2 = [record item_5(4),record item_2(4),record item_1(4),...,record item_6(4),record item_3(4),record item_8(4)]
-Traceback:
-main()
-reverse(list_2 = [record item_5(4),record item_2(4),record item_1(4),...,record item_6(4),record item_3(4),record item_8(4)]) from line 6 in knapsack-problem-continuous.icn
+Take all of the salami (3.000000 kg) worth $95.000000
+Take all of the ham (3.600000 kg) worth $90.000000
+Take all of the brawn (2.500000 kg) worth $56.000000
+Take all of the greaves (2.400000 kg) worth $45.000000
+Take (3.500000 kg) of the welt worth $63.378378
+Total value of a full knapsack is $349.378378
 #-------------------------------------------------------- 520 knuths-algorithm-s
 File knuths-algorithm-s.icn; Line 1 # "import": invalid declaration
 File knuths-algorithm-s.icn; Line 5 # "every": missing semicolon or operator
@@ -56332,27 +56449,32 @@ File last-friday-of-each-month.icn; Line 3 # "end": missing semicolon or operato
 File last-friday-of-each-month.icn; Line 9 # "4": missing right brace or semicolon
 File last-friday-of-each-month.icn; Line 13 # "z": missing right brace
 #----------------------------------------------------- 524 list-comprehensions-1
-File list-comprehensions-1.icn; Line 1 # "|": invalid declaration
+list-comprehensions-1.icn:1: # "|" invalid declaration
 #----------------------------------------------------- 525 list-comprehensions-2
 list-comprehensions-2.icn:3: # ";" unclosed parenthesis
 #----------------------------------------------------- 526 list-comprehensions-4
-File list-comprehensions-4.icn; Line 3 # "s": missing semicolon or operator
+3 4 5
+5 12 13
+6 8 10
+8 15 17
+9 12 15
+12 16 20
 #-------------------------------------------------------- 527 literals-integer-2
-File literals-integer-2.icn; Line 1 # "[": invalid declaration
+literals-integer-2.icn:1: # "[" invalid declaration
 #------------------------------------------------------ 528 logical-operations-2
-File logical-operations-2.icn; Line 1 # "(": invalid declaration
+logical-operations-2.icn:1: # "(" invalid declaration
 #------------------------------------------------------------- 529 loops-break-2
-File loops-break-2.icn; Line 1 # "&": invalid declaration
+loops-break-2.icn:1: # "&" invalid declaration
 #------------------------------------------------------------- 530 loops-break-3
-File loops-break-3.icn; Line 1 # "(": invalid declaration
+loops-break-3.icn:1: # "(" invalid declaration
 #---------------------------------------------------------- 531 loops-continue-2
-File loops-continue-2.icn; Line 1 # "every": invalid declaration
+loops-continue-2.icn:1: # "every" invalid declaration
 #-------------------------------------------------------- 532 loops-downward-for
-File loops-downward-for.icn; Line 1 # "every": invalid declaration
+loops-downward-for.icn:1: # "every" invalid declaration
 #----------------------------------------- 533 loops-for-with-a-specified-step-1
-File loops-for-with-a-specified-step-1.icn; Line 1 # "every": invalid declaration
+loops-for-with-a-specified-step-1.icn:1: # "every" invalid declaration
 #----------------------------------------- 534 loops-for-with-a-specified-step-2
-File loops-for-with-a-specified-step-2.icn; Line 1 # "(": invalid declaration
+loops-for-with-a-specified-step-2.icn:1: # "(" invalid declaration
 #----------------------------------------------------------- 535 loops-foreach-1
 
 Run-time error 116
@@ -56360,18 +56482,20 @@ File loops-foreach-1.icn; Line 3
 invalid type to element generator
 offending value: &null
 Traceback:
-main()
-{!(variable = &null)} from line 3 in loops-foreach-1.icn
+   main()
+   {!(variable = &null)} from line 3 in loops-foreach-1.icn
 #----------------------------------------------------------- 536 loops-foreach-2
-File loops-foreach-2.icn; Line 1 # "every": invalid declaration
+loops-foreach-2.icn:1: # "every" invalid declaration
 #---------------------------------------------------------- 537 loops-infinite-2
-File loops-infinite-2.icn; Line 1 # "until": invalid declaration
+loops-infinite-2.icn:1: # "until" invalid declaration
 #--------------------------------------------------- 538 loops-n-plus-one-half-2
-File loops-n-plus-one-half-2.icn; Line 1 # "every": invalid declaration
+loops-n-plus-one-half-2.icn:1: # "every" invalid declaration
 #------------------------------------------------------------ 539 loops-nested-2
-File loops-nested-2.icn; Line 1 # "e": invalid declaration
+loops-nested-2.icn:1: # "e" invalid declaration
 #----------------------------------------------------------- 540 lychrel-numbers
-File lychrel-numbers.icn; Line 5 # "palins": missing semicolon or operator
+Seed Lychrels: 196 879 1997 7059 9999
+There are 244 related Lychrels.
+Palindromic Lychrels: 4994 8778 9999
 #------------------------------------------------------------ 541 maze-solving-1
 
 Run-time error 106
@@ -56379,8 +56503,8 @@ File maze-solving-1.icn; Line 4
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null((variable = 12),(variable = 16)) from line 4 in maze-solving-1.icn
+   main(list_1 = [])
+   &null((variable = 12),(variable = 16)) from line 4 in maze-solving-1.icn
 #------------------------------------------------------------ 542 maze-solving-3
 File maze-solving-3.icn; Line 3 # "import": invalid declaration
 File maze-solving-3.icn; Line 7 # "if": missing semicolon or operator
@@ -56391,7 +56515,7 @@ File maze-solving-3.icn; Line 109 # "end": missing semicolon or operator
 File maze-solving-3.icn; Line 113 # "every": missing semicolon or operator
 File maze-solving-3.icn; Line 121 # "maze": missing right brace
 #--------------------------------------------------------- 543 memory-allocation
-File memory-allocation.icn; Line 1 # "t": invalid declaration
+memory-allocation.icn:1: # "t" invalid declaration
 #---------------------------------------------------------- 544 minesweeper-game
 Creating 6x4 mine field with 5 (21.13248653363085%).
          ----
@@ -56403,11 +56527,11 @@ Creating 6x4 mine field with 5 (21.13248653363085%).
      6 : ....
 0 marked mines and 5 mines left to be marked.
 #----------------------------------------------- 545 multiple-distinct-objects-1
-File multiple-distinct-objects-1.icn; Line 1 # "items_wrong": invalid declaration
+multiple-distinct-objects-1.icn:1: # "items_wrong" invalid declaration
 #----------------------------------------------- 546 multiple-distinct-objects-2
-File multiple-distinct-objects-2.icn; Line 1 # "items": invalid declaration
+multiple-distinct-objects-2.icn:1: # "items" invalid declaration
 #--------------------------------------------------- 547 multiplication-tables-2
-File multiplication-tables-2.icn; Line 1 # "(": invalid declaration
+multiplication-tables-2.icn:1: # "(" invalid declaration
 #---------------------------------------------------------- 548 munching-squares
 screen 1024x768 md5 f93853c5cb9166084c8b1a26bfe82623
 #-------------------------------------------------------- 549 n-queens-problem-2
@@ -56417,10 +56541,10 @@ File n-queens-problem-2.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null(1) from line 2 in n-queens-problem-2.icn
+   main()
+   &null(1) from line 2 in n-queens-problem-2.icn
 #--------------------------------------------------------------------- 550 nth-2
-File nth-2.icn; Line 1 # "(": invalid declaration
+nth-2.icn:1: # "(" invalid declaration
 #-------------------------------------------------------- 551 odd-word-problem-2
 
 Run-time error 103
@@ -56428,29 +56552,22 @@ File odd-word-problem-2.icn; Line 3
 string expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-{&null ~== "."} from line 3 in odd-word-problem-2.icn
+   main(list_1 = [])
+   {&null ~== "."} from line 3 in odd-word-problem-2.icn
 #--------------------------------------- 552 one-dimensional-cellular-automata-3
-File one-dimensional-cellular-automata-3.icn; Line 1 # "(": invalid declaration
+one-dimensional-cellular-automata-3.icn:1: # "(" invalid declaration
 #------------------------------------------------------- 553 optional-parameters
 optional-parameters.icn:2: # ")" syntax error (209;365)
 (use -M for assistance with this error)
 #------------------------------------------------- 554 order-two-numerical-lists
-
-Run-time error 106
-File order-two-numerical-lists.icn; Line 7
-procedure or integer expected
-offending value: &null
-Traceback:
-main()
-list_llt(list_1 = [1,2,1,3,2],list_2 = [1,2,0,...,0,0,0]) from line 2 in order-two-numerical-lists.icn
-&null(5,8) from line 7 in order-two-numerical-lists.icn
+false
 #--------------------------------------------------------- 555 pangram-checker-3
-File pangram-checker-3.icn; Line 1 # "(": invalid declaration
+pangram-checker-3.icn:1: # "(" invalid declaration
 #---------------------------------------------- 556 parse-command-line-arguments
-File parse-command-line-arguments.icn; Line 5 # "opstring": missing semicolon or operator
+parse-command-line-arguments.icn:14: # "end" syntax error (85;272)
+(use -M for assistance with this error)
 #----------------------------------------------------- 557 pick-random-element-2
-File pick-random-element-2.icn; Line 1 # "(": invalid declaration
+pick-random-element-2.icn:1: # "(" invalid declaration
 #--------------------------------------------------------------- 558 power-set-2
 
 Run-time error 106
@@ -56478,27 +56595,30 @@ Traceback:
 [ 4 3 2 ]
 [ 4 3 2 1 ]
 #------------------------------------------------------ 560 pragmatic-directives
-File pragmatic-directives.icn; Line 1 # "&": invalid declaration
+pragmatic-directives.icn:1: # "&" invalid declaration
 #------------------------------------------------------------ 561 price-fraction
-
-Run-time error 211
-File price-fraction.icn; Line 36
-by value equal to zero
-offending value: 0
-Traceback:
-main()
-{0.0 to 1.0 by 0.1} from line 36 in price-fraction.icn
+0.0 rescaled is 0.1
+0.1 rescaled is 0.18
+0.2 rescaled is 0.32
+0.3 rescaled is 0.44
+0.4 rescaled is 0.54
+0.5 rescaled is 0.62
+0.6 rescaled is 0.7
+0.7 rescaled is 0.78
+0.7999999999999999 rescaled is 0.86
+0.8999999999999999 rescaled is 0.9399999999999999
+0.9999999999999999 rescaled is 1.0
 #------------------------------------------------------------ 562 priority-queue
 File priority-queue.icn; Line 1 # "import": invalid declaration
 File priority-queue.icn; Line 6 # "pq": missing semicolon or operator
 #------------------------------------------------------- 563 program-termination
-File program-termination.icn; Line 1 # "exit": invalid declaration
+program-termination.icn:1: # "exit" invalid declaration
 #-------------------------------------------------------- 564 read-entire-file-1
-File read-entire-file-1.icn; Line 1 # "every": invalid declaration
+read-entire-file-1.icn:1: # "every" invalid declaration
 #-------------------------------------------------------- 565 read-entire-file-2
-File read-entire-file-2.icn; Line 1 # "every": invalid declaration
+read-entire-file-2.icn:1: # "every" invalid declaration
 #------------------------------------------------------------- 566 rename-a-file
-File rename-a-file.icn; Line 1 # "every": invalid declaration
+rename-a-file.icn:1: # "every" invalid declaration
 #--------------------------------------------------------- 567 repeat-a-string-1
 
 Run-time error 101
@@ -56506,32 +56626,38 @@ File repeat-a-string-1.icn; Line 2
 integer expected or out of range
 offending value: &null
 Traceback:
-main(list_1 = [])
-repl("5",&null) from line 2 in repeat-a-string-1.icn
+   main(list_1 = [])
+   repl(5,&null) from line 2 in repeat-a-string-1.icn
 #-------------------------------------------------------- 568 reverse-a-string-2
-File reverse-a-string-2.icn; Line 1 # "(": invalid declaration
+reverse-a-string-2.icn:1: # "(" invalid declaration
 #--------------------------------------------------------------------- 569 set-1
-
-Run-time error 108
-File set-1.icn; Line 21
-list expected
-offending value: 1
-Traceback:
-main()
-set(1) from line 21 in set-1.icn
+a: [4 3 2 1 ]
+b: [5 3 2 ]
+Intersection: [3 2 ]
+Union: [5 4 3 2 1 ]
+Difference: [4 1 ]
+2 is a member of a
+5 is not a member of a
+a equals set(1,2,3,4,4)
+a does not equal b
+(1,2) is included in a
+(1,2,5) is not included in a
 #--------------------------------------------------------------------- 570 set-2
-
-Run-time error 108
-File set-2.icn; Line 4
-list expected
-offending value: 1
-Traceback:
-main()
-set(1) from line 4 in set-2.icn
+a: { 4, 3, 2, 1 }
+b: { 5, 3, 2 }
+Intersection: { 3, 2 }
+Union: { 5, 4, 3, 2, 1 }
+Difference: { 4, 1 }
+2 is a member of a
+5 is not a member of a
+a equals set(1,2,3,4,4)
+a does not equal b
+(1,2) is included in a
+(1,2,5) is not included in a
 #--------------------------------------------------------- 571 shell-one-liner-1
-File shell-one-liner-1.icn; Line 1 # "echo": invalid declaration
+shell-one-liner-1.icn:1: # "echo" invalid declaration
 #--------------------------------------------------------- 572 shell-one-liner-2
-File shell-one-liner-2.icn; Line 1 # "echo": invalid declaration
+shell-one-liner-2.icn:1: # "echo" invalid declaration
 #------------------------------------------------------------ 573 show-the-epoch
 File show-the-epoch.icn; Line 6 # "now": invalid keyword
 #---------------------------------------------- 574 singly-linked-list-traversal
@@ -56541,21 +56667,16 @@ File singly-linked-list-traversal.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null(3) from line 2 in singly-linked-list-traversal.icn
+   main()
+   &null(3) from line 2 in singly-linked-list-traversal.icn
 #----------------------------------------------------- 575 sort-an-integer-array
-File sort-an-integer-array.icn; Line 1 # "S": invalid declaration
+sort-an-integer-array.icn:1: # "S" invalid declaration
 #--------------------------------------------------- 576 sort-disjoint-sublist-1
-
-Run-time error 108
-File sort-disjoint-sublist-1.icn; Line 16
-list expected
-offending value: 7
-Traceback:
-main()
-set(7) from line 16 in sort-disjoint-sublist-1.icn
+7 6 5 4 3 2 1 0 
+8 2 7 
+7 0 5 4 3 2 1 6 
 #--------------------------------------------------- 577 sort-disjoint-sublist-2
-File sort-disjoint-sublist-2.icn; Line 1 # "every": invalid declaration
+sort-disjoint-sublist-2.icn:1: # "every" invalid declaration
 #------------------------------------------ 578 sorting-algorithms-bubble-sort-1
 
 Run-time error 106
@@ -56563,8 +56684,8 @@ File sorting-algorithms-bubble-sort-1.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure bubblesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-bubble-sort-1.icn
+   main()
+   &null((variable = procedure bubblesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-bubble-sort-1.icn
 #------------------------------------------ 579 sorting-algorithms-cocktail-sort
 
 Run-time error 106
@@ -56572,8 +56693,8 @@ File sorting-algorithms-cocktail-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure cocktailsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-cocktail-sort.icn
+   main()
+   &null((variable = procedure cocktailsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-cocktail-sort.icn
 #---------------------------------------------- 580 sorting-algorithms-comb-sort
 
 Run-time error 106
@@ -56581,8 +56702,8 @@ File sorting-algorithms-comb-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure combsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-comb-sort.icn
+   main()
+   &null((variable = procedure combsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-comb-sort.icn
 #--------------------------------------------- 581 sorting-algorithms-gnome-sort
 
 Run-time error 106
@@ -56590,8 +56711,8 @@ File sorting-algorithms-gnome-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure gnomesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-gnome-sort.icn
+   main()
+   &null((variable = procedure gnomesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-gnome-sort.icn
 #----------------------------------------------- 582 sorting-algorithms-heapsort
 
 Run-time error 106
@@ -56599,8 +56720,8 @@ File sorting-algorithms-heapsort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure heapsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-heapsort.icn
+   main()
+   &null((variable = procedure heapsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-heapsort.icn
 #----------------------------------------- 583 sorting-algorithms-insertion-sort
 
 Run-time error 106
@@ -56608,8 +56729,8 @@ File sorting-algorithms-insertion-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure insertionsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-insertion-sort.icn
+   main()
+   &null((variable = procedure insertionsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-insertion-sort.icn
 #--------------------------------------------- 584 sorting-algorithms-merge-sort
 
 Run-time error 106
@@ -56617,8 +56738,8 @@ File sorting-algorithms-merge-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure mergesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-merge-sort.icn
+   main()
+   &null((variable = procedure mergesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-merge-sort.icn
 #------------------------------------------- 585 sorting-algorithms-pancake-sort
 
 Run-time error 106
@@ -56635,8 +56756,8 @@ File sorting-algorithms-quicksort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure quicksort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-quicksort.icn
+   main()
+   &null((variable = procedure quicksort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-quicksort.icn
 #--------------------------------------------- 587 sorting-algorithms-radix-sort
 
 Run-time error 112
@@ -56654,8 +56775,8 @@ File sorting-algorithms-selection-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure selectionsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-selection-sort.icn
+   main()
+   &null((variable = procedure selectionsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-selection-sort.icn
 #--------------------------------------------- 589 sorting-algorithms-shell-sort
 
 Run-time error 106
@@ -56663,8 +56784,8 @@ File sorting-algorithms-shell-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure shellsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-shell-sort.icn
+   main()
+   &null((variable = procedure shellsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-shell-sort.icn
 #--------------------------------------------- 590 sorting-algorithms-sleep-sort
 File sorting-algorithms-sleep-sort.icn; Line 3 # "every": missing semicolon or operator
 File sorting-algorithms-sleep-sort.icn; Line 8 # ">": invalid argument
@@ -56675,10 +56796,10 @@ File sorting-algorithms-stooge-sort.icn; Line 2
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null((variable = procedure stoogesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-stooge-sort.icn
+   main()
+   &null((variable = procedure stoogesort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-stooge-sort.icn
 #--------------------------------------------------------- 592 special-variables
-File special-variables.icn; Line 9 # "&": invalid declaration
+special-variables.icn:9: # "&" invalid declaration
 #------------------------------------------------------- 593 state-name-puzzle-1
 
 Run-time error 106
@@ -56686,23 +56807,23 @@ File state-name-puzzle-1.icn; Line 4
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null() from line 4 in state-name-puzzle-1.icn
+   main(list_1 = [])
+   &null() from line 4 in state-name-puzzle-1.icn
 #-------------------------------------------- 594 string-interpolation-included-
-File string-interpolation-included-.icn; Line 1 # "s2": invalid declaration
+string-interpolation-included-.icn:1: # "s2" invalid declaration
 #------------------------------------------------------------- 595 string-length
-File string-length.icn; Line 1 # "length": invalid declaration
+string-length.icn:1: # "length" invalid declaration
 #---------------------------------------------------------- 596 string-prepend-1
-File string-prepend-1.icn; Line 1 # "s": invalid declaration
+string-prepend-1.icn:1: # "s" invalid declaration
 #-------------------------------------------------- 597 substring-top-and-tail-2
-File substring-top-and-tail-2.icn; Line 1 # "write": invalid declaration
+substring-top-and-tail-2.icn:1: # "write" invalid declaration
 #--------------------------------------------------------- 598 sum-of-a-series-3
-File sum-of-a-series-3.icn; Line 1 # "x": invalid declaration
+sum-of-a-series-3.icn:1: # "x" invalid declaration
 #--------------------------------------------------------------- 599 system-time
 File system-time.icn; Line 9 # "now": invalid keyword
 #--------------------------------------------------------- 600 time-a-function-2
-File time-a-function-2.icn; Line 3 # "end": missing semicolon or operator
-File time-a-function-2.icn; unexpected end of file
+time-a-function-2.icn:7: # "" syntax error (85;262)
+(use -M for assistance with this error)
 #-------------------------------------------------------- 601 top-rank-per-group
 
 Run-time error 103
@@ -56710,8 +56831,8 @@ File top-rank-per-group.icn; Line 34
 string expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-{"== Top " || &null} from line 34 in top-rank-per-group.icn
+   main(list_1 = [])
+   {"== Top " || &null} from line 34 in top-rank-per-group.icn
 #-------------------------------------------------------- 602 truncatable-primes
 
 Run-time error 106
@@ -56719,34 +56840,815 @@ File truncatable-primes.icn; Line 4
 procedure or integer expected
 offending value: &null
 Traceback:
-main(list_1 = [])
-&null((variable = 1000000)) from line 4 in truncatable-primes.icn
+   main(list_1 = [])
+   &null((variable = 1000000)) from line 4 in truncatable-primes.icn
 #----------------------------------------------------------- 603 truncate-a-file
-File truncate-a-file.icn; Line 1 # "truncate": invalid declaration
+truncate-a-file.icn:1: # "truncate" invalid declaration
 #--------------------------------------------------------- 604 variable-size-set
-File variable-size-set.icn; Line 1 # "L": invalid declaration
+variable-size-set.icn:1: # "L" invalid declaration
 #----------------------------------------------------------- 605 voronoi-diagram
 screen 1024x768 md5 3c0284b957d6c1cb4073ac66e7f376a8
 #------------------------------------------ 606 walk-a-directory-non-recursively
-
-Run-time error 106
-File walk-a-directory-non-recursively.icn; Line 8
-procedure or integer expected
-offending value: &null
-Traceback:
-main()
-getdirs(".","icn") from line 2 in walk-a-directory-non-recursively.icn
-&null((variable = ".")) from line 8 in walk-a-directory-non-recursively.icn
+compare-a-list-of-strings-2.icn
+text-processing-2.icn
+averages-pythagorean-means-2.icn
+unix-ls.icn
+anonymous-recursion-2_driver.icn
+van-der-corput-sequence-2_driver.icn
+arithmetic-rational-2_driver.icn
+pernicious-numbers.icn
+exponentiation-operator.icn
+null-object.icn
+golden-ratio-convergence.icn
+arithmetic-rational-2.icn
+last-friday-of-each-month.icn
+munching-squares.icn
+combinations-with-repetitions-2.icn
+knights-tour-1.icn
+state-name-puzzle-1.icn
+integer-comparison.icn
+multiplication-tables-1.icn
+animation-2-three-frames.icn
+man-or-boy-test-1.icn
+string-concatenation.icn
+pollards-rho-algorithm.icn
+digital-root.icn
+evolutionary-algorithm-1.icn
+reverse-words-in-a-string.icn
+literals-integer-2.icn
+date-manipulation.icn
+evolutionary-algorithm-4.icn
+miller-rabin-primality-test.icn
+fork.icn
+largest-int-from-concatenated-ints.icn
+summarize-and-say-sequence-2.icn
+arithmetic-evaluation.icn
+brilliant-numbers.icn
+s-expressions.icn
+generator-exponential-2.icn
+search-a-list-2.icn
+sum-of-squares.icn
+word-frequency.icn
+order-disjoint-list-items.icn
+semordnilap.icn
+flow-control-structures-4.icn
+even-or-odd_driver.icn
+string-prepend-1.icn
+introspection.icn
+24-game.icn
+run-length-encoding.icn
+shell-one-liner-1.icn
+power-set-2.icn
+convex-hull.icn
+loops-while.icn
+colorful-numbers.icn
+arbitrary-precision-integers-included-.icn
+knuth-shuffle-2_driver.icn
+vector-products.icn
+look-and-say-sequence.icn
+hailstone-sequence-1_driver.icn
+reverse-a-string-2.icn
+a+b.icn
+count-the-coins-2.icn
+conditional-structures-12.icn
+order-two-numerical-lists.icn
+percolation-mean-run-density.icn
+colour-bars-display-2_driver.icn
+literals-integer-1.icn
+non-decimal-radices-convert.icn
+execute-a-system-command-2.icn
+fractran.icn
+sort-disjoint-sublist-2.icn
+stair-climbing-puzzle-2_driver.icn
+word-wrap.icn
+set-1.icn
+read-a-file-line-by-line.icn
+pascals-triangle.icn
+named-parameters.icn
+flow-control-structures-5.icn
+kernighans-large-earthquake-problem.icn
+leap-year.icn
+loops-continue-1.icn
+non-decimal-radices-input.icn
+globally-replace-text-in-several-files.icn
+pick-random-element-2.icn
+call-a-function.icn
+image-noise.icn
+temperature-conversion.icn
+associative-array-iteration.icn
+priority-queue.icn
+loops-increment-loop-index-within-loop-body.icn
+sorting-algorithms-quicksort.icn
+accumulator-factory.icn
+repeat-a-string-2.icn
+state-name-puzzle-3_driver.icn
+variable-size-set.icn
+topological-sort.icn
+self-describing-numbers-1.icn
+animation-1.icn
+averages-mean-angle.icn
+entropy.icn
+number-names-2.icn
+averages-pythagorean-means-1.icn
+sorting-algorithms-pancake-sort.icn
+knuth-shuffle-1.icn
+execute-a-markov-algorithm.icn
+hello-world-text.icn
+function-composition-2.icn
+variable-size-get.icn
+count-the-coins-2_driver.icn
+fibonacci-sequence-1.icn
+100-doors-2.icn
+partial-function-application.icn
+cusip.icn
+summarize-and-say-sequence-1.icn
+flow-control-structures-3.icn
+99-bottles-of-beer.icn
+tokenize-a-string-1.icn
+calendar---for-real-programmers-2.icn
+knights-tour-2.icn
+tokenize-a-string-with-escaping.icn
+singly-linked-list-element-definition.icn
+search-a-list-of-records.icn
+map-range-2.icn
+circles-of-given-radius-through-two-points.icn
+stack.icn
+string-append.icn
+collections-1.icn
+window-creation-x11.icn
+closures-value-capture-1.icn
+copy-a-string.icn
+factors-of-an-integer-2.icn
+langtons-ant.icn
+monty-hall-problem.icn
+b-zier-curves-intersections.icn
+real-constants-and-functions.icn
+continued-fraction-arithmetic-g-matrix-ng-continued-fraction-n1-continued-fraction-n2-.icn
+sorting-algorithms-comb-sort.icn
+man-or-boy-test-2_driver.icn
+roman-numerals-encode-1.icn
+gray-code.icn
+shell-one-liner-2.icn
+exponentiation-order.icn
+knuths-algorithm-s.icn
+galton-box-animation.icn
+dinesmans-multiple-dwelling-problem.icn
+averages-simple-moving-average-1.icn
+department-numbers.icn
+string-prepend-3.icn
+sorting-algorithms-stooge-sort.icn
+palindrome-detection-3.icn
+continued-fraction-arithmetic-construct-from-rational-number.icn
+inverted-index-2_driver.icn
+deepcopy-1.icn
+josephus-problem-2.icn
+documentation.icn
+statistics-basic.icn
+terminal-control-cursor-positioning.icn
+evolutionary-algorithm-3.icn
+compiler-syntax-analyzer.icn
+vigen-re-cipher-2_driver.icn
+generator-exponential-2_driver.icn
+keyboard-macros.icn
+josephus-problem-1.icn
+find-the-last-sunday-of-each-month.icn
+palindromic-gapful-numbers.icn
+sorting-algorithms-bogosort.icn
+longest-string-challenge-2.icn
+matrix-multiplication-1.icn
+file-input-output.icn
+middle-three-digits.icn
+combinations-1.icn
+closures-value-capture-2.icn
+animation-2.icn
+random-numbers.icn
+harshad-or-niven-series.icn
+file-modification-time.icn
+huffman-coding-2.icn
+input-loop.icn
+multiplication-tables-2.icn
+knights-tour-2_driver.icn
+colour-bars-display-2.icn
+combinations-2.icn
+power-set-1.icn
+greatest-common-divisor-1.icn
+empty-string.icn
+sorting-algorithms-bubble-sort-2.icn
+euler-method.icn
+one-dimensional-cellular-automata-3.icn
+roots-of-a-function.icn
+loops-do-while.icn
+terminal-control-clear-the-screen.icn
+arithmetic-rational-3.icn
+stable-marriage-problem.icn
+perfect-numbers.icn
+function-definition_driver.icn
+floyd-warshall-algorithm.icn
+jewels-and-stones.icn
+lychrel-numbers.icn
+sort-disjoint-sublist-1.icn
+humble-numbers.icn
+filter.icn
+dragon-curve.icn
+abc-problem.icn
+type-detection.icn
+read-entire-file-1.icn
+balanced-ternary.icn
+create-a-file.icn
+strip-a-set-of-characters-from-a-string.icn
+amicable-pairs.icn
+substring-top-and-tail-2.icn
+search-a-list-2_driver.icn
+palindrome-detection-3_driver.icn
+conways-game-of-life.icn
+day-of-the-week-2_driver.icn
+rsa-code.icn
+parse-command-line-arguments.icn
+draw-a-clock-1-fixed-time.icn
+repeat.icn
+keyboard-input-obtain-a-y-or-n-response.icn
+compare-a-list-of-strings-2_driver.icn
+execute-a-system-command-1.icn
+evaluate-binomial-coefficients-2_driver.icn
+benfords-law.icn
+loops-n-plus-one-half-1.icn
+time-a-function-1.icn
+i-before-e-except-after-c-2.icn
+100-doors-3.icn
+hello-world-standard-error.icn
+hailstone-sequence-4.icn
+compiler-virtual-machine-interpreter.icn
+loops-for-with-a-specified-step-2.icn
+count-the-coins-1.icn
+dutch-national-flag-problem.icn
+hailstone-sequence-1.icn
+program-name.icn
+detect-division-by-zero.icn
+find-limit-of-recursion.icn
+amb.icn
+variable-length-quantity.icn
+multiple-distinct-objects-2.icn
+strip-whitespace-from-a-string-top-and-tail.icn
+associative-array-merging.icn
+best-shuffle-1.icn
+comments.icn
+sum-of-a-series-1.icn
+multisplit.icn
+binary-strings-1.icn
+binary-search-2.icn
+environment-variables.icn
+execute-snusp.icn
+evaluate-binomial-coefficients-2.icn
+loops-infinite-2.icn
+mouse-position.icn
+sum-digits-of-an-integer.icn
+queue-usage.icn
+guess-the-number-with-feedback-player-.icn
+write-entire-file.icn
+yin-and-yang.icn
+anagrams.icn
+conditional-structures-6.icn
+guess-the-number-with-feedback.icn
+fizzbuzz-4.icn
+letter-frequency.icn
+isqrt-integer-square-root-of-x.icn
+sorting-algorithms-bead-sort.icn
+sorting-algorithms-permutation-sort.icn
+loops-continue-2.icn
+fizzbuzz-3.icn
+collections-3.icn
+hello-world-newline-omission.icn
+strip-control-codes-and-extended-characters-from-a-string-1.icn
+quine.icn
+multiple-distinct-objects-1.icn
+spiral-matrix.icn
+inverted-syntax.icn
+duffinian-numbers.icn
+factors-of-an-integer-1.icn
+date-format.icn
+rep-string.icn
+greatest-common-divisor-2_driver.icn
+factorial-2.icn
+deepcopy-1_driver.icn
+return-multiple-values_driver.icn
+sort-an-array-of-composite-structures.icn
+vigen-re-cipher-1.icn
+text-processing-max-licenses-in-use.icn
+longest-string-challenge-1.icn
+greatest-subsequential-sum.icn
+memory-allocation.icn
+non-decimal-radices-output.icn
+repeat-a-string-1.icn
+matrix-transposition.icn
+determine-if-only-one-instance-is-running.icn
+bulls-and-cows.icn
+the-twelve-days-of-christmas.icn
+draw-a-clock-2-fixed-time.icn
+flatten-a-list-3.icn
+anadromes.icn
+pick-random-element-1.icn
+vigen-re-cipher-2.icn
+sleep.icn
+sum-multiples-of-3-and-5.icn
+luhn-test-of-credit-card-numbers.icn
+playing-cards.icn
+greatest-element-of-a-list-2.icn
+catamorphism.icn
+higher-order-functions.icn
+generator-exponential-1.icn
+palindrome-detection-1.icn
+read-entire-file-2.icn
+sorting-algorithms-gnome-sort.icn
+remove-lines-from-a-file.icn
+time-a-function-1_driver.icn
+day-of-the-week-1.icn
+append-a-record-to-the-end-of-a-text-file.icn
+n-queens-problem-3.icn
+optional-parameters.icn
+averages-root-mean-square-2_driver.icn
+roman-numerals-encode-2_driver.icn
+vampire-number.icn
+averages-pythagorean-means-2_driver.icn
+short-circuit-evaluation.icn
+ethiopian-multiplication-2.icn
+arithmetic-integer.icn
+number-names-2_driver.icn
+get-system-command-output.icn
+permutations-by-swapping.icn
+largest-proper-divisor-of-n.icn
+voronoi-diagram.icn
+xiaolin-wus-line-algorithm.icn
+truncate-a-file.icn
+pi.icn
+parse-an-ip-address.icn
+ackermann-function.icn
+nth-1.icn
+additive-primes.icn
+dot-product.icn
+soundex.icn
+caesar-cipher-1.icn
+execute-hq9+.icn
+string-comparison.icn
+flow-control-structures-1.icn
+subtractive-generator.icn
+user-input-graphical.icn
+conditional-structures-9.icn
+delete-a-file.icn
+100-prisoners.icn
+averages-simple-moving-average-2.icn
+almost-prime-1.icn
+secure-temporary-file.icn
+count-in-factors.icn
+number-names-1.icn
+combinations-2_driver.icn
+cholesky-decomposition.icn
+horners-rule-for-polynomial-evaluation.icn
+catalan-numbers.icn
+fibonacci-word.icn
+url-decoding.icn
+sattolo-cycle.icn
+first-class-functions.icn
+permutations.icn
+strip-block-comments-2.icn
+assertions-1.icn
+singly-linked-list-traversal.icn
+floyds-triangle.icn
+read-a-specific-line-from-a-file.icn
+create-an-html-table-1.icn
+carmichael-3-strong-pseudoprimes.icn
+loops-nested-2.icn
+sorting-algorithms-bubble-sort-1.icn
+left-factorials.icn
+align-columns.icn
+sorting-algorithms-shell-sort.icn
+conditional-structures-11.icn
+write-float-arrays-to-a-text-file.icn
+minesweeper-game.icn
+linear-congruential-generator.icn
+universal-turing-machine.icn
+mandelbrot-set.icn
+knapsack-problem-0-1.icn
+pangram-checker-1.icn
+apply-a-callback-to-an-array.icn
+loop-over-multiple-arrays-simultaneously-1.icn
+empty-program.icn
+pangram-checker-3.icn
+anti-primes.icn
+combinations-with-repetitions-1.icn
+collections-2.icn
+sockets.icn
+binary-strings-2_driver.icn
+compound-data-type.icn
+file-size.icn
+same-fringe.icn
+gospers-hack.icn
+sieve-of-eratosthenes-2.icn
+variadic-function.icn
+ethiopian-multiplication-2_driver.icn
+fibonacci-n-step-number-sequences-2.icn
+determine-if-a-string-is-numeric.icn
+tic-tac-toe.icn
+fibonacci-n-step-number-sequences-2_driver.icn
+list-comprehensions-2.icn
+stair-climbing-puzzle-2.icn
+knuth-shuffle-2.icn
+ludic-numbers.icn
+towers-of-hanoi.icn
+http-1.icn
+identity-matrix.icn
+straddling-checkerboard.icn
+list-comprehensions-1.icn
+jensens-device-1.icn
+utf-8-encode-and-decode.icn
+guess-the-number.icn
+command-line-arguments.icn
+unbias-a-random-generator.icn
+factorial-2_driver.icn
+hofstadter-figure-figure-sequences.icn
+conditional-structures-5.icn
+jensens-device-3.icn
+disarium-numbers.icn
+compare-a-list-of-strings-1.icn
+determine-if-a-string-is-squeezable.icn
+mutual-recursion.icn
+sorting-algorithms-merge-sort.icn
+assertions-2.icn
+greatest-element-of-a-list-1.icn
+100-doors-1.icn
+scope-modifiers.icn
+palindrome-detection-2.icn
+string-prepend-2.icn
+test-a-function.icn
+tree-traversal.icn
+minimum-multiple-of-m-where-digital-sum-equals-m.icn
+averages-root-mean-square-1.icn
+zero-to-the-zero-power.icn
+factors-of-a-mersenne-number.icn
+sierpinski-carpet.icn
+hailstone-sequence-3.icn
+last-letter-first-letter.icn
+determine-if-a-string-is-collapsible.icn
+conditional-structures-3.icn
+conditional-structures-7.icn
+keyboard-input-flush-the-keyboard-buffer.icn
+draw-a-clock-1.icn
+string-interpolation-included-.icn
+string-matching.icn
+state-name-puzzle-3.icn
+sequence-of-non-squares.icn
+user-input-text.icn
+averages-root-mean-square-2.icn
+fibonacci-word-fractal.icn
+conditional-structures-8.icn
+fizzbuzz-5.icn
+bitmap.icn
+forward-difference.icn
+sierpinski-triangle-graphical.icn
+combinations-and-permutations.icn
+horizontal-sundial-calculations.icn
+loops-break-3.icn
+http-2.icn
+json-2.icn
+even-or-odd.icn
+flow-control-structures-2.icn
+arithmetic-complex-2.icn
+symmetric-difference.icn
+evaluate-binomial-coefficients-1.icn
+one-of-n-lines-in-a-file.icn
+price-fraction.icn
+count-in-octal.icn
+verify-distribution-uniformity-naive.icn
+range-expansion.icn
+sorting-algorithms-bubble-sort-2_driver.icn
+sorting-algorithms-insertion-sort.icn
+visualize-a-tree.icn
+pythagorean-triples.icn
+strip-control-codes-and-extended-characters-from-a-string-2.icn
+thue-morse.icn
+loops-downward-for.icn
+rock-paper-scissors.icn
+remove-duplicate-elements.icn
+generate-lower-case-ascii-alphabet-1.icn
+enumerations.icn
+fibonacci-n-step-number-sequences-1.icn
+compare-a-list-of-strings-3.icn
+man-or-boy-test-2.icn
+window-management-short-delay.icn
+hello-world-line-printer.icn
+create-a-two-dimensional-array-at-runtime.icn
+count-the-coins-3.icn
+least-common-multiple-1.icn
+sorting-algorithms-sleep-sort.icn
+sort-numbers-lexicographically.icn
+closest-pair-problem.icn
+parsing-shunting-yard-algorithm.icn
+problem-of-apollonius.icn
+strip-control-codes-and-extended-characters-from-a-string-2_driver.icn
+colour-pinstripe-display.icn
+create-a-file-on-magnetic-tape.icn
+calendar---for-real-programmers-1.icn
+continued-fraction.icn
+case-sensitivity-of-identifiers.icn
+keyboard-input-keypress-check.icn
+generate-lower-case-ascii-alphabet-2.icn
+van-der-corput-sequence-2.icn
+compare-length-of-two-strings.icn
+walk-a-directory-non-recursively.icn
+window-creation.icn
+conditional-structures-1.icn
+mad-libs.icn
+riordan-numbers.icn
+list-comprehensions-3.icn
+state-name-puzzle-2.icn
+arithmetic-complex-1.icn
+crc-32.icn
+fibonacci-sequence-2.icn
+abc-correlation.icn
+tau-function.icn
+modular-exponentiation.icn
+comma-quibbling.icn
+integer-sequence.icn
+honeycombs.icn
+greatest-common-divisor-2.icn
+probabilistic-choice.icn
+odd-word-problem-2.icn
+number-reversal-game.icn
+binary-strings-2.icn
+deal-cards-for-freecell.icn
+quickselect-algorithm.icn
+arithmetic-complex-2_driver.icn
+semiprime.icn
+bin-given-limits.icn
+reverse-a-string-1.icn
+odd-word-problem-1.icn
+subset-sum-problem.icn
+extend-your-language.icn
+singly-linked-list-element-definition_driver.icn
+substring.icn
+special-variables.icn
+brownian-tree.icn
+set-2.icn
+show-the-epoch.icn
+queue-definition.icn
+jortsort.icn
+find-common-directory-path.icn
+averages-mode.icn
+cumulative-standard-deviation.icn
+hailstone-sequence-3_driver.icn
+trigonometric-functions.icn
+huffman-coding-1.icn
+n-queens-problem-1.icn
+csv-data-manipulation.icn
+evolutionary-algorithm-2.icn
+strip-block-comments-1.icn
+longest-common-substring-1.icn
+one-dimensional-cellular-automata-2.icn
+zig-zag-matrix.icn
+flatten-a-list-1.icn
+trabb-pardo-knuth-algorithm.icn
+count-occurrences-of-a-substring.icn
+bernoulli-numbers.icn
+fizzbuzz-6.icn
+gui-maximum-window-dimensions.icn
+roman-numerals-encode-2.icn
+write-language-name-in-3d-ascii.icn
+kaprekar-numbers.icn
+exponentiation-with-infix-operators-in-or-operating-on-the-base.icn
+function-composition-1.icn
+binary-search-1_driver.icn
+modular-inverse-1.icn
+inverted-index-2.icn
+conditional-structures-2.icn
+list-comprehensions-4.icn
+reduced-row-echelon-form.icn
+conditional-structures-4.icn
+colour-bars-display-1.icn
+ordered-words.icn
+flatten-a-list-2.icn
+balanced-brackets.icn
+sort-using-a-custom-comparator.icn
+pangram-checker-1_driver.icn
+sum-and-product-of-an-array.icn
+color-of-a-screen-pixel.icn
+palindrome-detection-2_driver.icn
+find-first-and-last-set-bit-of-a-long-integer.icn
+anonymous-recursion-1.icn
+logical-operations-1.icn
+stair-climbing-puzzle-1.icn
+first-class-functions-use-numbers-analogously.icn
+random-number-generator-device-.icn
+wordle-comparison.icn
+maze-solving-2.icn
+video-display-modes.icn
+stem-and-leaf-plot.icn
+nth-2.icn
+host-introspection.icn
+flatten-a-list-2_driver.icn
+averages-arithmetic-mean.icn
+two-sum.icn
+four-bit-adder.icn
+i-before-e-except-after-c-1.icn
+truncatable-primes.icn
+self-describing-numbers-2_driver.icn
+longest-common-subsequence.icn
+halt-and-catch-fire.icn
+primality-by-trial-division.icn
+hailstone-sequence-2.icn
+loops-infinite-1.icn
+averages-median.icn
+text-processing-1.icn
+sorting-algorithms-heapsort.icn
+draw-a-pixel.icn
+modular-inverse-2.icn
+anonymous-recursion-2.icn
+compare-a-list-of-strings-4.icn
+maze-solving-2_driver.icn
+pragmatic-directives.icn
+ethiopian-multiplication-1.icn
+narcissist.icn
+sum-of-a-series-3.icn
+longest-increasing-subsequence.icn
+rename-a-file.icn
+array-length.icn
+increment-a-numerical-string.icn
+catalan-numbers-pascals-triangle.icn
+numeric-error-propagation.icn
+loops-wrong-ranges.icn
+loops-break-2.icn
+csv-to-html-translation-2.icn
+csv-to-html-translation-1.icn
+long-multiplication.icn
+find-the-missing-permutation-3.icn
+function-definition.icn
+babbage-problem.icn
+array-concatenation.icn
+decision-tables.icn
+fizzbuzz-1.icn
+binary-search-1.icn
+box-the-compass.icn
+maze-solving-1.icn
+roman-numerals-decode-2.icn
+hash-from-two-arrays.icn
+state-name-puzzle-2_driver.icn
+factorial-1_driver.icn
+parsing-rpn-calculator-algorithm.icn
+greyscale-bars-display.icn
+md5.icn
+character-codes.icn
+ternary-logic.icn
+prime-decomposition.icn
+return-multiple-values.icn
+generic-swap.icn
+mian-chowla-sequence.icn
+hofstadter-conway-$10-000-sequence.icn
+copy-stdin-to-stdout.icn
+gapful-numbers.icn
+least-common-multiple-2.icn
+calendar.icn
+keyboard-input-flush-the-keyboard-buffer_driver.icn
+binary-digits-1.icn
+roots-of-unity.icn
+haversine-formula.icn
+pangram-checker-2.icn
+least-common-multiple-2_driver.icn
+hofstadter-q-sequence.icn
+tree-from-nesting-levels.icn
+five-weekends.icn
+sedols.icn
+parsing-rpn-to-infix-conversion.icn
+loops-for.icn
+create-an-html-table-2.icn
+matrix-multiplication-2_driver.icn
+averages-mean-time-of-day.icn
+url-encoding.icn
+percentage-difference-between-images.icn
+regular-expressions.icn
+substring-top-and-tail-1.icn
+formatted-numeric-output.icn
+happy-numbers.icn
+rot-13.icn
+singly-linked-list-element-insertion_driver.icn
+pinstripe-display.icn
+24-game-solve.icn
+terminal-control-display-an-extended-character.icn
+day-of-the-week-2.icn
+loops-foreach-1.icn
+compiler-lexical-analyzer.icn
+discordian-date.icn
+singly-linked-list-element-insertion.icn
+first-class-environments.icn
+attractive-numbers.icn
+string-length.icn
+parametric-polymorphism.icn
+loops-nested-1.icn
+sorting-algorithms-selection-sort.icn
+bitwise-operations.icn
+simulated-annealing.icn
+find-the-missing-permutation-1.icn
+tau-number.icn
+draw-a-clock-2.icn
+equilibrium-index.icn
+strip-comments-from-a-string.icn
+loops-foreach-2.icn
+sorting-algorithms-counting-sort.icn
+power-set-3.icn
+self-describing-numbers-2.icn
+loops-break-1.icn
+check-that-file-exists.icn
+logical-operations-2.icn
+flatten-a-list-1_driver.icn
+conditional-structures-10.icn
+power-set-1_driver.icn
+roman-numerals-decode-1.icn
+hello-world-graphical.icn
+jensens-device-2.icn
+fractal-tree.icn
+primality-by-trial-division_driver.icn
+binary-digits-2.icn
+stair-climbing-puzzle-1_driver.icn
+sort-an-integer-array.icn
+levenshtein-distance.icn
+arithmetic-geometric-mean.icn
+roots-of-a-quadratic-function.icn
+curzon-numbers.icn
+seven-sided-dice-from-five-sided-dice.icn
+read-a-configuration-file.icn
+abc-words.icn
+arithmetic-rational-1.icn
+sieve-of-eratosthenes-1.icn
+system-time.icn
+top-rank-per-group.icn
+enforced-immutability.icn
+sorting-algorithms-patience-sort.icn
+van-der-corput-sequence-1.icn
+associative-array-creation.icn
+arrays.icn
+window-management.icn
+damm-algorithm.icn
+bitmap_driver.icn
+string-case.icn
+time-a-function-2.icn
+sorting-algorithms-radix-sort.icn
+best-shuffle-2.icn
+sorting-algorithms-cocktail-sort.icn
+compound-data-type_driver.icn
+loops-n-plus-one-half-2.icn
+hostname.icn
+move-to-front-algorithm.icn
+search-a-list-1.icn
+program-termination.icn
+terminal-control-ringing-the-terminal-bell.icn
+constrained-random-points-on-a-circle.icn
+old-lady-swallowed-a-fly.icn
+matrix-multiplication-2.icn
+scope-modifiers_driver.icn
+literals-string.icn
+loops-for-with-a-specified-step-1.icn
+repeat-a-string-2_driver.icn
+longest-common-substring-2.icn
+almost-prime-2.icn
+shift-list-elements-to-left-by-3.icn
+sierpinski-triangle.icn
+one-dimensional-cellular-automata-1.icn
+monte-carlo-methods.icn
+sum-of-a-series-2.icn
+roman-numerals-decode-2_driver.icn
+linux-cpu-utilization.icn
+n-queens-problem-2.icn
+anagrams-deranged-anagrams.icn
+chinese-remainder-theorem.icn
+fizzbuzz-2.icn
+digital-root-multiplicative-digital-root.icn
+maze-solving-3.icn
+narcissistic-decimal-number.icn
+loop-over-multiple-arrays-simultaneously-2.icn
+find-the-missing-permutation-2.icn
+inverted-index-1.icn
+map-range-2_driver.icn
+menu.icn
+continued-fraction-arithmetic-g-matrix-ng-continued-fraction-n-.icn
+numerical-integration-adaptive-simpsons-method.icn
+caesar-cipher-2.icn
+knapsack-problem-continuous.icn
+factorial-1.icn
+include-a-file.icn
+combinations-with-repetitions-1_driver.icn
+range-extraction.icn
 #--------------------------------------------------------- 607 wordle-comparison
-File wordle-comparison.icn; Line 3 # "guesses": missing semicolon or operator
+ALLOW vs LOLLY -> yellow yellow green grey grey 
+allow vs alloy -> green green green green grey 
+&*^*& vs ^&(&A -> yellow yellow grey yellow grey 
+!!!!! vs !!!__ -> green green green grey grey 
+aardvark vs aardvark -> green green green green green green green green 
+aardvark vs aardvarkian -> guess is invalid 
 #---------------------------------------------------- 608 zero-to-the-zero-power
 
 Run-time error 204
 File zero-to-the-zero-power.icn; Line 2
 real overflow, underflow, or division by zero
 Traceback:
-main()
-{0 ^ 0} from line 2 in zero-to-the-zero-power.icn
+   main()
+   {0 ^ 0} from line 2 in zero-to-the-zero-power.icn
 #------------------------------------------------------------ 609 zig-zag-matrix
 
 Run-time error 103
@@ -56920,7 +57822,7 @@ missing main procedure
 Run-time error 117 in startup code
 missing main procedure
 #------------------------------------------------------------ 651 mouse-position
-File mouse-position.icn; Line 1 # "until": invalid declaration
+mouse-position.icn:1: # "until" invalid declaration
 #------------------------------------------------------------ 652 number-names-2
 
 Run-time error 117 in startup code
@@ -57019,3 +57921,185 @@ Run-time error 117 in startup code
 missing main procedure
 #------------------------------------------------------------ 676 include-a-file
 File include-a-file.icn; Line 1 # "filename.icn": cannot open
+#--------------------------------------------------------------- 677 abc-problem
+
+#------------------------------------------------------------- 678 align-columns
+
+#----------------------------------------------------------------- 679 anadromes
+Cannot open words.txt
+#------------------------------------------------ 680 anagrams-deranged-anagrams
+
+#------------------------------------------------------------- 681 averages-mode
+
+#------------------------------------------ 682 averages-simple-moving-average-1
+
+#--------------------------------------------------------- 683 balanced-brackets
+
+#------------------------------------------------------------ 684 best-shuffle-2
+
+#------------------------------------------ 685 carmichael-3-strong-pseudoprimes
+3 * 11 * 17          = 561
+5 * 29 * 73          = 10585
+5 * 17 * 29          = 2465
+5 * 13 * 17          = 1105
+7 * 19 * 67          = 8911
+7 * 31 * 73          = 15841
+7 * 13 * 31          = 2821
+7 * 23 * 41          = 6601
+7 * 73 * 103         = 52633
+7 * 13 * 19          = 1729
+13 * 61 * 397        = 314821
+13 * 37 * 241        = 115921
+13 * 97 * 421        = 530881
+13 * 37 * 97         = 46657
+13 * 37 * 61         = 29341
+17 * 41 * 233        = 162401
+17 * 353 * 1201      = 7207201
+19 * 43 * 409        = 334153
+19 * 199 * 271       = 1024651
+23 * 199 * 353       = 1615681
+29 * 113 * 1093      = 3581761
+29 * 197 * 953       = 5444489
+31 * 991 * 15361     = 471905281
+31 * 61 * 631        = 1193221
+31 * 151 * 1171      = 5481451
+31 * 61 * 271        = 512461
+31 * 61 * 211        = 399001
+31 * 271 * 601       = 5049001
+31 * 181 * 331       = 1857241
+37 * 109 * 2017      = 8134561
+37 * 73 * 541        = 1461241
+37 * 613 * 1621      = 36765901
+37 * 73 * 181        = 488881
+37 * 73 * 109        = 294409
+41 * 1721 * 35281    = 2489462641
+41 * 881 * 12041     = 434932961
+41 * 101 * 461       = 1909001
+41 * 241 * 761       = 7519441
+41 * 241 * 521       = 5148001
+41 * 73 * 137        = 410041
+41 * 61 * 101        = 252601
+43 * 631 * 13567     = 368113411
+43 * 271 * 5827      = 67902031
+43 * 127 * 2731      = 14913991
+43 * 127 * 1093      = 5968873
+43 * 211 * 757       = 6868261
+43 * 631 * 1597      = 43331401
+43 * 127 * 211       = 1152271
+43 * 211 * 337       = 3057601
+43 * 433 * 643       = 11972017
+43 * 547 * 673       = 15829633
+43 * 3361 * 3907     = 564651361
+47 * 3359 * 6073     = 958762729
+47 * 1151 * 1933     = 104569501
+47 * 3727 * 5153     = 902645857
+53 * 157 * 2081      = 17316001
+53 * 79 * 599        = 2508013
+53 * 157 * 521       = 4335241
+59 * 1451 * 2089     = 178837201
+61 * 421 * 12841     = 329769721
+61 * 181 * 5521      = 60957361
+61 * 1301 * 19841    = 1574601601
+61 * 277 * 2113      = 35703361
+61 * 181 * 1381      = 15247621
+61 * 541 * 3001      = 99036001
+61 * 661 * 2521      = 101649241
+61 * 271 * 571       = 9439201
+61 * 241 * 421       = 6189121
+61 * 3361 * 4021     = 824389441
+#-------------------------------------------------------------- 686 catamorphism
+
+#---------------------------------------------------- 687 command-line-arguments
+
+#-------------------------------------- 688 compiler-virtual-machine-interpreter
+Bad VM.
+#---------------------------------------------------------------- 689 input-loop
+
+#------------------------------------------------------------- 690 introspection
+5
+11.3
+#----------------------------------------------------------- 691 inverted-syntax
+
+#--------------------------------------- 692 kernighans-large-earthquake-problem
+
+#---------------------------------------------------------- 693 letter-frequency
+
+#------------------------------------------------------ 694 levenshtein-distance
+
+#-------------------------------------------- 695 longest-increasing-subsequence
+
+#------------------------------------------------ 696 longest-string-challenge-1
+
+#------------------------------------------------ 697 longest-string-challenge-2
+
+#------------------------------------------ 698 luhn-test-of-credit-card-numbers
+
+#------------------------------------------------------- 699 middle-three-digits
+
+#----------------------------------------------- 700 miller-rabin-primality-test
+
+#--------------------------------------------------- 701 move-to-front-algorithm
+
+#---------------------------------------------------------- 702 mutual-recursion
+
+#------------------------------------------------------------ 703 number-names-1
+
+#------------------------------------------------------------- 704 ordered-words
+Give dictionary file name on command line
+#---------------------------------------------------- 705 palindrome-detection-1
+
+#---------------------------------------------------------- 706 pascals-triangle
+
+#-------------------------------------------------------------- 707 permutations
+
+#-------------------------------------------------- 708 permutations-by-swapping
+
+#----------------------------------------------------- 709 pick-random-element-1
+
+#----------------------------------------------------- 710 quickselect-algorithm
+ 
+#------------------------------------------------- 711 read-a-configuration-file
+
+#-------------------------------------------------- 712 read-a-file-line-by-line
+cannot open file 
+#------------------------------------------------- 713 remove-duplicate-elements
+
+#-------------------------------------------------- 714 remove-lines-from-a-file
+Failed to remove lines.
+#---------------------------------------------------------------- 715 rep-string
+
+#------------------------------------------------- 716 reverse-words-in-a-string
+
+#--------------------------------------------------- 717 roman-numerals-encode-1
+
+#-------------------------------------------------------------------- 718 rot-13
+
+#----------------------------------------------------------------- 719 semiprime
+
+#------------------------------------------------------------------- 720 soundex
+
+#--------------------------------------------------------- 721 string-comparison
+
+#----------------------------------- 722 strip-a-set-of-characters-from-a-string
+
+#---------------------------------------------------- 723 strip-block-comments-1
+
+#---------------------------------------------------- 724 strip-block-comments-2
+
+#--------------------------------------------------------- 725 text-processing-1
+Unable to open input file readings1-input.txt
+#--------------------------------------------------------- 726 text-processing-2
+Cannot open file 'readings.txt'
+#---------------------------------------------------------- 727 topological-sort
+
+#----------------------------------------------------------- 728 towers-of-hanoi
+Usage: hanoi n
+Where n is the number of disks to move.
+#----------------------------------------------------------------- 729 word-wrap
+
+#--------------------------------------------------------- 730 write-entire-file
+
+#----------------------------------------- 731 write-float-arrays-to-a-text-file
+
+#----------------------------------------------------------- 732 identity-matrix
+Argument must be a positive integer.

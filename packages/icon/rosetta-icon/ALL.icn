@@ -11125,34 +11125,34 @@ write(*["apple", "orange"])
 record aThing(a, b, c)       # arbitrary object (record or class) for illustration
 
 procedure main()
-    A0 := []                 # empty list
-    A0 := list()             # empty list (default size 0)
-    A0 := list(0)            # empty list (literal size 0)
+    A0 := []; # empty list
+    A0 := list(); # empty list (default size 0)
+    A0 := list(0); # empty list (literal size 0)
 
-    A1 := list(10)           # 10 elements, default initializer &null
+    A1 := list(10); # 10 elements, default initializer &null
     A2 := list(10, 1)        # 10 elements, initialized to 1
 
-    # literal array construction - arbitrary dynamically typed members
+; # literal array construction - arbitrary dynamically typed members
     A3 := [1, 2, 3, ["foo", "bar", "baz"], aThing(1, 2, 3), "the end"]
 
     # left-end workers
     # NOTE: get() is a synonym for pop() which allows nicely-worded use of put() and get() to implement queues
-    #
-    Q := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-    x := pop(A0)        # x is 1
-    x := get(A0)        # x is 2
+; #
+    Q := [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    x := pop(A0); # x is 1
+    x := get(A0); # x is 2
     push(Q,0)
     # Q is now [0,3, 4, 5, 6, 7, 8, 9, 10]
 
-    # right-end workers
-    x := pull(Q)        # x is 10
+; # right-end workers
+    x := pull(Q); # x is 10
     put(Q, 100)         # Q is now [0, 3, 4, 5, 6, 7, 8, 9, 100]
 
     # push and put return the list they are building
-    # they also can have multiple arguments which work like repeated calls
+; # they also can have multiple arguments which work like repeated calls
 
-    Q2 := put([],1,2,3)    # Q2 is [1,2,3]
-    Q3 := push([],1,2,3)   # Q3 is [3,2,1]
+    Q2 := put([],1,2,3); # Q2 is [1,2,3]
+    Q3 := push([],1,2,3); # Q3 is [3,2,1]
     Q4 := push(put(Q2),4),0] # Q4 is [0,1,2,3,4] and so is Q2
 
     # array access follows with A as the sample array
@@ -12364,26 +12364,26 @@ end
 (... max [1 2 3 4])
 #------------------------------------------------ 506 greatest-subsequential-sum
 procedure main()
-L1 := [-1,-2,3,5,6,-2,-1,4,-4,2,-1]     # sample list
-L  := [-1,1,2,3,4,-11]|||L1             # prepend a local maximum into the mix
-write(ximage(maxsubseq(L)))
+L1 := [-1,-2,3,5,6,-2,-1,4,-4,2,-1]; # sample list
+L  := [-1,1,2,3,4,-11]|||L1; # prepend a local maximum into the mix
+write(ximage(maxsubseq(L)));
 end
 
 link ximage      # to show lists
 
 procedure maxsubseq(L)                    #: return the subsequence of L with maximum positive sum
-local i,maxglobal,maxglobalI,maxlocal,maxlocalI
+local i,maxglobal,maxglobalI,maxlocal,maxlocalI;
 
-maxglobal := maxlocal := 0                                           # global and local maxima
+maxglobal := maxlocal := 0; # global and local maxima
 
 every i := 1 to *L do  {
    if (maxlocal := max(maxlocal +L[i],0)) > 0 then
       if /maxlocalI then maxlocalI := [i,i] else maxlocalI[2] := i   # local maxima subscripts
-   else maxlocalI := &null                                           # reset subsequence
+   else maxlocalI := &null; # reset subsequence
    if maxglobal <:= maxlocal then                                    # global maxima
       maxglobalI := copy(maxlocalI)
-   }
-return L[(\maxglobalI)[1]:maxglobalI[2]] | []                        # return sub-sequence or empty list
+   };
+return L[(\maxglobalI)[1]:maxglobalI[2]] | []; # return sub-sequence or empty list
 end
 #------------------------------------------------------ 507 hailstone-sequence-2
 procedure main(args)
@@ -12787,9 +12787,9 @@ link datetime, printf
    end
 #----------------------------------------------------- 526 list-comprehensions-4
 procedure main(a)
-   n := !a | 20
-   s := [: 1([x := 1 to n, y := x to n, z := y to n], x^2+y^2 = z^2) :]
-   every b := !s do write(b[1]," ",b[2]," ",b[3])
+   n := !a | 20;
+   s := [: 1([x := 1 to n, y := x to n, z := y to n], x^2+y^2 = z^2) :];
+   every b := !s do write(b[1]," ",b[2]," ",b[3]);
 end
 #-------------------------------------------------------- 527 literals-integer-2
 [123 0x7F 0xFFF 0b0101001]
@@ -12865,27 +12865,27 @@ e := !!L & write(e) & e = 20
 global seeds, related, palins
 
 procedure main(A)
-   limit := \A[1] | 10000
-   palins := []
-   seeds := []
-   related := 0
-   every n := islychrel(seq()\limit) do put(palins, reverse(n) == n)
-   every writes("Seed Lychrels:" | (" "||(!seeds)) | "\n")
-   write("There are ",related," related Lychrels.")
-   every writes("Palindromic Lychrels:" | (" "||!palins) | "\n")
+   limit := \A[1] | 10000;
+   palins := [];
+   seeds := [];
+   related := 0;
+   every n := islychrel(seq()\limit) do put(palins, reverse(n) == n);
+   every writes("Seed Lychrels:" | (" "||(!seeds)) | "\n");
+   write("There are ",related," related Lychrels.");
+   every writes("Palindromic Lychrels:" | (" "||!palins) | "\n");
 end
 
 procedure islychrel(n,limit:500)
-   static seen
-   initial seen := set()
-   on := n
+   static seen;
+   initial seen := set();
+   on := n;
    every |((n +:= reverse(n)) ~== reverse(n))\limit do
       if (/r,member(seen,n)) then r := "yes"
-      else insert(seen, n)
+      else insert(seen, n);
    if n ~== reverse(n) then {
-      if \r then related +:= 1 else put(seeds,on)
+      if \r then related +:= 1 else put(seeds,on);
       return on
-      }
+      };
 end
 #------------------------------------------------------------ 541 maze-solving-1
 procedure main(A)
@@ -13340,14 +13340,14 @@ end
 link options
 
 procedure main(ARGLIST)
-/errproc := stop                                  # special error procedure or stop()
-opstring := "f!s:i+r.flag!string:integer+real."   # example
-opttable := options(ARGLIST,optstring,errproc)
+/errproc := stop; # special error procedure or stop()
+opstring := "f!s:i+r.flag!string:integer+real."; # example
+opttable := options(ARGLIST,optstring,errproc);
 
 if \opttable[flag] then ...  # test a flag
-r  := opttable(real)         # assign a real
-r2 := opttable(r)            # assign another real
-s  := opttable(s)            # assign a string
+r  := opttable(real); # assign a real
+r2 := opttable(r); # assign another real
+s  := opttable(s); # assign a string
 i  := opttable(i)            # assign an integer
 ...
 end
@@ -14313,28 +14313,28 @@ if ( stat(s).mode ? ="d" ) & ( d := open(s) ) then {
 end
 #--------------------------------------------------------- 607 wordle-comparison
 procedure main()
-   words :=   ["ALLOW","allow","&*^*&","!!!!!","aardvark","aardvark"]
-   guesses := ["LOLLY","alloy","^&(&A","!!!__","aardvark","aardvarkian"]
+   words :=   ["ALLOW","allow","&*^*&","!!!!!","aardvark","aardvark"];
+   guesses := ["LOLLY","alloy","^&(&A","!!!__","aardvark","aardvarkian"];
    every i := 1 to *words do {
-       writes(w := words[i]," vs ",g := guesses[i]," -> ")
+       writes(w := words[i]," vs ",g := guesses[i]," -> ");
        every writes((!scoreword(g,w)||" ") |"\n")
-       }
+       };
 end
 
 procedure validword(g,w)  # Guess must be right size and content
-   static illegal := ~&cset[22:127]
-   return (*g = *w, *(g ** illegal) = 0)
+   static illegal := ~&cset[22:127];
+   return (*g = *w, *(g ** illegal) = 0);
 end
 
 procedure scoreword(g, w)
-local i, score
-   if not validword(g,w) then return ["guess is invalid"]
-   score := [: |"grey"\*w :]  # Start out pessimistic
+local i, score;
+   if not validword(g,w) then return ["guess is invalid"];
+   score := [: |"grey"\*w :]; # Start out pessimistic
    every i := 1 to *w do      # Check for right letter in right place
-      score[i] := 1("green", g[i]==w[i], g[i]:="\f", w[i]:="\b")
+      score[i] := 1("green", g[i]==w[i], g[i]:="\f", w[i]:="\b");
    every i := 1 to *w do      # Check for right letter in wrong place
-      score[i] := 1("yellow", w[find(g[i],w)] := "\b")
-   return score
+      score[i] := 1("yellow", w[find(g[i],w)] := "\b");
+   return score;
 end
 #---------------------------------------------------- 608 zero-to-the-zero-power
 procedure main()
@@ -15394,3 +15394,1414 @@ procedure GFormat(text)                    #: 5 letter group formatting helper
 end
 #------------------------------------------------------------ 676 include-a-file
 $include "filename.icn"
+#--------------------------------------------------------------- 677 abc-problem
+procedure main(A)
+    blocks := ["bo","xk","dq","cp","na","gt","re","tg","qd","fs",
+               "jw","hu","vi","an","ob","er","fs","ly","pc","zm",&null];
+    every write("\"",word := !A,"\" ",checkSpell(map(word),blocks)," with blocks.");
+end
+
+procedure checkSpell(w,blocks)
+    blks := copy(blocks);
+    w ? return if canMakeWord(blks) then "can be spelled"
+                                    else "can not be spelled";
+end
+
+procedure canMakeWord(blks)
+    c := move(1) | return;
+    if /blks[1] then fail;
+    every i := 1 to *blks do {
+        if /blks[i] then (move(-1),fail);
+        if c == !blks[i] then {
+            blks[1] :=: blks[i];
+            if canMakeWord(blks[2:0]) then return;
+            blks[1] :=: blks[i]
+            }
+        };
+end
+#------------------------------------------------------------- 678 align-columns
+global width
+
+procedure main(args)
+    lines := [];
+    width := 0;
+    format := left;
+    match("left"|"right"|"center", format <- !args);
+    every put(lines,prepare(!&input));
+    display(lines, proc(format,3));
+end
+
+procedure prepare(lines)
+    line := [];
+    lines ? {
+        while (not pos(0)) & (field := tab(upto('$')|0)) do {
+            put(line, field);
+            width <:= *field;
+            move(1)
+            }
+        };
+    return line;
+end
+
+procedure display(lines, format)
+    width +:= 1;
+    every line := !lines do {
+        every writes(format(!line, width));
+        write()
+        };
+end
+#----------------------------------------------------------------- 679 anadromes
+procedure main()
+   words := list();
+   word_tab := table();
+   f := open("words.txt") | stop("Cannot open words.txt");
+   every put(words, (*(w := !f) > 6, w)) do word_tab[reverse(w)] := w;
+
+   every (w2 := \word_tab[w1 := !words],w1 ~== w2) do {
+          write(right(w1,20)," -> ",w2);
+          every delete(word_tab,w1|w2)
+          };
+end
+#------------------------------------------------ 680 anagrams-deranged-anagrams
+link strings     # for csort() procedure
+
+procedure main()
+    anagrams := table();                     # build lists of anagrams
+    every *(word := !&input) > 1 do {
+        canon := csort(word);
+        /anagrams[canon] := [];
+        put(anagrams[canon], word)
+        };
+
+    longest := 1;                            # find a longest derangement
+    every *(aList := !anagrams) > 1 do
+        if derangement := derange(aList) then
+            if longest <:= *derangement[1] then long := derangement;
+
+    every writes((!\long||" ")|"\n");        # show longest
+end
+
+procedure derange(aList)    # Return a single derangement from this list
+    while aWord := get(aList) do return noMatch(aWord, !aList);
+end
+
+procedure noMatch(s1,s2)    # Produce pair only if s1,s2 are deranged.
+    every i := 1 to *s1 do if s1[i] == s2[i] then fail;
+    return [s1,s2];
+end
+#------------------------------------------------------------- 681 averages-mode
+procedure main(args)
+    every write(!mode(args));
+end
+
+procedure mode(A)
+    hist := table(0);
+    every hist[!A] +:= 1;
+    hist := sort(hist, 2);
+    modeCnt := hist[*hist][2];
+    every modeP := hist[*hist to 1 by -1] do {
+        if modeCnt = modeP[2] then suspend modeP[1]
+        else fail
+        };
+end
+#------------------------------------------ 682 averages-simple-moving-average-1
+procedure main(A)
+    sma := buildSMA(3);  # Use better name than "I".
+    every write(sma(!A));
+end
+
+procedure buildSMA(P)
+    local stream;
+    c := create {
+        stream := [];
+        while n := (avg@&source)[1] do {
+           put(stream, n);
+           if *stream > P then pop(stream);
+           every (avg := 0.0) +:= !stream;
+           avg := avg/*stream
+           }
+        };
+    return (@c, c);
+end
+#--------------------------------------------------------- 683 balanced-brackets
+procedure main(arglist)
+every s := genbs(!arglist) do
+   write(image(s), if isbalanced(s) then " is balanced." else " is unbalanced");
+end
+
+procedure isbalanced(s) # test if a string is balanced re: []
+return (s || " ") ? (bal(,'[',']') = *s+1);
+end
+
+procedure genbs(i)  # generate strings of i pairs of []
+s := "";
+every 1 to i do s ||:= "[]";       # generate i pairs
+every !s := ?s;                    # shuffle
+return s;
+end
+#------------------------------------------------------------ 684 best-shuffle-2
+procedure main(args)
+    while scram := bestShuffle(line := read()) do
+        write(line," -> ",scram," (",unchanged(line,scram),")");
+end
+
+procedure bestShuffle(s)
+    t := s;
+    # every !t :=: ?t    # Uncomment to get a random best shuffling
+    every i := 1 to *t do
+        every j := (1 to i-1) | (i+1 to *t) do
+           if (t[i] ~== s[j]) & (s[i] ~== t[j]) then break t[i] :=: t[j];
+    return t;
+end
+
+procedure unchanged(s1,s2)      # Number of unchanged elements
+    every (count := 0) +:= (s1[i := 1 to *s1] == s2[i], 1);
+    return count;
+end
+#------------------------------------------ 685 carmichael-3-strong-pseudoprimes
+link "factors"
+
+procedure main(A)
+    n := integer(!A) | 61;
+    every write(carmichael3(!n));
+end
+
+procedure carmichael3(p1)
+    every (isprime(p1), (h := 1+!(p1-1)), (d := !(h+p1-1))) do
+        if (mod(((h+p1)*(p1-1)),d) = 0, mod((-p1*p1),h) = mod(d,h)) then {
+            p2 := 1 + (p1-1)*(h+p1)/d;
+            p3 := 1 + p1*p2/h;
+            if (isprime(p2), isprime(p3), mod((p2*p3),(p1-1)) = 1) then
+                suspend format(p1,p2,p3)
+            };
+end
+
+procedure mod(n,d)
+   return (d+n%d)%d;
+end
+
+procedure format(p1,p2,p3)
+    return left(p1||" * "||p2||" * "||p3,20)||" = "||(p1*p2*p3);
+end
+#-------------------------------------------------------------- 686 catamorphism
+procedure main(A)
+    write(A[1],": ",curry(A[1],A[2:0]));
+end
+
+procedure curry(f,A)
+    r := A[1];
+    every r := f(r, !A[2:0]);
+    return r;
+end
+#---------------------------------------------------- 687 command-line-arguments
+procedure main(arglist)
+every write(!arglist);
+end
+#-------------------------------------- 688 compiler-virtual-machine-interpreter
+# -*- Icon -*-
+#
+# The Rosetta Code virtual machine in Icon. Migrated from the
+# ObjectIcon.
+#
+# See https://rosettacode.org/wiki/Compiler/virtual_machine_interpreter
+#
+
+record VirtualMachine(code, global_data, strings, stack, pc)
+
+global opcode_names
+global opcode_values
+global op_halt
+global op_add
+global op_sub
+global op_mul
+global op_div
+global op_mod
+global op_lt
+global op_gt
+global op_le
+global op_ge
+global op_eq
+global op_ne
+global op_and
+global op_or
+global op_neg
+global op_not
+global op_prtc
+global op_prti
+global op_prts
+global op_fetch
+global op_store
+global op_push
+global op_jmp
+global op_jz
+
+global whitespace_chars
+
+procedure main(args)
+  local f_inp, f_out;
+  local vm;
+
+  whitespace_chars := ' \t\n\r\f\v';
+  initialize_opcodes();
+
+  if 3 <= *args then {
+    write("Usage: ", &progname, " [INPUT_FILE [OUTPUT_FILE]]");
+    exit(1)
+  };
+
+  if 1 <= *args then {
+    f_inp := open(args[1], "r") | {
+      write(&errout, "Failed to open ", args[1], " for reading.");
+      exit(1)
+    }
+  } else {
+    f_inp := &input
+  };
+
+  if 2 <= *args then {
+    f_out := open(args[2], "w") | {
+      write(&errout, "Failed to open ", args[2], " for writing.");
+      exit(1)
+    }
+  } else {
+    f_out := &output
+  };
+
+  vm := VirtualMachine();
+  read_assembly_code(f_inp, vm);
+  run_vm(f_out, vm);
+end
+
+procedure initialize_opcodes()
+  local i;
+
+  opcode_names :=
+      ["halt", "add", "sub", "mul", "div",
+       "mod", "lt", "gt", "le", "ge",
+       "eq", "ne", "and", "or", "neg",
+       "not", "prtc", "prti", "prts", "fetch",
+       "store", "push", "jmp", "jz"];
+
+  opcode_values := table();
+  every i := 1 to *opcode_names do
+      opcode_values[opcode_names[i]] := char(i);
+
+  op_halt := opcode_values["halt"];
+  op_add := opcode_values["add"];
+  op_sub := opcode_values["sub"];
+  op_mul := opcode_values["mul"];
+  op_div := opcode_values["div"];
+  op_mod := opcode_values["mod"];
+  op_lt := opcode_values["lt"];
+  op_gt := opcode_values["gt"];
+  op_le := opcode_values["le"];
+  op_ge := opcode_values["ge"];
+  op_eq := opcode_values["eq"];
+  op_ne := opcode_values["ne"];
+  op_and := opcode_values["and"];
+  op_or := opcode_values["or"];
+  op_neg := opcode_values["neg"];
+  op_not := opcode_values["not"];
+  op_prtc := opcode_values["prtc"];
+  op_prti := opcode_values["prti"];
+  op_prts := opcode_values["prts"];
+  op_fetch := opcode_values["fetch"];
+  op_store := opcode_values["store"];
+  op_push := opcode_values["push"];
+  op_jmp := opcode_values["jmp"];
+  op_jz := opcode_values["jz"];
+end
+
+procedure int2bytes (n)
+  local bytes;
+
+  # The VM is little-endian.
+
+  bytes := "****";
+  bytes[1] := char (iand(n, 16rFF));
+  bytes[2] := char(iand(ishift(n, -8), 16rFF));
+  bytes[3] := char(iand(ishift(n, -16), 16rFF));
+  bytes[4] := char(iand(ishift(n, -24), 16rFF));
+  return bytes;
+end
+
+procedure bytes2int(bytes, i)
+  local n0, n1, n2, n3, n;
+
+  # The VM is little-endian.
+
+  n0 := ord(bytes[i]);
+  n1 := ishift(ord(bytes[i + 1]), 8);
+  n2 := ishift(ord(bytes[i + 2]), 16);
+  n3 := ishift(ord(bytes[i + 3]), 24);
+  n := ior (n0, ior (n1, ior (n2, n3)));
+
+  # Do not forget to extend the sign bit.
+  return (if n3 <= 16r7F then n else ior(n, icom(16rFFFFFFFF)));
+end
+
+procedure read_assembly_code(f, vm)
+  local data_size, number_of_strings;
+  local line, ch;
+  local i;
+  local address;
+  local opcode;
+
+  # Read the header line.
+  line := read(f) | bad_vm();
+  line ? {
+    tab(many(whitespace_chars));
+    tab(match("Datasize")) | bad_vm();
+    tab(many(whitespace_chars));
+    tab(any(':')) | bad_vm();
+    tab(many(whitespace_chars));
+    data_size :=
+        integer(tab(many(&digits))) | bad_vm();
+    tab(many(whitespace_chars));
+    tab(match("Strings")) | bad_vm();
+    tab(many(whitespace_chars));
+    tab(any(':')) | bad_vm();
+    tab(many(whitespace_chars));
+    number_of_strings :=
+        integer(tab(many(&digits))) | bad_vm()
+  };
+
+  # Read the strings.
+  vm.strings := list(number_of_strings);
+  every i := 1 to number_of_strings do {
+    vm.strings[i] := "";
+    line := read(f) | bad_vm();
+    line ? {
+      tab(many(whitespace_chars));
+      tab(any('"')) | bad_vm();
+      while ch := tab(any(~'"')) do {
+        if ch == '\\' then {
+          ch := tab(any('n\\')) | bad_vm();
+          vm.strings[i] ||:=
+              (if (ch == "n") then "\n" else "\\")
+        } else {
+          vm.strings[i] ||:= ch
+        }
+      }
+    }
+  };
+
+  # Read the code.
+  vm.code := "";
+  while line := read(f) do {
+    line ? {
+      tab(many(whitespace_chars));
+      address := integer(tab(many(&digits))) | bad_vm();
+      tab(many(whitespace_chars));
+      opcode := tab(many(~whitespace_chars)) | bad_vm();
+      vm.code ||:= opcode_values[opcode];
+      case opcode of {
+        "push": {
+          tab(many(whitespace_chars));
+          vm.code ||:=
+              int2bytes(integer(tab(many(&digits)))) |
+              int2bytes(integer(tab(any('-')) ||
+                                tab(many(&digits)))) |
+              bad_vm()
+        };
+        "fetch" | "store": {
+          tab(many(whitespace_chars));
+          tab(any('[')) | bad_vm();
+          tab(many(whitespace_chars));
+          vm.code ||:=
+              int2bytes(integer(tab(many(&digits)))) |
+              bad_vm();
+          tab(many(whitespace_chars));
+          tab(any(']')) | bad_vm()
+        };
+        "jmp" | "jz": {
+          tab(many(whitespace_chars));
+          tab(any('(')) | bad_vm();
+          tab(many(whitespace_chars));
+          vm.code ||:=
+              int2bytes(integer(tab(many(&digits)))) |
+              int2bytes(integer(tab(any('-')) ||
+                                tab(many(&digits)))) |
+              bad_vm();
+          tab(many(whitespace_chars));
+          tab(any(')')) | bad_vm();
+          tab(many(whitespace_chars));
+          tab(many(&digits)) | bad_vm()
+        };
+        default: {
+          # Do nothing
+        }
+      }
+    }
+  };
+
+  # Create a global data area.
+  vm.global_data := list(data_size, &null);
+
+  initialize_vm(vm);
+end
+
+procedure run_vm(f_out, vm)
+  initialize_vm(vm);
+  continue_vm(f_out, vm);
+end
+
+procedure continue_vm(f_out, vm)
+  while vm.code[vm.pc] ~== op_halt do
+      step_vm(f_out, vm);
+end
+
+procedure step_vm(f_out, vm)
+  local opcode;
+
+  opcode := vm.code[vm.pc];
+  vm.pc +:= 1;
+  case opcode of {
+    op_add:   binop(vm, "+");
+    op_sub:   binop(vm, "-");
+    op_mul:   binop(vm, "*");
+    op_div:   binop(vm, "/");
+    op_mod:   binop(vm, "%");
+    op_lt:    comparison(vm, "<");
+    op_gt:    comparison(vm, ">");
+    op_le:    comparison(vm, "<=");
+    op_ge:    comparison(vm, ">=");
+    op_eq:    comparison(vm, "=");
+    op_ne:    comparison(vm, "~=");
+    op_and:   logical_and(vm);
+    op_or:    logical_or(vm);
+    op_neg:   negate(vm);
+    op_not:   logical_not(vm);
+    op_prtc:  printc(f_out, vm);
+    op_prti:  printi(f_out, vm);
+    op_prts:  prints(f_out, vm);
+    op_fetch: fetch_global(vm);
+    op_store: store_global(vm);
+    op_push:  push_argument(vm);
+    op_jmp:   jump(vm);
+    op_jz:    jump_if_zero(vm);
+    default:  bad_opcode()
+  };
+end
+
+procedure negate(vm)
+  vm.stack[1] := -vm.stack[1];
+end
+
+procedure binop(vm, func)
+  vm.stack[2] := func(vm.stack[2], vm.stack[1]);
+  pop(vm.stack);
+end
+
+procedure comparison(vm, func)
+  vm.stack[2] := (if func(vm.stack[2], vm.stack[1]) then 1 else 0);
+  pop(vm.stack);
+end
+
+procedure logical_and(vm)
+  vm.stack[2] :=
+      (if vm.stack[2] ~= 0 & vm.stack[1] ~= 0 then 1 else 0);
+  pop(vm.stack);
+end
+
+procedure logical_or(vm)
+  vm.stack[2] :=
+      (if vm.stack[2] ~= 0 | vm.stack[1] ~= 0 then 1 else 0);
+  pop(vm.stack);
+end
+
+procedure logical_not(vm)
+  vm.stack[1] := (if vm.stack[1] ~= 0 then 0 else 1);
+end
+
+procedure printc(f_out, vm)
+  writes(f_out, char(pop(vm.stack)));
+end
+
+procedure printi(f_out, vm)
+  writes(f_out, pop(vm.stack));
+end
+
+procedure prints(f_out, vm)
+  writes(f_out, vm.strings[pop(vm.stack) + 1]);
+end
+
+procedure fetch_global(vm)
+  push(vm.stack, vm.global_data[get_argument(vm) + 1]);
+  vm.pc +:= 4;
+end
+
+procedure store_global(vm)
+  vm.global_data[get_argument(vm) + 1] := pop(vm.stack);
+  vm.pc +:= 4;
+end
+
+procedure push_argument(vm)
+  push(vm.stack, get_argument(vm));
+  vm.pc +:= 4;
+end
+
+procedure jump(vm)
+  vm.pc +:= get_argument(vm);
+end
+
+procedure jump_if_zero(vm)
+  if pop(vm.stack) = 0 then
+      vm.pc +:= get_argument(vm)
+  else
+      vm.pc +:= 4;
+end
+
+procedure get_argument(vm)
+  return bytes2int(vm.code, vm.pc);
+end
+
+procedure initialize_vm(vm)
+  # The program counter starts at 1, for convenient indexing into
+  # the code[] array. Icon indexing starts at 1 (for a *very* good
+  # reason, but that’s a topic for another day).
+  vm.pc := 1;
+  vm.stack := [];
+end
+
+procedure bad_vm()
+  write(&errout, "Bad VM.");
+  exit(1);
+end
+
+procedure bad_opcode()
+  write(&errout, "Bad opcode.");
+  exit(1);
+end
+#---------------------------------------------------------------- 689 input-loop
+link str2toks
+# call either words or lines depending on what you want to do.
+procedure main()
+   words();
+end
+
+procedure lines()
+   while write(read());
+end
+
+procedure words()
+   local line;
+   while line := read() do line ? every write(str2toks());
+end
+#------------------------------------------------------------- 690 introspection
+global bloop
+
+procedure main(A)
+    if older(11,7) then stop("Must have version >= 11.7!");
+    bloop := -5 ;        # global variable
+    floop := -11.3;      # local variable
+    write(proc("abs")(variable("bloop")));
+    write(proc("abs")(variable("floop")));
+end
+
+procedure older(maj,min)
+    &version ? {
+        (tab(find("Version ")),move(*"Version "));
+        major := 1(tab(upto('.')),move(1));
+        minor := tab(upto('.'));
+        return (major < maj) | ((major = maj) & (minor < min))
+        };
+end
+#----------------------------------------------------------- 691 inverted-syntax
+procedure main()
+raining := TRUE := 1;                         # there is no true/false null/non-null will do
+if \raining then needumbrella := TRUE;        # normal
+needumbrella := 1(TRUE, \raining);            # inverted (choose sub-expression 1)
+end
+#--------------------------------------- 692 kernighans-large-earthquake-problem
+procedure main(A)
+   WS := ' \t';
+   NWS := &cset -- WS;
+   /magnitude := \A[1] | 6;
+   every !&input ? {
+       mag := (tab(upto(WS)),tab(many(WS)),tab(many(NWS)),tab(many(WS)),tab(0));
+       if mag >= magnitude then write(&subject)
+       };
+end
+#---------------------------------------------------------- 693 letter-frequency
+link printf
+
+procedure main(A)
+every PrintCount(CountLetters(!A));
+end
+
+procedure CountLetters(fn)  #: Return case insensitive count of letters
+   K := table(0);
+   if f := open(fn,"r") then {
+      every c := !map(|read(f)) do
+         if any(&lcase,c) then K[c] +:= 1;
+      close(f);
+      return K
+      }
+   else write(&errout,"Unable to open file ",fn);
+end
+
+procedure PrintCount(T)    #: Print the letters
+every c := key(T) do
+   printf("%s - %d\n",c,T[c]);
+end
+#------------------------------------------------------ 694 levenshtein-distance
+procedure main()
+    every process(!&input);
+end
+
+procedure process(s)
+    s ? (s1 := tab(upto(' \t')), s2 := (tab(many(' \t')), tab(0))) | fail;
+    write("'",s1,"' -> '",s2,"' = ", levenshtein(s1,s2));
+end
+
+procedure levenshtein(s, t)
+    if (n := *s+1) = 1 then return *t;
+    if (m := *t+1) = 1 then return *s;
+
+    every !(d := list(n,0)) := list(m, 0);
+    every i := 1 to max(n,m) do d[i,1] := d[1,i] := i;
+    every d[1(i := 2 to n, s_i := s[iM1 := i-1]), j := 2 to m] :=
+             min(d[iM1,j], d[i,jM1:=j-1],
+                 d[iM1,jM1] + if s_i == t[jM1] then -1 else 0) + 1;
+
+    return d[n,m]-1;
+end
+#-------------------------------------------- 695 longest-increasing-subsequence
+procedure main(A)
+    every writes((!lis(A)||" ") | "\n");
+end
+
+procedure lis(A)
+    r := [A[1]] | fail;
+    every (put(pt := [], [v := !A]), p := !pt) do
+        if put(p, p[-1] < v) then r := (*p > *r, p)
+        else p[-1] := (p[-2] < v);
+    return r;
+end
+#------------------------------------------------ 696 longest-string-challenge-1
+procedure main(arglist)
+    local b;  # the current buffer (string)
+    local l;  # the last string
+    local L;  # a \n delimited accumulation of all the longest strings
+
+    while b := read() do {
+        /l := b;      # primes l on first pass
+        b ? ( move(*l), if move(1) then L := (l := b) || "\n" else if move(0) then L := (\L|"") || b || "\n")
+            #       move(*l) - fails if b is not l characters long
+            #       move(1)  - succeeds/fails if the string is longer and triggers a reset of L
+        };
+
+    write(\L);
+end
+#------------------------------------------------ 697 longest-string-challenge-2
+procedure main()
+    longest(".");   # needs a single character seed to throw away
+end
+
+procedure longest(Longest)
+    Line := read() | return Longest;        # read until we can return the longest strings
+    if Line[*Longest] then Longest := Line; # prime/reset Longest
+    Longest := longest(Longest);            # use stack to hold multiples
+    if Line[*Longest] then write(Line);     # write only longest strings,
+                                           # Line must be at least as long as Longest
+    return Longest;                         # feed back longest for length
+end
+#------------------------------------------ 698 luhn-test-of-credit-card-numbers
+procedure main(aL)
+every write(i := !aL ," - ", ((\isluhn10(i),"valid")|"invalid") \ 1);
+end
+
+procedure isluhn10(i)  #: isluhn10(i) returns i (if i passes luhn10) or fails
+local sum;
+
+sum :=0;
+reverse(integer(i)) ? while not pos(0) do {
+      sum +:= move(1);
+      sum +:= map(move(1),"0123456789","0246813579")
+   };
+
+return (sum % 10 = 0,i);
+end
+#------------------------------------------------------- 699 middle-three-digits
+procedure main(a)
+   every n := !a do write(right(n,15)," -> ",midM(n));
+end
+
+procedure midM(n,m)
+   /m := 3;
+   n := abs(n);
+   return n ? if (*n >= m) then
+                 if (((*n-m) % 2) = 0) then (move((*n - m)/2),move(m))
+                 else "wrong number of digits"
+              else "too short";
+end
+#----------------------------------------------- 700 miller-rabin-primality-test
+procedure main(A)
+   every n := !A do write(n," is ",(mrp(n,5),"probably prime")|"composite");
+end
+
+procedure mrp(n, k)
+    if n = 2 then return "";
+    if n%2 = 0 then fail;
+    nm1 := decompose(n-1);
+    s := nm1[1];
+    d := nm1[2];
+    every !k do {
+        a := ?(n-2)+1;
+        x := (a^d)%n;
+        if x = (1|(n-1)) then next;
+        every !(s-1) do {
+            x := (x*x)%n;
+            if x = 1 then fail;
+            if x = (n-1) then break next
+            };
+        fail
+        };
+    return "";
+end
+
+procedure decompose(nm1)
+    s := 1;
+    d := nm1;
+    while d%2 = 0 do {
+        d /:= 2;
+        s +:= 1
+        };
+    return [s,d];
+end
+#--------------------------------------------------- 701 move-to-front-algorithm
+procedure main(A)
+    every writes(s := !A, " -> [") do {
+        every writes(!(enc := encode(&lcase,s))," ");
+        writes("] -> ",s2 := decode(&lcase,enc));
+        write((s == s2, " (Correct)") | " (Incorrect)")
+        };
+end
+
+procedure encode(m,s)
+    enc := [];
+    every c := !s do {
+        m ?:= reorder(tab(i := upto(c)),move(1),tab(0));
+        put(enc,i-1)   # Strings are 1-based
+        };
+    return enc;
+end
+
+procedure decode(m,enc)
+    dec := "";
+    every i := 1 + !enc do {	# Lists are 1-based
+        dec ||:= m[i];
+        m ?:= reorder(tab(i),move(1),tab(0))
+        };
+    return dec;
+end
+
+procedure reorder(s1,s2,s3)
+    return s2||s1||s3;
+end
+#---------------------------------------------------------- 702 mutual-recursion
+procedure main(arglist)
+every write(F(!arglist));   # F of all arguments
+end
+
+procedure F(n)
+if integer(n) >= 0 then
+   return (n = 0, 1) |  n - M(F(n-1));
+end
+
+procedure M(n)
+if integer(n) >= 0 then
+   return (0 = n) | n - F(M(n-1));
+end
+#------------------------------------------------------------ 703 number-names-1
+link numbers    # commas, spell
+
+procedure main(arglist)
+every x := !arglist do
+   write(commas(x), " -> ",spell(x));
+end
+#------------------------------------------------------------- 704 ordered-words
+link strings
+
+procedure main(A)
+   f := open(\A[1]) | stop("Give dictionary file name on command line");
+   every (maxLen := 0, maxLen <= *(w := !f), w == csort(w)) do {
+      if maxLen <:= *w then maxList := [];  #discard any shorter sorted words
+      put(maxList, w)
+      };
+   every write(!\maxList);
+end
+#---------------------------------------------------- 705 palindrome-detection-1
+procedure main(arglist)
+every writes(s := !arglist) do write( if palindrome(s) then " is " else " is not", " a palindrome.");
+end
+#---------------------------------------------------------- 706 pascals-triangle
+link math
+
+procedure main(A)
+every n := !A do  {    # for each command line argument
+   n := integer(\n) | &null;
+   pascal(n)
+   };
+end
+
+procedure pascal(n)		#: Pascal triangle
+   /n := 16;
+   write("width=", n, " height=", n);	# carpet header
+   fw := *(2 ^ n)+1;
+   every i := 0 to n - 1 do {
+      writes(repl(" ",fw*(n-i)/2));
+      every j := 0 to n - 1 do
+         writes(center(binocoef(i, j),fw) | break);
+      write()
+      };
+end
+#-------------------------------------------------------------- 707 permutations
+procedure main(A)
+    every p := permute(A) do every writes((!p||" ")|"\n");
+end
+
+procedure permute(A)
+    if *A <= 1 then return A;
+    suspend [(A[1]<->A[i := 1 to *A])] ||| permute(A[2:0]);
+end
+#-------------------------------------------------- 708 permutations-by-swapping
+procedure main(A)
+    every write("Permutations of length ",n := !A) do
+       every p := permute(n) do write("\t",showList(p[1])," -> ",right(p[2],2));
+end
+
+procedure permute(n)
+    items := [[]];
+    every (j := 1 to n, new_items := []) do {
+        every item := items[i := 1 to *items] do {
+            if *item = 0 then put(new_items, [j])
+            else if i%2 = 0 then
+                every k := 1 to *item+1 do {
+                    new_item := item[1:k] ||| [j] ||| item[k:0];
+                    put(new_items, new_item)
+                    }
+            else
+                every k := *item+1 to 1 by -1 do {
+                    new_item := item[1:k] ||| [j] ||| item[k:0];
+                    put(new_items, new_item)
+                    }
+            };
+       items := new_items
+       };
+    suspend (i := 0, [!items, if (i+:=1)%2 = 0 then 1 else -1]);
+end
+
+procedure showList(A)
+    every (s := "[") ||:= image(!A)||", ";
+    return s[1:-2]||"]";
+end
+#----------------------------------------------------- 709 pick-random-element-1
+procedure main()
+   L := [1,2,3];  # a list
+   x := ?L;       # random element
+end
+#----------------------------------------------------- 710 quickselect-algorithm
+procedure main(A)
+    every writes(" ",select(1 to *A, A, 1, *A)|"\n");
+end
+
+procedure select(k,A,min,max)
+    repeat {
+        pNI := partition(?(max-min)+min, A, min, max);
+        pD := pNI - min + 1;
+        if pD = k then return A[pNI];
+        if k < pD then max := pNI-1
+        else (k -:= pD, min := pNI+1)
+        };
+end
+
+procedure partition(pivot,A,min,max)
+    pV := (A[max] :=: A[pivot]);
+    sI := min;
+    every A[i := min to max-1] <= pV do (A[sI] :=: A[i], sI +:= 1);
+    A[max] :=: A[sI];
+    return sI;
+end
+#------------------------------------------------- 711 read-a-configuration-file
+procedure main(A)
+    ws := ' \t';
+    vars := table();
+    every line := !&input do {
+        line ? {
+            tab(many(ws));
+            if any('#;') | pos(0) then next;
+            vars[map(tab(upto(ws)\1|0))] := getValue()
+            }
+        };
+    show(vars);
+end
+
+procedure getValue()
+    ws := ' \t';
+    a := [];
+    while not pos(0) do {
+        tab(many(ws));
+        put(a, trim(tab(upto(',')|0)));
+        move(1)
+        };
+    return a;
+end
+
+procedure show(t)
+    every pair := !sort(t) do {
+        every (s := pair[1]||" = ") ||:= !pair[2] || ", ";
+        write(s[1:-2])
+        };
+end
+#-------------------------------------------------- 712 read-a-file-line-by-line
+procedure main()
+f := open("input.txt","r") | stop("cannot open file ",fn);
+while line := read(f);
+close(f);
+end
+#------------------------------------------------- 713 remove-duplicate-elements
+procedure main(args)
+    every write(!noDups(args));
+end
+
+procedure noDups(L)
+    every put(newL := [], notDup(set(),!L));
+    return newL;
+end
+
+procedure notDup(cache, a)
+    if not member(cache, a) then {
+         insert(cache, a);
+         return a
+         };
+end
+#-------------------------------------------------- 714 remove-lines-from-a-file
+procedure main() # remove lines
+   removelines("foo.bar",3,2) | stop("Failed to remove lines.");
+end
+
+procedure removelines(fn,start,skip)
+
+   f := open(fn,"r") | fail;                  # open to read
+   every put(F := [],|read(f));               # file to list
+   close(f);
+
+   if *F < start-1+skip then fail;
+   every F[start - 1 + (1 to skip)] := &null; # mark delete
+
+   f := open(fn,"w") | fail;                  # open to rewrite
+   every write(\!F);                          # write non-nulls
+   close(f);
+   return;                                    # done
+end
+#---------------------------------------------------------------- 715 rep-string
+procedure main(A)
+   every write(s := !A,": ",(repString(s) | "Not a rep string!")\1);
+end
+
+procedure repString(s)
+    rs := s[1+:*s/2];
+    while (*rs > 0) & (s ~== lrepl(rs,*s,rs)) do rs := rs[1:-1];
+    return (*rs > 0, rs);
+end
+
+procedure lrepl(s1,n,s2)   # The standard left() procedure won't work.
+    while *s1 < n do s1 ||:= s2;
+    return s1[1+:n];
+end
+#------------------------------------------------- 716 reverse-words-in-a-string
+procedure main()
+    every write(rWords(&input));
+end
+
+procedure rWords(f)
+    every !f ? {
+        every (s := "") := genWords() || s;
+        suspend s
+        };
+end
+
+procedure genWords()
+    while w := 1(tab(upto(" \t")),tab(many(" \t"))) || " " do suspend w;
+end
+#--------------------------------------------------- 717 roman-numerals-encode-1
+link numbers   # commas, roman
+
+procedure main(arglist)
+every x := !arglist do
+   write(commas(x), " -> ",roman(x)|"*** can't convert to Roman numerals ***");
+end
+#-------------------------------------------------------------------- 718 rot-13
+procedure main(arglist)
+   file := open(arglist[1],"r") | &input;
+   every write(rot13(|read(file)));
+end
+
+procedure rot13(s)   #: returns rot13(string)
+static a,n;
+initial {
+   a := &lcase || &ucase;
+   (&lcase || &lcase) ? n := ( move(13), move(*&lcase) );
+   (&ucase || &ucase) ? n ||:= ( move(13), move(*&ucase) )
+   };
+return map(s,a,n);
+end
+#----------------------------------------------------------------- 719 semiprime
+link "factors"
+
+procedure main(A)
+    every nf := semiprime(n := !A) do write(n," = ",nf[1]," * ",nf[2]);
+end
+
+procedure semiprime(n)  # Succeeds and produces the factors only if n is semiprime.
+    return (2 = *(nf := factors(n)), nf);
+end
+#------------------------------------------------------------------- 720 soundex
+procedure main(arglist)             # computes soundex of each argument
+every write(x := !arglist, " => ",soundex(x));
+end
+
+procedure soundex(name)
+   local  dig,i,x;
+   static con;
+   initial {                                   # construct mapping x[i] => i all else .
+      x := ["bfpv","cgjkqsxz","dt","l","mn","r"];
+      every ( dig := con := "") ||:= repl(i := 1 to *x,*x[i]) do con ||:= x[i];
+      con := map(map(&lcase,con,dig),&lcase,repl(".",*&lcase))
+      };
+
+   name := map(name);                           # lower case
+   name[1] := map(name[1],&lcase,&ucase);       # upper case 1st
+   name := map(name,&lcase,con);                # map cons
+   every x := !"123456" do
+       while name[find(x||x,name)+:2] := x;     # kill duplicates
+   while name[upto('.',name)] := "";            # kill .
+   return left(name,4,"0");
+end
+#--------------------------------------------------------- 721 string-comparison
+procedure main(A)
+    s1 := A[1] | "a";
+    s2 := A[2] | "b";
+    # These first four are case-sensitive
+    s1 == s2;        # Are they equal?
+    s1 ~== s2;       # Are they unequal?
+    s1 << s2;         # Does s1 come before s2?
+    s1 >> s2;         # Does s1 come after s2?
+    map(s1) == map(s2);  # Caseless comparison
+    "123" >> "12";    # Lexical comparison
+    "123" > "12";     # Numeric comparison
+    "123" >> 12;      # Lexical comparison (12 coerced into "12")
+    "123" > 12;       # Numeric comparison ("123" coerced into 123)
+end
+#----------------------------------- 722 strip-a-set-of-characters-from-a-string
+procedure main(A)
+    cs := \A[1] | 'aei';   # argument is set of characters to strip
+    every write(stripChars(!&input, cs));  # strip all input lines
+end
+
+procedure stripChars(s,cs)
+    ns := "";
+    s ? while ns ||:= (not pos(0), tab(upto(cs)|0)) do tab(many(cs));
+    return ns;
+end
+#---------------------------------------------------- 723 strip-block-comments-1
+procedure main()
+   every (unstripped := "") ||:= !&input || "\n";   # Load file as one string
+   write(stripBlockComment(unstripped,"/*","*/"));
+end
+
+procedure stripBlockComment(s1,s2,s3)  #: strip comments between s2-s3 from s1
+   result := "";
+   s1 ? {
+      while result ||:= tab(find(s2)) do {
+         move(*s2);
+         tab(find(s3)|0);   # or end of string
+         move(*s3)
+         };
+      return result || tab(0)
+      };
+end
+#---------------------------------------------------- 724 strip-block-comments-2
+procedure main()
+   every writes(stripBlockComment(!&input,"/*","*/"));
+end
+
+procedure stripBlockComment(s,s2,s3)
+    static inC;          # non-null when inside comment
+    (s||"\n") ?  while not pos(0) do {
+            if /inC then
+                if inC := 1(tab(find(s2))\1, move(*s2)) then suspend inC
+                else return tab(0)
+            else if (tab(find(s3))\1,move(*s3)) then inC := &null
+            else fail
+            };
+end
+#--------------------------------------------------------- 725 text-processing-1
+record badrun(count,fromdate,todate)  # record to track bad runs
+
+procedure main()
+return mungetask1("readings1-input.txt","readings1-output.txt");
+end
+
+procedure mungetask1(fin,fout)
+
+fin  := open(fin)      | stop("Unable to open input file ",fin);
+fout := open(fout,"w") | stop("Unable to open output file ",fout);
+
+F_tot := F_acc := F_rej := 0;                       # data set totals
+rejmax := badrun(-1) ;                              # longest reject runs
+rejcur := badrun(0);                                # current reject runs
+
+while line := read(fin) do {
+   line ? {
+      ldate := tab(many(&digits ++ '-'));           # date (poorly checked)
+      fields := tot := rej := 0;                    # record counters & totals
+
+      while tab(many(' \t')) do {                  # whitespace before every pair
+         value := real(tab(many(&digits++'-.')))   | stop("Bad value in ",ldate);
+         tab(many(' \t'));
+         flag := integer(tab(many(&digits++'-')))  | stop("Bad flag in ",ldate);
+         fields +:= 1;
+
+         if flag > 0 then {                        # good data, ends a bad run
+            if rejcur.count > rejmax.count then rejmax := rejcur;
+            rejcur := badrun(0);
+            tot +:= value
+            }
+         else {                                    # bad (flagged) data
+            if rejcur.count = 0 then rejcur.fromdate := ldate;
+            rejcur.todate := ldate;
+            rejcur.count +:= 1;
+            rej +:= 1
+            }
+         }
+      };
+   F_tot +:= tot;
+   F_acc +:= acc := fields - rej;
+   F_rej +:= rej;
+   write(fout,"Line: ",ldate," Reject: ", rej," Accept: ", acc," Line_tot: ",tot," Line_avg: ", if acc > 0 then tot / acc else 0)
+   };
+
+write(fout,"\nTotal    = ",F_tot,"\nReadings = ",F_acc,"\nRejects  = ",F_rej,"\nAverage  = ",F_tot / F_acc);
+if rejmax.count > 0 then
+   write(fout,"Maximum run of bad data was ",rejmax.count," readings from ",rejmax.fromdate," to ",rejmax.todate)
+else
+   write(fout,"No bad runs of data");
+end
+#--------------------------------------------------------- 726 text-processing-2
+procedure main(A)
+    dups := set();
+    goodRecords := 0;
+    lastDate := badFile := &null;
+    f := A[1] | "readings.txt";
+    fin := open(f) | stop("Cannot open file '",f,"'");
+
+    while (fields := 0, badReading := &null, line := read(fin)) do {
+        line ? {
+            ldate := tab(many(&digits ++ '-')) | (badFile := "yes", next);
+            if \lastDate == ldate then insert(dups, ldate);
+            lastDate := ldate;
+            while tab(many(' \t')) do {
+                (value := real(tab(many(&digits++'-.'))),
+                 tab(many(' \t')),
+                 flag := integer(tab(many(&digits++'-'))),
+                 fields +:= 1) | (badFile := "yes");
+                if flag < 1 then badReading := "yes"
+                }
+            };
+        if fields = 24 then goodRecords +:= (/badReading, 1)
+        else badFile := "yes"
+        };
+
+    if (\badFile) then write(f," has field format issues.");
+    write("There are ",goodRecords," records with all good readings.");
+    if *dups > 0 then {
+        write("The following dates have multiple records:");
+        every writes(" ",!sort(dups));
+        write()
+        };
+
+end
+#---------------------------------------------------------- 727 topological-sort
+record graph(nodes,arcs)
+global ex_name, in_name
+
+procedure main()
+   show(tsort(getgraph()));
+end
+
+procedure tsort(g)
+   t := "";
+   while (n := g.nodes -- pnodes(g)) ~== "" do {
+      t ||:= "("||n||")";
+      g := delete(g,n)
+      };
+   if g.nodes == '' then return t;
+   write("graph contains the cycle:");
+   write("\t",genpath(fn := !g.nodes,fn,g));
+end
+
+## pnodes(g) -- return the predecessor nodes of g
+#     (those that have an arc from them)
+procedure pnodes(g)
+   static labels, fromnodes;
+   initial {
+           labels := &ucase;
+           fromnodes := 'ACEGIKMOQSUWY'
+           };
+   return cset(select(g.arcs,labels, fromnodes));
+end
+
+## select(s,image,object) - efficient node selection
+procedure select(s,image,object)
+   slen := *s;
+   ilen := *image;
+   return if slen <= ilen then map(object[1+:slen/2],image[1+:slen],s)
+          else map(object,image,s[1+:ilen]) || select(s[1+ilen:0],image,object);
+end
+
+## delete(g,x) -- deletes all nodes in x from graph g
+#     note that arcs must be deleted as well
+procedure delete(g,x)
+   t := "";
+   g.arcs ? while arc := move(2) do if not upto(x,arc) then t ||:= arc;
+   return graph(g.nodes--x,t);
+end
+
+
+## getgraph() -- read and construct a graph
+#      graph is described via sets of arcs, as in:
+#
+#           from to1 to2 to3
+#
+# external names are converted to single character names for efficiency
+# self-referential arcs are ignored
+procedure getgraph()
+   static labels;
+   initial labels := &cset;
+   ex_name := table();
+   in_name := table();
+   count := 0;
+   arcstr := "";
+   nodes := '';
+   every line := !&input do {
+       nextWord := create genWords(line);
+       if nfrom := @nextWord then {
+           /in_name[nfrom] := &cset[count +:= 1];
+           /ex_name[in_name[nfrom]] := nfrom;
+           nodes ++:= in_name[nfrom];
+           while nto := @nextWord do {
+               if nfrom ~== nto then {
+                   /in_name[nto] := &cset[count +:= 1];
+                   /ex_name[in_name[nto]] := nto;
+                   nodes ++:= in_name[nto];
+                   arcstr ||:= in_name[nfrom] || in_name[nto]
+                   }
+               }
+           }
+       };
+   return graph(nodes,arcstr);
+end
+
+# generate all 'words' in string
+procedure genWords(s)
+    static wchars;
+    initial wchars := &cset -- ' \t';
+    s ?  while tab(upto(wchars))\1 do suspend tab(many(wchars))\1;
+end
+
+## show(t) - return the external names (in order) for the nodes in t
+#  Each output line contains names that are independent of each other
+procedure show(t)
+   line := "";
+   every n := !t do
+      case n of {
+         "(" : line ||:= "\n\t(";
+         ")" : line[-1] := ")";
+         default : line ||:= ex_name[n] || " "
+      };
+   write(line);
+end
+
+## genpath(f,t,g) -- generate paths from f to t in g
+procedure genpath(f,t,g, seen)
+   /seen := '';
+   seen ++:= f;
+   sn := nnodes(f,g);
+   if t ** sn == t then return ex_name[f] || " -> " || ex_name[t];
+   suspend ex_name[f] || " -> " || genpath(!(sn --seen),t,g,seen);
+end
+
+## nnodes(f,g) -- compute all nodes that could follow f in g
+procedure nnodes(f,g)
+   t := '';
+   g.arcs ? while arc := move(2) do if arc[1] == f then t ++:= arc[2];
+   return t;
+end
+#----------------------------------------------------------- 728 towers-of-hanoi
+procedure main(arglist)
+hanoi(arglist[1]) | stop("Usage: hanoi n\n\rWhere n is the number of disks to move.");
+end
+
+#procedure hanoi(n:integer, needle1:1, needle2:2)   # unicon shorthand for icon code 1,2,3 below
+
+procedure hanoi(n, needle1, needle2)   #: solve towers of hanoi by moving  n disks from needle 1 to needle2 via other
+local other;
+
+n := integer(0 < n) | runerr(n,101);       # 1 ensure integer (this also ensures it's positive too)
+/needle1 := 1;                             # 2 default
+/needle2 := 2;                             # 3 default
+
+if n = 1 then
+   write("Move disk from ", needle1, " to ", needle2)
+else {
+   other := 6 - needle1 - needle2;         # clever but somewhat un-iconish way to find other
+   hanoi(n-1, needle1, other);
+   write("Move disk from ", needle1, " to ", needle2);
+   hanoi(n-1, other, needle2)
+};
+return;
+end
+#----------------------------------------------------------------- 729 word-wrap
+procedure main(A)
+    ll := integer(A[1]) | 72;
+    wordWrap(&input, ll);
+end
+
+procedure wordWrap(f, ll)
+    every (sep := "", s := "", w := words(f)) do
+       if w == "\n" then write(1(.s, s := sep := ""),"\n")
+       else if (*s + *w) >= ll then write(1(.s, s := w, sep := " "))
+                               else (s ||:= .sep||("\n" ~== w), sep := " ");
+    if *s > 0 then write(s);
+end
+
+procedure words(f)
+    static wc;
+    initial wc := &cset -- ' \t';   # Loose definition of a 'word'...
+    while l := !f do {
+        l ? while tab(upto(wc)) do suspend tab(many(wc))\1;
+        if *trim(l) = 0 then suspend "\n"   # Paragraph boundary
+        };
+end
+#--------------------------------------------------------- 730 write-entire-file
+procedure main(A)
+   write(open(\A[1]|"afile","w"),"a string");
+end
+#----------------------------------------- 731 write-float-arrays-to-a-text-file
+link printf
+
+procedure main()
+    every put(x := [], (1 to 3) | 1e11);
+    every put(y := [], sqrt(!x));
+    every fprintf(open("filename","w"),"%10.2e %10.4e\n", x[i := 1 to *x], y[i]);
+end
+#----------------------------------------------------------- 732 identity-matrix
+link matrix
+procedure main(argv)
+    if not (integer(argv[1]) > 0) then stop("Argument must be a positive integer.");
+    matrix1 := identity_matrix(argv[1], argv[1]);
+    write_matrix(&output,matrix1);
+end
