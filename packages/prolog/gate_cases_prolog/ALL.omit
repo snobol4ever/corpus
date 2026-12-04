@@ -19,18 +19,13 @@ test_gate_pl_a_library_reaching_with_output_to_pulls_its_stream_sink_road__w: or
 test_gate_pl_a_loaded_clause_creates_its_dynamic_predicate_and_a_dot_P_file_loads_as_named__ld: helper -- LOADED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_a_local_definition_overrides_the_weak_import_of_a_module_file_as_swipl__u: helper -- LOADED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_a_module_qualified_assert_or_retract_of_a_loaded_modules_dynamic_predicate_reaches_the_modules_own_clauses_as_swipl__m1: helper -- LOADED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
-test_gate_pl_a_pipe_stream_has_a_position_as_swipl_and_phrase_from_file_reads_standard_input_through_it__rev: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_a_run_time_clause_calling_a_predicate_created_by_assert_sees_every_clause__two: helper -- LOADED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_an_asserted_atom_survives_a_collection__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_atom_name_survives_a_collect_mid_operation__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_backslash_c_layout_escape_agrees_with_the_oracle__bad: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_backtrackable_global_and_setarg_assignments_restore_as_swipl_and_keep_no_trail_in_a_deterministic_loop__exact: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_bom_is_written_detected_and_reported__bom: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_consult_loads_the_named_file__bracket: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_consult_loads_the_named_file__conj: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_consult_loads_the_named_file__direct: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_consult_loads_the_named_file__t_foo: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_consult_loads_the_named_file__twice: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_consult_loads_the_named_file__t_foo: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_pl_consult_loads_the_named_file__varfile: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_det_declarations_and_the_dollar_guard_report_their_culprit_as_swipl__g: helper -- the runner of test_gate_pl_det_declarations_and_the_dollar_guard_report_their_culprit_as_swipl__v2: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_gnu_dialect_value_builtins_answer_as_gnu_prolog__src: helper -- OPENED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
@@ -40,21 +35,18 @@ test_gate_pl_gnu_fd_spelling_answers_as_gprolog__fd: oracle produced EMPTY outpu
 test_gate_pl_gnu_fd_spelling_answers_as_gprolog__ops: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_gnu_read_token_read_atom_read_integer_and_read_number_answer_as_gprolog__g: oracle timed out -- non-terminating or too slow for the grading timeout
 test_gate_pl_gnu_term_streams_aliases_and_mirrors_answer_as_gprolog__g: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__inc_a: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__inc_a: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__inc_b: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__main: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__once: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_include_splices_in_place_and_ensure_loaded_loads_once__once: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_pl_integer_division_floors_and_int64_overflow_promotes__wrap: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_library_main_argv_options_and_a_module_qualified_current_predicate_answer_as_swipl__g: helper -- the runner of test_gate_pl_library_main_argv_options_and_a_module_qualified_current_predicate_answer_as_swipl__w: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_meta_call_reaches_control_constructs__user: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_multifile_initialization_runs_every_file__quiet: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_prelude_libs_cost__data: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_raising_directive_does_not_abort_the_load__initraise: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_readutil_and_the_file_name_builtins_answer_as_swipl__terms: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_set_stream_position_round_trips_and_refuses__terms: helper -- OPENED_BY of the entry it names (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_slash_on_two_integers_is_a_float_in_xsb_and_gnu_and_an_exact_integer_in_swi__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_source_path_switch__h: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_source_path_switch__m: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_source_path_switch__h: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_pl_source_path_switch__p: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__g: helper -- the runner of test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w1, test_gate_pl_ssu_rules_in_a_module_or_unit_and_their_no_match_error_answer_as_swipl__w2: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
 test_gate_pl_swi_a_clause_asserted_from_a_runtime_term_inside_a_plunit_unit_lands_in_the_unit_predicate_answers_as_swipl__wrap: helper -- the runner of test_gate_pl_swi_a_clause_asserted_from_a_runtime_term_inside_a_plunit_unit_lands_in_the_unit_predicate_answers_as_swipl__u: its text is appended to the unit, which is the entry graded (CONTAINERS.tsv; not an empty-output case)
@@ -70,13 +62,11 @@ test_gate_pl_swi_shim_runs_a_forall_test_per_instance__wrap: helper -- the runne
 test_gate_pl_swi_stream_errors_eof_action_alias_and_stream_pair_answer_as_swipl__w: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 test_gate_pl_the_integer_flags_answer_from_the_dialects_row_xsb_and_gnu_bounded_swi_unbounded__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_the_prelude_sees_every_clause_of_the_program__inc: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__m: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__main: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_use_module_of_a_slash_term_file_loads_the_module_as_swipl__m: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_pl_wall_us_arity1__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_writeq_brackets_a_declaration_atom_as_swipl_in_the_iso_default_and_as_gprolog_in_the_gnu_dialect__gnu: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_pl_xsb_builtins_term_size_number_digits_is_acyclic_do_all_answer_as_xsb__w: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plain: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plainfacts: oracle produced EMPTY output -- refusing to mint a vacuous ref
+test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plainfacts: helper, not a program: a file a program loads, includes or opens, named in CONTAINERS.tsv (util_container_or_library.py); no ref is cut for it
 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_cr: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_xsb_refs_are_cut_from_xsb_and_graded_ignoring_white_space__ft_tests_t_norun: oracle produced EMPTY output -- refusing to mint a vacuous ref
