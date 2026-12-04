@@ -1,0 +1,33 @@
+ERROR: /tmp/s4e/developer_10/mine_z5_2pjsb/f/lambda.pl:43:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: /tmp/s4e/developer_10/mine_z5_2pjsb/f/lambda.pl:43:
+Warning:    Goal (directive) failed: lambda:use_module(library(iso_ext))
+Termination dump:
+predicate lambda:'$exported_op'/3 static 1
+predicate lambda:+\/2 static 1
+predicate lambda:+\/3 static 1
+predicate lambda:+\/4 static 1
+predicate lambda:+\/5 static 1
+predicate lambda:+\/6 static 1
+predicate lambda:+\/7 static 1
+predicate lambda:+\/8 static 1
+predicate lambda:+\/9 static 1
+predicate lambda:\/1 static 1
+predicate lambda:\/2 static 1
+predicate lambda:\/3 static 1
+predicate lambda:\/4 static 1
+predicate lambda:\/5 static 1
+predicate lambda:\/6 static 1
+predicate lambda:\/7 static 1
+predicate lambda:\/8 static 1
+predicate lambda:^/3 static 1
+predicate lambda:^/4 static 1
+predicate lambda:^/5 static 1
+predicate lambda:^/6 static 1
+predicate lambda:^/7 static 1
+predicate lambda:^/8 static 1
+predicate lambda:^/9 static 1
+predicate lambda:^/10 static 1
+predicate lambda:no_hat_call/1 static 1
+predicate user:trealla_more_drive/0 static 1
+op(201,xfx,+\)
