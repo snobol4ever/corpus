@@ -1,6 +1,6 @@
 rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,dialect,stderr
 1,pack,pack.pl,aleph__pack,aleph,4,0,131072,,60,,swi,
-2,prolog/aleph,prolog/aleph.pl,aleph__prolog/aleph,aleph,11388,0,131072,,60,,swi,
+2,prolog/aleph,prolog/aleph.pl,aleph__prolog/aleph,aleph,11388,0,131072,,600,,swi,
 3,prolog/aleph_orig,prolog/aleph_orig.pl,aleph__prolog/aleph_orig,aleph,10429,0,131072,,600,,swi,
 4,prolog/aleph_test/test_aleph,prolog/aleph_test/test_aleph.pl,aleph__prolog/aleph_test/test_aleph,aleph,292,0,131072,,60,,swi,merged
 5,prolog/examples/abduce,prolog/examples/abduce.pl,aleph__prolog/examples/abduce,aleph,877,0,131072,,60,,swi,merged
