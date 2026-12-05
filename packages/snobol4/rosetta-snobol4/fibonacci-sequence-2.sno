@@ -2,3 +2,4 @@
 trfib   trfib = EQ(n,0) a :S(RETURN)
         trfib = trfib(n - 1, a + b, a) :(RETURN)
 trfib_end
+END

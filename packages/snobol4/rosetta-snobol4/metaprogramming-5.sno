@@ -6,3 +6,4 @@
          ADDVALUE = CALL_SOME_EXPENSIVE_OPERATION()        :(XADD.END)
 XADD     XADD = X + ADDVALUE                               :(RETURN)
 XADD.END
+END

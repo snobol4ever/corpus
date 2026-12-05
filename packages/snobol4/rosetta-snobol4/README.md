@@ -39,3 +39,7 @@ The programs were written for a SNOBOL4 that folds case; `sbl -bf` does not, and
 | `short-circuit-evaluation` | `nl OUTPUT = :(return)` is written `:(RETURN)` |
 
 `short-circuit-evaluation` still prints its table on one line, and that is its answer: no other fault is cured. `ALL.csv` has the seven rows read again with their ranks as they were, and `PARTITION.tsv` is built again (`util_suite_partition.py build`, no suite key).
+
+## END lines written (2026-12-05)
+
+Thirty programs had no END line, and `sbl -bf` refuses such a program with `No END statement found in source file(s).`, rc 1. SCRIP needs no END line (Lon 2026-12-05: "The end of the file is the end of the program, or the label END."), so each program has one END line appended in this folder and its answer cut again from `sbl -bf`, twice alike: factorial-1, factorial-2, factorial-3, fibonacci-sequence-2, -3, -4, generic-swap, hello-world-line-printer-1, -2, memory-allocation-1 to -8, metaprogramming-1, -2, -5, -6, primality-by-trial-division-1, program-termination, regular-expressions-1, -2, -3, shell-one-liner-1, sorting-algorithms-gnome-sort-1, substring-top-and-tail, variables. Twenty-one are silent and are graded by their exit status, 0; the seven of memory-allocation-5, -6, metaprogramming-1, -2, -5 and regular-expressions-1, -2 answer a compile error, which is their answer. Their `ALL.rc` lines are out, `ALL.csv` takes n_lines and want_rc, and `PARTITION.tsv` is built again at its own params (designer_03's list, ruled by officer_02).

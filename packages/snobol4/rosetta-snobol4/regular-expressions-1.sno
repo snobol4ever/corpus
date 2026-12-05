@@ -1,1 +1,2 @@
 label   subject  pattern  =  object          :(goto)
+END

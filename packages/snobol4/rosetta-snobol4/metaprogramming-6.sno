@@ -3,3 +3,4 @@ XADD.INIT ADDVALUE = CALL_SOME_EXPENSIVE_OPERATION()
           DEFINE('XADD(X)','XADD')
 XADD      XADD = X + ADDVALUE                              :(RETURN)
 XADD.END
+END

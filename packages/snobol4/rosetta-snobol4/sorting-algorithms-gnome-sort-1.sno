@@ -61,3 +61,4 @@ VECTOR        IDENT(v)                                    :S(FRETURN)
               PROTOTYPE(v) ','                            :S(FRETURN)F(RETURN)
 ****************************************
 GNOME.END
+END
