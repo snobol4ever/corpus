@@ -32,3 +32,7 @@ and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. TH
 ## Re-cut 2026-11-16 01:xx CST (the grader)
 
 Entries added: `practice/acronym/test`, `practice/hello-world/test`, `practice/isogram/test`, `practice/leap/test`, `practice/pangram/test`, `practice/raindrops/test`. Each ends with SPITBOL's error and had read DIFFERS-BETWEEN-RUNS only because SPITBOL prints its three throughput lines (`stmt / microsec`, `millisec`, `second`) when a run takes 1 ms or more; those lines are its clock and are not graded (harness 71a90580f, skill snobol4 7). Every landed answer is byte-identical.
+
+## The library files are containers (2026-12-05)
+
+Each exercise's `lib/` holds five files with no END line (cmprep, inhale, listtests, nextword, whereami), spliced by `-INCLUDE` into their `_driver` programs, which are the entries that grade them. An END written in one would end its includer, so none is written (Lon 2026-12-05: "Make sure you write END lines in all those programs that could be useful to run."). The 30 files are INCLUDED_BY lines of `CONTAINERS.tsv` (`util_container_or_library.py verify` re-derives each), and their 30 entries, answers and `ALL.rc` lines are out; `ALL.csv` is renumbered and `PARTITION.tsv` built again at its own params (designer_03's second END list, ruled by officer_02).
