@@ -37,3 +37,7 @@ and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. TH
 5 program(s) of this package read standard input and none ships with it; each is fed `NAME.in`, beside its path in this folder, and every answer is still the oracle's (`sbl -bf`).
 THE PROGRAM'S OWN DATA (the lines after its END, which `sbl -r` reads as input and the oracle's `-bf` run does not): `sudoku.sno`.
 OURS, written by the grader to exercise the program as its code reads (a few lines of text, numbers, a name, moves of a game, statements to run): `fcounts.sno`, `test2.sno`, `test4.sno`, `url2.sno`.
+
+## initialv is a container (2026-12-05)
+
+`initialv.sno` has no END line and is spliced by `-INCLUDE` into `initialv_driver.sno`, the entry that grades it; an END written in it would end its includer (Lon 2026-12-05: "Make sure you write END lines in all those programs that could be useful to run."). It is an INCLUDED_BY line of `CONTAINERS.tsv` (`util_container_or_library.py verify` re-derives it), its entry, empty answer and `ALL.rc` line are out (`ALL.rc` held only it and is removed), `ALL.csv` is renumbered and `PARTITION.tsv` built again at its own params (designer_03's second END list, ruled by officer_02).
