@@ -33,3 +33,7 @@ and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. TH
 
 4 program(s) of this package read standard input and none ships with it; each is fed `NAME.in`, beside its path in this folder, and every answer is still the oracle's (`sbl -bf`).
 OURS, written by the grader to exercise the program as its code reads (a few lines of text, numbers, a name, moves of a game, statements to run): `basic.sno`, `copier.sno`, `lettercount.sno`, `unevaluated.sno`.
+
+## END lines written (2026-12-05)
+
+Three one-statement programs of the unhosted checkout `/home/packages/snobol4/snobol4hs_examples/examples` had no END line, which `sbl -bf` refuses and SCRIP does not need (Lon 2026-12-05: "The end of the file is the end of the program, or the label END."): `adding.sno`, `array.sno` and `keyword.sno` each have one END line appended in place. Answers cut again from `sbl -bf` twice alike: adding prints 15, keyword prints 1, array ends in ERROR 066 at its first line, which is its answer (the package's `*` masks take the counters of the fatal block), all rc 0. Each `_driver` includes its program, whose END now ends the run, so the three driver dumps are cut again too. `ALL.rc`, which held only the three, is removed; `ALL.csv` takes n_lines and want_rc and `PARTITION.tsv` is built again at its own params (designer_03's second END list, ruled by officer_02).
