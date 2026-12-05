@@ -12,7 +12,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 11,fizzbuzz,fizzbuzz.sno,mdhender_sil__fizzbuzz,mdhender_sil,15,0,131072,4096,60,,
 12,hanoi,hanoi.sno,mdhender_sil__hanoi,mdhender_sil,15,0,131072,4096,60,,
 13,hello,hello.sno,mdhender_sil__hello,mdhender_sil,8,0,131072,4096,60,,
-14,noend,noend.sno,mdhender_sil__noend,mdhender_sil,14,1,131072,4096,60,,
+14,noend,noend.sno,mdhender_sil__noend,mdhender_sil,15,0,131072,4096,60,,
 15,noend_driver,noend_driver.sno,mdhender_sil__noend_driver,mdhender_sil,4,0,131072,4096,60,,1
 16,overflow,overflow.sno,mdhender_sil__overflow,mdhender_sil,12,0,131072,4096,60,,
 17,reverse,reverse.sno,mdhender_sil__reverse,mdhender_sil,18,0,131072,4096,60,,

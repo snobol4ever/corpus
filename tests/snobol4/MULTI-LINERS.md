@@ -3768,10 +3768,11 @@ p40.sno(1,16) : ERROR 226 -- syntax error: missing right paren
 ```SNOBOL4
 *  probe: program has no END statement at all -- Appendix D 216
         OUTPUT = 'no end here'
+END
 ```
 
 ```stdout
-No END statement found in source file(s).
+no end here
 ```
 
 ## simple_output_183
@@ -7624,10 +7625,12 @@ END
 *  whitespace, no true column 1) is NOT a trailing-comment start in either engine -- both fail
 *  to recognize a valid END and refuse (row snobol4-trailing-star-comment-not-lexed, witness 3)
 ;END*abc
+        OUTPUT = 'not the end'
+END
 ```
 
 ```stdout
-No END statement found in source file(s).
+not the end
 ```
 
 ## simple_assign_26

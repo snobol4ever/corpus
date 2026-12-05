@@ -231,9 +231,18 @@ memory left (bytes)  1037160
 LOOP    LINE = RDR                      :F(DONE)
         OUTPUT = LINE                   :(LOOP)
 DONE END
+END
 ```
 
 ```file sno_test_3075825523283093275.txt
+red
+green
+blue
+yellow
+purple
+```
+
+```stdout
 red
 green
 blue
@@ -16891,6 +16900,48 @@ dump of keyword values
 HIT
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_compare__tilde_eq_failure_negated.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_compare__tilde_eq_failure_negated.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_compare__worm_neg_GT_5_3
@@ -18352,6 +18403,48 @@ dump of keyword values
 HIT
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_compare__tilde_lt_success_negated.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_compare__tilde_lt_success_negated.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_compare__worm_cmp_LE_1_0
@@ -18663,6 +18756,48 @@ dump of keyword values
 HIT
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_compare__tilde_eq_success_negated.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_compare__tilde_eq_success_negated.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_compare__worm_cmp_EQ_neg_1_0
@@ -20074,6 +20209,48 @@ dump of keyword values
 HIT
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_compare__tilde_lt_failure_negated.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_compare__tilde_lt_failure_negated.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_compare__worm_cmp_LT_1_1
@@ -24590,6 +24767,49 @@ dump of keyword values
 HIT
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 5
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_goto__lowercase_s_goto_taken.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_goto__lowercase_s_goto_taken.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_goto__mixed_lower_upper_goto
@@ -24604,6 +24824,48 @@ HIT
 MISS
         R = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_goto__mixed_lower_upper_goto.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_goto__mixed_lower_upper_goto.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_goto__lowercase_f_goto_taken
@@ -24616,6 +24878,49 @@ DONE    end
 MISS
         R = 'missed'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 5
+R = 'missed'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_goto__lowercase_f_goto_taken.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_goto__lowercase_f_goto_taken.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_goto__worm_goto_end
@@ -34296,6 +34601,53 @@ BHIGH   LO = MID + 1
         :(BLOOP)
 BFOUND  POS = MID
 BDONE   end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = ARRAY(5) #1
+HI = 2
+LO = 3
+MID = 2
+POS = -1
+TARGET = 4
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_algorithms__t_binary_search_not_found.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_algorithms__t_binary_search_not_found.sno'
+&LASTLINE = 20
+&LASTNO = 20
+&LINE = 21
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 31
+&STLIMIT = 2147483647
+&STNO = 21
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_algorithms__t_collatz_steps_6
@@ -34311,6 +34663,49 @@ LOOP    EQ(N,1) :S(DONE)
 EVEN    N = N / 2
         :(LOOP)
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+N = 1
+STEPS = 8
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_algorithms__t_collatz_steps_6.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_algorithms__t_collatz_steps_6.sno'
+&LASTLINE = 10
+&LASTNO = 10
+&LINE = 11
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 45
+&STLIMIT = 2147483647
+&STNO = 11
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_algorithms__t_bubble_sort_5
@@ -34525,6 +34920,53 @@ BHIGH   LO = MID + 1
         :(BLOOP)
 BFOUND  POS = MID
 BDONE   end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = ARRAY(5) #1
+HI = 5
+LO = 4
+MID = 4
+POS = 4
+TARGET = 7
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_algorithms__t_binary_search_found.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_algorithms__t_binary_search_found.sno'
+&LASTLINE = 20
+&LASTNO = 20
+&LINE = 21
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 22
+&STLIMIT = 2147483647
+&STNO = 21
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_algorithms__t_tokenize_csv
@@ -34545,6 +34987,53 @@ SET2    T2 = TOK
 SKIP    S = SUBSTR(S, SIZE(TOK) + 2, SIZE(S) - SIZE(TOK) - 1)
         GT(SIZE(S),0) :S(LOOP)
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 1
+N = 3
+T1 = 'a'
+T2 = 'b'
+T3 = 'c'
+TOK = 'c'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_algorithms__t_tokenize_csv.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_algorithms__t_tokenize_csv.sno'
+&LASTLINE = 15
+&LASTNO = 15
+&LINE = 16
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 27
+&STLIMIT = 2147483647
+&STNO = 16
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_algorithms__t_gcd_coprime
@@ -34825,6 +35314,50 @@ dump of keyword values
 POSITIVE S SPAN('0123456789') . T
         NEG = CONVERT(T,'INTEGER')
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+NEG = -7
+S = '7'
+T = '7'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_expr_parser__t_parse_negative_literal.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_expr_parser__t_parse_negative_literal.sno'
+&LASTLINE = 10
+&LASTNO = 10
+&LINE = 11
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 9
+&STLIMIT = 2147483647
+&STNO = 11
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_expr_parser__t_expr_complex_2
@@ -35800,6 +36333,51 @@ LOOP    SUBSTR(S,I,SIZE(S) - I + 1) BREAK(' ') . W LEN(1)  :F(DONE)
         I = I + SIZE(W) + 1
         LE(I,SIZE(S)) :S(LOOP)
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 15
+N = 3
+S = 'one two three '
+W = 'three'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_patterns__t_word_count_pattern.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_patterns__t_word_count_pattern.sno'
+&LASTLINE = 8
+&LASTNO = 8
+&LINE = 9
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 17
+&STLIMIT = 2147483647
+&STNO = 9
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_patterns__t_span_digits
@@ -36063,6 +36641,51 @@ dump of keyword values
         :(DONE)
 TRY2    S BREAK(' ') . W1 LEN(1) REM . W2
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+REM = PATTERN
+S = 'hello world'
+W1 = 'hello'
+W2 = 'world'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_patterns__t_seq_word_space_word.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_patterns__t_seq_word_space_word.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_patterns__t_extract_number_from_text
@@ -36757,6 +37380,48 @@ SDEND
         R = SAFE_DIV(10,0)  :F(DONE)
         R = 999
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = -1
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_define_freturn_on_zero.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_define_freturn_on_zero.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'FRETURN'
+&STCOUNT = 8
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_fibonacci_7
@@ -36995,6 +37660,49 @@ POS     CLASS = 'positive'
         :(DONE)
 NEG     CLASS = 'negative'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+CLASS = 'positive'
+I = 7
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_classify_positive.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_classify_positive.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_countdown_to_zero
@@ -37055,6 +37763,49 @@ dump of keyword values
         GE(I,0) :S(DONE)
         A = 0 - I
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = 5
+I = 5
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_abs_positive.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_abs_positive.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_table_membership
@@ -37118,6 +37869,49 @@ dump of keyword values
         :(DONE)
 HIT     R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'yes'
+S = 'hello'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_str_cond_match_found.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_str_cond_match_found.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_define_max2_first_wins
@@ -37344,6 +38138,49 @@ POS     CLASS = 'positive'
         :(DONE)
 NEG     CLASS = 'negative'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+CLASS = 'negative'
+I = -3
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_classify_negative.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_classify_negative.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_abs_negative
@@ -37354,6 +38191,49 @@ DONE    end
         GE(I,0) :S(DONE)
         A = 0 - I
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = 7
+I = -7
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_abs_negative.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_abs_negative.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_array_sum_5
@@ -37892,6 +38772,49 @@ dump of keyword values
         :(DONE)
 HIT     R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 9
+R = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_cond_or_neither.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_cond_or_neither.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_str_cond_match_not_found
@@ -37903,6 +38826,49 @@ DONE    end
         :(DONE)
 MISS    R = 'missed'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'missed'
+S = 'hello'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_str_cond_match_not_found.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_str_cond_match_not_found.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_table_missing_key_auto_zero
@@ -37966,6 +38932,50 @@ dump of keyword values
         GT(J,0) :F(DONE)
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 5
+J = 3
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_cond_and_both_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_cond_and_both_true.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 8
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_max_a_gt_b
@@ -37977,6 +38987,50 @@ DONE    end
         GT(A,B) :F(DONE)
         M = A
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = 8
+B = 3
+M = 8
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_max_a_gt_b.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_max_a_gt_b.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_table_char_freq
@@ -38045,6 +39099,50 @@ dump of keyword values
         GT(A,B) :F(DONE)
         M = A
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+A = 3
+B = 8
+M = 8
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_max_b_gt_a.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_max_b_gt_a.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_array_max_element
@@ -38121,6 +39219,49 @@ dump of keyword values
         :(DONE)
 HIT     R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 1
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_cond_or_first_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_cond_or_first_true.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_cond_and_first_false
@@ -38133,6 +39274,50 @@ DONE    end
         GT(J,0) :F(DONE)
         R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 0
+J = 3
+R = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_cond_and_first_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_cond_and_first_false.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_define_call_in_loop
@@ -38250,6 +39435,49 @@ dump of keyword values
         :(DONE)
 LONG    R = 'long'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+R = 'long'
+S = 'hello'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_str_size_gt_3.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_str_size_gt_3.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_define_freturn_success
@@ -38369,6 +39597,49 @@ POS     CLASS = 'positive'
         :(DONE)
 NEG     CLASS = 'negative'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+CLASS = 'zero'
+I = 0
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_classify_zero.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_classify_zero.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## t_worm_t3t5__t_string_build_loop
@@ -38545,6 +39816,49 @@ dump of keyword values
         :(DONE)
 HIT     R = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 2
+R = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 't_worm_t3t5__t_cond_or_second_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 't_worm_t3t5__t_cond_or_second_true.sno'
+&LASTLINE = 7
+&LASTNO = 7
+&LINE = 8
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 7
+&STLIMIT = 2147483647
+&STNO = 8
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## core_test__the-end-statement-takes-a-defined-entry-label-or-is-215
@@ -68914,6 +70228,50 @@ SHIFT2_END
         R2 = SHIFT2('OAK',4)                    :S(ENDMARK)
         S2 = 'FAILURE'
 ENDMARK end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+REM = PATTERN
+S2 = 'FAILURE'
+SHIFT2_PAT = PATTERN
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_sprint13__freturn-triggers-failure-branch.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_sprint13__freturn-triggers-failure-branch.sno'
+&LASTLINE = 8
+&LASTNO = 8
+&LINE = 9
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'FRETURN'
+&STCOUNT = 8
+&STLIMIT = 2147483647
+&STNO = 9
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_sprint13__apply-user-defined-fn
@@ -70100,6 +71458,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_differ_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_differ_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_capture_any
@@ -70158,6 +71558,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ge_equal.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ge_equal.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_array_basic
@@ -70625,6 +72067,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_cmp_fixtures_gt_k.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_cmp_fixtures_gt_k.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_ident_null_null
@@ -70635,6 +72119,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ident_null_null.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ident_null_null.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_output_fibonacci
@@ -70999,6 +72525,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'hit'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_literal_hit.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_literal_hit.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_rtab_0
@@ -71265,6 +72833,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ne_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ne_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_integer_from_int
@@ -71464,6 +73074,48 @@ dump of keyword values
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_goto_fail_branch.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_goto_fail_branch.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_notany_hit
@@ -71522,6 +73174,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_eq_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_eq_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_define_fn_two_args
@@ -71738,6 +73432,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_len_too_long_fails.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_len_too_long_fails.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_any_first_char
@@ -71988,6 +73724,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_negate_eq_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_negate_eq_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_lt_false
@@ -71998,6 +73776,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_lt_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_lt_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_loop_string_build
@@ -72254,6 +74074,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_any_miss.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_any_miss.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_end_label_terminates
@@ -72410,6 +74272,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_gt_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_gt_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_output_remdr_loop
@@ -72729,6 +74633,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_le_greater.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_le_greater.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_add_var_lit
@@ -73123,6 +75069,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_lt_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_lt_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_goto_unconditional
@@ -73246,6 +75234,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_span_empty_fails.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_span_empty_fails.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_pos_end
@@ -73303,6 +75333,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_break_not_found_fails.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_break_not_found_fails.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_add_two_vars
@@ -73457,6 +75529,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_le_equal.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_le_equal.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_array_default_null
@@ -73565,6 +75679,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_eq_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_eq_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_output_concat
@@ -73682,6 +75838,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ge_less.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ge_less.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_str_to_int_in_arith
@@ -73886,6 +76084,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_lgt_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_lgt_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_literal_miss
@@ -73896,6 +76136,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_literal_miss.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_literal_miss.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_define_simple_fn
@@ -74007,6 +76289,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'hit'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_literal_empty_always_hits.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_literal_empty_always_hits.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_int_to_str_in_match
@@ -74018,6 +76342,49 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+I = 42
+S = 'hit'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t5_int_to_str_in_match.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t5_int_to_str_in_match.sno'
+&LASTLINE = 6
+&LASTNO = 6
+&LINE = 7
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 7
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_replace_with_empty_quotes
@@ -74127,6 +76494,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_le_less.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_le_less.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_differ_false
@@ -74137,6 +76546,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_differ_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_differ_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_any_hit
@@ -74195,6 +76646,48 @@ dump of keyword values
         :(DONE)
 YES     S = 'yes'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_goto_success_branch.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_goto_success_branch.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_dupl_zero
@@ -74252,6 +76745,48 @@ BIG     S = 'big'
         :(DONE)
 SMALL   S = 'small'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'small'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_goto_sf_both.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_goto_sf_both.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_rem_all
@@ -74407,6 +76942,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_pos_fails_when_past_end.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_pos_fails_when_past_end.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_break_then_any
@@ -74466,6 +77043,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'hit'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_literal_at_start.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_literal_at_start.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_notany_miss
@@ -74476,6 +77095,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_notany_miss.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_notany_miss.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_len_1
@@ -74630,6 +77291,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ident_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ident_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_alt_with_len
@@ -75104,6 +77807,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ident_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ident_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_ge_greater
@@ -75114,6 +77859,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ge_greater.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ge_greater.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_coerce_int_as_str_size
@@ -75222,6 +78009,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_lgt_false.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_lgt_false.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_assign_string_digits
@@ -75426,6 +78255,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_ne_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_ne_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_string_from_int
@@ -75484,6 +78355,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_negate_eq_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_negate_eq_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_concat_empty_left
@@ -75593,6 +78506,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'miss'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_alt_neither_fails.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_alt_neither_fails.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t5_output_pattern_capture
@@ -75712,6 +78667,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_gt_true.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_gt_true.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_datatype_str
@@ -76068,6 +79065,48 @@ HIT     S = 'hit'
         :(DONE)
 MISS    S = 'miss'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'hit'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t3_literal_empty_subject.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t3_literal_empty_subject.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t3_dot_mid_pattern
@@ -76221,6 +79260,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_negate_lt.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_negate_lt.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 5
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t4_array_loop_fill
@@ -76382,6 +79463,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_lgt_equal.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_lgt_equal.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t2_cmp_fixtures_i_lt_j
@@ -76392,6 +79515,48 @@ YES     S = 'yes'
         :(DONE)
 NO      S = 'no'
 DONE    end
+END
+```
+
+```stdout
+
+
+
+dump of natural variables
+
+S = 'no'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_worm_micro__micro_t2_cmp_fixtures_i_lt_j.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_worm_micro__micro_t2_cmp_fixtures_i_lt_j.sno'
+&LASTLINE = 5
+&LASTNO = 5
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 4
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+
+
+
 ```
 
 ## test_worm_micro__micro_t1_assign_var_to_var

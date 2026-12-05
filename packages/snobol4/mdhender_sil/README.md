@@ -29,3 +29,7 @@ and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. TH
 ## Re-cut 2026-11-16 01:xx CST (the grader)
 
 Entries added: `charcode`, `stackover`. Each ends with SPITBOL's error and had read DIFFERS-BETWEEN-RUNS only because SPITBOL prints its three throughput lines (`stmt / microsec`, `millisec`, `second`) when a run takes 1 ms or more; those lines are its clock and are not graded (harness 71a90580f, skill snobol4 7). Every landed answer is byte-identical.
+
+## The checkout differs from its upstream (2026-12-05)
+
+`internal/programs/sno/noend.sno` gains one line, `END`, at its end, in place in the unhosted checkout under `/home/packages/snobol4/mdhender_sil` (Lon 2026-12-05 10:2x CST, in the grader's window, verbatim: "Make sure you write END lines in all those programs that could be useful to run." / "We do not expect and END in SCRIP."). SCRIP ends a program at the end of its text, and sbl -bf asks for the END line, so the line lets the oracle answer the program SCRIP runs. `noend.out` is cut again from sbl -bf, twice alike, rc 0 (`this never gets compiled`), and `noend_driver.out` with -D1, twice alike: the program now ends at the END of the file it includes, so its dump reads `&FILE = 'noend.sno'` and `&LINE = 15`. SCRIP 76613054e2 answers both byte for byte.

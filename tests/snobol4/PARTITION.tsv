@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=2401 features=40 ubiquitous=0() distinctive=40 core=22 clusters=158 chunks=24 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,79
+# shape: entries=2403 features=40 ubiquitous=0() distinctive=40 core=22 clusters=159 chunks=24 sizes=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,81
 entry	part	cluster	shells
 simple_assign_1	chunk:22	family:probe_conformance	
 simple_output_10	chunk:22	family:probe_conformance	
@@ -852,6 +852,7 @@ compile_diag__p35	chunk:15	family:compile_diag
 compile_diag__p36	chunk:15	family:compile_diag	
 compile_diag__p39	chunk:15	family:compile_diag	
 compile_diag__p40	chunk:15	family:compile_diag	
+probe_errpath__probe_loose_errpath_missing_end	chunk:24	family:probe_errpath	
 simple_output_183	chunk:23	family:jvm_j3_remdr_test	
 simple_output_255	chunk:21	family:ladder	
 simple_output_263	chunk:21	family:ladder	
@@ -875,7 +876,7 @@ end_lower__a_goto_to_end_reaches_a_line_spelled_END	chunk:23	family:end_lower
 end_lower__end_with_an_entry_label_starts_there	chunk:23	family:end_lower	
 gc_hb_deferexpr_a_substr	chunk:23	family:gc	
 scrip_test_polyglot_tri_main	chunk:24	family:scrip_test_snobol4_polyglot_tri_main	
-simple_assign_12	chunk:23	family:parser_assign_int	
+simple_assign_12	chunk:24	family:parser_assign_int	
 simple_assign_15	chunk:24	family:parser_assign_str	
 simple_assign_16	chunk:24	family:parser_assign_var	
 simple_assign_19	chunk:24	family:parser_concat_paren	
@@ -1072,6 +1073,7 @@ input_record_truncates_at_the_default_1024_1	chunk:17	feat:SIZE	SIZE
 keyword_17	chunk:03	feat:keyword_ref	keyword_ref
 keyword_37	chunk:03	feat:keyword_ref	keyword_ref
 keyword_42	chunk:03	feat:keyword_ref	keyword_ref
+probe_errpath__probe_loose_errpath_end_star_no_boundary	chunk:22	feat:deferred_eval	deferred_eval
 simple_assign_26	chunk:06	feat:goto_success	goto_success
 simple_assign_27	chunk:06	feat:goto_success	goto_success
 simple_assign_28	chunk:20	feat:goto_fail	goto_fail
@@ -2205,7 +2207,7 @@ fence_span_break_branch_2	chunk:18	feat:BREAK	BREAK FENCE POS RPOS SPAN alternat
 fence_span_pos_branch_1	chunk:06	feat:fence_guarded_fail	FENCE POS RPOS SPAN alternation fence_guarded_fail goto_fail indirect_ref
 arbno_fence_pos_replace_branch_1	chunk:05	feat:arbno_with_alt	ARBNO FENCE POS RPOS alternation arbno_with_alt deferred_eval goto_success
 benchmark_eval_fixed	chunk:10	feat:EVAL	DEFINE EVAL TRIM alternation arith deferred_eval goto_success keyword_ref
-fence_bal_arb_replace_1	chunk:22	feat:ABORT	ABORT ARB BAL DATATYPE FENCE REM SIZE keyword_ref
+fence_bal_arb_replace_1	chunk:23	feat:ABORT	ABORT ARB BAL DATATYPE FENCE REM SIZE keyword_ref
 user_function_code_eval_bal_replace_branch_1	chunk:21	feat:BAL	BAL BREAK CODE DEFINE POS SPAN cond_assign goto_success
 benchmark_string_concat	chunk:17	feat:TRIM	DEFINE SIZE TRIM alternation arith deferred_eval goto_success keyword_ref
 arb_span_pos_replace_branch_2	chunk:16	feat:ARB	ARB LEN POS RPOS SPAN alternation cond_assign goto_success
