@@ -753,3 +753,5 @@ Traceback:
    right(&null,6,&null) from line 64 in isize.icn
 #--------------------------------------------------------------- 46 progs/hebeng
 sorry, ./hebeng only runs under Macintosh ProIcon
+#---------------------------------------------------------------- 47 progs/snake
+pty 80x24 end
