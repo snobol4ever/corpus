@@ -53809,3 +53809,11 @@ File test_gate_icn_semicolon_law__f20.icn; Line 3 # ";": invalid declaration
 File test_gate_icn_semicolon_law__f23.icn; Line 4 # "2": missing right brace or semicolon
 #------------------------------------------ 398 test_gate_icn_semicolon_law__f24
 File test_gate_icn_semicolon_law__f24.icn; Line 5 # "}": invalid case clause
+#- 399 test_gate_icon_library_drivers_are_generated_and_answered_by_the_oracle__geo_driver
+record point record constructor point 2
+procedure dist procedure dist 2
+procedure va procedure va -1
+class Shape procedure Shape 1
+#- 400 test_gate_icon_library_drivers_are_generated_and_answered_by_the_oracle__pkf_driver
+procedure inpk procedure pk__inpk 1
+class PC procedure pk__PC 1
