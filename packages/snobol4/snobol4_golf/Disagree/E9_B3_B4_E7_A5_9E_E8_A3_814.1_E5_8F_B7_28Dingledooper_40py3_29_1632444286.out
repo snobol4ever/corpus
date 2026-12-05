@@ -1,8 +1,8 @@
 
 
 
-E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_28Dingledooper_40py3_29_1632444286.sno(1) : ERROR 022 -- undefined function calle
-d
+E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_28Dingledooper_40py3_29_1632444286.sno(1) : ERROR 171 -- null or unequally long 2
+nd, 3rd args to replace
 
 
 
@@ -14,6 +14,44 @@ in statement         1
 stmts executed       1
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  11488
-memory left (bytes)  1037080
+memory used (bytes)  11512
+memory left (bytes)  1037056
+
+
+
+
+dump of natural variables
+
+INPUT = 'yes'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = 'null or unequally long 2nd, 3rd args to replace'
+&ERRTYPE = 171
+&FILE = 'E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_28Dingledooper_40py3_29_1632444286.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = ''
+&LASTLINE = 0
+&LASTNO = 0
+&LINE = 1
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 1
+&STLIMIT = 2147483647
+&STNO = 1
+&TRACE = 0
+&TRIM = 1
+
+
 

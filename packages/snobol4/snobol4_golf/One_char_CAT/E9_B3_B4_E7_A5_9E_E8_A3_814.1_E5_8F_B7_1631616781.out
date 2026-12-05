@@ -1,18 +1,40 @@
+@
 
 
 
-E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631616781.sno(1) : ERROR 022 -- undefined function called
+dump of natural variables
+
+INPUT = '@'
+OUTPUT = '@'
 
 
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631616781.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631616781.sno'
+&LASTLINE = 1
+&LASTNO = 1
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 2
+&STLIMIT = 2147483647
+&STNO = 2
+&TRACE = 0
+&TRIM = 1
 
 
-
-in file              E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631616781.sno
-in line              1
-in statement         1
-stmts executed       1
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  11288
-memory left (bytes)  1037280
 

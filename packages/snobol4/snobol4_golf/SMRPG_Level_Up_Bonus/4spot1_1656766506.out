@@ -1,7 +1,7 @@
 
 
 
-4spot1_1656766506.sno(1) : ERROR 022 -- undefined function called
+4spot1_1656766506.sno(1) : ERROR 029 -- undefined operator referenced
 
 
 
@@ -13,6 +13,43 @@ in statement         1
 stmts executed       1
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  11784
-memory left (bytes)  1036784
+memory used (bytes)  11896
+memory left (bytes)  1036672
+
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = 'undefined operator referenced'
+&ERRTYPE = 29
+&FILE = '4spot1_1656766506.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = ''
+&LASTLINE = 0
+&LASTNO = 0
+&LINE = 1
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 1
+&STLIMIT = 2147483647
+&STNO = 1
+&TRACE = 0
+&TRIM = 1
+
+
 
