@@ -5,3 +5,5 @@ program that builds and traverses a binary tree, read in place (`ALL.source`), u
 SPITBOL ends it with error 022, a function the program calls by a name it never defines in that case; that error is its answer.
 
 The first SCRIP reading (mode 3, SCRIP 38179ce886): 0 of 1.
+
+The name `null` renamed `nullval` in place (Lon 2026-12-05 09:4x CST, in the grader's window, verbatim: "do rename null in traverse-tree.sno"): SCRIP reserves `null`, `NULL` and `epsilon` as constants (Lon 2026-09-29 and 2026-11-17), so the program stood excluded `SCRIP_EXTENSION_KEPT_BY_LON`. The checkout under `/home/packages/snobol4/sno_bintree` differs from upstream by that rename (`\bnull\b` to `nullval`, 13 lines, comments included) beside the upper-casing. MEASURED: `sbl -bf -d131072k -s4096k` answers the renamed program as it answered the original, line for line but its throughput counters, alike twice, ERROR 022 at line 90, so `traverse-tree.out` stands and the entry is graded.
