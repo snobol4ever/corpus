@@ -6177,10 +6177,12 @@ END
 Parse Error
 START
 
+        OUTPUT = 'compiled'
+END
 ```
 
 ```stdout
-No END statement found in source file(s).
+compiled
 ```
 
 ## ladder__rung29_output_to_file
@@ -7884,10 +7886,11 @@ world
 YES     OUTPUT = 'equal'   :S(DONE)
 NO      OUTPUT = 'not equal'
 DONE    END
+END
 ```
 
 ```stdout
-No END statement found in source file(s).
+not equal
 ```
 
 ## keyword_25
@@ -13651,10 +13654,17 @@ x is PATTERN
 LOOP    LINE = INPUT  :F(DONE)
         OUTPUT = LINE  :S(LOOP)
 DONE    END
+END
+```
+
+```stdin
+line one
+line two
 ```
 
 ```stdout
-No END statement found in source file(s).
+line one
+line two
 ```
 
 ## size_keyword_5
