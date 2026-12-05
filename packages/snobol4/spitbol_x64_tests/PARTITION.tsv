@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=38 features=33 ubiquitous=1(package) distinctive=32 core=16 clusters=17 chunks=1 sizes=22
+# shape: entries=39 features=33 ubiquitous=1(package) distinctive=32 core=16 clusters=18 chunks=1 sizes=23
 entry	part	cluster	shells
 arcput	core	core	TRIM alternation keyword_ref
 def	core	core	REPLACE TAB TRIM indirect_ref
@@ -40,3 +40,4 @@ cfreq	core	core	ARRAY DEFINE LEN TABLE arith cond_assign
 demos/align	core	core	BREAK REM SPAN TRIM cond_assign goto_fail goto_success keyword_ref
 demos/kwic2	core	core	BREAK DUPL LEN REM REPLACE SIZE SPAN TAB TABLE alternation arith capture_plus_defer cond_assign deferred_eval goto_fail goto_success keyword_ref
 float	chunk:01	family:float	
+demos/hi	chunk:01	dir:demos	

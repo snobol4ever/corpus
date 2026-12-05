@@ -40,3 +40,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 41,demos/kwic2,demos/kwic2.sbl,spitbol_x64_tests__demos/kwic2,spitbol_x64_tests,111,0,131072,4096,,,,0,0,0,0,0,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,0,1
 35,float,float.sbl,spitbol_x64_tests__float,spitbol_x64_tests,20,0,131072,4096,300,--stlimit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 36,module,module.sbl,spitbol_x64_tests__module,spitbol_x64_tests,3,0,131072,4096,300,--stlimit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+42,demos/hi,demos/hi.sbl,spitbol_x64_tests__demos/hi,spitbol_x64_tests,2,0,131072,4096,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
