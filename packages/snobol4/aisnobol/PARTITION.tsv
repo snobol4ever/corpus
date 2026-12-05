@@ -1,14 +1,13 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=10 features=40 ubiquitous=11(package BREAK REM DEFINE TRIM cond_assign deferred_eval alternation keyword_ref goto_fail goto_success) distinctive=29 core=9 clusters=1 chunks=1 sizes=1
+# shape: entries=9 features=38 ubiquitous=11(package BREAK REM DEFINE TRIM cond_assign deferred_eval alternation keyword_ref goto_fail goto_success) distinctive=27 core=9 clusters=0 chunks=0 sizes=
 entry	part	cluster	shells
 ATN	core	core	ARBNO ARRAY CODE CONVERT DATATYPE DUPL EVAL FENCE LEN NOTANY POS RPOS SIZE SPAN TAB TABLE arbno_with_alt fence_guarded_fail imm_assign indirect_ref
-BUILDLIB	chunk:01	feat:ANY	ANY capture_plus_defer
+BUILDLIB	core	core	ANY capture_plus_defer
 ENDING	core	core	ANY LEN POS REPLACE RPOS TABLE capture_plus_defer imm_assign
 HSORT	core	core	APPLY ARRAY
 KALAH	core	core	APPLY CODE CONVERT DUPL FENCE LEN POS REPLACE RPOS SIZE SPAN fence_guarded_fail imm_assign indirect_ref
 SIR	core	core	ANY APPLY OPSYN REPLACE RPOS capture_plus_defer indirect_ref
 TEST	core	core	APPLY EVAL
 WANG	core	core	BAL NOTANY indirect_ref
-SPITCORE	core	core	ANY APPLY ARBNO BAL CODE CONVERT DATATYPE DUPL EVAL FENCE LEN NOTANY OPSYN POS RPOS RTAB SIZE SPAN TABLE arbno_with_alt capture_plus_defer fence_guarded_fail imm_assign indirect_ref want_rc
 SPITCORE_driver	core	core	fixtures

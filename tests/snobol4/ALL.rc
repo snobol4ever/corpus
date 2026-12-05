@@ -3,8 +3,6 @@
 #
 # ⛔ DECLARED, NEVER INFERRED: classify() refuses to call a nonzero-rc run a PASS unless the
 # entry declares that exit code here, so an undeclared nonzero rc is a FAIL and not a silent pass.
-probe_errpath__probe_loose_errpath_end_star_no_boundary	1
-probe_errpath__probe_loose_errpath_missing_end	1
 test_feat_f18_error_handling	231
 test_probe_loose_errpath_bad_type_arith	231
 test_probe_loose_errpath_div_by_zero	231

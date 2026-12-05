@@ -7448,3 +7448,6 @@ END
 -NOEXECUTE
         OUTPUT = 'ran2'
 END
+*------------------------ 607 test_gate_probe_suite_grading_path__zzz_gate_suite
+ OUTPUT = "GATE_PROBE_A";* zzz_gate_e1
+END

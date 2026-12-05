@@ -4,3 +4,4 @@
 # measurement no longer re-derives refuses the inventory). Columns: name<TAB>KIND<TAB>measurement. KIND is one of INCLUDED_BY,
 # OPENED_BY (the measurement's first word is the file that splices or opens it), SCAFFOLDING, NO_DEFINITION, MULTI_PROGRAM.
 # A LIBRARY (callable code, no entry point) is NOT a container: it is UNGRADED NEEDS_DRIVER in UNGRADED.tsv (CEO-1269).
+SPITCORE.sno	INCLUDED_BY	SIR.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own (util_container_or_library.py, CEO-1272); an END written in it would end its includer (Lon 2026-12-05 10:2x CST, grader's window: "Make sure you write END lines in all those programs that could be useful to run.")
