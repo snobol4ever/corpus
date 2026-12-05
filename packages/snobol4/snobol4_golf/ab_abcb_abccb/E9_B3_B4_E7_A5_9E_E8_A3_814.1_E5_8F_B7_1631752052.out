@@ -1,18 +1,58 @@
 
 
 
-E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631752052.sno(2) : ERROR 022 -- undefined function called
+E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631752052.sno(3) : ERROR 029 -- undefined operator referenced
 
 
 
 
 
 in file              E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631752052.sno
-in line              2
-in statement         2
-stmts executed       2
+in line              3
+in statement         3
+stmts executed       3
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  11808
-memory left (bytes)  1036760
+memory used (bytes)  11736
+memory left (bytes)  1036832
+
+
+
+
+dump of natural variables
+
+INPUT = 'a'
+REM = PATTERN
+a = 'a'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = 'undefined operator referenced'
+&ERRTYPE = 29
+&FILE = 'E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631752052.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1631752052.sno'
+&LASTLINE = 2
+&LASTNO = 2
+&LINE = 3
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 3
+&STLIMIT = 2147483647
+&STNO = 3
+&TRACE = 0
+&TRIM = 1
+
+
 
