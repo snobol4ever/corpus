@@ -110,9 +110,12 @@ arrays-1.icn:1: # "l" invalid declaration
 #------------------------------------------------------------------- 24 arrays-3
 arrays-3.icn:1: # "L" invalid declaration
 #------------------------------------------------------------ 25 circular-primes
-icont: cannot resolve reference to file 'fastprime.u'
+First 19 circular primes are:
+ 2 3 5 7 11 13 17 37 79 113 197 199 337 1193 3779 11939 19937 193939 199933 
+Next 3 are: R(19) R(23) R(317)
+R(5003) is not prime
 #---------------------------------------------------------- 26 deceptive-numbers
-icont: cannot resolve reference to file 'fastprime.u'
+ 91 259 451 481 703 1729 2821 2981 3367 4141
 #------------------------------------------------------------ 27 documentation-1
 error: empty file
 #------------------------------------------------------------ 28 documentation-2
@@ -198,9 +201,7 @@ Triangles:
  (803760,803761,1136689)
  (4684659,4684660,6625109)
  (27304196,27304197,38613965)
-#------------------------------------------------------------- 35 repunit-primes
-icont: cannot resolve reference to file 'fastprime.u'
-#-------------------------------------------------------- 36 ultra-useful-primes
+#-------------------------------------------------------- 35 ultra-useful-primes
  a(1) = 1
  a(2) = 3
  a(3) = 5
@@ -211,12 +212,36 @@ icont: cannot resolve reference to file 'fastprime.u'
  a(8) = 189
  a(9) = 569
  a(10) = 105
-#------------------------------------------------------------ 37 wagstaff-primes
-icont: cannot resolve reference to file 'fastprime.u'
-#----------------------------------------------- 38 walk-a-directory-recursively
+#------------------------------------------------------------ 36 wagstaff-primes
+The first 24 Wagstaff primes:
+ (2^3+1)/3 = 3
+ (2^5+1)/3 = 11
+ (2^7+1)/3 = 43
+ (2^11+1)/3 = 683
+ (2^13+1)/3 = 2731
+ (2^17+1)/3 = 43691
+ (2^19+1)/3 = 174763
+ (2^23+1)/3 = 2796203
+ (2^31+1)/3 = 715827883
+ (2^43+1)/3 = 2932031007403
+ (2^61+1)/3
+ (2^79+1)/3
+ (2^101+1)/3
+ (2^127+1)/3
+ (2^167+1)/3
+ (2^191+1)/3
+ (2^199+1)/3
+ (2^313+1)/3
+ (2^347+1)/3
+ (2^701+1)/3
+ (2^1709+1)/3
+ (2^2617+1)/3
+ (2^3539+1)/3
+ (2^5807+1)/3
+#----------------------------------------------- 37 walk-a-directory-recursively
 File walk-a-directory-recursively.icn; Line 32 # "main": inconsistent redeclaration
 File walk-a-directory-recursively.icn; Line 44 # "getdirs": inconsistent redeclaration
-#-------------------------------------------------------- 39 average-loop-length
+#-------------------------------------------------------- 38 average-loop-length
  n	avg	exp.	diff
 -----------------------------
  1   1.0000   1.0000  0.000%
@@ -239,7 +264,7 @@ File walk-a-directory-recursively.icn; Line 44 # "getdirs": inconsistent redecla
 18   5.0088   1.0000 400.878%
 19   5.1529   1.0000 415.286%
 20   5.2932   1.0000 429.322%
-#------------------------------ 40 add-a-variable-to-a-class-instance-at-runtime
+#------------------------------ 39 add-a-variable-to-a-class-instance-at-runtime
 c1:
 foo_1 := foo()
    foo_1.a := 1
@@ -261,12 +286,12 @@ R_tempconstructor_1 := tempconstructor()
    R_tempconstructor_1.c := 8
    R_tempconstructor_1.d := 9
    R_tempconstructor_1.e := 7
-#----------------------------------------------------------- 41 ascending-primes
+#----------------------------------------------------------- 40 ascending-primes
  2 3 5 7 13 17 19 23 29 37 47 59 67 79 89 127 137 139 149 157 167 179 239 257 269 347 349 359 367 379 389 457 467 479 569 1237 1249 1259 1279 1289 1367 1459 1489 1567 1579 1789 2347 2357 2389 2459 2467 2579 2689 2789 3457 3467 3469 4567 4679 4789 5689 12347 12379 12457 12479 12569 12589 12689 13457 13469 13567 13679 13789 15679 23459 23567 23689 23789 25679 34589 34679 123457 123479 124567 124679 125789 134789 145679 234589 235679 235789 245789 345679 345689 1234789 1235789 1245689 1456789 12356789 23456789
-#------------------------------------------------- 42 calculating-the-value-of-e
+#------------------------------------------------- 41 calculating-the-value-of-e
 computed e 2.718281828459046
 keyword &e 2.718281828459045
-#----------------------------------------------------------------- 43 deepcopy-2
+#----------------------------------------------------------------- 42 deepcopy-2
 
 Run-time error 106
 File deepcopy-2.icn; Line 8
@@ -275,9 +300,9 @@ offending value: &null
 Traceback:
    main()
    &null((variable = list_1 = [9,8,7,...,set_1(1),table_1(2),Class1_1])) from line 8 in deepcopy-2.icn
-#---------------------------------------------------------- 44 descending-primes
+#---------------------------------------------------------- 43 descending-primes
  2 3 5 7 31 41 43 53 61 71 73 83 97 421 431 521 541 631 641 643 653 743 751 761 821 853 863 941 953 971 983 5431 6421 6521 7321 7541 7621 7643 8431 8521 8543 8641 8731 8741 8753 8761 9421 9431 9521 9631 9643 9721 9743 9851 9871 75431 76421 76541 76543 86531 87421 87541 87631 87641 87643 94321 96431 97651 98321 98543 98621 98641 98731 764321 865321 876431 975421 986543 987541 987631 8764321 8765321 9754321 9875321 97654321 98764321 98765431
-#-------------------------------------------------------- 45 dijkstras-algorithm
+#-------------------------------------------------------- 44 dijkstras-algorithm
 Enter edges as 'n1,n2,weight' (blank line terminates)
 
 Run-time error 103
@@ -288,7 +313,7 @@ Traceback:
    main(list_1 = [])
    getGraph() from line 2 in dijkstras-algorithm.icn
    {&null ? ..} from line 22 in dijkstras-algorithm.icn
-#----------------------------------------------------------- 46 find-uri-in-text
+#----------------------------------------------------------- 45 find-uri-in-text
 stop:
 http://en.wikipedia.org/wiki/Erich_K
 http://mediawiki.org/).
@@ -309,9 +334,9 @@ ftp://domain.name/dangling_close_paren
 here:
 foo://domain.hld/))))
 foo://domain.hld/
-#---------------------------------------------------------------- 47 forest-fire
+#---------------------------------------------------------------- 46 forest-fire
 Unable to open Window
-#----------------------------------------------------------- 48 general-fizzbuzz
+#----------------------------------------------------------- 47 general-fizzbuzz
 
 Run-time error 101
 File general-fizzbuzz.icn; Line 10
@@ -320,7 +345,7 @@ offending value: &null
 Traceback:
    main(list_1 = [])
    {1 to &null by 1} from line 10 in general-fizzbuzz.icn
-#---------------------------------------------------------- 49 history-variables
+#---------------------------------------------------------- 48 history-variables
 x current value is: 7
 Number of saved values is: 3
 3 most recent x values from newest to oldest:  7 hat cat
@@ -328,7 +353,7 @@ x value was: 7
 x value was: hat
 x value was: cat
 Number of saved values is now: 0
-#------------------------------------------------- 50 holidays-related-to-easter
+#------------------------------------------------- 49 holidays-related-to-easter
 Christian holidays, related to Easter, for each centennial from 400 to 2100 CE:
 400 Easter: Sun 2 Apr Ascension: Thu 11 May Pentecost: Sun 21 May Trinity: Sun 28 May Corpus: Thu 1 Jun 
 500 Easter: Sun 4 Apr Ascension: Thu 13 May Pentecost: Sun 23 May Trinity: Sun 30 May Corpus: Thu 3 Jun 
@@ -361,12 +386,12 @@ Christian holidays, related to Easter, for years from 2010 to 2020 CE:
 2018 Easter: Sun 1 Apr Ascension: Thu 10 May Pentecost: Sun 20 May Trinity: Sun 27 May Corpus: Thu 31 May 
 2019 Easter: Sun 21 Apr Ascension: Thu 30 May Pentecost: Sun 9 Jun Trinity: Sun 16 Jun Corpus: Thu 20 Jun 
 2020 Easter: Sun 12 Apr Ascension: Thu 21 May Pentecost: Sun 31 May Trinity: Sun 7 Jun Corpus: Thu 11 Jun 
-#--------------------------------------------------------------------- 51 json-1
+#--------------------------------------------------------------------- 50 json-1
 null
 &null
-#------------------------------------- 52 largest-number-divisible-by-its-digits
+#------------------------------------- 51 largest-number-divisible-by-its-digits
 9867312
-#---------------------------------------------------------------- 53 map-range-1
+#---------------------------------------------------------------- 52 map-range-1
 Value 0 in [0, 10] maps to -1.0 in [-1, 0]
 Value 1 in [0, 10] maps to -0.9 in [-1, 0]
 Value 2 in [0, 10] maps to -0.8 in [-1, 0]
@@ -378,7 +403,7 @@ Value 7 in [0, 10] maps to -0.3 in [-1, 0]
 Value 8 in [0, 10] maps to -0.2 in [-1, 0]
 Value 9 in [0, 10] maps to -0.09999999999999998 in [-1, 0]
 Value 10 in [0, 10] maps to 0.0 in [-1, 0]
-#--------------------------------------------- 54 matrix-exponentiation-operator
+#--------------------------------------------- 53 matrix-exponentiation-operator
 M^0:
 
 Run-time error 102
@@ -388,9 +413,9 @@ offending value: Matrix_1
 Traceback:
    main()
    {Matrix_1 ^ 0} from line 7 in matrix-exponentiation-operator.icn
-#------------------------------------------------------------ 55 maze-generation
+#------------------------------------------------------------ 54 maze-generation
 screen 1024x768 md5 596b9e147e827c2ec9ab14afd9727d8a
-#--------------------------------------------------------- 56 md5-implementation
+#--------------------------------------------------------- 55 md5-implementation
 Message(length=43) = "The quick brown fox jumps over the lazy dog"
 Digest = 9E107D9D372BB6826BD81D3542A419D6 matches reference hash
 
@@ -417,7 +442,7 @@ Digest = D174AB98D277D9F5A5611C2C9F419D9F matches reference hash
 
 Message(length=80) = "12345678901234567890123456789012345678901234567890123456789012345678901234567890"
 Digest = 57EDF4A22BE3C955AC49DA2E2107B67A matches reference hash
-#------------------------------------------------------------------- 57 nth-root
+#------------------------------------------------------------------- 56 nth-root
 3-th root of 125 = 5.0
 3-th root of 27 = 3.0
 10-th root of 1024 = 2.0
@@ -431,7 +456,7 @@ Traceback:
    showroot(3.402584077894253e+38,10) from line 6 in nth-root.icn
    root(3.402584077894253e+38,10,1e-14) from line 10 in nth-root.icn
    {3.402584077894253e+37 ^ 10} from line 18 in nth-root.icn
-#--------------------------------------- 58 pathological-floating-point-problems
+#--------------------------------------- 57 pathological-floating-point-problems
 Sequence convergence
 
 100 digits of intermediate precision
@@ -463,7 +488,7 @@ i: 200   6.0000000000000000
 Chaotic Banking Society of Euler
 Starting balance:       $1.718281828459045...
 Balance after 25 years: $0.0399
-#------------------------------------------------------------ 59 perfect-shuffle
+#------------------------------------------------------------ 58 perfect-shuffle
 For deck of size 8 it takes 3 perfect shuffles.
 For deck of size 24 it takes 11 perfect shuffles.
 For deck of size 52 it takes 8 perfect shuffles.
@@ -471,15 +496,15 @@ For deck of size 100 it takes 30 perfect shuffles.
 For deck of size 1020 it takes 1018 perfect shuffles.
 For deck of size 1024 it takes 10 perfect shuffles.
 For deck of size 10000 it takes 300 perfect shuffles.
-#----------------------------------------------------------- 60 polymorphic-copy
+#----------------------------------------------------------- 59 polymorphic-copy
 This is S's a
-#---------------------------------------------------- 63 synchronous-concurrency
+#---------------------------------------------------- 62 synchronous-concurrency
 count is 0
-#--------------------------------------------- 64 take-notes-on-the-command-line
+#--------------------------------------------- 63 take-notes-on-the-command-line
 no notes file yet
-#-------------------------------------------------------- 65 tokenize-a-string-2
+#-------------------------------------------------------- 64 tokenize-a-string-2
 Hello.How.Are.You.Today.
-#---------------------------------------- 66 topological-sort-extracted-top-item
+#---------------------------------------- 65 topological-sort-extracted-top-item
 the inverse topological ordering is:
-#------------------------------------------------------------------ 67 wireworld
+#------------------------------------------------------------------ 66 wireworld
 Unable to open Window
