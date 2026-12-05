@@ -3,3 +3,4 @@
      string1 = "For the first circle, the diameter is 2.5 inches."
      numpat = SPAN(dd) (("." SPAN(dd)) | null)
      string1 "diameter is " numpat . diam = "circumference is " diam * pi
+END

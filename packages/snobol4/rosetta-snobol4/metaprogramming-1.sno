@@ -1,2 +1,3 @@
         OPSYN('SAME','IDENT')
         OPSYN('$','*',1)
+END

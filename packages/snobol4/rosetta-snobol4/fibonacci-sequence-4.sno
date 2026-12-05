@@ -3,3 +3,4 @@ afib    s5 = SQRT(5)
         afib = (((1 + s5) / 2) ^ n - ((1 - s5) / 2) ^ n) / s5
         afib = CONVERT(afib,'integer') :(RETURN)
 afib_end
+END
