@@ -1,18 +1,19 @@
+fatal error cannot open info.txt file
 
 
 
-unused.sbl(20) : ERROR 022 -- undefined function called
+lib(79) : ERROR 038 -- goto undefined label
 
 
 
 
 
-in file              unused.sbl
-in line              20
-in statement         13
-stmts executed       4
+in file              lib
+in line              79
+in statement         60
+stmts executed       795
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  55776
-memory left (bytes)  992792
+memory used (bytes)  130256
+memory left (bytes)  918312
 

@@ -1,18 +1,2 @@
-
-
-
-op.sbl(6) : ERROR 022 -- undefined function called
-
-
-
-
-
-in file              op.sbl
-in line              6
-in statement         4
-stmts executed       2
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  16480
-memory left (bytes)  1032088
-
+fatal error cannot open trc file
+fatal error, execution terminated
