@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=392 features=64 ubiquitous=4(package write procedure assign) distinctive=60 core=53 clusters=67 chunks=4 sizes=100,100,100,39
+# shape: entries=392 features=64 ubiquitous=4(package write procedure assign) distinctive=60 core=53 clusters=66 chunks=4 sizes=100,100,100,39
 entry	part	cluster	shells
 test_gate_a_stack_overflow_exit_flushes_stdout__so	chunk:01	feat:to_by	every local return to_by want_rc
 test_gate_builder_mines_an_icon_collection_by_unicon__input	chunk:03	feat:read	alternation read
@@ -135,7 +135,7 @@ test_gate_icn_errorvalue_is_absent_when_the_error_carries_none__g	chunk:03	feat:
 test_gate_icn_field_access_on_a_non_record_raises_107__r	chunk:03	feat:record	image keyword_ref local record want_rc
 test_gate_icn_find_takes_negative_positions__f	core	core	alternation every find gen_with_alternation keyword_ref local scan scan_with_tab tab writes
 test_gate_icn_function_builtin_names_dispatchable__arity	chunk:03	feat:every	every local
-test_gate_icn_function_builtin_names_dispatchable__fn	chunk:03	feat:every	every
+test_gate_icn_function_builtin_names_dispatchable__fn	chunk:04	feat:every	every
 test_gate_icn_function_builtin_names_dispatchable__typed	chunk:04	feat:type	aug_assign every image local type
 test_gate_icn_function_builtin_names_dispatchable__usr	chunk:01	feat:return	return
 test_gate_icn_generator_exhaustion_traces_failed__gen	chunk:01	feat:every_with_suspend	every every_with_suspend keyword_ref suspend
@@ -284,7 +284,7 @@ test_gate_icn_an_error_after_a_return_reports_the_callers_line__r2	chunk:03	feat
 test_gate_icn_an_error_after_a_return_reports_the_callers_line__r4	chunk:01	feat:return	local return want_rc
 test_gate_icn_apply_invocation_of_a_generator_opens_one_level_not_two__a1	chunk:03	feat:while	element_gen every every_with_suspend keyword_ref local suspend while
 test_gate_icn_arith_unconvertible_operand_raises_102__bad_add	chunk:01	feat:want_rc	want_rc
-test_gate_icn_a_suspend_and_a_resume_restore_their_own_lines__s1	chunk:01	feat:every_with_suspend	every every_with_suspend keyword_ref local suspend want_rc
+test_gate_icn_a_suspend_and_a_resume_restore_their_own_lines__s1	chunk:02	feat:every_with_suspend	every every_with_suspend keyword_ref local suspend want_rc
 test_gate_icn_a_traceback_images_the_left_operand_after_its_conversion__k1	chunk:01	feat:want_rc	local want_rc
 test_gate_icn_a_traceback_images_the_left_operand_after_its_conversion__k2	chunk:01	feat:want_rc	local want_rc
 test_gate_icn_a_traceback_images_the_left_operand_after_its_conversion__k3	chunk:01	feat:want_rc	local want_rc
@@ -340,7 +340,7 @@ test_gate_gc_differential_configs_agree__broken	core	core	coexpr_activate compar
 test_gate_icn_alternation_beyond_32_arms__a	chunk:02	feat:create	alternation aug_assign coexpr_activate create every gen_with_alternation image local to_by
 test_gate_icn_local_no_nv__global	core	core	compare global want_rc
 test_gate_icn_monitor_icx_links_what_scrip_links__gate_icx_lib2	chunk:01	feat:return	return want_rc
-test_gate_icn_semicolon_required__nl	chunk:04	family:test_gate_icn_semicolon_required__nl	
+test_gate_icn_semicolon_required__nl	chunk:01	feat:want_rc	want_rc
 test_gate_icn_unicon_pattern_operators_parse_at_unicons_precedence__p	chunk:02	feat:scan	alternation keyword_ref scan want_rc
 test_gate_icn_unreferenced_linked_procedures_are_not_emitted__plib	chunk:01	feat:return	return want_rc
 test_gate_icn_zk5_gva__zk5_global_witness	core	core	compare global want_rc
@@ -386,7 +386,7 @@ test_gate_icn_semicolon_law__f13	chunk:01	feat:want_rc	want_rc
 test_gate_icn_semicolon_law__f14	chunk:01	feat:to_by	every to_by want_rc
 test_gate_icn_semicolon_law__f15	chunk:01	feat:to_by	every to_by
 test_gate_icn_semicolon_law__f16	chunk:01	feat:to_by	every to_by want_rc
-test_gate_icn_semicolon_law__f17	chunk:02	feat:static	static want_rc
+test_gate_icn_semicolon_law__f17	chunk:03	feat:static	static want_rc
 test_gate_icn_semicolon_law__f18	chunk:03	feat:static	static
 test_gate_icn_semicolon_law__f19	chunk:03	family:test_gate_icn_semicolon_law__f	
 test_gate_icn_semicolon_law__f20	chunk:01	feat:want_rc	want_rc

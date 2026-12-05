@@ -53601,7 +53601,7 @@ test_gate_icn_local_no_nv__global.icn:1: # ";" global, class, or link expected
 Run-time error 117 in startup code
 missing main procedure
 #-------------------------------------- 341 test_gate_icn_semicolon_required__nl
-11
+test_gate_icn_semicolon_required__nl.icn:3: # "y" missing semicolon or operator
 #----- 342 test_gate_icn_unicon_pattern_operators_parse_at_unicons_precedence__p
 
 Run-time error 103
