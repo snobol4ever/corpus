@@ -1,0 +1,18 @@
+
+
+
+test_limits.sno(1) : ERROR 038 -- goto undefined label
+
+
+
+
+
+in file              test_limits.sno
+in line              1
+in statement         1
+stmts executed       1
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  18072
+memory left (bytes)  1030496
+
