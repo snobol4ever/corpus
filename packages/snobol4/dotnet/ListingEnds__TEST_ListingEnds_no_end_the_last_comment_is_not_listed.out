@@ -2,7 +2,7 @@
 
 
 macro spitbol version 4.0f
-x86-64  Thu Nov 19 18:33:15 2026
+x86-64  Sat Dec  5 11:16:31 2026
 
 
 
@@ -11,3 +11,5 @@ x86-64  Thu Nov 19 18:33:15 2026
         -LIST
 1               A = 1
 2               B = 2
+        * last comment
+3       END
