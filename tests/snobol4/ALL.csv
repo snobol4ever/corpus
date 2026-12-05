@@ -823,7 +823,7 @@ rank,entry,origin,family,kind,xfail,n_lines,heap_kb,stack_kb,timeout_s,compile_a
 822,compile_diag__p08b,compile_diag__p08b,compile_diag,block,0,2,131072,4096,300,,,p08b.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
 823,compile_diag__p08c,compile_diag__p08c,compile_diag,block,0,2,131072,4096,300,,,p08c.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
 824,compile_diag__p09,compile_diag__p09,compile_diag,block,0,2,131072,4096,300,,,p09.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
-825,compile_diag__p10,compile_diag__p10,compile_diag,block,0,2,131072,4096,300,,,p10.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
+825,compile_diag__p10,compile_diag__p10,compile_diag,block,0,3,131072,4096,300,,,p10.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
 826,compile_diag__p11a,compile_diag__p11a,compile_diag,block,0,2,131072,4096,300,,,p11a.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
 827,compile_diag__p11d,compile_diag__p11d,compile_diag,block,0,2,131072,4096,300,,,p11d.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
 828,compile_diag__p12,compile_diag__p12,compile_diag,block,0,2,131072,4096,300,,,p12.sno,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,multi,staged,
