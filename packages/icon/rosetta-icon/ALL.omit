@@ -10,7 +10,6 @@ count-in-factors: oracle timed out -- non-terminating or too slow for the gradin
 count-in-octal: oracle timed out -- non-terminating or too slow for the grading timeout
 create-a-file-on-magnetic-tape: oracle produced EMPTY output -- refusing to mint a vacuous ref
 damm-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
-decision-tables: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 digital-root: oracle produced EMPTY output -- refusing to mint a vacuous ref
 draw-a-clock-1: the oracle answers differently on two runs: a clock shows the time it runs at; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its fixed-time form is the entry draw-a-clock-1-fixed-time)
 draw-a-clock-2: the oracle answers differently on two runs: a clock shows the time, date and zone it runs at; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its fixed-time form is the entry draw-a-clock-2-fixed-time)
@@ -23,13 +22,9 @@ first-class-functions: the oracle's translator refused it: icont: cannot resolve
 forward-difference: oracle produced EMPTY output -- refusing to mint a vacuous ref
 fractran: oracle produced EMPTY output -- refusing to mint a vacuous ref
 globally-replace-text-in-several-files: oracle produced EMPTY output -- refusing to mint a vacuous ref
-guess-the-number: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
-guess-the-number-with-feedback: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
-guess-the-number-with-feedback-player-: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 hello-world-line-printer: oracle produced EMPTY output -- refusing to mint a vacuous ref
 http-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 image-noise: the oracle answers differently on two runs: its noise is drawn at random; MEASURED by the coo 2026-11-16 on the screen road under the graphics oracle (its seeded form is rosetta-unicon image-noise-seeded)
-integer-comparison: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 integer-sequence: oracle timed out -- non-terminating or too slow for the grading timeout
 keyboard-input-obtain-a-y-or-n-response: oracle timed out -- non-terminating or too slow for the grading timeout
 loops-infinite-1: oracle timed out -- non-terminating or too slow for the grading timeout
@@ -45,5 +40,4 @@ seven-sided-dice-from-five-sided-dice: the oracle's translator refused it: File 
 File seven-sided-dice-from-five-sided-dice.icn; Line 9 # "end": missing semicolon or operator
 File seven-sided-dice-from-five-sided-dice.icn; Line 15 # "end": missing semicolon or operator
 simulated-annealing: oracle timed out -- non-terminating or too slow for the grading timeout
-sleep: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 sockets: oracle produced EMPTY output -- refusing to mint a vacuous ref

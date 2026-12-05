@@ -58152,3 +58152,30 @@ screen none
 screen 1024x768 md5 9383a1a897c7c0b883c813de12f9cc62
 #-------------------------------------------------------------- 740 yin-and-yang
 screen 1024x768 md5 dc6e6622e4256efe4ca6f55338ebeb63
+#----------------------------------------------------------- 741 decision-tables
+Printer does not print ? A red light is flashing ? Printer is unrecognised ? ----------------------------
+Check the power cable
+Check the printer-computer cable
+Ensure printer software is installed
+#---------------------------------------------------------- 742 guess-the-number
+Pick a number from 1 through 10: Pick a number from 1 through 10: Pick a number from 1 through 10: Well guessed!
+#-------------------------------------------- 743 guess-the-number-with-feedback
+Pick a number from 5 through 25: Your guess is too low
+Pick a number from 5 through 25: Your guess is too low
+Pick a number from 5 through 25: Your guess is too low
+Pick a number from 5 through 25: Your guess is too low
+Pick a number from 5 through 25: Well guessed!
+#------------------------------------ 744 guess-the-number-with-feedback-player-
+Think of a number between 1 and 100
+Press 'enter' when ready
+My guess is 50
+Enter 'H' if your number is higher, 'L' if lower, or 'E' if equal
+I got it correct - thankyou!
+#-------------------------------------------------------- 745 integer-comparison
+Enter the first integer a := 3
+Enter the second integer b := 5
+Then 3 < 5
+#--------------------------------------------------------------------- 746 sleep
+Enter number of seconds to sleep :
+Sleeping for 1 seconds.
+Awake!
