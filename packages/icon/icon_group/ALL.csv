@@ -1,7 +1,7 @@
 rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args
 1,g00a_m0014,g00a_m0014.icn,icon_group__g00a_m0014,icon_group,57,0,131072,4096,60,--no-randomize
 2,g00a_m0015,g00a_m0015.icn,icon_group__g00a_m0015,icon_group,15,0,131072,4096,60,--no-randomize
-3,g00a_m0018,g00a_m0018.icn,icon_group__g00a_m0018,icon_group,30,0,131072,4096,60,--no-randomize
+3,g00a_m0018,g00a_m0018.icn,icon_group__g00a_m0018,icon_group,30,0,131072,4096,60,--dialect=unicon --no-randomize
 4,g00a_m0019_2,g00a_m0019_2.icn,icon_group__g00a_m0019_2,icon_group,5,0,131072,4096,60,--no-randomize
 5,g00a_m0052,g00a_m0052.icn,icon_group__g00a_m0052,icon_group,27,0,131072,4096,60,--no-randomize
 6,g00a_m0097,g00a_m0097.icn,icon_group__g00a_m0097,icon_group,14,0,131072,4096,60,--no-randomize
@@ -20,7 +20,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 19,g02b_m0024,g02b_m0024.icn,icon_group__g02b_m0024,icon_group,10,0,131072,4096,60,--no-randomize
 20,g02b_m0078,g02b_m0078.icn,icon_group__g02b_m0078,icon_group,28,0,131072,4096,60,--no-randomize
 21,g02b_m0082,g02b_m0082.icn,icon_group__g02b_m0082,icon_group,48,0,131072,4096,60,--no-randomize
-22,g02b_m0085,g02b_m0085.icn,icon_group__g02b_m0085,icon_group,11,0,131072,4096,60,--no-randomize
+22,g02b_m0085,g02b_m0085.icn,icon_group__g02b_m0085,icon_group,11,0,131072,4096,60,--dialect=unicon --no-randomize
 23,g02b_m0134,g02b_m0134.icn,icon_group__g02b_m0134,icon_group,10,0,131072,4096,60,--no-randomize
 24,g02b_m0169,g02b_m0169.icn,icon_group__g02b_m0169,icon_group,9,0,131072,4096,60,--no-randomize
 25,g02b_m0169_2,g02b_m0169_2.icn,icon_group__g02b_m0169_2,icon_group,4,0,131072,4096,60,--no-randomize
