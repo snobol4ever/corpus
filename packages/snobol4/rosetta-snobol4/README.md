@@ -24,3 +24,18 @@ numbers, a word list with anagram groups, the Rosetta task's own sentence for st
 programs, three rows in the readings format for text-processing-2, and so on). Every answer is still the oracle's. With them the package
 grades 175 of its 180 programs: out are environment-variables (reads the environment), ethiopian-multiplication and system-time (answer
 differently on two runs), loops-infinite (never ends) and execute-a-markov-algorithm (five programs in one file).
+
+## SEVEN PROGRAMS WRITE EACH OF THEIR NAMES IN ONE SPELLING (2026-12-05 CST, on Lon's word that morning in the president's window: "The case must match in SPITBOL, we are case sensitive. So fix programs that have a bug with referencing two versions of the variable using sperate spellings due to lower/upper case differences.")
+
+The programs were written for a SNOBOL4 that folds case; `sbl -bf` does not, and each ended in an undefined-name error (ERROR 022 or 038) on a name written in two cases. Each is changed IN ITS SOURCE, here, one character for one and nothing but the case of a name; each answer is cut again from `sbl -bf -D1` twice alike (the builder's rule of 2026-12-05: a program whose row has no dump cell is cut with the dump, its cell 1) and now ends clean, and the seven entries read PASS on SCRIP in mode 3.
+
+| program | the change |
+|---|---|
+| `nim-game` | the call `getcount()` is written `GETCOUNT()`, the spelling of its `DEFINE` and its label. The program reads standard input, so it is fed `nim-game.in`, OURS (an out-of-range `0`, a non-number `x`, then `1`, `1`, `1`: the computer takes three each time and wins); it printed nothing of the game before, since it ended at that call. Its `--stlimit` cell is out: the dump cell implies it |
+| `sieve-of-eratosthenes` | `:s(return)` is written `:S(RETURN)` |
+| `string-case-2` | `uc`, `lc`, `ucfirst` and `swapc`, the calls and the value each function returns, are written `UC`, `LC`, `UCFIRST` and `SWAPC` as `DEFINE` and the labels have them, and the four bodies read their argument `STR`, the spelling of the `DEFINE` argument, where they read the global `str`; the answer is the Rosetta page's five lines (`alphaBETA`, `alphabeta`, `ALPHABETA`, `AlphaBETA`, `ALPHAbeta`) |
+| `runtime-evaluation-in-an-environment-1` and `-2` | inside the string that `CODE` compiles, `define(` is written `DEFINE(` and `:(return)` is written `:(RETURN)`, SPITBOL's system label; the answer is `6` |
+| `detect-division-by-zero` | `:S(continue)` is written `:S(CONTINUE)`, SPITBOL's system label |
+| `short-circuit-evaluation` | `nl OUTPUT = :(return)` is written `:(RETURN)` |
+
+`short-circuit-evaluation` still prints its table on one line, and that is its answer: no other fault is cured. `ALL.csv` has the seven rows read again with their ranks as they were, and `PARTITION.tsv` is built again (`util_suite_partition.py build`, no suite key).

@@ -45,7 +45,7 @@ MAIN.LOOP OUTPUT =
 ********************
 * Player turn.
 ********************
-MAIN.P    ptake = getcount()
+MAIN.P    ptake = GETCOUNT()
           tokens = tokens - ptake
           OUTPUT = 'You selected ' ptake ' tokens leaving ' tokens '.'
           LT(tokens, 0)                                                :S(ERROR)

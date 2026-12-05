@@ -1,4 +1,4 @@
-     compiled = CODE(' define("triple()") :(a);triple triple = 3 * x :(return)')  :[compiled]
+     compiled = CODE(' DEFINE("triple()") :(a);triple triple = 3 * x :(RETURN)')  :[compiled]
 a    x = 1
      first = triple(x)
      x = 3

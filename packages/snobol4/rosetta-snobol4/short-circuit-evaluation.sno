@@ -12,7 +12,7 @@ b_end
         &FULLSCAN = 1
         OUTPUT(.out,1,'-[-r1]') ;* Macro Spitbol
 *       output(.out,1,'B','-')  ;* CSnobol
-        DEFINE('nl()'):(nlx);nl OUTPUT = :(return);nlx
+        DEFINE('nl()'):(nlx);nl OUTPUT = :(RETURN);nlx
 
         out = 'T and T: '; null ? *a(1) *b(1); nl()
         out = 'T and F: '; null ? *a(1) *b(0); nl()

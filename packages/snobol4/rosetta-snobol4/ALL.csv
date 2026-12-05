@@ -32,7 +32,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 31,create-a-two-dimensional-array-at-runtime,create-a-two-dimensional-array-at-runtime.sno,rosetta-snobol4__create-a-two-dimensional-array-at-runtime,rosetta-snobol4,21,0,131072,4096,60,,
 32,create-an-html-table,create-an-html-table.sno,rosetta-snobol4__create-an-html-table,rosetta-snobol4,13,0,131072,4096,60,,
 33,cusip,cusip.sno,rosetta-snobol4__cusip,rosetta-snobol4,50,0,131072,4096,60,,
-34,detect-division-by-zero,detect-division-by-zero.sno,rosetta-snobol4__detect-division-by-zero,rosetta-snobol4,13,0,131072,4096,60,,
+34,detect-division-by-zero,detect-division-by-zero.sno,rosetta-snobol4__detect-division-by-zero,rosetta-snobol4,13,0,131072,4096,60,,1
 35,determine-if-a-string-is-numeric,determine-if-a-string-is-numeric.sno,rosetta-snobol4__determine-if-a-string-is-numeric,rosetta-snobol4,20,0,131072,4096,60,,
 36,dot-product,dot-product.sno,rosetta-snobol4__dot-product,rosetta-snobol4,11,0,131072,4096,60,,
 37,dynamic-variable-names,dynamic-variable-names.sno,rosetta-snobol4__dynamic-variable-names,rosetta-snobol4,11,0,131072,4096,60,,
@@ -124,7 +124,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 123,multiplication-tables,multiplication-tables.sno,rosetta-snobol4__multiplication-tables,rosetta-snobol4,18,0,131072,4096,60,,
 124,mutual-recursion,mutual-recursion.sno,rosetta-snobol4__mutual-recursion,rosetta-snobol4,15,0,131072,4096,60,,
 125,n-queens-problem,n-queens-problem.sno,rosetta-snobol4__n-queens-problem,rosetta-snobol4,23,0,131072,4096,60,,
-126,nim-game,nim-game.sno,rosetta-snobol4__nim-game,rosetta-snobol4,88,0,131072,4096,60,--stlimit,
+126,nim-game,nim-game.sno,rosetta-snobol4__nim-game,rosetta-snobol4,88,0,131072,4096,60,,1
 127,palindrome-detection,palindrome-detection.sno,rosetta-snobol4__palindrome-detection,rosetta-snobol4,17,0,131072,4096,60,,
 128,pangram-checker,pangram-checker.sno,rosetta-snobol4__pangram-checker,rosetta-snobol4,18,0,131072,4096,60,,
 129,primality-by-trial-division-1,primality-by-trial-division-1.sno,rosetta-snobol4__primality-by-trial-division-1,rosetta-snobol4,9,1,131072,4096,60,,
@@ -157,14 +157,14 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 156,run-length-encoding,run-length-encoding.sno,rosetta-snobol4__run-length-encoding,rosetta-snobol4,19,0,131072,4096,60,,
 157,runtime-evaluation-1,runtime-evaluation-1.sno,rosetta-snobol4__runtime-evaluation-1,rosetta-snobol4,4,0,131072,4096,60,,
 158,runtime-evaluation-2,runtime-evaluation-2.sno,rosetta-snobol4__runtime-evaluation-2,rosetta-snobol4,2,0,131072,4096,60,,1
-159,runtime-evaluation-in-an-environment-1,runtime-evaluation-in-an-environment-1.sno,rosetta-snobol4__runtime-evaluation-in-an-environment-1,rosetta-snobol4,6,0,131072,4096,60,,
-160,runtime-evaluation-in-an-environment-2,runtime-evaluation-in-an-environment-2.sno,rosetta-snobol4__runtime-evaluation-in-an-environment-2,rosetta-snobol4,6,0,131072,4096,60,,
+159,runtime-evaluation-in-an-environment-1,runtime-evaluation-in-an-environment-1.sno,rosetta-snobol4__runtime-evaluation-in-an-environment-1,rosetta-snobol4,6,0,131072,4096,60,,1
+160,runtime-evaluation-in-an-environment-2,runtime-evaluation-in-an-environment-2.sno,rosetta-snobol4__runtime-evaluation-in-an-environment-2,rosetta-snobol4,6,0,131072,4096,60,,1
 161,semordnilap,semordnilap.sno,rosetta-snobol4__semordnilap,rosetta-snobol4,34,0,131072,4096,60,,
 162,shell-one-liner-1,shell-one-liner-1.sno,rosetta-snobol4__shell-one-liner-1,rosetta-snobol4,1,1,131072,4096,60,,
 163,shell-one-liner-1_driver,shell-one-liner-1_driver.sno,rosetta-snobol4__shell-one-liner-1_driver,rosetta-snobol4,4,0,131072,4096,60,,1
 164,shell-one-liner-2,shell-one-liner-2.sno,rosetta-snobol4__shell-one-liner-2,rosetta-snobol4,1,1,131072,4096,60,,
-165,short-circuit-evaluation,short-circuit-evaluation.sno,rosetta-snobol4__short-circuit-evaluation,rosetta-snobol4,26,0,131072,4096,60,,
-166,sieve-of-eratosthenes,sieve-of-eratosthenes.sno,rosetta-snobol4__sieve-of-eratosthenes,rosetta-snobol4,17,0,131072,4096,60,,
+165,short-circuit-evaluation,short-circuit-evaluation.sno,rosetta-snobol4__short-circuit-evaluation,rosetta-snobol4,26,0,131072,4096,60,,1
+166,sieve-of-eratosthenes,sieve-of-eratosthenes.sno,rosetta-snobol4__sieve-of-eratosthenes,rosetta-snobol4,17,0,131072,4096,60,,1
 167,sorting-algorithms-bogosort,sorting-algorithms-bogosort.sno,rosetta-snobol4__sorting-algorithms-bogosort,rosetta-snobol4,41,0,131072,4096,60,,
 168,sorting-algorithms-bubble-sort,sorting-algorithms-bubble-sort.sno,rosetta-snobol4__sorting-algorithms-bubble-sort,rosetta-snobol4,24,0,131072,4096,60,,
 169,sorting-algorithms-gnome-sort-1,sorting-algorithms-gnome-sort-1.sno,rosetta-snobol4__sorting-algorithms-gnome-sort-1,rosetta-snobol4,63,1,131072,4096,60,,
@@ -175,7 +175,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 174,split-a-character-string-based-on-change-of-character,split-a-character-string-based-on-change-of-character.sno,rosetta-snobol4__split-a-character-string-based-on-change-of-character,rosetta-snobol4,38,0,131072,4096,60,,
 175,string-append,string-append.sno,rosetta-snobol4__string-append,rosetta-snobol4,4,0,131072,4096,60,,
 176,string-case-1,string-case-1.sno,rosetta-snobol4__string-case-1,rosetta-snobol4,26,0,131072,4096,60,,
-177,string-case-2,string-case-2.sno,rosetta-snobol4__string-case-2,rosetta-snobol4,18,0,131072,4096,60,,
+177,string-case-2,string-case-2.sno,rosetta-snobol4__string-case-2,rosetta-snobol4,18,0,131072,4096,60,,1
 178,string-comparison,string-comparison.sno,rosetta-snobol4__string-comparison,rosetta-snobol4,35,0,131072,4096,60,,
 179,string-concatenation,string-concatenation.sno,rosetta-snobol4__string-concatenation,rosetta-snobol4,5,0,131072,4096,60,,
 180,string-interpolation-included-,string-interpolation-included-.sno,rosetta-snobol4__string-interpolation-included-,rosetta-snobol4,5,0,131072,4096,60,,1
