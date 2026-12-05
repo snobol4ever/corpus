@@ -1,4 +1,4 @@
         T = TABLE()
         T['k'] = 'v'
-        OUTPUT = T<'k'>
+        OUTPUT = T['k']
 END
