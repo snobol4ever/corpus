@@ -1,20 +1,40 @@
 socrates
-Icon Version 9.5.25a, September 7, 2025
+Unicon Version 13.3.  September 06, 2026
 &line=7
 &file=version7.icn
 &error=0
 UNIX
+POSIX
+DBM
 ASCII
 co-expressions
+native coswitch
+concurrent threads
 dynamic loading
 environment variables
-external values
+event monitoring
+external functions
 keyboard functions
 large integers
+multiple programs
+pattern type
 pipes
+pseudo terminals
 system function
+messaging
 graphics
+3D graphics
 X Windows
+libz file compression
+JPEG images
+PNG images
+secure sockets layer encryption
+CCompiler gcc 13.3.0
+Physical memory: 32215986176 bytes
+Revision 1_d784f58
+Arch x86_64
+CPU cores 16
+Binaries at /home/resources/oracles-graphics/unicon/bin/
     i        j       ~j      i & j    i | j    i ^ j   i << j   i >> j
        1        0
 00000001 00000000 FFFFFFFF 00000000 00000001 00000001 00000001 00000001 
@@ -165,5 +185,5 @@ File version7.icn; Line 154
 
 offending value: "abc"
 Traceback:
-main()
-runerr(701,"abc") from line 154 in version7.icn
+   main()
+   runerr(701,"abc") from line 154 in version7.icn
