@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=392 features=64 ubiquitous=4(package write procedure assign) distinctive=60 core=53 clusters=66 chunks=4 sizes=100,100,100,39
+# shape: entries=394 features=64 ubiquitous=4(package write procedure assign) distinctive=60 core=53 clusters=66 chunks=4 sizes=100,100,100,41
 entry	part	cluster	shells
 test_gate_a_stack_overflow_exit_flushes_stdout__so	chunk:01	feat:to_by	every local return to_by want_rc
 test_gate_builder_mines_an_icon_collection_by_unicon__input	chunk:03	feat:read	alternation read
@@ -134,7 +134,7 @@ test_gate_icn_error_conversion_fails_the_expression__runerr_trapped	chunk:02	fea
 test_gate_icn_errorvalue_is_absent_when_the_error_carries_none__g	chunk:03	feat:image	alternation image keyword_ref
 test_gate_icn_field_access_on_a_non_record_raises_107__r	chunk:03	feat:record	image keyword_ref local record want_rc
 test_gate_icn_find_takes_negative_positions__f	core	core	alternation every find gen_with_alternation keyword_ref local scan scan_with_tab tab writes
-test_gate_icn_function_builtin_names_dispatchable__arity	chunk:03	feat:every	every local
+test_gate_icn_function_builtin_names_dispatchable__arity	chunk:04	feat:every	every local
 test_gate_icn_function_builtin_names_dispatchable__fn	chunk:04	feat:every	every
 test_gate_icn_function_builtin_names_dispatchable__typed	chunk:04	feat:type	aug_assign every image local type
 test_gate_icn_function_builtin_names_dispatchable__usr	chunk:01	feat:return	return
@@ -157,7 +157,7 @@ test_gate_icn_keyword_variable_argument_dereferences_at_the_call__k	chunk:03	fea
 test_gate_icn_local_no_nv__locals	chunk:02	feat:local	local
 test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c1	chunk:02	feat:global	global image
 test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c2	chunk:02	feat:create	aug_assign coexpr_activate create global image keyword_ref return
-test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c3	chunk:02	feat:static	aug_assign global image keyword_ref static
+test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c3	chunk:03	feat:static	aug_assign global image keyword_ref static
 test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c4	chunk:03	feat:aug_assign	aug_assign global image keyword_ref return
 test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c5	chunk:03	feat:aug_assign	aug_assign global image
 test_gate_icn_main_is_a_procedure_a_call_to_it_returns_to_its_caller__c6	chunk:03	feat:fail	alternation aug_assign fail global
@@ -202,7 +202,7 @@ test_gate_icn_seq_null_argument_defaults__s	core	core	every keyword_ref limitati
 test_gate_icn_seq_takes_a_variable_step__s	core	core	every limitation local seq
 test_gate_icn_string_functions_carry_an_embedded_nul__w1	core	core	alternation every gen_with_alternation image limitation local many map repl scan scan_with_tab section tab table trim upto writes
 test_gate_icn_string_functions_carry_an_embedded_nul__w2	core	core	alternation any every gen_with_alternation image limitation local many scan scan_with_tab tab upto writes
-test_gate_icn_subscript_index_is_checked_and_the_account_is_written__r1	chunk:03	feat:record	alternation image keyword_ref local record section table
+test_gate_icn_subscript_index_is_checked_and_the_account_is_written__r1	chunk:03	feat:section	alternation image keyword_ref local record section table
 test_gate_icn_subscript_index_is_checked_and_the_account_is_written__r2	chunk:03	feat:fail	fail image section to_by want_rc
 test_gate_icn_swap_operand_is_a_variable__assign_lhs	chunk:02	feat:swap	swap
 test_gate_icn_swap_operand_is_a_variable__assign_rhs	chunk:02	feat:swap	swap
@@ -350,7 +350,7 @@ test_gate_icon_package_units_carry_their_attribute_row__lib	chunk:01	feat:return
 test_gate_icon_package_units_carry_their_attribute_row__lib~2	chunk:01	feat:return	return want_rc
 test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__M	chunk:01	feat:return	return want_rc
 test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__options	chunk:01	feat:want_rc	want_rc
-test_gate_suite_runners_honour_the_tests_declared_memory__fam	chunk:03	feat:compare	compare want_rc
+test_gate_suite_runners_honour_the_tests_declared_memory__fam	chunk:04	feat:compare	compare want_rc
 test_gate_suite_runners_honour_the_tests_declared_memory__hungry	core	core	every list put repl to_by
 test_gate_builder_mines_an_icon_collection_by_unicon__links	chunk:02	feat:fixtures	fixtures
 test_gate_demos_suite_grades_each_demo_in_both_modes__linked	chunk:02	feat:fixtures	fixtures
@@ -394,3 +394,5 @@ test_gate_icn_semicolon_law__f21	chunk:01	feat:return	return
 test_gate_icn_semicolon_law__f22	chunk:03	family:test_gate_icn_semicolon_law__f	
 test_gate_icn_semicolon_law__f23	chunk:03	feat:case	case want_rc
 test_gate_icn_semicolon_law__f24	chunk:03	feat:case	case want_rc
+test_gate_icon_library_drivers_are_generated_and_answered_by_the_oracle__geo_driver	chunk:03	feat:record	alternation fixtures image record
+test_gate_icon_library_drivers_are_generated_and_answered_by_the_oracle__pkf_driver	chunk:02	feat:fixtures	alternation fixtures image
