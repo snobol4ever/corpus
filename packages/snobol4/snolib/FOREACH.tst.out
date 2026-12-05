@@ -1,18 +1,43 @@
 
 
 
-FOREACH.lss(63) : ERROR 022 -- undefined function called
+dump of natural variables
+
+ABORT = PATTERN
+BAL = PATTERN
+FENCE = PATTERN
+REM = PATTERN
+S = 6
+X = ARRAY(3) #1
 
 
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'FOREACH.lss'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'FOREACH.lss'
+&LASTLINE = 65
+&LASTNO = 75
+&LINE = 66
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'RETURN'
+&STCOUNT = 77
+&STLIMIT = 2147483647
+&STNO = 76
+&TRACE = 0
+&TRIM = 1
 
 
-
-in file              FOREACH.lss
-in line              63
-in statement         73
-stmts executed       55
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  25920
-memory left (bytes)  1022648
 

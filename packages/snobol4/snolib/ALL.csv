@@ -24,7 +24,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 23,FENCE.tst,FENCE.tst.sno,,snolib__FENCE.tst,snolib,7,0,131072,4096,60,,
 24,FIND.tst,FIND.tst.sno,,snolib__FIND.tst,snolib,7,0,131072,4096,60,,1
 25,FLOOR.tst,FLOOR.tst.sno,,snolib__FLOOR.tst,snolib,7,0,131072,4096,60,,1
-26,FOREACH.tst,FOREACH.tst.sno,,snolib__FOREACH.tst,snolib,14,1,131072,4096,60,,
+26,FOREACH.tst,FOREACH.tst.sno,,snolib__FOREACH.tst,snolib,14,0,131072,4096,60,,1
 27,GCD.tst,GCD.tst.sno,,snolib__GCD.tst,snolib,8,0,131072,4096,60,,1
 28,GOTOS.tst,GOTOS.tst.sno,,snolib__GOTOS.tst,snolib,7,0,131072,4096,60,,
 29,HEX.tst,HEX.tst.sno,,snolib__HEX.tst,snolib,9,0,131072,4096,60,,
