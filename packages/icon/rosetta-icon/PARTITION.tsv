@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
-# shape: entries=744 features=65 ubiquitous=5(package write every procedure assign) distinctive=60 core=26 clusters=87 chunks=22 sizes=119,10,7,1,34,6,141,14,1,42,1,11,1,127,26,1,4,1,147,7,9,8
+# shape: entries=746 features=65 ubiquitous=5(package write every procedure assign) distinctive=60 core=26 clusters=87 chunks=22 sizes=119,11,7,1,33,6,141,15,1,42,1,11,1,127,26,1,4,1,145,10,9,8
 entry	part	cluster	shells
 100-doors-1	chunk:19	feat:table	table to_by
 100-doors-2	chunk:07	feat:integer	integer to_by
@@ -95,18 +95,18 @@ dot-product	chunk:07	feat:type	aug_assign return to_by type
 dragon-curve	chunk:19	family:dragon-curve	
 draw-a-clock-1-fixed-time	chunk:19	family:draw-a-clock--fixed-time	
 draw-a-clock-2-fixed-time	chunk:19	family:draw-a-clock--fixed-time	
-draw-a-pixel	chunk:19	family:draw-a-pixel	
+draw-a-pixel	chunk:20	family:draw-a-pixel	
 duffinian-numbers	chunk:14	feat:insert	aug_assign element_gen insert limitation return seq set to_by writes
 dutch-national-flag-problem	chunk:10	feat:repl	alternation aug_assign break element_gen find gen_with_alternation integer map repl return scan swap to_by
 entropy	chunk:19	feat:table	alternation aug_assign element_gen gen_with_alternation return table
 equilibrium-index	chunk:19	feat:every_with_suspend	alternation aug_assign element_gen every_with_suspend fail gen_with_alternation limitation local suspend to_by writes
 euler-method	chunk:19	feat:until	aug_assign return to_by until
-evaluate-binomial-coefficients-1	chunk:19	family:evaluate-binomial-coefficients	
+evaluate-binomial-coefficients-1	chunk:20	family:evaluate-binomial-coefficients	
 evolutionary-algorithm-1	chunk:14	feat:push	aug_assign element_gen global keyword_ref next push return scan to_by until
 execute-a-system-command-1	chunk:14	feat:keyword_ref	keyword_ref
 execute-hq9+	chunk:08	feat:get	alternation aug_assign break case element_gen gen_with_alternation get limitation map read repeat return static stop table to_by writes
 exponentiation-operator	chunk:07	feat:integer	alternation element_gen gen_with_alternation integer limitation local return to_by
-exponentiation-order	chunk:19	family:exponentiation-order	
+exponentiation-order	chunk:20	family:exponentiation-order	
 exponentiation-with-infix-operators-in-or-operating-on-the-base	chunk:14	feat:writes	alternation gen_with_alternation writes
 extend-your-language	chunk:19	feat:coexpr_activate	alternation coexpr_activate gen_with_alternation limitation suspend
 factors-of-a-mersenne-number	chunk:07	feat:fail	alternation aug_assign fail integer return while
@@ -126,7 +126,7 @@ fizzbuzz-3	chunk:14	feat:case	case to_by
 fizzbuzz-4	chunk:19	feat:aug_assign	aug_assign to_by
 fizzbuzz-5	chunk:19	feat:gen_with_alternation	alternation gen_with_alternation to_by
 floyd-warshall-algorithm	chunk:07	feat:stop	alternation aug_assign element_gen gen_with_alternation keyword_ref limitation local put record return scan section stop to_by while
-floyds-triangle	chunk:05	feat:create	alternation coexpr_activate create gen_with_alternation integer seq to_by writes
+floyds-triangle	chunk:02	feat:seq	alternation coexpr_activate create gen_with_alternation integer seq to_by writes
 formatted-numeric-output	chunk:14	feat:keyword_ref	alternation gen_with_alternation keyword_ref
 four-bit-adder	chunk:05	feat:create	alternation aug_assign create fail gen_with_alternation integer limitation local map record return section to_by
 fractal-tree	chunk:20	family:fractal-tree	
@@ -741,8 +741,10 @@ window-creation	chunk:14	feat:want_rc	want_rc
 xiaolin-wus-line-algorithm	chunk:05	feat:swap	alternation case gen_with_alternation integer keyword_ref limitation local return stop swap to_by while
 yin-and-yang	chunk:07	feat:stop	alternation stop to_by
 decision-tables	chunk:19	feat:trim	aug_assign case fail keyword_ref list map read record repeat return scan to_by trim type writes
-guess-the-number	chunk:07	feat:read	break read repeat writes
+guess-the-number	chunk:08	feat:read	break read repeat writes
 guess-the-number-with-feedback	chunk:08	feat:read	read repeat scan writes
 guess-the-number-with-feedback-player-	chunk:19	feat:trim	case map read repeat scan trim
 integer-comparison	chunk:08	feat:read	integer read until writes
 sleep	core	core	break integer limitation reads repeat to_by writes
+first-class-functions	chunk:19	feat:to_by	return to_by
+seven-sided-dice-from-five-sided-dice	chunk:07	feat:create	alternation create gen_with_alternation return suspend to_by while

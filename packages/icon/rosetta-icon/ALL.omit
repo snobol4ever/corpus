@@ -18,7 +18,6 @@ ethiopian-multiplication-1: oracle produced EMPTY output -- refusing to mint a v
 execute-a-markov-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
 execute-snusp: oracle produced EMPTY output -- refusing to mint a vacuous ref
 file-input-output: oracle produced EMPTY output -- refusing to mint a vacuous ref
-first-class-functions: the oracle's translator refused it: icont: cannot resolve reference to file 'compose.u1'
 forward-difference: oracle produced EMPTY output -- refusing to mint a vacuous ref
 fractran: oracle produced EMPTY output -- refusing to mint a vacuous ref
 globally-replace-text-in-several-files: oracle produced EMPTY output -- refusing to mint a vacuous ref
@@ -36,8 +35,9 @@ percentage-difference-between-images: its companion images Lenna100.jpg and Lenn
 pi: oracle timed out -- non-terminating or too slow for the grading timeout
 random-number-generator-device-: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 secure-temporary-file: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-seven-sided-dice-from-five-sided-dice: the oracle's translator refused it: File seven-sided-dice-from-five-sided-dice.icn; Line 1 # "distribution-checker.icn": cannot open
 File seven-sided-dice-from-five-sided-dice.icn; Line 9 # "end": missing semicolon or operator
 File seven-sided-dice-from-five-sided-dice.icn; Line 15 # "end": missing semicolon or operator
 simulated-annealing: oracle timed out -- non-terminating or too slow for the grading timeout
 sockets: oracle produced EMPTY output -- refusing to mint a vacuous ref
+compose: a companion library of first-class-functions (its link line), cut from the Rosetta Function composition page's procedure; graded through that entry, no main of its own
+distribution-checker: a companion library of seven-sided-dice-from-five-sided-dice (its $include line), the verify_uniform procedure of the Rosetta Verify distribution uniformity page without its main; graded through that entry

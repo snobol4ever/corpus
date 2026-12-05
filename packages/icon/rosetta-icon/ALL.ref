@@ -58179,3 +58179,16 @@ Then 3 < 5
 Enter number of seconds to sleep :
 Sleeping for 1 seconds.
 Awake!
+#----------------------------------------------------- 747 first-class-functions
+f(0.5) := 0.5
+f(0.5) := 0.4999999999999999
+f(0.5) := 0.5
+#------------------------------------- 748 seven-sided-dice-from-five-sided-dice
+5 142422
+4 143047
+3 143053
+2 142826
+7 142399
+1 143336
+6 142917
+uniform
