@@ -34,5 +34,5 @@ procedure main()
     writes("bold");
     SGR(0);
     CUP(8, 1);
-    writes("end")
+    writes("end");
 end

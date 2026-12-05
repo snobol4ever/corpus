@@ -18,19 +18,19 @@
 link getchlib
 
 procedure main()
-    local c, i, s
+    local c, i, s;
 
-    write("getch:")
+    write("getch:");
     every i := 1 to 3 do {
         c := getch();
         write("  ", image(c))
     };
-    write("getche:")
+    write("getche:");
     c := getche();
     write("  ", image(c));
-    write("getse:")
+    write("getse:");
     s := getse();
     write("  ", image(s));
     reset_tty();
-    write("done")
+    write("done");
 end
