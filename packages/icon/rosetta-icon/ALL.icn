@@ -17150,3 +17150,145 @@ WAttrib(W,"fg="||rhs) & FillCircle(W,C,C-R/2,R/2,dtor(90),dtor(180));
 WAttrib(W,"fg="||lhs) & FillCircle(W,C,C-R/2,R/8) ;                     # dots
 WAttrib(W,"fg="||rhs) & FillCircle(W,C,C+R/2,R/8);
 end
+#----------------------------------------------------------- 741 decision-tables
+record cond(text,flags)
+record  act(text,flags,aflags)
+
+procedure main()
+   DT := [
+      cond("Printer does not print",                  "YYYYNNNN"),
+      cond("A red light is flashing",		      "YYNNYYNN"),
+      cond("Printer is unrecognised",		      "YNYNYNYN"),
+      ,                                            # separator
+      act("Check the power cable",		      "NNYNNNNN"),
+      act("Check the printer-computer cable",	      "YNYNNNNN"),
+      act("Ensure printer software is installed",     "YNYNYNYN"),
+      act("Check/replace ink",			      "YYNNYYNN"),
+      act("Check for paper jam",		      "NYNYNNNN") ];
+
+   every (act := [])[1 to *DT] := '';               # empty csets for actions
+   ans := '';                                       # empty answer cset
+   every d := DT[i := 1 to *DT] do {
+      /conds := list(*d.flags,'');
+      case type(d) of {
+         "cond":{
+            sel := cset(&cset[i]);                  # selector for this cond
+            ans ++:= ( ask(d.text) == "Y", sel);    # ... add to answer
+            every j := 1 to *conds do              # assemble condition flags
+               if d.flags[j] == "Y" then conds[j] ++:= sel
+            };
+         "act":{
+            d.aflags := list(*conds,'');
+            every j := 1 to *conds do {
+               if d.flags[j] == "Y" then
+                  d.aflags[j] := conds[j];          # matching conditions
+               if d.aflags[j] == ans
+                  then write(d.text)               # matched, write action
+               }
+            };
+         default: write("----------------------------")   # separator
+         }
+      };
+end
+
+procedure ask(text)
+repeat {
+   writes(text," ? ");
+   a := map(trim(read()),&lcase,&ucase);
+   case a of {
+      "Y": return a;
+      "N": fail;
+      default: write(a," is an invalid response, enter a Y or N, ")
+      }
+   };
+end
+#---------------------------------------------------------- 742 guess-the-number
+procedure main()
+    n := ?10;
+    repeat {
+        writes("Pick a number from 1 through 10: ");
+        if n = numeric(read()) then break
+        };
+    write("Well guessed!");
+end
+#-------------------------------------------- 743 guess-the-number-with-feedback
+procedure main()
+    smallest := 5;
+    highest := 25;
+    n := smallest-1 + ?(1+highest-smallest);
+    repeat {
+      writes("Pick a number from ", smallest, " through ", highest, ": ");
+      guess := read ();
+
+      if n = numeric(guess)
+        then {
+          write ("Well guessed!");
+          exit ()
+        }
+      else if n < numeric(guess)
+        then write ("Your guess is too high")
+      else if n > numeric(guess)
+        then write ("Your guess is too low")
+      else write ("Did you enter a number?")
+    };
+end
+#------------------------------------ 744 guess-the-number-with-feedback-player-
+procedure main ()
+  lower_limit := 1;
+  higher_limit := 100;
+
+  write ("Think of a number between 1 and 100");
+  write ("Press 'enter' when ready");
+  read ();
+
+  repeat {
+    if (higher_limit < lower_limit)
+      then { # check that player is not cheating!
+        write ("Something has gone wrong ... I give up");
+        exit ()
+      };
+    my_guess := (higher_limit + lower_limit) / 2;
+    write ("My guess is ", my_guess);
+    write ("Enter 'H' if your number is higher, 'L' if lower, or 'E' if equal");
+    reply := map(trim(read ()));
+    case (reply) of {
+      "e" : {
+        write ("I got it correct - thankyou!");
+        exit () # game over
+      };
+      "h" : lower_limit := my_guess + 1;
+      "l" : higher_limit := my_guess - 1;
+      default : write ("Pardon? Let's try that again")
+    }
+  };
+end
+#-------------------------------------------------------- 745 integer-comparison
+procedure main()
+
+until integer(a) do {
+   writes("Enter the first integer a := ");
+   write(a := read())
+   };
+
+until integer(b) do {
+   writes("Enter the second integer b := ");
+   write(b := read())
+   };
+writes("Then ");
+write(a," < ", a < b);
+write(a," = ", a = b);
+write(a," > ", a > b);
+end
+#--------------------------------------------------------------------- 746 sleep
+procedure main()
+
+repeat {
+   writes("Enter number of seconds to sleep :");
+   s := reads();
+   if s = ( 0 < integer(s)) then break
+   };
+
+write("\nSleeping for ",s," seconds.");
+delay(1000 * s);
+write("Awake!");
+end
