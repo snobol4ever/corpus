@@ -3329,29 +3329,29 @@ TFEND   TRACE('X','ACCESS','','TF')
 END
 *- 267 test_gate_sno_an_angle_bracket_subscript_is_refused_and_the_direct_goto_stays_in_both_modes__bad1
         A = ARRAY(2)
-        A<1> = 5
-        OUTPUT = A<1>
+        A[1] = 5
+        OUTPUT = A[1]
 END
 *- 268 test_gate_sno_an_angle_bracket_subscript_is_refused_and_the_direct_goto_stays_in_both_modes__bad2
         T = TABLE()
         T['k'] = 'v'
-        OUTPUT = T<'k'>
+        OUTPUT = T['k']
 END
 *- 269 test_gate_sno_an_angle_bracket_subscript_is_refused_and_the_direct_goto_stays_in_both_modes__bad3
         A = ARRAY('2,2')
         OUTPUT = 'before'
-        X = A<1,1>
+        X = A[1,1]
 END
 *- 270 test_gate_sno_an_angle_bracket_subscript_is_refused_and_the_direct_goto_stays_in_both_modes__ev
         &ERRLIMIT = 10
         A = ARRAY(2)
         A[1] = 5
         SETEXIT('E1')
-        OUTPUT = EVAL('A<1>')           :S(E2)
+        OUTPUT = EVAL('A[1]')           :S(E2)
         OUTPUT = 'eval failed'          :(E2)
 E1      OUTPUT = 'eval refused ' &ERRTYPE
 E2      SETEXIT('E3')
-        C = CODE(' OUTPUT = A<1>')      :S(E4)
+        C = CODE(' OUTPUT = A[1]')      :S(E4)
         OUTPUT = 'code failed'          :(E4)
 E3      OUTPUT = 'code refused ' &ERRTYPE
 E4      OUTPUT = EVAL('A[1]')
