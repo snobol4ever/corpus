@@ -46,7 +46,6 @@ core_test__an-integer-past-64-bits-is-231-at-its-start__2	231
 core_test__an-include-file-that-cannot-be-opened-is-285	1
 core_test__a-statement-that-fails-to-compile-still-defines-its-label	231
 core_test__error-214-names-no-column	231
-core_test__datatype-test	1
 core_test__include-and-line-cards-keep-the-file-and-line-as-sbl-does	1
 core_test__an-include-ending-in-a-blank-line-leaves-no-stale-file-name	1
 core_test__an-include-ending-in-a-blank-line-leaves-no-stale-file-name__2	1

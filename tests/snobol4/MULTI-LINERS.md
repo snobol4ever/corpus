@@ -3183,6 +3183,11 @@ p09.sno(1,14) : ERROR 223 -- syntax error: invalid use of comma
 ```SNOBOL4
         X = 1
         OUTPUT = X
+END
+```
+
+```stdout
+1
 ```
 
 ## compile_diag__p11a

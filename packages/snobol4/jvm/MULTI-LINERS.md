@@ -50853,6 +50853,7 @@ e: yes
 
 ```SNOBOL4
 what year = 2021
+END
 ```
 
 ## core_test__null-text-is-the-null-expression
