@@ -4,7 +4,6 @@ brownian-tree: oracle produced EMPTY output -- refusing to mint a vacuous ref
 calendar---for-real-programmers-1: the oracle's translator refused it: File calendar---for-real-programmers-1.icn; Line 1 # "REALIZE.ICN": cannot open
 File calendar---for-real-programmers-1.icn; Line 3 # "LINK": invalid declaration
 colorful-numbers: no display program: Unicon text with a list comprehension, which this package's Icon oracle does not read (the coo's census 2026-11-16)
-constrained-random-points-on-a-circle: oracle produced EMPTY output -- refusing to mint a vacuous ref
 conways-game-of-life: oracle timed out -- non-terminating or too slow for the grading timeout
 copy-stdin-to-stdout: oracle produced EMPTY output -- refusing to mint a vacuous ref
 count-in-factors: oracle timed out -- non-terminating or too slow for the grading timeout
@@ -24,7 +23,6 @@ first-class-functions: the oracle's translator refused it: icont: cannot resolve
 forward-difference: oracle produced EMPTY output -- refusing to mint a vacuous ref
 fractran: oracle produced EMPTY output -- refusing to mint a vacuous ref
 globally-replace-text-in-several-files: oracle produced EMPTY output -- refusing to mint a vacuous ref
-greyscale-bars-display: its oracle answer is run-time error 106 at line 14 on stderr, which this package does not grade, so its graded answer would be screen none and exit 1, which any broken engine earns (the grader 2026-11-16, on the coo's census)
 guess-the-number: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 guess-the-number-with-feedback: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 guess-the-number-with-feedback-player-: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
@@ -41,7 +39,6 @@ monte-carlo-methods: oracle timed out -- non-terminating or too slow for the gra
 number-reversal-game: oracle timed out -- non-terminating or too slow for the grading timeout
 percentage-difference-between-images: its companion images Lenna100.jpg and Lenna50.jpg are not in the package; Open failed is an answer any broken engine earns, so it is not cut (the coo's census 2026-11-16)
 pi: oracle timed out -- non-terminating or too slow for the grading timeout
-problem-of-apollonius: oracle produced EMPTY output -- refusing to mint a vacuous ref
 random-number-generator-device-: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 secure-temporary-file: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
 seven-sided-dice-from-five-sided-dice: the oracle's translator refused it: File seven-sided-dice-from-five-sided-dice.icn; Line 1 # "distribution-checker.icn": cannot open
@@ -50,6 +47,3 @@ File seven-sided-dice-from-five-sided-dice.icn; Line 15 # "end": missing semicol
 simulated-annealing: oracle timed out -- non-terminating or too slow for the grading timeout
 sleep: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
 sockets: oracle produced EMPTY output -- refusing to mint a vacuous ref
-window-creation: its oracle answer is run-time error 140 at wopen.icn line 175 on stderr, which this package does not grade, so its graded answer would be screen none and exit 1, which any broken engine earns (the grader 2026-11-16, on the coo's census)
-xiaolin-wus-line-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
-yin-and-yang: oracle produced EMPTY output -- refusing to mint a vacuous ref
