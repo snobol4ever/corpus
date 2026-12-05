@@ -34,3 +34,7 @@ and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. TH
 
 9 program(s) of this package read standard input and none ships with it; each is fed `NAME.in`, beside its path in this folder, and every answer is still the oracle's (`sbl -bf`).
 OURS, written by the grader to exercise the program as its code reads (a few lines of text, numbers, a name, moves of a game, statements to run): `bnf.sno`, `budget.sno`, `cross.sno`, `fcounts.sno`, `labcent.sno`, `length.sno`, `tictac.sno`, `triplet.sno`, `words.sno`.
+
+## `vinside.sno` WRITES ITS FUNCTION RANDOM IN ONE SPELLING (2026-12-05 CST, on Lon's word that morning in the president's window: "The case must match in SPITBOL, we are case sensitive. So fix programs that have a bug with referencing two versions of the variable using sperate spellings due to lower/upper case differences.")
+
+THE CHECKOUT DIFFERS FROM ITS UPSTREAM in this one file, `/home/packages/snobol4/cbrooker_snobol/vinside.sno` (12616 bytes before and after): the program defines `DEFINE('RANDOM(N)')` and its entry label `RANDOM`, and its 19 calls at lines 294 to 312 were written `random(`, which `sbl -bf` takes for another, undefined function (ERROR 022 at line 294). Each call is written `RANDOM(`, one character for one and nothing else changed. `vinside.out` is cut again from `sbl -bf`, twice alike, 18 lines, rc 0 (the DATE() match of its seed fails on this oracle, so the answer does not move with the clock).
