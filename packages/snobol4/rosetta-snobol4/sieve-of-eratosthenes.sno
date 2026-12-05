@@ -3,7 +3,7 @@ sieve   i = LT(i,n - 1) i + 1 :F(sv1)
         str = str (i + 1) ' ' :(sieve)
 sv1     str BREAK(' ') . j SPAN(' ') = :F(RETURN)
         sieve = sieve j ' '
-        sieve = GT(j ^ 2,n) sieve str :s(return) ;* Opt1
+        sieve = GT(j ^ 2,n) sieve str :S(RETURN) ;* Opt1
         res = ''
         str (ARB ' ') @p ((j ^ 2) ' ') ;* Opt2
         str LEN(p) . res = ;* Opt2

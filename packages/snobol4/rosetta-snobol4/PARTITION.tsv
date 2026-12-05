@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=205 features=3 ubiquitous=1(package) distinctive=2 core=6 clusters=115 chunks=2 sizes=100,99
+# shape: entries=205 features=3 ubiquitous=1(package) distinctive=2 core=6 clusters=110 chunks=2 sizes=100,99
 entry	part	cluster	shells
 100-doors-1	chunk:01	family:-doors	
 100-doors-2	chunk:01	family:-doors	
@@ -8,8 +8,8 @@ entry	part	cluster	shells
 99-bottles-of-beer-2	chunk:01	family:-bottles-of-beer	
 a+b-1	chunk:01	family:a+b	
 a+b-2	chunk:01	family:a+b	
-abbreviations-simple	chunk:01	family:abbreviations-simple	
-abc-problem	chunk:01	family:abc-problem	
+abbreviations-simple	chunk:02	family:abbreviations-simple	
+abc-problem	chunk:02	family:abc-problem	
 ackermann-function	chunk:02	family:ackermann-function	
 anagrams	chunk:02	family:anagrams	
 arithmetic-complex	chunk:02	family:arithmetic-complex	
@@ -34,7 +34,7 @@ count-occurrences-of-a-substring	chunk:02	family:count-occurrences-of-a-substrin
 create-a-file	chunk:02	family:create-a-file	
 create-a-two-dimensional-array-at-runtime	chunk:02	family:create-a-two-dimensional-array-at-runtime	
 create-an-html-table	chunk:02	family:create-an-html-table	
-detect-division-by-zero	chunk:02	family:detect-division-by-zero	
+detect-division-by-zero	core	core	dump
 determine-if-a-string-is-numeric	chunk:02	family:determine-if-a-string-is-numeric	
 dot-product	chunk:02	family:dot-product	
 dynamic-variable-names	chunk:02	family:dynamic-variable-names	
@@ -45,7 +45,7 @@ extract-file-extension	chunk:02	family:extract-file-extension
 factorial-1	core	core	want_rc
 factorial-1_driver	core	core	dump
 factorial-2	core	core	want_rc
-factorial-2_driver	core	core	dump
+factorial-2_driver	chunk:01	feat:dump	dump
 factorial-3	chunk:01	feat:want_rc	want_rc
 factorial-3_driver	chunk:01	feat:dump	dump
 factorial-4	chunk:02	family:factorial	
@@ -126,7 +126,7 @@ metaprogramming-6_driver	chunk:01	feat:dump	dump
 multiplication-tables	chunk:02	family:multiplication-tables	
 mutual-recursion	chunk:02	family:mutual-recursion	
 n-queens-problem	chunk:02	family:n-queens-problem	
-nim-game	chunk:02	family:nim-game	
+nim-game	chunk:01	feat:dump	dump
 palindrome-detection	chunk:02	family:palindrome-detection	
 pangram-checker	chunk:02	family:pangram-checker	
 primality-by-trial-division-1	chunk:01	feat:want_rc	want_rc
@@ -159,14 +159,14 @@ rot-13	chunk:02	family:rot
 run-length-encoding	chunk:02	family:run-length-encoding	
 runtime-evaluation-1	chunk:02	family:runtime-evaluation	
 runtime-evaluation-2	chunk:01	feat:dump	dump
-runtime-evaluation-in-an-environment-1	chunk:01	family:runtime-evaluation-in-an-environment	
-runtime-evaluation-in-an-environment-2	chunk:01	family:runtime-evaluation-in-an-environment	
+runtime-evaluation-in-an-environment-1	chunk:01	feat:dump	dump
+runtime-evaluation-in-an-environment-2	chunk:01	feat:dump	dump
 semordnilap	chunk:02	family:semordnilap	
 shell-one-liner-1	chunk:01	feat:want_rc	want_rc
 shell-one-liner-1_driver	chunk:01	feat:dump	dump
 shell-one-liner-2	chunk:01	feat:want_rc	want_rc
-short-circuit-evaluation	chunk:02	family:short-circuit-evaluation	
-sieve-of-eratosthenes	chunk:02	family:sieve-of-eratosthenes	
+short-circuit-evaluation	chunk:01	feat:dump	dump
+sieve-of-eratosthenes	chunk:01	feat:dump	dump
 sorting-algorithms-bogosort	chunk:02	family:sorting-algorithms-bogosort	
 sorting-algorithms-bubble-sort	chunk:02	family:sorting-algorithms-bubble-sort	
 sorting-algorithms-gnome-sort-1	chunk:01	feat:want_rc	want_rc
@@ -176,13 +176,13 @@ sorting-algorithms-insertion-sort	chunk:02	family:sorting-algorithms-insertion-s
 soundex	chunk:02	family:soundex	
 split-a-character-string-based-on-change-of-character	chunk:02	family:split-a-character-string-based-on-change-of-character	
 string-append	chunk:02	family:string-append	
-string-case-1	chunk:01	family:string-case	
-string-case-2	chunk:01	family:string-case	
+string-case-1	chunk:02	family:string-case	
+string-case-2	chunk:01	feat:dump	dump
 string-comparison	chunk:02	family:string-comparison	
 string-concatenation	chunk:02	family:string-concatenation	
 string-interpolation-included-	chunk:01	feat:dump	dump
 string-length-1	chunk:01	family:string-length	
-string-length-2	chunk:01	family:string-length	
+string-length-2	chunk:02	family:string-length	
 string-matching	chunk:01	feat:want_rc	want_rc
 string-prepend	chunk:02	family:string-prepend	
 strip-a-set-of-characters-from-a-string	chunk:02	family:strip-a-set-of-characters-from-a-string	

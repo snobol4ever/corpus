@@ -2,17 +2,17 @@
         DEFINE('LC(STR)')
         DEFINE('UCFIRST(STR)')
         DEFINE('SWAPC(STR)')                               :(CASES.END)
-UC      uc = REPLACE(str,&LCASE,&UCASE)                    :(RETURN)
-LC      lc = REPLACE(str,&UCASE,&LCASE)                    :(RETURN)
-UCFIRST str LEN(1) . ch = uc(ch) ; ucfirst = str           :(RETURN)
-SWAPC   swapc = REPLACE(str, &UCASE &LCASE, &LCASE &UCASE) :(RETURN)
+UC      UC = REPLACE(STR,&LCASE,&UCASE)                    :(RETURN)
+LC      LC = REPLACE(STR,&UCASE,&LCASE)                    :(RETURN)
+UCFIRST STR LEN(1) . ch = UC(ch) ; UCFIRST = STR           :(RETURN)
+SWAPC   SWAPC = REPLACE(STR, &UCASE &LCASE, &LCASE &UCASE) :(RETURN)
 CASES.END
 
 *       # Test and display
         str = 'alphaBETA'
         OUTPUT = str
-        OUTPUT = lc(str)
-        OUTPUT = uc(str)
-        OUTPUT = ucfirst(str)
-        OUTPUT = swapc(str)
+        OUTPUT = LC(str)
+        OUTPUT = UC(str)
+        OUTPUT = UCFIRST(str)
+        OUTPUT = SWAPC(str)
 END

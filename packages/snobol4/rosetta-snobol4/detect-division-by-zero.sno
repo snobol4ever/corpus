@@ -1,7 +1,7 @@
         DEFINE('zdiv(x,y)') :(zdiv_end)
 zdiv    &ERRLIMIT = 1; SETEXIT(.ztrap)
         zdiv = x / y :(RETURN)
-ztrap   zdiv = ?(&ERRTYPE ? (14 | 262)) 'Division by zero' :S(continue)F(ABORT)
+ztrap   zdiv = ?(&ERRTYPE ? (14 | 262)) 'Division by zero' :S(CONTINUE)F(ABORT)
 zdiv_end
 
 *       # Test and display

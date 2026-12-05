@@ -1,18 +1,40 @@
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 
 
 
 
-sieve-of-eratosthenes.sno(6) : ERROR 038 -- goto undefined label
+dump of natural variables
+
+ARB = PATTERN
+OUTPUT = '2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 '
 
 
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'sieve-of-eratosthenes.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'sieve-of-eratosthenes.sno'
+&LASTLINE = 16
+&LASTNO = 15
+&LINE = 17
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'RETURN'
+&STCOUNT = 600
+&STLIMIT = 2147483647
+&STNO = 16
+&TRACE = 0
+&TRIM = 1
 
 
-
-in file              sieve-of-eratosthenes.sno
-in line              6
-in statement         6
-stmts executed       599
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  83888
-memory left (bytes)  964680
 

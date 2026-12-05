@@ -1,19 +1,45 @@
 alphaBETA
+alphabeta
+ALPHABETA
+AlphaBETA
+ALPHAbeta
 
 
 
-string-case-2.sno(14) : ERROR 022 -- undefined function called
+dump of natural variables
+
+OUTPUT = 'ALPHAbeta'
+ch = 'a'
+str = 'alphaBETA'
 
 
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'string-case-2.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'string-case-2.sno'
+&LASTLINE = 17
+&LASTNO = 17
+&LINE = 18
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'RETURN'
+&STCOUNT = 18
+&STLIMIT = 2147483647
+&STNO = 18
+&TRACE = 0
+&TRIM = 1
 
 
-
-in file              string-case-2.sno
-in line              14
-in statement         14
-stmts executed       8
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  13224
-memory left (bytes)  1035344
 

@@ -2,18 +2,46 @@
 
 
 
-short-circuit-evaluation.sno(15) : ERROR 038 -- goto undefined label
 
 
 
 
 
-in file              short-circuit-evaluation.sno
-in line              15
-in statement         14
-stmts executed       16
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  17600
-memory left (bytes)  1030968
+
+
+
+dump of natural variables
+
+out = 'B '
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'short-circuit-evaluation.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'short-circuit-evaluation.sno'
+&LASTLINE = 25
+&LASTNO = 41
+&LINE = 26
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'RETURN'
+&STCOUNT = 66
+&STLIMIT = 2147483647
+&STNO = 42
+&TRACE = 0
+&TRIM = 1
+
+
 
