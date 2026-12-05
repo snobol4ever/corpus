@@ -3,4 +3,5 @@ predicate user:boy/1 static 1
 predicate user:costume_boy/1 static 1
 predicate user:costume_girl/1 static 1
 predicate user:girl/1 static 1
+predicate user:prolog_sets_drive/0 static 1
 predicate user:start/1 static 1

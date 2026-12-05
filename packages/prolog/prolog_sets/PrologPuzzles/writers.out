@@ -1,6 +1,7 @@
 Termination dump:
 predicate user:corner/1 static 1
 predicate user:near/3 static 1
+predicate user:prolog_sets_drive/0 static 1
 predicate user:rez/1 static 1
 predicate user:start/1 static 1
 predicate user:vis_a_vis/2 static 1

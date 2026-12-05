@@ -1,4 +1,5 @@
 Termination dump:
 predicate user:first/2 static 1
 predicate user:grades/1 static 1
+predicate user:prolog_sets_drive/0 static 1
 predicate user:start/1 static 1
