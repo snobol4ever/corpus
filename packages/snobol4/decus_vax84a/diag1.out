@@ -8,23 +8,24 @@
 ****20******  test = '	error detected		***'
 ****21******  test = '	error detected		***'
 ****22******  test = '	error detected		***'
+****101*****  test = '	error detected		***'
 
 
 
-diag1.sno(136) : ERROR 022 -- undefined function called
+diag1.sno(174) : ERROR 022 -- undefined function called
 
 
 
 
 
 in file              diag1.sno
-in line              136
-in statement         93
-stmts executed       120
+in line              174
+in statement         124
+stmts executed       151
 execution time msec  0
 REGENERATIONS        0
-memory used (bytes)  44376
-memory left (bytes)  1004192
+memory used (bytes)  45416
+memory left (bytes)  1003152
 
 
 
@@ -33,13 +34,13 @@ dump of natural variables
 
 BAL = PATTERN
 OUTPUT = '************************************************'
-a = 26
+a = node #6
 aa = 'a'
-b = 'y'
+b = node #7
 bb = 'b'
-c = 'z'
+c = ARRAY(2,2) #4
 cc = 'c'
-d = 'd'
+d = ARRAY(-1:1,2) #5
 e = 'e'
 f = 'f'
 stars = '	error detected		***'
@@ -61,18 +62,32 @@ dump of keyword values
 &FULLSCAN = 1
 &INPUT = 1
 &LASTFILE = 'diag1.sno'
-&LASTLINE = 135
-&LASTNO = 92
-&LINE = 136
+&LASTLINE = 173
+&LASTNO = 123
+&LINE = 174
 &MAXLNGTH = 16777216
 &OUTPUT = 1
 &PROFILE = 0
 &RTNTYPE = 'FRETURN'
-&STCOUNT = 120
+&STCOUNT = 151
 &STLIMIT = 2147483647
-&STNO = 93
-&TRACE = 999996
+&STNO = 124
+&TRACE = 999995
 &TRIM = 1
+
+ARRAY(2,2) #4
+c<1,2> = '*'
+
+ARRAY(-1:1,2) #5
+d<-1,1> = 0
+
+node #6
+val(a) = 'x'
+lson(a) = 'y'
+rson(a) = 'z'
+
+node #7
+lson(b) = node #6
 
 
 
