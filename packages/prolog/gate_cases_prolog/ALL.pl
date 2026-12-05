@@ -5418,3 +5418,108 @@ main :- hello, m:hello.
 %- 403 test_gate_pl_xsb_dialect_consult_family_reads_a_table_directive_in_the_loaded_file_as_xsb__plain
 :- initialization(main).
 main :- consult(plainfacts), forall(f(X), (write(f(X)), nl)), halt.
+%---- 404 test_gate_pl_gnu_term_streams_aliases_and_mirrors_answer_as_gprolog__g
+:- initialization(main).
+t(G) :- copy_term(G, C), catch(findall(C, C, L), E, true), ( var(E) -> R = L ; E = error(F, _) -> R = error(F) ; R = ball(E) ), \+ \+ ( numbervars(G-R, 0, _), writeq(G), write(' => '), writeq(R), nl ).
+chars(S, Cs) :- get_char(S, C), ( C == end_of_file -> Cs = [] ; Cs = [C|T], chars(S, T) ).
+main :- open_input_atom_stream('hello world', A), add_stream_alias(A, ta), t((chars(ta, Cs), atom_chars(X, Cs))), t(close(ta)), t(close_input_atom_stream(ta)),
+  open_input_chars_stream([a, b, c], B), add_stream_alias(B, tb), t(read_term(tb, _, [])), t(close_input_codes_stream(tb)),
+  open_input_codes_stream([0'f, 0'(, 0'1, 0'), 0'.], C), add_stream_alias(C, tc), t(read(tc, _)), t(close_input_chars_stream(tc)),
+  open_output_atom_stream(O1), add_stream_alias(O1, o1), write(o1, foo(bar)), t(close_output_atom_stream(o1, 'foo(baz)')), t(close_output_atom_stream(o1, _)),
+  open_output_chars_stream(O2), add_stream_alias(O2, o2), write(o2, ab), t(close_output_chars_stream(o2, _)),
+  open_output_codes_stream(O3), add_stream_alias(O3, o3), writeq(o3, 'x y'), t(close_output_codes_stream(o3, _)),
+  open_output_atom_stream(O4), add_stream_alias(O4, o4), t(close_input_atom_stream(o4)), t(close_output_atom_stream(o4, [])), t(close_output_chars_stream(o4, x)),
+  t(close_output_atom_stream(o4, _)),
+  t(open_input_atom_stream(_, _)), t(open_input_atom_stream(a, b)), t(open_input_chars_stream([a|_], _)), t(open_input_chars_stream([ab], _)),
+  t(open_input_codes_stream([0], _)), t(open_input_codes_stream([300], _)), t(open_input_codes_stream(x, _)), t(open_output_chars_stream(z)),
+  t(close_input_atom_stream(_)), t(close_input_atom_stream(nosuch)), t(close_input_atom_stream(3)), t(close_input_atom_stream(user_input)),
+  open('f1.txt', write, W1), write(W1, 'xyz\n'), close(W1), open('m1.txt', write, _, [alias(mo)]), open('f1.txt', read, _, [alias(fr), mirror(mo)]),
+  t(\+ \+ (current_alias(S1, fr), current_alias(M1, mo), current_mirror(S1, M1))), t((get_char(fr, Q1), get_code(fr, Q2))), t(remove_stream_mirror(fr, mo)),
+  t(get_char(fr, _)), t(add_stream_mirror(fr, mo)), t(add_stream_mirror(fr, mo)), t(get_char(fr, _)), close(fr), close(mo),
+  open('m1.txt', read, _, [alias(mr)]), t(chars(mr, _)), close(mr),
+  open('f1.txt', read, R2), add_stream_alias(R2, r2a), t(add_stream_alias(r2a, r2a)), t(add_stream_alias(r2a, r2b)), t(add_stream_alias(r2b, r2a)), t(add_stream_alias(r2a, user_input)),
+  t(findall(Al, (current_alias(S2, Al), current_alias(S2, r2a)), _)), t(get_char(r2b, _)), t(\+ \+ (current_alias(S3, r2b), current_stream(S3))), close(R2),
+  t(current_alias(_, r2b)), t(get_char(r2b, _)),
+  t(current_stream(x)), t(current_alias(x, _)), t(current_mirror(_, 1)), t(add_stream_alias(_, a)), t(add_stream_alias(user_input, 3)),
+  t(open('f1.txt', read, _, [mirror(nosuch)])), t(open('f1.txt', read, _, [mirror(user_input)])).
+%- 405 test_gate_pl_a_float_is_written_at_its_dialects_precision_xsb_15_gnu_17_swi_shortest__w
+t(X) :- write(X), write(' '), writeq(X), nl.
+main :- X1 is 1/3, t(X1), X2 is -2/3, t(X2), t(2.0), X3 is 0.1+0.2, t(X3), t(1.0e17), t(1.5e-7), t(1.0e22), t(123456789012345680.0), t(1.0e-300), t(0.5), t(100.0),
+    t(1.0e15), t(1.0e16), t(3.0e-5), t(0.001), X4 is 10.0**20, t(X4), X5 is sqrt(2.0), t(X5), X6 is -1.0*0.0, t(X6).
+%- 406 test_gate_pl_slash_on_two_integers_is_a_float_in_xsb_and_gnu_and_an_exact_integer_in_swi__w
+t(E) :- X is E, write(X), ( integer(X) -> write(' int') ; write(' float') ), nl.
+main :- t(4/2), t(7/2), t(-6/3), t(0/5), t(6/(-3)), t(4.0/2), t(9//2), t(9 mod 4), t(-9 rem 4), t(truncate(7/2)).
+%- 407 test_gate_pl_the_integer_flags_answer_from_the_dialects_row_xsb_and_gnu_bounded_swi_unbounded__w
+main :- catch((current_prolog_flag(max_integer, A) -> (write(max_integer(A)), nl) ; (write(max_integer(failed)), nl)), E1, (E1 = error(R1, _), write(max_integer(caught(R1))), nl)),
+        catch((current_prolog_flag(min_integer, B) -> (write(min_integer(B)), nl) ; (write(min_integer(failed)), nl)), E2, (E2 = error(R2, _), write(min_integer(caught(R2))), nl)),
+        current_prolog_flag(bounded, C), write(bounded(C)), nl, current_prolog_flag(integer_rounding_function, D), write(rounding(D)), nl.
+%- 408 test_gate_pl_xsb_builtins_term_size_number_digits_is_acyclic_do_all_answer_as_xsb__w
+:- import term_to_atom/2, term_to_atom/3, term_to_codes/2, term_to_codes/3 from string.
+:- import append/3 from basics as myappend/3.
+:- op(1150, fx, do_all).
+p(1,a). p(2,b). p(1,c).
+sz(I, T) :- term_size(T, S), write(sz(I, S)), nl.
+nd(N) :- number_digits(N, L), write(digits(L)), nl, number_digits(M, L), write(back(M)), nl.
+ne(L) :- ( catch(number_digits(_, L), error(E, _), (write(caught(E)), nl, fail)) -> write(ok), nl ; write(no), nl ).
+pr(X, Y) :- write(X), write(' '), write(Y), nl.
+main1 :- sz(1,a), sz(2,1), sz(3,1.5), sz(4,_), sz(5,f(a)), sz(6,f(_)), sz(7,f(1.5)), sz(8,[]), sz(9,[a]), sz(10,[a,b]), sz(11,[1.5]), sz(12,f(a,b)), sz(13,f(f(a))), sz(14,[a,1,_,f(a),1.1]),
+    nd(-23), nd(0.0), nd(23), nd(1.5), ne([1,a]), ne([1,'.']), ne([]), ne([10]), ne(foo), ne([5,'.',0,0,'F']),
+    ( is_acyclic(f(a,[b])) -> write(acyclic), nl ; write(cyclic), nl ),
+    do_all(p(X,_), (write(X), nl)), do_all(p(9,Y), if_none(write(Y), (write(none), nl))), do_all(p(X1,_), if_none(write(X1), write(none))), nl,
+    ( do_all (p(X2,Y2), pr(X2,Y2)) ), write(done), nl.
+tt(I, T) :- term_to_atom(T, A), write(tt(I)), write(' '), write(A), nl.
+to(I, T, O) :- term_to_atom(T, A, O), write(to(I)), write(' '), write(A), nl.
+tc(I, T) :- term_to_codes(T, C), write(tc(I)), write(' '), write(C), nl.
+er(I, G) :- ( catch(G, error(E, _), (write(er(I)), write(' '), write(E), nl)) -> true ; write(er(I)), write(' failed'), nl ).
+main2 :- tt(1, f(X,Y,X,'a b',[1,2.5],'$VAR'(3),-(1),1+2)), tt(2, [a|b]), tt(3, []), tt(4, 'A b'), tt(6, a:b), tt(7, {a}), tt(8, f(_,_,_)), tt(9, [a,[b,c],d]), tt(10, 1.0e10), tt(11, -3), tt(13, "str"), tt(14, 'don''t'), tt(15, (a:-b,c)), tt(16, f(g(h(_)))), tt(17, '$VAR'(_)),
+    to(1, 'A b', [quoted(true)]), to(2, f('A b',[x,'Y'],'it''s','[]',[]), [quoted(true), ignore_ops(true)]), to(3, '$VAR'(27), [numbervars(true)]), to(4, f('$VAR'(1),'$VAR'(30)), [numbervars(true)]), to(5, f('$VAR'(1)), []), to(6, f('$VAR'(1)), [quoted(true)]), to(7, [a,b], [ignore_ops(true)]), to(8, [a,b], [ignore_ops(canonical)]), to(9, 'hello', [quoted(true)]), to(10, 'Hello', [quoted(false)]),
+    tc(1, f(a,_)), tc(2, [a|b]), tc(3, abc),
+    er(1, term_to_atom(f, _, [bad(1)])), er(2, term_to_atom(f, _, [quoted(maybe)])), er(3, term_to_atom(f, _, _)), er(4, term_to_atom(f, _, foo)),
+    write(done), nl.
+ia :- myappend([a],[b,c],L), write(ia(L)), nl, ( catch(myappend(x,y,_), _, fail) -> write(ia_bad) ; write(ia_ok) ), nl.
+main :- main1, main2, ia.
+%------ 409 test_gate_pl_a_directive_name_before_an_infix_operator_is_an_atom__a
+:- dynamic(foo/1).
+:- dynamic(bar/1). :- dynamic(baz/2).
+:- dynamic((qux/1, quux/1)).
+:- multifile(m1/1).
+foo(1).
+bar(2).
+baz(3, 4).
+qux(5).
+quux(6).
+:- initialization(main).
+main :-
+    forall(member(T, [dynamic/1, discontiguous/1, multifile/1, module_transparent/1, meta_predicate/1, use_module/1,
+                      ensure_loaded/1, table/1, thread_local/1, public/1, record/1, mode/1]),
+           (T = N/A, write(N), write(' '), write(A), nl)),
+    X = f(use_module/1), X = f(N1/A1), write(N1-A1), nl,
+    Y = g(a, ensure_loaded/1), arg(2, Y, Z), functor(Z, F, Ar), write(F/Ar), nl,
+    E = (dynamic = 1), E = (L = R), write(L), write(' '), write(R), nl,
+    P = [table, record, mode], length(P, Len), write(Len), nl,
+    foo(A2), bar(B2), baz(C2, D2), qux(E2), quux(F2), write([A2, B2, C2, D2, E2, F2]), nl,
+    ( catch(m1(_), Err2, (write(caught(Err2)), nl)) -> true ; write(m1_fails), nl ).
+%- 410 test_gate_pl_backtrackable_global_and_setarg_assignments_restore_as_swipl_and_keep_no_trail_in_a_deterministic_loop__exact
+sets(0, _, _) :- !.
+sets(I, T, V) :- setarg(I, T, V), I1 is I - 1, sets(I1, T, V).
+loop(0, _) :- !.
+loop(R, T) :- nb_getval(k, _), b_setval(k, R), sets(300, T, R), R1 is R - 1, loop(R1, T).
+w :- nb_setval(k, 0), functor(T, t, 300), ( true ; true ), '$gnu_os'(stack_used, trail_stack, U0), loop(1000, T), '$gnu_os'(stack_used, trail_stack, U1), D is U1 - U0 - 1000 * 300 * 32, ( D < 4096 -> writeln(ok) ; writeln(leak(D)) ).
+:- w, halt.
+%-------------------- 411 test_gate_pl_bom_is_written_detected_and_reported__bom
+:- initialization(main).
+main :-
+	open('plain.txt', write, A, [encoding('UTF-8')]),
+	stream_property(A, bom(BA)), write(arm1_default(BA)), nl, write(A, abc), close(A),
+	open('off.txt', write, B, [encoding('UTF-8'), bom(false)]),
+	stream_property(B, bom(BB)), write(arm2_false(BB)), nl, close(B),
+	open('on.txt', write, C, [encoding('UTF-8'), bom(true)]),
+	stream_property(C, bom(BC)), write(arm3_true(BC)), nl, write(C, hello), close(C),
+	open('on.txt', read, E),
+	stream_property(E, bom(BE)), stream_property(E, encoding(EE)), write(arm4_reread(BE-EE)), nl,
+	get_char(E, Ch), write(arm5_first_char(Ch)), nl, close(E),
+	open('plain.txt', read, F),
+	stream_property(F, bom(BF)), write(arm5b_nobom_reread(BF)), nl, close(F),
+	open('b.bin', write, G, [type(binary), bom(true)]),
+	( stream_property(G, bom(_)) -> write(arm6_binary_has_bom_WRONG) ; write(arm6_binary_no_bom) ), nl, close(G),
+	halt.
