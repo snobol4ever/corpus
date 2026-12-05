@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=107 features=63 ubiquitous=11(package write image every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=52 core=25 clusters=40 chunks=1 sizes=82
+# shape: entries=107 features=64 ubiquitous=11(package write image every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=53 core=26 clusters=39 chunks=1 sizes=81
 entry	part	cluster	shells
 general/args	chunk:01	feat:put	element_gen fail limitation put return while writes
 general/arith	chunk:01	feat:static	fail integer return static type writes
@@ -16,7 +16,7 @@ general/coexpr	chunk:01	feat:create	coexpr_activate create element_gen every_wit
 general/collate	chunk:01	feat:want_rc	element_gen every_with_suspend insert map repl return set sort static suspend want_rc
 general/concord	core	core	aug_assign get insert many map next read set sort table upto while
 general/convert_driver	chunk:01	dir:general	
-general/core_driver	chunk:01	feat:set	aug_assign element_gen record set table
+general/core_driver	core	core	aug_assign element_gen in_files record set table
 general/cset	chunk:01	feat:coexpr_activate	aug_assign coexpr_activate element_gen fail limitation return scan writes
 general/cxprimes	chunk:01	feat:create	coexpr_activate create get integer suspend while
 general/datetime_driver	chunk:01	dir:general	
