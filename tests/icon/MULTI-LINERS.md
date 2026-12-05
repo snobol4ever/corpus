@@ -3468,7 +3468,7 @@ end
   1 abs
   1 acos
   4 any
-  1 args
+  2 args
   1 asin
   2 atan
   6 bal
@@ -3480,9 +3480,9 @@ end
   1 cos
   1 cset
   1 delay
-  2 delete
+ -2 delete
  -2 detab
-  2 display
+  3 display
   1 dtor
  -2 entab
   0 errorclear
@@ -3491,12 +3491,12 @@ end
   4 find
   1 flush
   0 function
-  1 get
+  2 get
   1 getenv
   2 iand
   1 icom
   1 image
-  3 insert
+ -2 insert
   1 integer
   2 ior
   2 ishift
@@ -3508,23 +3508,23 @@ end
   4 many
   3 map
   4 match
-  2 member
+ -2 member
   1 move
-  1 name
+  2 name
   1 numeric
  -3 open
   1 ord
-  1 pop
+  2 pop
   1 pos
-  2 proc
-  1 pull
+  3 proc
+  2 pull
  -2 push
  -2 put
   1 read
   2 reads
   1 real
-  1 remove
-  2 rename
+  2 remove
+  3 rename
   2 repl
   1 reverse
   3 right
@@ -3533,21 +3533,21 @@ end
   2 seek
   2 seq
   1 serial
-  1 set
+ -1 set
   1 sin
   2 sort
   2 sortf
   1 sqrt
  -1 stop
-  1 string
-  1 system
+ -1 string
+  5 system
   1 tab
-  1 table
+ -1 table
   1 tan
-  2 trim
+  3 trim
   1 type
   4 upto
-  1 variable
+  4 variable
   1 where
  -1 write
  -1 writes
@@ -11850,7 +11850,7 @@ end
 ```stdout
 A:Assigned/Assigned
 B:Reassigned/Reassigned
-C:Defaulted/Defaulted
+C:Reassigned/Reassigned
 D:99/99
 E:99
 F:end
@@ -14479,7 +14479,7 @@ Termination dump:
 co-expression #1(1)
 
 global identifiers:
-   abc = record r_1(1,"two")
+   abc = record r_1
    g = 7
    helper = procedure helper
    main = procedure main
@@ -33152,130 +33152,15 @@ end
 ```
 
 ```stdout
-"\xfd\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f\x90\x91\x92\x93\x94\x95\x96\x97\x98\x99\x9a\x9b\x9c\x9d\x9e\x9f\xa0\xa1\xa2\xa3\xa4\xa5\xa6\xa7\xa8\xa9\xaa\xab\xac\xad\xae\xaf\xb0\xb1\xb2\xb3\xb4\xb5\xb6\xb7\xb8\xb9\xba\xbb\xbc\xbd\xbe\xbf\xc0\xc1\xc2\xc3\xc4\xc5\xc6\xc7\xc8\xc9\xca\xcb\xcc\xcd\xce\xcf\xd0\xd1\xd2\xd3\xd4\xd5\xd6\xd7\xd8\xd9\xda\xdb\xdc\xdd\xde\xdf\xe0\xe1\xe2\xe3\xe4\xe5\xe6\xe7\xe8\xe9\xea\xeb\xec\xed\xee\xef\xf0\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xfc\xff\xfe"
-"\xfd\x01\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f\x90\x91\x92\x93\x94\x95\x96\x97\x98\x99\x9a\x9b\x9c\x9d\x9e\x9f\xa0\xa1\xa2\xa3\xa4\xa5\xa6\xa7\xa8\xa9\xaa\xab\xac\xad\xae\xaf\xb0\xb1\xb2\xb3\xb4\xb5\xb6\xb7\xb8\xb9\xba\xbb\xbc\xbd\xbe\xbf\xc0\xc1\xc2\xc3\xc4\xc5\xc6\xc7\xc8\xc9\xca\xcb\xcc\xcd\xce\xcf\xd0\xd1\xd2\xd3\xd4\xd5\xd6\xd7\xd8\xd9\xda\xdb\xdc\xdd\xde\xdf\xe0\xe1\xe2\xe3\xe4\xe5\xe6\xe7\xe8\xe9\xea\xeb\xec\xed\xee\xef\xf0\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xff\x01"
-"\x02\x01\xff\xfe\xfd\xfc\xfb\xfa\xf9\xf8\xf7\xf6\xf5\xf4\xf3\xf2\xf1\xf0\xef\xee\xed\xec\xeb\xea\xe9\xe8\xe7\xe6\xe5\xe4\xe3\xe2\xe1\xe0\xdf\xde\xdd\xdc\xdb\xda\xd9\xd8\xd7\xd6\xd5\xd4\xd3\xd2\xd1\xd0\xcf\xce\xcd\xcc\xcb\xca\xc9\xc8\xc7\xc6\xc5\xc4\xc3\xc2\xc1\xc0\xbf\xbe\xbd\xbc\xbb\xba\xb9\xb8\xb7\xb6\xb5\xb4\xb3\xb2\xb1\xb0\xaf\xae\xad\xac\xab\xaa\xa9\xa8\xa7\xa6\xa5\xa4\xa3\xa2\xa1\xa0\x9f\x9e\x9d\x9c\x9b\x9a\x99\x98\x97\x96\x95\x94\x93\x92\x91\x90\x8f\x8e\x8d\x8c\x8b\x8a\x89\x88\x87\x86\x85\x84\x83\x82\x81\x80\d~}|{zyxwvutsrqponmlkjihgfedcba`_^]\\[ZYXWVUTSRQPONMLKJIHGFEDCBA@?>=<;:9876543210/.-,+*)('&%$#\"! \x1f\x1e\x1d\x1c\e\x1a\x19\x18\x17\x16\x15\x14\x13\x12\x11\x10\x0f\x0e\r\f\v\n\t\b\x07\x06\x05\x04\x00\x01"
-"\x02\xff\xfe\xfd\xfc\xfb\xfa\xf9\xf8\xf7\xf6\xf5\xf4\xf3\xf2\xf1\xf0\xef\xee\xed\xec\xeb\xea\xe9\xe8\xe7\xe6\xe5\xe4\xe3\xe2\xe1\xe0\xdf\xde\xdd\xdc\xdb\xda\xd9\xd8\xd7\xd6\xd5\xd4\xd3\xd2\xd1\xd0\xcf\xce\xcd\xcc\xcb\xca\xc9\xc8\xc7\xc6\xc5\xc4\xc3\xc2\xc1\xc0\xbf\xbe\xbd\xbc\xbb\xba\xb9\xb8\xb7\xb6\xb5\xb4\xb3\xb2\xb1\xb0\xaf\xae\xad\xac\xab\xaa\xa9\xa8\xa7\xa6\xa5\xa4\xa3\xa2\xa1\xa0\x9f\x9e\x9d\x9c\x9b\x9a\x99\x98\x97\x96\x95\x94\x93\x92\x91\x90\x8f\x8e\x8d\x8c\x8b\x8a\x89\x88\x87\x86\x85\x84\x83\x82\x81\x80\d~}|{zyxwvutsrqponmlkjihgfedcba`_^]\\[ZYXWVUTSRQPONMLKJIHGFEDCBA@?>=<;:9876543210/.-,+*)('&%$#\"! \x1f\x1e\x1d\x1c\e\x1a\x19\x18\x17\x16\x15\x14\x13\x12\x11\x10\x0f\x0e\r\f\v\n\t\b\x07\x06\x05\x04\x03\x00\x01"
-agmor
-agmro
-agomr
-agorm
-agrmo
-agrom
-amgor
-amgro
-amogr
-amorg
-amrgo
-amrog
-aogmr
-aogrm
-aomgr
-aomrg
-aorgm
-aormg
-argmo
-argom
-armgo
-armog
-arogm
-aromg
-gamor
-gamro
-gaomr
-gaorm
-garmo
-garom
-gmaor
-gmaro
-gmoar
-gmora
-gmrao
-gmroa
-goamr
-goarm
-gomar
-gomra
-goram
-gorma
-gramo
-graom
-grmao
-grmoa
-groam
-groma
-magor
-magro
-maogr
-maorg
-margo
-marog
-mgaor
-mgaro
-mgoar
-mgora
-mgrao
-mgroa
-moagr
-moarg
-mogar
-mogra
-morag
-morga
-mrago
-mraog
-mrgao
-mrgoa
-mroag
-mroga
-oagmr
-oagrm
-oamgr
-oamrg
-oargm
-oarmg
-ogamr
-ogarm
-ogmar
-ogmra
-ogram
-ogrma
-omagr
-omarg
-omgar
-omgra
-omrag
-omrga
-oragm
-oramg
-orgam
-orgma
-ormag
-ormga
-ragmo
-ragom
-ramgo
-ramog
-raogm
-raomg
-rgamo
-rgaom
-rgmao
-rgmoa
-rgoam
-rgoma
-rmago
-rmaog
-rmgao
-rmgoa
-rmoag
-rmoga
-roagm
-roamg
-rogam
-rogma
-romag
-romga
+
+Run-time error 182
+File procedure_every_suspend_replace_7.icn; Line 13
+illegal recursion in initial clause
+Traceback:
+   main()
+   collate(&cset,&cset) from line 4 in procedure_every_suspend_replace_7.icn
+   collate("\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f...","\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f...") from line 24 in procedure_every_suspend_replace_7.icn
+   {escan"\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f..."} from line 13 in procedure_every_suspend_replace_7.icn
 ```
 
 ## ladder__rung22_lists_bang_follows_the_iconx_block_cursor_under_push_get_put_and_pull
@@ -37089,57 +36974,15 @@ x
 ```
 
 ```stdout
-	null : &null
-    *2	integer : 47
-    *7	real : 3.14159
-    *3	cset : '127'
-    *9	string : "asparagus"
-	procedure : procedure main
-	procedure : function write
-#1  *1	list : list_1(1)
-#2  *0	list : list_2(0)
-#3  *5	list : list_3(5)
-#1  *0	set : set_1(0)
-#2  *3	set : set_2(3)
-#1  *0	table : table_1(0)
-#2  *1	table : table_2(1)
-	procedure : record constructor point
-	procedure : record constructor circle
-#1  *2	point : record point_1(2)
-#1  *3	circle : record circle_1(3)
-#2  *2	point : record point_2(2)
-#3  *2	point : record point_3(2)
-#2  *3	circle : record circle_2(3)
-#3  *3	circle : record circle_3(3)
-#2  *0	co-expression : co-expression_2(0)
-#3  *10	co-expression : co-expression_3(10)
-#4  *10	co-expression : co-expression_4(10)
-#5  *0	co-expression : co-expression_5(0)
 
-          x     integer(x)      real(x)   numeric(x)    string(x)      cset(x)
-            0            0          0.0            0          "0"          '0'
-          0.0            0          0.0          0.0        "0.0"         '.0'
-          "0"            0          0.0            0          "0"          '0'
-          '0'            0          0.0            0          "0"          '0'
-            7            7          7.0            7          "7"          '7'
-        7.315            7        7.315        7.315      "7.315"      '.1357'
-      "7.315"            7        7.315        7.315      "7.315"      '.1357'
-      '.1357'            0       0.1357       0.1357      ".1357"      '.1357'
-      "25e-2"            0         0.25         0.25      "25e-2"       '-25e'
-      "25e-1"            2          2.5          2.5      "25e-1"      '-125e'
-     " 4e+3 "         4000       4000.0       4000.0     " 4e+3 "      ' +34e'
-   " 3.8e3  "         3800       3800.0       3800.0   " 3.8e3  "      ' .38e'
-           ""          ---          ---          ---           ""           ''
-          " "          ---          ---          ---          " "          ' '
-       " -3 "           -3         -3.0           -3       " -3 "        ' -3'
-      "  9  "            9          9.0            9      "  9  "         ' 9'
-       " +77"           77         77.0           77       " +77"        ' +7'
-    "  4.7  "            4          4.7          4.7    "  4.7  "       ' .47'
-
-"\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\xf9\xfa\xfb\xfc\xfd\xfe"
-
-'\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\e\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\d\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\xf9\xfa\xfb\xfc\xfd\xfe'
-
+Run-time error 112
+File procedure_record_coexpr_replace_1.icn; Line 66
+invalid type to size operation
+offending value: &null
+Traceback:
+   main(list_1 = ["x"])
+   dump(&null) from line 11 in procedure_record_coexpr_replace_1.icn
+   {*&null} from line 66 in procedure_record_coexpr_replace_1.icn
 ```
 
 ## rung36_all__rung36_jcon_scan1
