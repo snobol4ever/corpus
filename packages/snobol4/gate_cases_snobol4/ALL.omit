@@ -1,28 +1,13 @@
 test_gate_a_compiled_program_runs_on_a_stack_it_maps_itself__rec: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_builder_mines_a_snobol4_collection_by_spitbol__quiet: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_cas_island_grows_with_the_declared_stack__cas: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_container_format_2_two_groups_read_back_identical__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_demos_suite_grades_each_demo_in_both_modes__util: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_end_only_program__end_only: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assumed__w.defer: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_harness_road_lib_reads_the_per_process_verdict__hang: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_oracle_args_sidecar_is_declared_and_reaches_the_oracle__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_probe_suite_grading_path__zzz_gate_suite: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_scrip_sizes_the_heap_with_d_and_i__deep: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
-test_gate_snc_two_nreturn_functions_link_in_m4__t: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_a_capture_over_an_alternation_whose_arms_each_capture_reads_its_own_save_cell__hdr: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_sno_eval_of_a_string_opens_its_chain_from_the_box_and_lands_with_no_c_frame__s1: oracle timed out -- non-terminating or too slow for the grading timeout
-test_gate_sno_parser_refuses_at_compile_time_what_spitbol_refuses__s: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_sno_terminal_read_fails_without_a_tty__w_loop: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_list_listing_matches_sbl__inc1: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_list_listing_matches_sbl__inc_b: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_list_listing_matches_sbl__inc_c: oracle produced EMPTY output -- refusing to mint a vacuous ref
 test_gate_snobol4_list_listing_matches_sbl__inc_d: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_snobol4_noexecute_matches_sbl__noex_chain: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_snobol4_noexecute_matches_sbl__noex_first: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_snobol4_noexecute_matches_sbl__noex_last: oracle produced EMPTY output -- refusing to mint a vacuous ref
-test_gate_snobol4_noexecute_matches_sbl__noex_late: oracle produced EMPTY output -- refusing to mint a vacuous ref
