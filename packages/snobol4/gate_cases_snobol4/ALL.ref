@@ -54455,3 +54455,416 @@ STRING **ab
 ERROR 233
 PATTERN
 PATTERN
+*------------ 592 test_gate_builder_mines_a_snobol4_collection_by_spitbol__quiet
+
+
+
+dump of natural variables
+
+X = 1
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_builder_mines_a_snobol4_collection_by_spitbol__quiet.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_builder_mines_a_snobol4_collection_by_spitbol__quiet.sno'
+&LASTLINE = 1
+&LASTNO = 1
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 2
+&STLIMIT = 2147483647
+&STNO = 2
+&TRACE = 0
+&TRIM = 1
+*------------ 593 test_gate_container_format_2_two_groups_read_back_identical__e
+
+
+
+dump of natural variables
+
+X = 1
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_container_format_2_two_groups_read_back_identical__e.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_container_format_2_two_groups_read_back_identical__e.sno'
+&LASTLINE = 1
+&LASTNO = 1
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 2
+&STLIMIT = 2147483647
+&STNO = 2
+&TRACE = 0
+&TRIM = 1
+*-------------------------------------- 594 test_gate_end_only_program__end_only
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_end_only_program__end_only.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = ''
+&LASTLINE = 0
+&LASTNO = 0
+&LINE = 1
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 1
+&STLIMIT = 2147483647
+&STNO = 1
+&TRACE = 0
+&TRIM = 1
+*- 595 test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assumed__w.defer
+
+
+
+dump of natural variables
+
+C = 'AB'
+N = 3
+S = 'AAAAABBBBBCCCCC'
+X1 = 'AAA'
+X2 = 'A'
+X3 = 'AAAAABBBBB'
+X5 = 'AAA'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assumed__w.defer.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assumed__w.defer.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 10
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+*- 596 test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d
+
+
+
+dump of natural variables
+
+C = 'AB'
+N = 3
+S = 'AAAAABBBBBCCCCC'
+X1 = 'AAA'
+X2 = 'A'
+X3 = 'AAAAABBBBB'
+X5 = 'AAA'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d.sno'
+&LASTLINE = 9
+&LASTNO = 9
+&LINE = 10
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 10
+&STLIMIT = 2147483647
+&STNO = 10
+&TRACE = 0
+&TRIM = 1
+*- 597 test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table
+
+
+
+dump of natural variables
+
+T = TABLE(11) #1
+X = 'ok'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table.sno'
+&LASTLINE = 2
+&LASTNO = 2
+&LINE = 3
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 3
+&STLIMIT = 2147483647
+&STNO = 3
+&TRACE = 0
+&TRIM = 1
+*- 598 test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q
+
+
+
+dump of natural variables
+
+X = 1
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q.sno'
+&LASTLINE = 1
+&LASTNO = 1
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 2
+&STLIMIT = 2147483647
+&STNO = 2
+&TRACE = 0
+&TRIM = 1
+*----- 599 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = ''
+&LASTLINE = 0
+&LASTNO = 0
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 1
+&STLIMIT = 2147483647
+&STNO = 1
+&TRACE = 0
+&TRIM = 1
+*------------------------- 600 test_gate_snc_two_nreturn_functions_link_in_m4__t
+
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_snc_two_nreturn_functions_link_in_m4__t.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_snc_two_nreturn_functions_link_in_m4__t.sno'
+&LASTLINE = 3
+&LASTNO = 3
+&LINE = 6
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'NRETURN'
+&STCOUNT = 6
+&STLIMIT = 2147483647
+&STNO = 6
+&TRACE = 0
+&TRIM = 1
+*------ 601 test_gate_sno_parser_refuses_at_compile_time_what_spitbol_refuses__s
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_sno_parser_refuses_at_compile_time_what_spitbol_refuses__s.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = ''
+&LASTLINE = 0
+&LASTNO = 0
+&LINE = 2
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 1
+&STLIMIT = 2147483647
+&STNO = 2
+&TRACE = 0
+&TRIM = 1
+*------------------- 602 test_gate_sno_terminal_read_fails_without_a_tty__w_loop
+
+
+
+dump of natural variables
+
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 1
+&ERRLIMIT = 0
+&ERRTEXT = ''
+&ERRTYPE = 0
+&FILE = 'test_gate_sno_terminal_read_fails_without_a_tty__w_loop.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'test_gate_sno_terminal_read_fails_without_a_tty__w_loop.sno'
+&LASTLINE = 1
+&LASTNO = 1
+&LINE = 3
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = ''
+&STCOUNT = 2
+&STLIMIT = 2147483647
+&STNO = 3
+&TRACE = 0
+&TRIM = 1
+*----------------------- 603 test_gate_snobol4_noexecute_matches_sbl__noex_chain
+
+*----------------------- 604 test_gate_snobol4_noexecute_matches_sbl__noex_first
+
+*------------------------ 605 test_gate_snobol4_noexecute_matches_sbl__noex_last
+
+*------------------------ 606 test_gate_snobol4_noexecute_matches_sbl__noex_late
+

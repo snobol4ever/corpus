@@ -7376,3 +7376,75 @@ OK      OUTPUT = IDENT(DATATYPE(R), 'STRING') 'STRING ' R :S(L)
         OUTPUT = DATATYPE(R)                             :(L)
 H       OUTPUT = 'ERROR ' &ERRTYPE                       :(L)
 END
+*------------ 592 test_gate_builder_mines_a_snobol4_collection_by_spitbol__quiet
+ X = 1
+END
+*------------ 593 test_gate_container_format_2_two_groups_read_back_identical__e
+        X = 1
+END
+*-------------------------------------- 594 test_gate_end_only_program__end_only
+END
+*- 595 test_gate_gc_a_callee_saved_register_at_an_allocating_return_is_named_not_assumed__w.defer
+        S = 'AAAAABBBBBCCCCC'
+        N = 3
+        C = 'AB'
+        S LEN(*N) . X1                              :F(D1)
+D1      S ANY(*C) . X2                              :F(D2)
+D2      S SPAN(*C) . X3                             :F(D3)
+D3      S BREAK(*C) . X4                            :F(D4)
+D4      S TAB(*N) . X5                              :F(D5)
+D5
+END
+*- 596 test_gate_gc_the_spill_record_carries_a_callee_saved_heap_pointer_across_an_allocating_return__d
+        S = 'AAAAABBBBBCCCCC'
+        N = 3
+        C = 'AB'
+        S LEN(*N) . X1                              :F(D1)
+D1      S ANY(*C) . X2                              :F(D2)
+D2      S SPAN(*C) . X3                             :F(D3)
+D3      S BREAK(*C) . X4                            :F(D4)
+D4      S TAB(*N) . X5                              :F(D5)
+D5
+END
+*- 597 test_gate_monitor_an_untyped_value_grades_ungraded_never_agree__untyped_table
+        T = TABLE()
+        X = "ok"
+END
+*- 598 test_gate_package_contract_merges_stderr_and_a_rebuild_keeps_settings_rows__Q
+        X = 1
+END
+*----- 599 test_gate_scrip_environment_is_scanned_once_not_read_once_per_knob__e
+*	an empty program
+END
+*------------------------- 600 test_gate_snc_two_nreturn_functions_link_in_m4__t
+        DEFINE("F()")
+        DEFINE("G()")
+        OUTPUT = F() G()   :(END)
+F       F = 1     :(NRETURN)
+G       G = 2     :(NRETURN)
+END
+*------ 601 test_gate_sno_parser_refuses_at_compile_time_what_spitbol_refuses__s
+	
+END
+*------------------- 602 test_gate_sno_terminal_read_fails_without_a_tty__w_loop
+L	X = TERMINAL	:F(END)
+	OUTPUT = X	:(L)
+END
+*----------------------- 603 test_gate_snobol4_noexecute_matches_sbl__noex_chain
+-NOLIST,NOEXECUTE
+        OUTPUT = 'error'
+END
+*----------------------- 604 test_gate_snobol4_noexecute_matches_sbl__noex_first
+-NOEXECUTE
+        OUTPUT = 'error'
+END
+*------------------------ 605 test_gate_snobol4_noexecute_matches_sbl__noex_last
+-EXECUTE
+        OUTPUT = 'ran'
+-NOEXECUTE
+END
+*------------------------ 606 test_gate_snobol4_noexecute_matches_sbl__noex_late
+        OUTPUT = 'ran'
+-NOEXECUTE
+        OUTPUT = 'ran2'
+END
