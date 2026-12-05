@@ -16835,3 +16835,318 @@ end
 procedure italicsOff()
     return "<\\i>";
 end
+#------------------------------------- 735 constrained-random-points-on-a-circle
+link graphics
+
+procedure main(A)  # points, inside r, outside r in pixels - default to task values
+
+if \A[1] == "help" then stop("Usage: plot #points inside-radius outside-radius");
+points  := \A[1] | 100;
+outside := \A[2] | 15;
+inside  := \A[3] | 10;
+if inside > outside then inside :=: outside;
+
+wsize   := integer(2.2*outside);
+wsize  <:= 150;
+center  := wsize/2;
+
+WOpen("size="||wsize||","||wsize,"bg=black","fg=white") | stop("Unable to open window");
+
+until(points -:= 1) <= 0 do {
+   x := ?(2*outside)-outside;   # random x
+   y := ?(2*outside)-outside;   # and y
+   if (inside <= integer(sqrt(x^2+y^2)) ) <= outside then
+      DrawPoint(x + center,y + center)
+   };
+WDone();
+
+end
+#---------------------------------------------------- 736 greyscale-bars-display
+link graphics,printf,numbers
+
+procedure main()
+   DrawTestCard(GreyScale_TestCard());
+   WDone();
+end
+
+procedure greyscale(l,h,s)               #: generate s greys over range l:h
+	every i := round(l to h+1 by ((h-l)/(s-1.))) do
+	   suspend sprintf("%d,%d,%d",i,i,i);  # return rgb black-grey-white
+end
+
+procedure GreyScale_TestCard()           #: return greyscale testcard
+   TC := testcard(,"GreyScale Test Card",
+                  width := 800, height := 600,
+                  list(numbands := 4) );
+   maxv := 2^16-1 ;                                     # largest colour value
+   every (iv := [], i := 1 to numbands) do {           # for each band
+      every put(v := [], greyscale(0,maxv,2^(2+i)));    # compute greyscale
+	  put(iv, if i%2 = 0 then v else reverse(v))   # switch directions
+	  };
+
+   every r := height/numbands * ((i := 1 to numbands)-1) + 1 do {
+      TC.bands[i] := band(r,[]);
+      every c := width/(*iv[i]) * ((j := 1 to *iv[i])-1) + 1 do
+         put(TC.bands[i].bars, bar( c, iv[i,j]));
+      put((TC.bands[i]).bars, bar(width))              # right sentinal
+      };
+   put(TC.bands,band(height));                          # bottom sentinal
+   return TC;
+end
+#----------------------------------------------------- 737 problem-of-apollonius
+link graphics
+
+record circle(x,y,r)
+global scale,xoffset,yoffset,yadjust
+
+procedure main()
+
+WOpen("size=400,400") | stop("Unable to open Window");
+scale := 28;
+xoffset := WAttrib("width") / 2;
+yoffset := ( yadjust := WAttrib("height")) / 2;
+
+
+WC(c1 := circle(0,0,1),"black");
+WC(c2 := circle(4,0,1),"black");
+WC(c3 := circle(2,4,2),"black");
+WC(c4 := Apollonius(c1,c2,c3,1,1,1),"green");    #/ Expects "Circle[x=2.00,y=2.10,r=3.90]" (green circle in image)
+WC(c5 := Apollonius(c1,c2,c3,-1,-1,-1),"red")   ;#/ Expects "Circle[x=2.00,y=0.83,r=1.17]" (red circle in image)
+
+
+WAttrib("fg=blue");
+DrawLine( 0*scale+xoffset, yadjust-(-1*scale+yoffset),  0*scale+xoffset, yadjust-(4*scale+yoffset) );
+DrawLine( -1*scale+xoffset, yadjust-(0*scale+yoffset),  4*scale+xoffset, yadjust-(0*scale+yoffset) );
+WDone();
+end
+
+procedure WC(c,fg)  # write and plot circle
+WAttrib("fg="||fg);
+DrawCircle(c.x*scale+xoffset, yadjust-(c.y*scale+yoffset), c.r*scale);
+return write("Circle(x,y,r) := (",c.x,", ",c.y,", ",c.r,")");
+end
+
+procedure Apollonius(c1,c2,c3,s1,s2,s3)  # solve Apollonius
+
+  v11 := 2.*(c2.x - c1.x);
+  v12 := 2.*(c2.y - c1.y);
+  v13 := c1.x^2 - c2.x^2 + c1.y^2 - c2.y^2 - c1.r^2 + c2.r^2;
+  v14 := 2.*(s2*c2.r - s1*c1.r);
+
+  v21 := 2.*(c3.x - c2.x);
+  v22 := 2.*(c3.y - c2.y);
+  v23 := c2.x^2 - c3.x^2 + c2.y^2 - c3.y^2 - c2.r^2 + c3.r^2;
+  v24 := 2.*(s3*c3.r - s2*c2.r);
+
+  w12 := v12/v11;
+  w13 := v13/v11;
+  w14 := v14/v11;
+
+  w22 := v22/v21-w12;
+  w23 := v23/v21-w13;
+  w24 := v24/v21-w14;
+
+  P := -w23/w22;
+  Q := w24/w22;
+  M := -w12*P-w13;
+  N := w14 - w12*Q;
+
+  a := N*N + Q*Q - 1;
+  b := 2*M*N - 2*N*c1.x + 2*P*Q - 2*Q*c1.y + 2*s1*c1.r;
+  c := c1.x*c1.x + M*M - 2*M*c1.x + P*P + c1.y*c1.y - 2*P*c1.y - c1.r*c1.r;
+
+  #// Find a root of a quadratic equation. This requires the circle centers not to be e.g. colinear
+  D := b*b-4*a*c;
+  rs := (-b-sqrt(D))/(2*a);
+  xs := M + N * rs;
+  ys := P + Q * rs;
+  return circle(xs,ys,rs);
+end
+#----------------------------------------------------------- 738 window-creation
+link graphics
+
+procedure main(arglist)
+
+WOpen("size=300, 300", "fg=blue", "bg=light gray");
+WDone();
+end
+#------------------------------------------------ 739 xiaolin-wus-line-algorithm
+link graphics
+
+$define YES 1
+$define NO &null
+
+procedure main ()
+  local width, height;
+  local done, w, event;
+  local x1, y1, x2, y2, press_is_active;
+
+  width := 640;
+  height := 480;
+
+  w := WOpen ("size=" || width || "," || height, "bg=white") |
+    stop ("failed to open a window");
+
+  press_is_active := NO;
+  done := NO;
+  while /done do
+  {
+    if *(Pending (w)) ~= 0 then
+    {
+      event := Event (w);
+      case event of
+      {
+        QuitEvents () : done := YES;
+        &lpress :
+        {
+          if /press_is_active then
+          {
+            x1 := &x;  y1 := &y;
+            press_is_active := YES
+          }
+          else
+          {
+            x2 := &x;  y2 := &y;
+            draw_line (w, x1, y1, x2, y2);
+            press_is_active := NO
+          }
+        }
+      }
+    }
+  };
+
+  # GIF is the only format "regular" Icon is documented to be able to
+  # write on all platforms. (Icon used to run on, for instance, 16-bit
+  # MSDOS boxes.)
+  WriteImage (w, "xiaolin_wu_line_algorithm_Arizona.gif") |
+    stop ("failed to write a GIF");
+end
+
+procedure draw_line (w, x0, y0, x1, y1)
+  local steep;
+  local dx, dy, gradient;
+  local xend, yend, xgap, intery;
+  local xpxl1, ypxl1;
+  local xpxl2, ypxl2;
+  local x;
+
+  x0 := real (x0);
+  y0 := real (y0);
+  x1 := real (x1);
+  y1 := real (y1);
+
+  # In Icon, comparisons DO NOT return boolean values! They either
+  # SUCCEED or they FAIL. Thus the need for an "if-then-else" here.
+  steep := (if abs (y1 - y0) > abs (x1 - x0) then YES else NO);
+
+  if \steep then { x0 :=: y0;  x1 :=: y1 };
+  if x0 > x1 then { x0 :=: x1;  y0 :=: y1 };
+  dx := x1 - x0;  dy := y1 - y0;
+  gradient := (if dx = 0 then 1.0 else dy / dx);
+
+  # Handle the first endpoint.
+  xend := round (x0);  yend := y0 + (gradient * (xend - x0));
+  xgap := rfpart (x0 + 0.5);
+  xpxl1 := xend;  ypxl1 := ipart (yend);
+  if \steep then
+  {
+    plot (w, ypxl1, xpxl1, rfpart (yend) * xgap);
+    plot (w, ypxl1 + 1, xpxl1, fpart(yend) * xgap)
+  }
+  else
+  {
+    plot (w, xpxl1, ypxl1, rfpart (yend) * xgap);
+    plot (w, xpxl1, ypxl1 + 1, fpart (yend) * xgap)
+  };
+
+  # The first y-intersection.
+  intery := yend + gradient;
+
+  # Handle the second endpoint.
+  xend := round (x1);  yend := y1 + (gradient * (xend - x1));
+  xgap := fpart (x1 + 0.5);
+  xpxl2 := xend;  ypxl2 := ipart (yend);
+  if \steep then
+  {
+    plot (w, ypxl2, xpxl2, rfpart (yend) * xgap);
+    plot (w, ypxl2 + 1, xpxl2, fpart (yend) * xgap)
+  }
+  else
+  {
+    plot (w, xpxl2, ypxl2, rfpart (yend) * xgap);
+    plot (w, xpxl2, ypxl2 + 1, fpart (yend) * xgap)
+  };
+
+  if \steep then
+    every x := xpxl1 + 1 to xpxl2 - 1 do
+    {
+      plot (w, ipart (intery), x, rfpart (intery));
+      plot (w, ipart (intery) + 1, x, fpart (intery));
+      intery := intery + gradient
+    }
+  else
+    every x := xpxl1 + 1 to xpxl2 - 1 do
+    {
+      plot(w, x, ipart (intery), rfpart (intery));
+      plot(w, x, ipart (intery) + 1, fpart (intery));
+      intery := intery + gradient
+    };
+
+  return;
+end
+
+procedure plot (w, x, y, c)
+  # In Object Icon, one can vary the opacity. But not in "regular"
+  # Icon. Here we vary, instead, the shade of gray.
+  c := round ((1.0 - c) * 65535);
+  Fg (w, c || "," || c || "," || c);
+  DrawPoint (w, x, y);
+  return;
+end
+
+procedure ipart (x)
+  local i;
+  i := integer (x);
+  return (if i = x then i else if x < 0 then i - 1 else i);
+end
+
+procedure round (x)
+  return ipart (x + 0.5);
+end
+
+procedure fpart (x)
+  return x - ipart (x);
+end
+
+procedure rfpart (x)
+  return 1.0 - fpart (x);
+end
+
+# Unlike Object Icon, "regular" Icon has no "abs" built-in.
+procedure abs (x)
+  return (if x < 0 then -x else x);
+end
+#-------------------------------------------------------------- 740 yin-and-yang
+link graphics
+
+procedure main()
+YinYang(100);
+YinYang(40,"blue","yellow","white");
+WDone();  # quit on Q/q
+end
+
+procedure YinYang(R,lhs,rhs,bg)   # draw YinYang with radius of R pixels and ...
+/lhs := "white";                   # left hand side
+/rhs := "black";                   # right hand side
+/bg  := "grey";                    # background
+
+wsize  := 2*(C := R + (margin := R/5));
+
+W := WOpen("size="||wsize||","||wsize,"bg="||bg) | stop("Unable to open Window");
+WAttrib(W,"fg="||lhs) & FillCircle(W,C,C,R,+dtor(90),dtor(180));        # main halves
+WAttrib(W,"fg="||rhs) & FillCircle(W,C,C,R,-dtor(90),dtor(180));
+WAttrib(W,"fg="||lhs) & FillCircle(W,C,C+R/2,R/2,-dtor(90),dtor(180)) ; # sub halves
+WAttrib(W,"fg="||rhs) & FillCircle(W,C,C-R/2,R/2,dtor(90),dtor(180));
+WAttrib(W,"fg="||lhs) & FillCircle(W,C,C-R/2,R/8) ;                     # dots
+WAttrib(W,"fg="||rhs) & FillCircle(W,C,C+R/2,R/8);
+end

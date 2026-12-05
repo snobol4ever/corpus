@@ -58122,3 +58122,33 @@ pty 80x24 step 1
 
 pty 80x24 step 2
 <i><\i>
+#------------------------------------- 735 constrained-random-points-on-a-circle
+screen 1024x768 md5 91784c873d6171ea1bae0ff2fa105b1a
+#---------------------------------------------------- 736 greyscale-bars-display
+
+Run-time error 106
+File greyscale-bars-display.icn; Line 14
+procedure or integer expected
+offending value: &null
+Traceback:
+   main()
+   GreyScale_TestCard() from line 4 in greyscale-bars-display.icn
+   &null(&null,"GreyScale Test C...",(variable = 800),(variable = 600),list_1 = [&null,&null,&null,&null]) from line 14 in greyscale-bars-display.icn
+screen none
+#----------------------------------------------------- 737 problem-of-apollonius
+screen 1024x768 md5 fc8a43028678e4827137c8edf9a153a9
+#----------------------------------------------------------- 738 window-creation
+
+Run-time error 145
+File wopen.icn; Line 72
+bad window attribute
+offending value: "size=300, 300"
+Traceback:
+   main(list_1 = [])
+   WOpen(list_2 = ["","g","size=300, 300","fg=blue","bg=light gray"]) from line 5 in window-creation.icn
+   function open ! list_2 = ["","g","size=300, 300","fg=blue","bg=light gray"] from line 72 in wopen.icn
+screen none
+#------------------------------------------------ 739 xiaolin-wus-line-algorithm
+screen 1024x768 md5 9383a1a897c7c0b883c813de12f9cc62
+#-------------------------------------------------------------- 740 yin-and-yang
+screen 1024x768 md5 dc6e6622e4256efe4ca6f55338ebeb63
