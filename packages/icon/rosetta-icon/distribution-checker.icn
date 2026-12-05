@@ -1,0 +1,20 @@
+# rnd  : a co-expression, which will generate the random numbers
+# n    : the number of numbers to test
+# delta: tolerance in non-uniformity
+# This procedure fails if after the sampling the difference
+# in uniformity exceeds delta, a proportion of n / number-of-alternatives
+procedure verify_uniform (rnd, n, delta)
+  # generate a table counting the outcome of the generator
+  results := table (0);
+  every (1 to n) do results[@rnd] +:= 1;
+  # retrieve the statistics
+  smallest := n;
+  largest := 0;
+  every num := key(results) do { # record result and limits
+    write (num || " " || results[num]);
+    if results[num] < smallest then smallest := results[num];
+    if results[num] > largest  then largest  := results[num]
+  };
+  # decide if difference is within bounds defined by delta
+  return largest-smallest < delta * n / *results;
+end
