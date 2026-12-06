@@ -51969,12 +51969,12 @@ missing main procedure
 #- 267 test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a2
 
 Run-time error 102
-File test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a2.icn; Line 4
+File test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a2.icn; Line 3
 numeric expected
 offending value: &null
 Traceback:
    main()
-   {+&null} from line 4 in test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a2.icn
+   {1 + &null} from line 3 in test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a2.icn
 #- 268 test_gate_icn_a_part_of_a_statement_on_a_later_line_reports_its_own_line__a4
 
 Run-time error 102
