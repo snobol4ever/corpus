@@ -58192,3 +58192,33 @@ f(0.5) := 0.5
 1 143336
 6 142917
 uniform
+#------------------------------------------------------------------- 749 sockets
+unable to connect tolocalhost:1024
+#-------------------------------------------------------------------- 750 http-1
+
+Termination dump:
+
+co-expression #1(1)
+
+global identifiers:
+   find = function find
+   get = procedure get
+   getenv = function getenv
+   integer = function integer
+   isabspath = procedure isabspath
+   main = procedure main
+   many = function many
+   match = function match
+   pathfind = procedure pathfind
+   pathload = procedure pathload
+   pos = function pos
+   proc = function proc
+   read = function read
+   stat = function stat
+   stop = function stop
+   tab = function tab
+   tconnect = procedure tconnect
+   trim = function trim
+   upto = function upto
+   write = function write
+   writes = function writes
