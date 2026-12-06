@@ -38,8 +38,8 @@ procedure main()
 
     f := open("a.icn","w") | stop("can't write a.icn");
     write(f, "procedure main()\n_
-             write(\"hello, world\")\n_
-             write(\"hello, world\"+5)\n_
+             write(\"hello, world\");\n_
+             write(\"hello, world\"+5);\n_
               end");
     close(f);
     write("compiling a.icn");
