@@ -1,1 +1,10 @@
-ush: load shell failed
+
+Run-time error 302
+File Stream.icn; Line 361
+memory violation
+Traceback:
+   main(list_3 = [])
+   Stream(co-expression_1(1),"r",list_4 = []) from line 250 in shell.icn
+   StreamC(co-expression_1(1),"r") from line 96 in Stream.icn
+   StreamC_initially(StreamC_1,co-expression_1(1),"r") from line 14 in __faux.icn
+   bad keyword reference from line 361 in Stream.icn
