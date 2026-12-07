@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_averbach_1.4.pl:79:59: Syntax error: Operator expected
+ERROR: hakank_sicstus_averbach_1.4.pl:92: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: go2/0
+

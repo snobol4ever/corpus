@@ -1,0 +1,10 @@
+ERROR: hakank_sicstus_averbach_1.2.pl:39:
+ERROR:    source_sink `library(detcheck)' does not exist
+Warning: hakank_sicstus_averbach_1.2.pl:39:
+Warning:    Goal (directive) failed: user:load_files(library(detcheck),[when(compile_time),if(changed)])
+ERROR: hakank_sicstus_averbach_1.2.pl:62:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_averbach_1.2.pl:69:10: Syntax error: Operator expected
+ERROR: hakank_sicstus_averbach_1.2.pl:74:10: Syntax error: Operator expected
+ERROR: hakank_sicstus_averbach_1.2.pl:78: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

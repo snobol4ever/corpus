@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_bus_schedule.pl:48:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_bus_schedule.pl:70: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_safe_cracking.pl:50:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_safe_cracking.pl:61: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: safe/1
+

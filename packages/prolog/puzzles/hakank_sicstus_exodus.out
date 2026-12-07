@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_exodus.pl:83:39: Syntax error: Operator expected
+ERROR: hakank_sicstus_exodus.pl:136:33: Syntax error: Operator expected
+ERROR: hakank_sicstus_exodus.pl:143: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

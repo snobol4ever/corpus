@@ -1,0 +1,8 @@
+ERROR: hakank_sicstus_alldifferent_except_0.pl:50:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_alldifferent_except_0.pl:68:23: Syntax error: Operator expected
+ERROR: hakank_sicstus_alldifferent_except_0.pl:88:23: Syntax error: Operator expected
+ERROR: hakank_sicstus_alldifferent_except_0.pl:95:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_alldifferent_except_0.pl:130:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_alldifferent_except_0.pl:152: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

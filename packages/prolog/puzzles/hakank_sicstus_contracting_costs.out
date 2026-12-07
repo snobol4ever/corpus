@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_contracting_costs.pl:52: Initialization goal raised exception:
+ERROR: contracting_costs/1: Unknown procedure: domain/3
+

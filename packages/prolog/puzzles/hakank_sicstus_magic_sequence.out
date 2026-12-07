@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_magic_sequence.pl:49:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_magic_sequence.pl:59: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: magic_sequence/2
+

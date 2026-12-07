@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_exactly.pl:30:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_exactly.pl:58: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

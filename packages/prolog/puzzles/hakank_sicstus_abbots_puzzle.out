@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_abbots_puzzle.pl:50: Initialization goal raised exception:
+ERROR: abbot/1: Unknown procedure: domain/3
+

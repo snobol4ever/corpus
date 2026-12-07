@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_knights_path.pl:53:29: Syntax error: Operator expected
+ERROR: hakank_sicstus_knights_path.pl:101:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_knights_path.pl:105:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_knights_path.pl:121: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: knights_path/2
+

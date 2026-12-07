@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_knapsack_investments.pl:95:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_knapsack_investments.pl:158: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

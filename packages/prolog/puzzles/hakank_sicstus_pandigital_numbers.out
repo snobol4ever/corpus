@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_pandigital_numbers.pl:73:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_pandigital_numbers.pl:127: Initialization goal raised exception:
+ERROR: pandigital/1: Unknown procedure: domain/3
+

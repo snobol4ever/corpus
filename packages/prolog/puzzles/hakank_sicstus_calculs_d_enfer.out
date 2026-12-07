@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_calculs_d_enfer.pl:50:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_calculs_d_enfer.pl:87: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

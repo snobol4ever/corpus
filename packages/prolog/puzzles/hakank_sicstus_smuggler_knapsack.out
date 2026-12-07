@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_smuggler_knapsack.pl:36:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_smuggler_knapsack.pl:63: Initialization goal raised exception:
+ERROR: smuggler/2: Unknown procedure: domain/3
+

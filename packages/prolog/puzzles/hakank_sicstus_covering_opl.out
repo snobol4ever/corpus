@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_covering_opl.pl:78:32: Syntax error: Operator expected
+ERROR: hakank_sicstus_covering_opl.pl:104:34: Syntax error: Operator expected
+ERROR: hakank_sicstus_covering_opl.pl:107: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

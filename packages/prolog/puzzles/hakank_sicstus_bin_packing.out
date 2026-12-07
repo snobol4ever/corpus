@@ -1,0 +1,15 @@
+ERROR: hakank_sicstus_bin_packing.pl:24:
+ERROR:    source_sink `library(samsort)' does not exist
+Warning: hakank_sicstus_bin_packing.pl:24:
+Warning:    Goal (directive) failed: user:use_module(library(samsort))
+ERROR: hakank_sicstus_bin_packing.pl:29:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:36:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:42:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:77:28: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:167:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:186:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:197:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:217:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing.pl:320: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

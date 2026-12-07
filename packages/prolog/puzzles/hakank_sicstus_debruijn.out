@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_debruijn.pl:73:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_debruijn.pl:92:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_debruijn.pl:123:47: Syntax error: Operator expected
+ERROR: hakank_sicstus_debruijn.pl:177:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_debruijn.pl:183: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

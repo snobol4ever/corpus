@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_building_blocks.pl:64:29: Syntax error: Operator expected
+ERROR: hakank_sicstus_building_blocks.pl:106:47: Syntax error: Operator expected
+ERROR: hakank_sicstus_building_blocks.pl:156: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: go1/1
+

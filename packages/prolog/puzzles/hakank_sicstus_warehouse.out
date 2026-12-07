@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_warehouse.pl:59:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_warehouse.pl:135:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_warehouse.pl:138: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

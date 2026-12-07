@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_survo_puzzle.pl:72:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_survo_puzzle.pl:96:21: Syntax error: Operator expected
+ERROR: hakank_sicstus_survo_puzzle.pl:179: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: survo_puzzle/1
+

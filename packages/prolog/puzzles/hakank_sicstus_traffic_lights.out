@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_traffic_lights.pl:52:27: Syntax error: Operator expected
+ERROR: hakank_sicstus_traffic_lights.pl:72:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_traffic_lights.pl:94:32: Syntax error: Operator expected
+ERROR: hakank_sicstus_traffic_lights.pl:123: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

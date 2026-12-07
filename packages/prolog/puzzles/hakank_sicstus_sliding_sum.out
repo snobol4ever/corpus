@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_sliding_sum.pl:74:40: Syntax error: Operator expected
+ERROR: hakank_sicstus_sliding_sum.pl:86: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

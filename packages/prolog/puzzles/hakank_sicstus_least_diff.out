@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_least_diff.pl:55: Initialization goal raised exception:
+ERROR: least_diff/3: Unknown procedure: domain/3
+

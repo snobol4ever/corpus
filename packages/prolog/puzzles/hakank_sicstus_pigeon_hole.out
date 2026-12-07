@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_pigeon_hole.pl:46:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_pigeon_hole.pl:61:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_pigeon_hole.pl:72:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_pigeon_hole.pl:75: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: pigeon_hole/3
+
