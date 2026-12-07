@@ -1,0 +1,4 @@
+ERROR: samples/test_raylib3.pl:12:
+ERROR:    source_sink `library(raylib)' does not exist
+Warning: samples/test_raylib3.pl:12:
+Warning:    Goal (directive) failed: user:use_module(library(raylib))

@@ -1,0 +1,4 @@
+ERROR: samples/tftp_sensors.pl:23:
+ERROR:    source_sink `library(tftp)' does not exist
+Warning: samples/tftp_sensors.pl:23:
+Warning:    Goal (directive) failed: user:use_module(library(tftp))

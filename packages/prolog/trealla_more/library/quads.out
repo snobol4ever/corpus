@@ -1,0 +1,13 @@
+ERROR: library/quads.pl:188:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: library/quads.pl:188:
+Warning:    Goal (directive) failed: quads:use_module(library(iso_ext))
+ERROR: library/quads.pl:189:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: library/quads.pl:189:
+Warning:    Goal (directive) failed: quads:use_module(library(dcgs))
+Warning: library/quads.pl:380:
+Warning:    Clauses of quads:malformed/2 are not together in the source-file
+Warning:    Earlier definition at library/quads.pl:295
+Warning:    Current predicate: quads:same_atoms/3
+Warning:    Use :- discontiguous quads:malformed/2. to suppress this message

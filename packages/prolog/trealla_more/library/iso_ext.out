@@ -1,0 +1,51 @@
+ERROR: library/iso_ext.pl:1:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/iso_ext.pl:1:
+Warning:    Goal (directive) failed: user:help(subsumes_term(+term,+term),[iso(true)])
+ERROR: library/iso_ext.pl:3:
+ERROR:    No permission to modify static procedure `subsumes_term/2'
+ERROR: library/iso_ext.pl:12:18: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:24:22: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:36:28: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:49:16: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:54:14: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:55:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/iso_ext.pl:55:
+Warning:    Goal (directive) failed: user:help(succ(+integer,-integer),[iso(false)])
+ERROR: library/iso_ext.pl:68:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/iso_ext.pl:68:
+Warning:    Goal (directive) failed: user:help(cfor(+evaluable,+evaluable,-var),[iso(false),desc('C-style for loop')])
+ERROR: library/iso_ext.pl:76:18: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:92:23: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:101:38: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:121:18: Syntax error: Operator expected
+ERROR: library/iso_ext.pl:137:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/iso_ext.pl:137:
+Warning:    Goal (directive) failed: user:help(variant(+term,+term),[iso(false)])
+ERROR: library/iso_ext.pl:147:
+ERROR:    meta_predicate/1: No permission to modify static procedure `phrase/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/dcg.pl:342
+Warning: library/iso_ext.pl:147:
+Warning:    Goal (directive) failed: user:(meta_predicate phrase(2,?))
+ERROR: library/iso_ext.pl:148:
+ERROR:    meta_predicate/1: No permission to modify static procedure `phrase/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/dcg.pl:344
+Warning: library/iso_ext.pl:148:
+Warning:    Goal (directive) failed: user:(meta_predicate phrase(2,?,?))
+ERROR: library/iso_ext.pl:154:
+ERROR:    No permission to modify static procedure `phrase/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/dcg.pl:342
+ERROR: library/iso_ext.pl:178:
+ERROR:    No permission to modify static procedure `phrase/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/dcg.pl:344

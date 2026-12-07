@@ -1,0 +1,8 @@
+ERROR: samples/test_concurrent.pl:1:
+ERROR:    source_sink `library(concurrent)' does not exist
+Warning: samples/test_concurrent.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(concurrent))
+ERROR: samples/test_concurrent.pl:38:
+ERROR:    file `library(http)' does not exist (is a directory)
+Warning: samples/test_concurrent.pl:38:
+Warning:    Goal (directive) failed: user:use_module(library(http))

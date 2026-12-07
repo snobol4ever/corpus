@@ -1,0 +1,5 @@
+ERROR: samples/npuzzle.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: samples/npuzzle.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: samples/npuzzle.pl:5:12: Syntax error: Operator expected

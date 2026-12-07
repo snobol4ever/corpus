@@ -1,0 +1,4 @@
+ERROR: samples/test_matrix_det.pl:1:
+ERROR:    source_sink `library(gsl)' does not exist
+Warning: samples/test_matrix_det.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(gsl))

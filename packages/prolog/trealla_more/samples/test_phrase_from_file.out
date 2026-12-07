@@ -1,0 +1,8 @@
+ERROR: samples/test_phrase_from_file.pl:12:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: samples/test_phrase_from_file.pl:12:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: samples/test_phrase_from_file.pl:14:
+ERROR:    source_sink `library(format)' does not exist
+Warning: samples/test_phrase_from_file.pl:14:
+Warning:    Goal (directive) failed: user:use_module(library(format))

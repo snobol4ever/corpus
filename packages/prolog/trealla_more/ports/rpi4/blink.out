@@ -1,0 +1,2 @@
+ERROR: ports/rpi4/blink.pl:13: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: gpio_mode/2

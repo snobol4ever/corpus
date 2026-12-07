@@ -1,0 +1,4 @@
+ERROR: samples/skynet_threads.pl:52:
+ERROR:    source_sink `library(actors/threads)' does not exist
+Warning: samples/skynet_threads.pl:52:
+Warning:    Goal (directive) failed: user:use_module(library(actors/threads))
