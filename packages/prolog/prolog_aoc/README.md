@@ -10,5 +10,5 @@ that has already printed when it is loaded is left as it stands, so the entries 
 
 hakank_hakank added 2026-11-22 (the grader; Lon: "cut, grade, and score."): Hakan Kjellerstrand's SWI-Prolog Advent of Code programs from
 github.com/hakank/hakank (MIT, LICENSE beside them, revision 2823c48), folders advent-of-code-2022 (days 1 to 6, his inputs beside them) and
-advent-of-code-2023 (days 1 to 4; his repository holds no inputs for that year, so the oracle answers swipl's missing-file error, graded as an answer).
+advent-of-code-2023 (days 1 to 4; his repository holds no inputs for that year, so each day reads a small input of ours, N.txt beside its answer in this folder, written in the puzzle's format by the grader 2026-12-07 and named in the row's in_files cell).
 GitHub's language search does not find the repository, its main language being Picat. 10 entries, 269 in all.

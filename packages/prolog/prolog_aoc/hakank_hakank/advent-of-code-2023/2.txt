@@ -1,0 +1,4 @@
+Game 1: 2 red, 3 blue; 1 green
+Game 2: 14 blue, 1 red; 2 green, 3 red
+Game 3: 4 green; 13 red, 1 blue
+Game 4: 1 blue, 12 red; 13 green, 2 red
