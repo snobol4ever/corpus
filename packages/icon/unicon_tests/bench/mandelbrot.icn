@@ -18,7 +18,7 @@ procedure do_y(y)
          Zr := Zi := Tr := Ti := 0.0;
          Cr := (2.0*x/wr - 1.5);
          every i := 0 to iter-1 do {
-            if Tr+Ti > 4.0 then break
+            if Tr+Ti > 4.0 then break;
             Zi := 2.0 * Zr * Zi + Ci;
             Zr := Tr - Ti + Cr;
             Tr := Zr * Zr;

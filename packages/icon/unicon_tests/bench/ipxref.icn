@@ -83,28 +83,28 @@ procedure run_ipxref(argv)
          }
       else if word == "procedure" then {
          put(prec,procrec("",linenum,0));
-         gproc := getword() | break
+         gproc := getword() | break;
          p := pull(prec);
          p.pname := gproc;
          put(prec,p)
          }
       else if word == ("global" | "link" | "record") then {
-         word := getword() | break
+         word := getword() | break;
          addword(word,"global",linenum);
          while (w2 := getword()) == "," do {
-            if word == !resword then break
-            word := getword() | break
+            if word == !resword then break;
+            word := getword() | break;
             addword(word,"global",linenum)
             };
          put(buffer,w2)
          }
       else if word == ("local" | "dynamic" | "static") then {
-         word := getword() | break
+         word := getword() | break;
          put(localvar,word);
          addword(word,gproc,linenum);
          while (w2 := getword()) == "," do {
-            if word == !resword then break
-            word := getword() | break
+            if word == !resword then break;
+            word := getword() | break;
             put(localvar,word);
             addword(word,gproc,linenum)
             };

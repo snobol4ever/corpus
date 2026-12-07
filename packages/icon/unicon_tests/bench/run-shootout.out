@@ -1,0 +1,9 @@
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.8 GHz     
+
+benchmark                 Elapsed time h:m:s
+pidigits 10000                           9.232

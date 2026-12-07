@@ -35,74 +35,74 @@
 global uses, colmax, namewidth, lineno
 
 procedure run_concord(argv)
-   local opts, uselist, name, line, fin
+   local opts, uselist, name, line, fin;
 
-   fin := open(argv[1], "r") | stop("can't open argv[1]")
+   fin := open(argv[1], "r") | stop("can't open argv[1]");
 
-   colmax := 72
-   namewidth := 15
-   uses := table("")
-   lineno := 0
-   every tabulate(item(fin), lineno)            # tabulate all the citations
-   uselist := sort(uses, 3)                     # sort by uses
+   colmax := 72;
+   namewidth := 15;
+   uses := table("");
+   lineno := 0;
+   every tabulate(item(fin), lineno);            # tabulate all the citations
+   uselist := sort(uses, 3);                     # sort by uses
    while name := get(uselist) do
-      format(left(name, namewidth) || get(uselist))
+      format(left(name, namewidth) || get(uselist));
 
-   close(fin)
-   uses := colmax := namewidth := lineno := &null # for GC purposes
+   close(fin);
+   uses := colmax := namewidth := lineno := &null; # for GC purposes
 end
 
 #  Add line number to citations for name. If it already has been cited,
 #  add (or increment) the number of citations.
 #
 procedure tabulate(name, lineno)
-   local new, count, number
-   lineno := string(lineno)
-   new := ""
+   local new, count, number;
+   lineno := string(lineno);
+   new := "";
    uses[name] ? {
       while new ||:= tab(upto(&digits)) do {
-         number := tab(many(&digits))
+         number := tab(many(&digits));
          new ||:= number
-         }
+         };
       if /number | (number ~== lineno)
          then uses[name] ||:= lineno || ", "            # new line number
       else {
-         if ="(" then count := tab(find(")")) else count := 1
+         if ="(" then count := tab(find(")")) else count := 1;
          uses[name] := new || "(" || count + 1 || "), "
          }
-      }
+      };
 end
 
 #  Format the output, breaking long lines as necessary.
 #
 procedure format(line)
-   local i
+   local i;
    while *line > colmax + 2 do {
-      i := colmax + 2
-      until line[i -:= 1] == " "                # back off to break point
-      write(output, line[1:i])
+      i := colmax + 2;
+      until line[i -:= 1] == " ";                # back off to break point
+      write(output, line[1:i]);
       line := repl(" ", namewidth) || line[i + 1:0]
-      }
-   write(output, line[1:-2])
+      };
+   write(output, line[1:-2]);
 end
 
 #  Get an item. Different kinds of concordances can be obtained by
 #  modifying this procedure.
 #
 procedure item(fin)
-   local i, word, line
+   local i, word, line;
    while line := read(fin) do {
-      lineno +:= 1
-      write(output, right(lineno, 6), "  ", line)
-      line := map(line)                         # fold to lowercase
-      i := 1
+      lineno +:= 1;
+      write(output, right(lineno, 6), "  ", line);
+      line := map(line);                         # fold to lowercase
+      i := 1;
       line ? {
          while tab(upto(&letters)) do {
-            word := tab(many(&letters))
+            word := tab(many(&letters));
             if *word >= 3 then suspend word             # skip short words
             }
          }
-      }
+      };
 end
 
 $ifdef MAIN
