@@ -1,0 +1,4 @@
+ERROR: graphviz.pl:1:
+ERROR:    catch/3: Unknown procedure: use_rendering/1
+Warning: graphviz.pl:1:
+Warning:    Goal (directive) failed: user:use_rendering(graphviz)
