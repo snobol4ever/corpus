@@ -1,5 +1,6 @@
       &ascii: &ascii  [size 128]
       &clock: nn:nn:nn
+      &clock: UTC+n CST
 &collections: 0
 &collections: 0
 &collections: 0
@@ -8,22 +9,44 @@
     &current: co-expression_1(1)
        &date: nnnn/nn/nn
    &dateline: ' ,:admy'  [size 7]
+   &dateline: ' '  [size 1]
      &digits: &digits  [size 10]
        &dump: 0
-          &e: 2.718281828
+          &e: 2.718281828459045
       &error: 747
 &errornumber: [failed]
-  &errortext: [failed]
+  &errortext: &null
  &errorvalue: [failed]
      &errout: &errout
        &fail: [failed]
+   &features: POSIX
+   &features: DBM
    &features: ASCII
    &features: co-expressions
+   &features: native coswitch
+   &features: concurrent threads
    &features: environment variables
+   &features: event monitoring
+   &features: external functions
    &features: keyboard functions
    &features: large integers
+   &features: multiple programs
+   &features: pattern type
    &features: pipes
+   &features: pseudo terminals
    &features: system function
+   &features: messaging
+   &features: 3D graphics
+   &features: libz file compression
+   &features: JPEG images
+   &features: PNG images
+   &features: secure sockets layer encryption
+   &features: CCompiler gcc 13.3.0
+   &features: Physical memory: 32215977984 bytes
+   &features: Revision 1_d784f58
+   &features: Arch x86_64
+   &features: CPU cores 16
+   &features: Binaries at /home/resources/oracles-graphics/unicon/bin/
       &input: &input
    &interval: [failed]
       &lcase: &lcase  [size 26]
@@ -38,15 +61,15 @@
    &mrelease: -5
        &null: &null
      &output: &output
-        &phi: 1.618033989
-         &pi: 3.141592654
+        &phi: 1.618033988749895
+         &pi: 3.141592653589793
         &pos: 1
-   &progname: kwds
+   &progname: ./kwds
      &random: 0
       &rdrag: -9
     &regions: 0
-    &regions: 500000
-    &regions: 500000
+    &regions: 222081351
+    &regions: 222081351
      &resize: -10
      &rpress: -3
    &rrelease: -6

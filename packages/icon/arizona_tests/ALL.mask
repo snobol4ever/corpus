@@ -22,3 +22,11 @@ general/env	^ *Revision .*$	the machine's own line of &features under unicon (CC
 general/env	^ *Arch .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
 general/env	^ *CPU cores .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
 general/env	^ *Binaries at .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+general/kwds	^ *&regions: .*$	ampersand-regions is the running machine's memory use and moves between two runs of the same program (MEASURED 2026-12-06: 250136494 and 239177400 on the graphics unicon); by its line
+general/kwds	^ *&progname: .*$	ampersand-progname is the name the program runs under (the cut's stem and the grade's may differ); by its line
+general/kwds	^ *&features: CCompiler .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); masked as general/env masks it (2026-12-06)
+general/kwds	^ *&features: Physical memory: .*$	the machine's own line of &features under unicon; masked as general/env masks it (2026-12-06)
+general/kwds	^ *&features: Revision .*$	the machine's own line of &features under unicon (the build's revision); masked as general/env masks it (2026-12-06)
+general/kwds	^ *&features: Arch .*$	the machine's own line of &features under unicon (the architecture); masked as general/env masks it (2026-12-06)
+general/kwds	^ *&features: CPU cores .*$	the machine's own line of &features under unicon (the core count); masked as general/env masks it (2026-12-06)
+general/kwds	^ *&features: Binaries at .*$	the machine's own line of &features under unicon (the install path of the binaries); masked as general/env masks it (2026-12-06)
