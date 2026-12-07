@@ -1,4 +1,6 @@
 tbs_tb0207	1
 test_tisobuf2	2
 test_tisobuf3	2
+test_units_system_tassert6	227
+utils_fail	1
 webtbs_tw15061a	3
