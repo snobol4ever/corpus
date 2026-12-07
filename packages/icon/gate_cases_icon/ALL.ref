@@ -51305,13 +51305,19 @@ pipes
 pseudo terminals
 system function
 messaging
+graphics
+3D graphics
+X Windows
 libz file compression
+JPEG images
+PNG images
+secure sockets layer encryption
 CCompiler gcc 13.3.0
-Physical memory: 32215998464 bytes
+Physical memory: 32215977984 bytes
 Revision 1_d784f58
 Arch x86_64
 CPU cores 16
-Binaries at /home/packages/icon/unicon/bin/
+Binaries at /home/resources/oracles-graphics/unicon/bin/
 #----------- 150 test_gate_icn_ipl_reason_is_the_oracles_own_words__gatefix_argv
 argc=0
 #----- 151 test_gate_icn_ipl_reason_is_the_oracles_own_words__gatefix_undeclared
