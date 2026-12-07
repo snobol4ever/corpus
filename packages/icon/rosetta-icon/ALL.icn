@@ -14136,7 +14136,7 @@ procedure main()
 end
 #--------------------------------------------------------- 600 time-a-function-2
 procedure main()
-timef(perfectnumbers)
+timef(perfectnumbers);
 end
 
 procedure perfectnumbers()
