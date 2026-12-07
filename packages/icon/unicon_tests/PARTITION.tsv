@@ -1,8 +1,8 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=214 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,92
+# shape: entries=216 features=65 ubiquitous=7(package write procedure alternation to_by assign keyword_ref) distinctive=58 core=22 clusters=53 chunks=2 sizes=100,94
 entry	part	cluster	shells
-coexpr/co	chunk:01	feat:create	coexpr_activate create global image limitation
+coexpr/co	chunk:02	feat:create	coexpr_activate create global image limitation
 coexpr/cobench	chunk:02	feat:create	aug_assign coexpr_activate create element_gen every gen_with_alternation local stop while writes
 coexpr/moveco	chunk:02	feat:move	create limitation move return scan stop while
 coexpr/stressCo	chunk:02	feat:list	aug_assign coexpr_activate create element_gen every gen_with_alternation global integer limitation list local put return static stop table writes
@@ -153,7 +153,7 @@ thread/sharelist	chunk:02	feat:put	element_gen every global limitation put scan 
 thread/stress	chunk:02	feat:list	aug_assign element_gen every gen_with_alternation global integer limitation list local put return static stop table
 thread/sum	chunk:01	feat:static	aug_assign element_gen every gen_with_alternation global integer limitation local put static stop
 thread/talloc	chunk:02	feat:case	case coexpr_activate create element_gen every gen_with_alternation integer list put sort stop table
-thread/tcom	chunk:01	feat:coexpr_activate	aug_assign coexpr_activate every gen_with_alternation stop
+thread/tcom	chunk:02	feat:coexpr_activate	aug_assign coexpr_activate every gen_with_alternation stop
 udb/prime	chunk:01	feat:every_with_suspend	aug_assign coexpr_activate create every every_with_suspend fail gen_with_alternation global image limitation local record return suspend table while
 udb/scopes	chunk:01	feat:static	aug_assign global limitation local return scan static
 udb/watchme	chunk:02	feat:global	aug_assign every global return while
@@ -216,3 +216,5 @@ mt/level	core	core	coexpr_activate fixtures image limitation stop
 special/monitor	core	core	fixtures image while
 mt/load	chunk:01	feat:find	coexpr_activate find image local return scan stop tab
 mt/loaderr	chunk:01	feat:find	coexpr_activate find image local return scan stop tab want_rc
+udb/foo_driver	chunk:01	feat:image	image
+udb/scopepkg_driver	chunk:01	feat:image	image

@@ -1,0 +1,3 @@
+class Foo procedure foo__Foo 6
+procedure f procedure foo__f 3
+procedure flist procedure foo__flist -1
