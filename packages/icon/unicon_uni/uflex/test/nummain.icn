@@ -1,3 +1,4 @@
+link numbers
 procedure main()
    yyin := open("numbers.txt");
    while (i := yylex()) ~= -1 do {
