@@ -16088,6 +16088,8 @@ procedure main()
    if s ?? "xyz" then write("no") else write("none");
    write(image(&errno));
 end
+class UniconMarker()
+end
 ```
 
 ```stdout
