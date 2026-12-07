@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=107 features=64 ubiquitous=11(package write image every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=53 core=26 clusters=39 chunks=1 sizes=81
+# shape: entries=107 features=64 ubiquitous=11(package write image every procedure local alternation to_by assign keyword_ref gen_with_alternation) distinctive=53 core=27 clusters=39 chunks=1 sizes=80
 entry	part	cluster	shells
 general/args	chunk:01	feat:put	element_gen fail limitation put return while writes
 general/arith	chunk:01	feat:static	fail integer return static type writes
@@ -95,7 +95,7 @@ general/spellnum	chunk:01	feat:put	element_gen integer put
 general/statics	chunk:01	feat:static	aug_assign static
 general/string	core	core	any aug_assign bal find global integer many match record repl swap upto
 general/string1	chunk:01	feat:type	element_gen limitation scan type writes
-general/strings_driver	chunk:01	feat:want_rc	aug_assign limitation repl return want_rc
+general/strings_driver	core	core	aug_assign in_files limitation repl return want_rc
 general/struct	core	core	aug_assign delete element_gen get global insert limitation list member pop push put record set sort swap table type writes
 general/subjpos	chunk:01	feat:swap	return scan swap writes
 general/substring	chunk:01	feat:fail	element_gen fail writes
