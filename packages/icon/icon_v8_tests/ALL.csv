@@ -7,5 +7,5 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 6,name,name.icn,icon_v8_tests__name,icon_v8_tests,18,0,131072,4096,60,--dialect=unicon --no-randomize,merged,,
 7,permute,permute.icn,icon_v8_tests__permute,icon_v8_tests,17,0,131072,4096,60,--no-randomize,merged,,
 8,speller,speller.icn,icon_v8_tests__speller,icon_v8_tests,49,0,131072,4096,60,--no-randomize,merged,,
-9,version7,version7.icn,icon_v8_tests__version7,icon_v8_tests,208,1,131072,4096,60,--no-randomize,merged,HOME=/home/s4e,concord.dat
+9,version7,version7.icn,icon_v8_tests__version7,icon_v8_tests,208,1,131072,4096,60,--dialect=unicon --no-randomize,merged,HOME=/home/s4e,concord.dat
 10,version8,version8.icn,icon_v8_tests__version8,icon_v8_tests,13,1,131072,4096,60,--no-randomize,merged,,
