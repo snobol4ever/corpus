@@ -86,7 +86,6 @@ factors-of-an-integer-2	1
 fibonacci-sequence-1	1
 file-modification-time	1
 file-size	1
-find-the-last-sunday-of-each-month	1
 find-the-missing-permutation-2	1
 first-class-functions-use-numbers-analogously	1
 fizzbuzz-6	1
@@ -115,7 +114,6 @@ jensens-device-3	1
 json-2	1
 knuths-algorithm-s	1
 largest-int-from-concatenated-ints	1
-last-friday-of-each-month	1
 list-comprehensions-1	1
 list-comprehensions-2	1
 literals-integer-2	1
@@ -156,7 +154,6 @@ repeat-a-string-1	1
 reverse-a-string-2	1
 shell-one-liner-1	1
 shell-one-liner-2	1
-show-the-epoch	1
 singly-linked-list-traversal	1
 sort-an-integer-array	1
 sort-disjoint-sublist-2	1
@@ -172,7 +169,6 @@ sorting-algorithms-quicksort	1
 sorting-algorithms-radix-sort	1
 sorting-algorithms-selection-sort	1
 sorting-algorithms-shell-sort	1
-sorting-algorithms-sleep-sort	1
 sorting-algorithms-stooge-sort	1
 special-variables	1
 state-name-puzzle-1	1
@@ -181,7 +177,6 @@ string-length	1
 string-prepend-1	1
 substring-top-and-tail-2	1
 sum-of-a-series-3	1
-system-time	1
 time-a-function-2	1
 top-rank-per-group	1
 truncatable-primes	1

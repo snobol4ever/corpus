@@ -56290,9 +56290,6 @@ file-modification-time.icn:1: # "every" invalid declaration
 #----------------------------------------------------------------- 487 file-size
 file-size.icn:1: # "every" invalid declaration
 #---------------------------------------- 488 find-the-last-sunday-of-each-month
-File find-the-last-sunday-of-each-month.icn; Line 3 # "end": missing semicolon or operator
-File find-the-last-sunday-of-each-month.icn; Line 9 # "4": missing right brace or semicolon
-File find-the-last-sunday-of-each-month.icn; Line 13 # "z": missing right brace
 #-------------------------------------------- 489 find-the-missing-permutation-1
 The difference is : 
 DBAC 
@@ -56438,9 +56435,6 @@ screen 1024x768 md5 67842c488ac7d4d9eae8680dc24a2b34
 largest-int-from-concatenated-ints.icn:3: # "procedure" Unable to import (1) package "Collections"
 1 error
 #------------------------------------------------- 523 last-friday-of-each-month
-File last-friday-of-each-month.icn; Line 3 # "end": missing semicolon or operator
-File last-friday-of-each-month.icn; Line 9 # "4": missing right brace or semicolon
-File last-friday-of-each-month.icn; Line 13 # "z": missing right brace
 #----------------------------------------------------- 524 list-comprehensions-1
 list-comprehensions-1.icn:1: # "|" invalid declaration
 #----------------------------------------------------- 525 list-comprehensions-2
@@ -56647,7 +56641,10 @@ shell-one-liner-1.icn:1: # "echo" invalid declaration
 #--------------------------------------------------------- 572 shell-one-liner-2
 shell-one-liner-2.icn:1: # "echo" invalid declaration
 #------------------------------------------------------------ 573 show-the-epoch
-File show-the-epoch.icn; Line 6 # "now": invalid keyword
+&now and gettimeofday().sec are equal
+Now (UTC) Mon Dec  7 15:46:31 2026, (local) Mon Dec  7 09:46:31 2026
+Epoch Thu Jan  1 00:00:00 1970
+Now is also 2026/12/07 and Monday, December 7, 2026  9:46 am
 #---------------------------------------------- 574 singly-linked-list-traversal
 
 Run-time error 106
@@ -56775,8 +56772,6 @@ Traceback:
    main()
    &null((variable = procedure shellsort),list_1 = [3,14,1,...,2,6,3],"qwerty") from line 2 in sorting-algorithms-shell-sort.icn
 #--------------------------------------------- 590 sorting-algorithms-sleep-sort
-File sorting-algorithms-sleep-sort.icn; Line 3 # "every": missing semicolon or operator
-File sorting-algorithms-sleep-sort.icn; Line 8 # ">": invalid argument
 #-------------------------------------------- 591 sorting-algorithms-stooge-sort
 
 Run-time error 106
@@ -56808,7 +56803,11 @@ substring-top-and-tail-2.icn:1: # "write" invalid declaration
 #--------------------------------------------------------- 598 sum-of-a-series-3
 sum-of-a-series-3.icn:1: # "x" invalid declaration
 #--------------------------------------------------------------- 599 system-time
-File system-time.icn; Line 9 # "now": invalid keyword
+&time - milliseconds of CPU time = 2
+&clock - Time of day as hh:mm:ss (24-hour format) = 09:46:31
+&date - current date in yyyy/mm/dd format = 2026/12/07
+&dateline - timestamp with day of the week, date, and current time to the minute = Monday, December 7, 2026  9:46 am
+&now - time in seconds since the epoch = 1796658391
 #--------------------------------------------------------- 600 time-a-function-2
 time-a-function-2.icn:7: # "" syntax error (85;262)
 (use -M for assistance with this error)
@@ -58082,7 +58081,8 @@ Cannot open file 'readings.txt'
 
 #----------------------------------------------------------- 728 towers-of-hanoi
 Usage: hanoi n
-Where n is the number of disks to move.
+
+Where n is the number of disks to move.
 #----------------------------------------------------------------- 729 word-wrap
 
 #--------------------------------------------------------- 730 write-entire-file
