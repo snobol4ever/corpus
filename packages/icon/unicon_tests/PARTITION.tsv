@@ -1,6 +1,6 @@
 # PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
 # params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
-# shape: entries=221 features=65 ubiquitous=6(package write procedure to_by assign keyword_ref) distinctive=59 core=22 clusters=54 chunks=2 sizes=100,99
+# shape: entries=222 features=65 ubiquitous=6(package write procedure to_by assign keyword_ref) distinctive=59 core=22 clusters=54 chunks=2 sizes=100,100
 entry	part	cluster	shells
 coexpr/co	chunk:02	feat:create	coexpr_activate create global image limitation
 coexpr/cobench	chunk:02	feat:create	alternation aug_assign coexpr_activate create element_gen every gen_with_alternation local stop while writes
@@ -97,7 +97,7 @@ pattern/rcurly	chunk:01	feat:image	alternation image limitation read scan while
 pattern/rplus	chunk:01	feat:image	alternation image limitation read scan while
 pattern/rquestion	chunk:01	feat:image	alternation image limitation read scan while
 pattern/rtab	chunk:01	feat:aug_assign	aug_assign read scan while
-pattern/sawss	chunk:01	feat:static	aug_assign read return scan static
+pattern/sawss	chunk:02	feat:static	aug_assign read return scan static
 pattern/setcur	chunk:02	feat:repl	alternation read repl scan while
 pattern/unevalcharss	chunk:01	feat:aug_assign	aug_assign read return scan while
 pattern/unevalintss	chunk:01	feat:aug_assign	aug_assign read return scan while
@@ -223,3 +223,4 @@ bench/run-benchmark	chunk:02	feat:get	case every get global insert local put sto
 bench/run-med	chunk:02	feat:get	case every get global insert local put stop table while writes
 bench/run-shootout	chunk:02	feat:get	case every get global insert local put stop table while writes
 bench/auxiliary_driver	chunk:02	feat:writes	image writes
+bench/generate	chunk:01	feat:fixtures	fixtures

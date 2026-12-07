@@ -58,3 +58,4 @@ bench/thread-ring.icn	same-code	/home/packages/icon/unicon/tests/bench/thread-ri
 bench/printf.icn	same-code	/home/corpus/packages/icon/uni_ipl/procs/printf.icn (the origin file, byte-identical: the copy is cmp-equal)
 bench/sort.icn	same-code	/home/corpus/packages/icon/ipl/procs/sort.icn (the origin file, byte-identical: the copy is cmp-equal)
 bench/findre.icn	same-code	/home/corpus/packages/icon/ipl/procs/findre.icn (the origin file, byte-identical: the copy is cmp-equal)
+bench/generate.icn	same-code	/home/packages/icon/unicon/tests/bench/generate.icn (unicon d784f58), the origin copy given 137 semicolons by hand; unicon -c gives byte-identical ucode (33975 bytes, md5 bbfefee2203f) for the origin copy and the semicolon form
