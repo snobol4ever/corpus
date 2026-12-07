@@ -1,0 +1,15 @@
+ERROR: issues_test0182.pl:2:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: issues_test0182.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: issues_test0182.pl:3:
+ERROR:    source_sink `library(format)' does not exist
+Warning: issues_test0182.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: issues_test0182.pl:1: Initialization goal raised exception:
+ERROR: call_dcg/3: Unknown procedure: format_/4
+ERROR:   However, there are definitions for:
+ERROR:         format/1
+ERROR:         format/2
+ERROR:         format/3
+

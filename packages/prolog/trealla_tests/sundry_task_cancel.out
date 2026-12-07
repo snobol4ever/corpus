@@ -1,0 +1,3 @@
+ERROR: sundry_task_cancel.pl:16: Initialization goal raised exception:
+ERROR: cancel_stops_task/0: Unknown procedure: task_create/2
+

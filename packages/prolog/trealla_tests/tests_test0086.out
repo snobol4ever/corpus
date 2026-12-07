@@ -1,0 +1,3 @@
+ERROR: tests_test0086.pl:5: Initialization goal raised exception:
+ERROR: test/0: Unknown procedure: sre_subst_all/4
+

@@ -1,0 +1,3 @@
+ERROR: issues_test1114.pl:12: Initialization goal raised exception:
+ERROR: open/3: source_sink `'tests/issues/t1114_a'' does not exist (No such file or directory)
+

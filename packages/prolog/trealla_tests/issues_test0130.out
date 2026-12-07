@@ -1,0 +1,7 @@
+ERROR: issues_test0130.pl:1:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: issues_test0130.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(iso_ext))
+ERROR: issues_test0130.pl:2: Initialization goal raised exception:
+ERROR: Unknown message: error
+

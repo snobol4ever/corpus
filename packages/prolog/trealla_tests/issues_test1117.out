@@ -1,0 +1,24 @@
+ERROR: issues_test1117.pl:34:12: Syntax error: Operator expected
+ERROR: issues_test1117.pl:35:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:37:17: Syntax error: Operator expected
+ERROR: issues_test1117.pl:38:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:40:15: Syntax error: Operator expected
+ERROR: issues_test1117.pl:41:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:43:13: Syntax error: Operator expected
+ERROR: issues_test1117.pl:44:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:46:15: Syntax error: Operator expected
+ERROR: issues_test1117.pl:47:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:49:15: Syntax error: Operator expected
+ERROR: issues_test1117.pl:50:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1117.pl:52:13: Syntax error: Operator expected
+ERROR: issues_test1117.pl:53:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1117.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

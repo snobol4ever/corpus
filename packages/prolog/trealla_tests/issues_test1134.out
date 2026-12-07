@@ -1,0 +1,5 @@
+ERROR: issues_test1134.pl:16:2: Syntax error: Operator expected
+ERROR: issues_test1134.pl:20:2: Syntax error: Operator expected
+ERROR: issues_test1134.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

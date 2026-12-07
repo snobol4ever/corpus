@@ -1,0 +1,5 @@
+ERROR: issues_old_test0047.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: foo:bar/0
+ERROR:   However, there are definitions for:
+ERROR:         var/1
+

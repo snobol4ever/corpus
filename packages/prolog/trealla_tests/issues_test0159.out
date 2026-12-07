@@ -1,0 +1,5 @@
+ERROR: issues_test0159.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: true/1
+ERROR:   However, there are definitions for:
+ERROR:         true/0
+

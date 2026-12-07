@@ -1,0 +1,3 @@
+ERROR: sundry_task_ownership.pl:34: Initialization goal raised exception:
+ERROR: spawner_need_not_wait/0: Unknown procedure: call_task/1
+

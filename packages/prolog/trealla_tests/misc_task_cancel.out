@@ -1,0 +1,3 @@
+ERROR: misc_task_cancel.pl:15: Initialization goal raised exception:
+ERROR: cancel_from_other_thread/0: Unknown procedure: task_create/2
+

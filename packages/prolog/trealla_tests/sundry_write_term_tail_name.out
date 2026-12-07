@@ -1,0 +1,15 @@
+ERROR: sundry_write_term_tail_name.pl:5:5: Syntax error: Operator expected
+ERROR: sundry_write_term_tail_name.pl:6:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: sundry_write_term_tail_name.pl:8:7: Syntax error: Operator expected
+ERROR: sundry_write_term_tail_name.pl:9:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: sundry_write_term_tail_name.pl:13:5: Syntax error: Operator expected
+ERROR: sundry_write_term_tail_name.pl:14:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: sundry_write_term_tail_name.pl:24:46: Syntax error: end_of_file_in_quasi_quotation
+ERROR: sundry_write_term_tail_name.pl:1: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

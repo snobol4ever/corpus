@@ -1,0 +1,7 @@
+ERROR: misc_thread_actors.pl:8:
+ERROR:    source_sink `library(actors/threads)' does not exist
+Warning: misc_thread_actors.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(actors/threads))
+ERROR: misc_thread_actors.pl:10: Initialization goal raised exception:
+ERROR: roundtrip/0: Unknown procedure: actor_self/1
+

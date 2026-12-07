@@ -1,0 +1,33 @@
+Warning: sundry_capture_empty.pl:9:
+Warning:    Singleton variables: [Cs]
+Warning: sundry_capture_empty.pl:10:
+Warning:    Singleton variables: [Cs]
+ERROR: sundry_capture_empty.pl:10:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: sundry_capture_empty.pl:12:
+Warning:    Singleton variables: [Cs]
+Warning: sundry_capture_empty.pl:13:
+Warning:    Singleton variables: [Cs]
+ERROR: sundry_capture_empty.pl:13:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: sundry_capture_empty.pl:17:
+Warning:    Singleton variables: [A]
+Warning: sundry_capture_empty.pl:18:
+Warning:    Singleton variables: [A]
+ERROR: sundry_capture_empty.pl:18:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: sundry_capture_empty.pl:22:
+Warning:    Singleton variables: [Cs]
+Warning: sundry_capture_empty.pl:23:
+Warning:    Singleton variables: [Cs]
+ERROR: sundry_capture_empty.pl:23:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: sundry_capture_empty.pl:27:12: Syntax error: Operator expected
+ERROR: sundry_capture_empty.pl:28:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: sundry_capture_empty.pl:30:12: Syntax error: Operator expected
+ERROR: sundry_capture_empty.pl:31:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: sundry_capture_empty.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

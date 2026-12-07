@@ -1,0 +1,11 @@
+ERROR: issues_test0531.pl:1:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: issues_test0531.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+Warning: issues_test0531.pl:4:
+Warning:    Singleton variables: [Y]
+ERROR: issues_test0531.pl:2: Initialization goal raised exception:
+ERROR: '<meta-call>'/1: Unknown procedure: fail/2
+ERROR:   However, there are definitions for:
+ERROR:         fail/0
+

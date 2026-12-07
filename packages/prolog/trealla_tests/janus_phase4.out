@@ -1,0 +1,5 @@
+ERROR: janus_phase4.pl:12:
+ERROR:    source_sink `library(janus)' does not exist
+Warning: janus_phase4.pl:12:
+Warning:    Goal (directive) failed: user:use_module(library(janus))
+

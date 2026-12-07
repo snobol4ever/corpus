@@ -1,0 +1,12 @@
+ERROR: issues_test0172.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: call/0
+ERROR:   However, there are definitions for:
+ERROR:         call/1
+ERROR:         call/2
+ERROR:         call/3
+ERROR:         call/4
+ERROR:         call/5
+ERROR:         call/6
+ERROR:         call/7
+ERROR:         call/8
+

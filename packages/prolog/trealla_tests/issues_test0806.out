@@ -1,0 +1,7 @@
+ERROR: issues_test0806.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: issues_test0806.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: issues_test0806.pl:1: Initialization goal raised exception:
+ERROR: Type error: `list' expected, found `"0"' (a string)
+

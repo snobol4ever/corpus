@@ -1,0 +1,12 @@
+ERROR: issues_test1133.pl:17:5: Syntax error: Operator expected
+ERROR: issues_test1133.pl:18:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1133.pl:20:5: Syntax error: Operator expected
+ERROR: issues_test1133.pl:21:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1133.pl:23:7: Syntax error: Operator expected
+ERROR: issues_test1133.pl:24:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1133.pl:26: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

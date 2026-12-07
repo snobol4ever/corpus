@@ -1,0 +1,19 @@
+Warning: issues_test1094.pl:32:
+Warning:    Singleton variables: [L]
+ERROR: issues_test1094.pl:32:
+ERROR:    Stack limit (1.0Gb) exceeded
+ERROR:      Stack sizes: local: 3Kb, global: 19Kb, trail: 1Kb
+ERROR:      Stack depth: 31, last-call: 48%, Choice points: 12
+ERROR:      In:
+ERROR:        [31] system:'$length'(_4978, 1000000000)
+ERROR:        [29] system:catch(<compound (:)/2>, <compound error/2>, <compound (:)/2>)
+ERROR:        [28] system:'$execute_directive_3'(<compound length/2>)
+ERROR:        [24] system:'$load_file'('issues_test1094.pl', 'issues_test1094.pl', _5066, [length:1])
+ERROR:        [23] system:setup_call_catcher_cleanup(<compound (:)/2>, <compound (:)/2>, _5096, <compound (:)/2>)
+ERROR:    
+ERROR:    Use the --stack_limit=size[KMG] command line option or
+ERROR:    ?- set_prolog_flag(stack_limit, 2_147_483_648). to double the limit.
+Warning: issues_test1094.pl:32:
+Warning:    Goal (directive) failed: user:length(_4050,1000000000)
+Warning: issues_test1094.pl:1: Initialization goal failed
+

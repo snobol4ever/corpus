@@ -1,0 +1,9 @@
+Warning: issues_test1081.pl:8:
+Warning:    Singleton variables: [X]
+Warning: issues_test1081.pl:9:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1081.pl:9:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1081.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

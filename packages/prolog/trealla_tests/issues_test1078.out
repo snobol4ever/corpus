@@ -1,0 +1,29 @@
+ERROR: issues_test1078.pl:10:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: issues_test1078.pl:12:
+Warning:    Singleton variables: [X]
+Warning: issues_test1078.pl:13:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1078.pl:13:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: issues_test1078.pl:15:
+Warning:    Singleton variables: [Y]
+ERROR: issues_test1078.pl:16:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1078.pl:18:
+Warning:    Singleton variables: [Z]
+Warning: issues_test1078.pl:19:
+Warning:    Singleton variables: [Z]
+ERROR: issues_test1078.pl:19:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1078.pl:21:2: Syntax error: Operator expected
+ERROR: issues_test1078.pl:22:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: issues_test1078.pl:24:
+Warning:    Singleton variables: [V]
+ERROR: issues_test1078.pl:25:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1078.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

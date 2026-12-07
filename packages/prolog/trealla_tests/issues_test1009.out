@@ -1,0 +1,17 @@
+ERROR: issues_test1009.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: issues_test1009.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+Warning: issues_test1009.pl:50:
+Warning:    Clauses of term_expansion/3 are not together in the source-file
+Warning:    Earlier definition at issues_test1009.pl:18
+Warning:    Current predicate: bb_step0/3
+Warning:    Use :- discontiguous term_expansion/3. to suppress this message
+Warning: issues_test1009.pl:56:
+Warning:    Clauses of term_expansion/3 are not together in the source-file
+Warning:    Earlier definition at issues_test1009.pl:18
+Warning:    Current predicate: bb_step/1
+Warning:    Use :- discontiguous term_expansion/3. to suppress this message
+ERROR: issues_test1009.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: bb_state/3
+
