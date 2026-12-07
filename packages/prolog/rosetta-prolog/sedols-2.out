@@ -1,0 +1,8 @@
+ERROR: sedols-2.pl:1:
+ERROR:    call_dcg/3: Unknown procedure: sedol/2
+Warning: sedols-2.pl:1:
+Warning:    Goal (directive) failed: user:(_4178=[55,_4072,48,56,56,57,57],phrase(sedol,_4178),label(_4178))
+ERROR: sedols-2.pl:2:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+

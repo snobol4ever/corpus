@@ -1,0 +1,35 @@
+ERROR: honeycombs.pl:5:41: Syntax error: Operator expected
+ERROR: honeycombs.pl:55:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: honeycombs.pl:55:
+Warning:    Goal (directive) failed: user:pce_begin_class(phrase,string,"spelled string")
+ERROR: honeycombs.pl:62:46: Syntax error: Operator expected
+ERROR: honeycombs.pl:73:10: Syntax error: Operator expected
+ERROR: honeycombs.pl:82:22: Syntax error: Operator expected
+ERROR: honeycombs.pl:100:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: honeycombs.pl:100:
+Warning:    Goal (directive) failed: user:pce_end_class(phrase)
+ERROR: honeycombs.pl:106:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: honeycombs.pl:106:
+Warning:    Goal (directive) failed: user:pce_begin_class(counter,object,"count the unclicked cells")
+ERROR: honeycombs.pl:109:26: Syntax error: Operator expected
+ERROR: honeycombs.pl:112:13: Syntax error: Operator expected
+ERROR: honeycombs.pl:119:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: honeycombs.pl:119:
+Warning:    Goal (directive) failed: user:pce_end_class(counter)
+ERROR: honeycombs.pl:123:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: honeycombs.pl:123:
+Warning:    Goal (directive) failed: user:pce_begin_class(cell,path,"The honneycomb cell")
+ERROR: honeycombs.pl:134:46: Syntax error: Operator expected
+ERROR: honeycombs.pl:166:10: Syntax error: Operator expected
+ERROR: honeycombs.pl:174:9: Syntax error: Operator expected
+ERROR: honeycombs.pl:191:11: Syntax error: Operator expected
+ERROR: honeycombs.pl:214:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: honeycombs.pl:214:
+Warning:    Goal (directive) failed: user:pce_end_class(cell)
+

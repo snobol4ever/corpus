@@ -1,0 +1,6 @@
+ERROR: comma-quibbling-2.pl:1:
+ERROR:    catch/3: Unknown procedure: test/0
+Warning: comma-quibbling-2.pl:1:
+Warning:    Goal (directive) failed: user:test
+ERROR: comma-quibbling-2.pl:2:21: Syntax error: Operator expected
+

@@ -1,0 +1,3 @@
+ERROR: 24-game-solve-2.pl:1: Initialization goal raised exception:
+ERROR: split/3: Unknown procedure: sublist/2
+

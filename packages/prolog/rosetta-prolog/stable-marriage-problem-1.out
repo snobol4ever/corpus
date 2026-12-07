@@ -1,0 +1,40 @@
+ERROR: stable-marriage-problem-1.pl:63:31: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:103:42: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:107:32: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:116:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: stable-marriage-problem-1.pl:116:
+Warning:    Goal (directive) failed: user:pce_begin_class(person,object,"description of a person")
+ERROR: stable-marriage-problem-1.pl:121:26: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:128:19: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:136:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: stable-marriage-problem-1.pl:136:
+Warning:    Goal (directive) failed: user:pce_end_class(person)
+ERROR: stable-marriage-problem-1.pl:141:22: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:144:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: stable-marriage-problem-1.pl:144:
+Warning:    Goal (directive) failed: user:pce_begin_class(man,person,"description of a man")
+ERROR: stable-marriage-problem-1.pl:146:26: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:150:11: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:157:10: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:160:10: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:163:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: stable-marriage-problem-1.pl:163:
+Warning:    Goal (directive) failed: user:pce_end_class(man)
+ERROR: stable-marriage-problem-1.pl:165:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: stable-marriage-problem-1.pl:165:
+Warning:    Goal (directive) failed: user:pce_begin_class(woman,person,"description of a woman")
+ERROR: stable-marriage-problem-1.pl:169:26: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:175:11: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:198:25: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:205:21: Syntax error: Operator expected
+ERROR: stable-marriage-problem-1.pl:210:
+ERROR:    catch/3: Unknown procedure: pce_end_class/1
+Warning: stable-marriage-problem-1.pl:210:
+Warning:    Goal (directive) failed: user:pce_end_class(woman)
+ERROR: stable-marriage-problem-1.pl:232:13: Syntax error: Operator expected
+

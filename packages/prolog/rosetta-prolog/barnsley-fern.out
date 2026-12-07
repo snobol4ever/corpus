@@ -1,0 +1,17 @@
+ERROR: barnsley-fern.pl:5:
+ERROR:    source_sink `library(stream_utils)' does not exist
+Warning: barnsley-fern.pl:5:
+Warning:    Goal (directive) failed: user:use_module(library(stream_utils))
+ERROR: barnsley-fern.pl:7:
+ERROR:    source_sink `library(llists)' does not exist
+Warning: barnsley-fern.pl:7:
+Warning:    Goal (directive) failed: user:use_module(library(llists))
+ERROR: barnsley-fern.pl:8:
+ERROR:    source_sink `library(hiordlib)' does not exist
+Warning: barnsley-fern.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(hiordlib))
+ERROR: barnsley-fern.pl:10:
+ERROR:    source_sink `library(format)' does not exist
+Warning: barnsley-fern.pl:10:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+

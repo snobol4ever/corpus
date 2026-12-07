@@ -1,0 +1,34 @@
+ERROR: unicode-variable-names-2.pl:1:
+ERROR:    catch/3: Unknown procedure: 是/0
+Warning: unicode-variable-names-2.pl:1:
+Warning:    Goal (directive) failed: user:是
+ERROR: unicode-variable-names-2.pl:2:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: unicode-variable-names-2.pl:4:
+ERROR:    catch/3: Unknown procedure: 不是/0
+Warning: unicode-variable-names-2.pl:4:
+Warning:    Goal (directive) failed: user:不是
+ERROR: unicode-variable-names-2.pl:5:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+Warning: unicode-variable-names-2.pl:7:
+Warning:    Singleton variables: [X,Y]
+ERROR: unicode-variable-names-2.pl:7:
+ERROR:    catch/3: Unknown procedure: test/2
+Warning: unicode-variable-names-2.pl:7:
+Warning:    Goal (directive) failed: user:test(_10282,_10284)
+Warning: unicode-variable-names-2.pl:8:
+Warning:    Singleton variables: [X,Y]
+ERROR: unicode-variable-names-2.pl:8:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: unicode-variable-names-2.pl:11:
+Warning:    Singleton variables: [Result]
+ERROR: unicode-variable-names-2.pl:11:
+ERROR:    catch/3: Unknown procedure: test2/2
+Warning: unicode-variable-names-2.pl:11:
+Warning:    Goal (directive) failed: user:test2(1,_318)
+Warning: unicode-variable-names-2.pl:12:
+Warning:    Singleton variables: [Result]
+ERROR: unicode-variable-names-2.pl:12:
+ERROR:    No permission to modify static procedure `(=)/2'
+

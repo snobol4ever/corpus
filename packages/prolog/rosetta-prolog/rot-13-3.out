@@ -1,0 +1,11 @@
+Warning: rot-13-3.pl:1:
+Warning:    Singleton variables: [SR]
+ERROR: rot-13-3.pl:1:
+ERROR:    catch/3: Unknown procedure: rot13/2
+Warning: rot-13-3.pl:1:
+Warning:    Goal (directive) failed: user:rot13("The Quick Brown Fox Jumped Over The Lazy Dog!",_4068)
+Warning: rot-13-3.pl:2:
+Warning:    Singleton variables: [SR]
+ERROR: rot-13-3.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

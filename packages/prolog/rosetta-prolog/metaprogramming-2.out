@@ -1,0 +1,3 @@
+ERROR: metaprogramming-2.pl:1:
+ERROR:    No permission to modify static procedure `assertz/1'
+

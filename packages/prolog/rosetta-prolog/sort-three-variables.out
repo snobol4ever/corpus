@@ -1,0 +1,13 @@
+Warning: sort-three-variables.pl:1:
+Warning:    Singleton variables: [X,Y,Z]
+Warning: sort-three-variables.pl:2:
+Warning:    Singleton variables: [X,Y,Z]
+ERROR: sort-three-variables.pl:2:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: sort-three-variables.pl:6:
+Warning:    Singleton variables: [X,Y,Z]
+Warning: sort-three-variables.pl:7:
+Warning:    Singleton variables: [X,Y,Z]
+ERROR: sort-three-variables.pl:7:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

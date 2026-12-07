@@ -1,0 +1,9 @@
+ERROR: apply-a-callback-to-an-array.pl:2:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: apply-a-callback-to-an-array.pl:4:
+Warning:    Singleton variables: [L]
+Warning: apply-a-callback-to-an-array.pl:5:
+Warning:    Singleton variables: [L]
+ERROR: apply-a-callback-to-an-array.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+

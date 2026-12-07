@@ -1,0 +1,11 @@
+Warning: sha-1-2.pl:1:
+Warning:    Singleton variables: [Hex]
+ERROR: sha-1-2.pl:1:
+ERROR:    catch/3: Unknown procedure: sha_hex/2
+Warning: sha-1-2.pl:1:
+Warning:    Goal (directive) failed: user:sha_hex("Rosetta Code",_4060)
+Warning: sha-1-2.pl:2:
+Warning:    Singleton variables: [Hex]
+ERROR: sha-1-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

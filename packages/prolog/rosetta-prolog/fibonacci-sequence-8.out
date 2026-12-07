@@ -1,0 +1,6 @@
+ERROR: fibonacci-sequence-8.pl:1:
+ERROR:    '<meta-call>'/1: Unknown procedure: fib/1
+Warning: fibonacci-sequence-8.pl:1:
+Warning:    Goal (directive) failed: user:(fib(_4036),length(_4090,15),append(_4090,_4162,_4036),writeln(_4090))
+ERROR: fibonacci-sequence-8.pl:2:57: Syntax error: Unexpected end of file
+

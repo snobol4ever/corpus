@@ -1,0 +1,5 @@
+ERROR: general-fizzbuzz-3.pl:1:
+ERROR:    catch/3: Unknown procedure: go/0
+Warning: general-fizzbuzz-3.pl:1:
+Warning:    Goal (directive) failed: user:go
+

@@ -1,0 +1,8 @@
+Warning: remove-duplicate-elements-2.pl:1:
+Warning:    Singleton variables: [Xs]
+ERROR: remove-duplicate-elements-2.pl:1:
+ERROR:    catch/3: Unknown procedure: uniq/2
+Warning: remove-duplicate-elements-2.pl:1:
+Warning:    Goal (directive) failed: user:uniq([1,2,3,2,3,4],_4178)
+ERROR: remove-duplicate-elements-2.pl:2:18: Syntax error: Unexpected end of file
+

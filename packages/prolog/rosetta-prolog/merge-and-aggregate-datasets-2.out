@@ -1,0 +1,23 @@
+ERROR: merge-and-aggregate-datasets-2.pl:1:10: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:2:10: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:3:10: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:5:
+ERROR:    catch/3: Unknown procedure: add_cvt_type_hook/2
+Warning: merge-and-aggregate-datasets-2.pl:5:
+Warning:    Goal (directive) failed: user:add_cvt_type_hook(date,date_converter(_5740,_5742))
+ERROR: merge-and-aggregate-datasets-2.pl:9:
+ERROR:    catch/3: Unknown procedure: load_csv/2
+Warning: merge-and-aggregate-datasets-2.pl:9:
+Warning:    Goal (directive) failed: user:load_csv('visit.csv',visit(integer,date,float))
+ERROR: merge-and-aggregate-datasets-2.pl:10:
+ERROR:    catch/3: Unknown procedure: load_csv/2
+Warning: merge-and-aggregate-datasets-2.pl:10:
+Warning:    Goal (directive) failed: user:load_csv('patient.csv',patient(integer,atom))
+ERROR: merge-and-aggregate-datasets-2.pl:36:15: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:40:10: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:44:9: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:46:9: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:48:9: Syntax error: Operator expected
+ERROR: merge-and-aggregate-datasets-2.pl:52: Initialization goal raised exception:
+ERROR: summaryDates/3: Unknown procedure: bagMax/2
+

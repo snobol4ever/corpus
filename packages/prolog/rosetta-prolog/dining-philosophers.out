@@ -1,0 +1,83 @@
+ERROR: dining-philosophers.pl:66:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: dining-philosophers.pl:66:
+Warning:    Goal (directive) failed: user:pce_begin_class(waiter,object,"gives the forks to the philosophers")
+ERROR: dining-philosophers.pl:78:34: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:85:41: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:93:19: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:103:24: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:164:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: dining-philosophers.pl:164:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: dining-philosophers.pl:167:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: dining-philosophers.pl:167:
+Warning:    Goal (directive) failed: user:pce_begin_class(philosopher,object,"eat, think or wait !")
+Warning: dining-philosophers.pl:170:
+Warning:    Clauses of variable/4 are not together in the source-file
+Warning:    Earlier definition at dining-philosophers.pl:67
+Warning:    Current predicate: variable/3
+Warning:    Use :- discontiguous variable/4. to suppress this message
+Warning: dining-philosophers.pl:171:
+Warning:    Clauses of variable/3 are not together in the source-file
+Warning:    Earlier definition at dining-philosophers.pl:168
+Warning:    Current predicate: variable/4
+Warning:    Use :- discontiguous variable/3. to suppress this message
+ERROR: dining-philosophers.pl:186:10: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:216:80: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:250:14: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:284:17: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:298:18: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:318:9: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:330:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: dining-philosophers.pl:330:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: dining-philosophers.pl:334:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: dining-philosophers.pl:334:
+Warning:    Goal (directive) failed: user:pce_begin_class(disk,ellipse,"disk with color ")
+ERROR: dining-philosophers.pl:336:25: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:342:21: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:345:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: dining-philosophers.pl:345:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: dining-philosophers.pl:347:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: dining-philosophers.pl:347:
+Warning:    Goal (directive) failed: user:pce_begin_class(my_stat,object,"statistics")
+Warning: dining-philosophers.pl:348:
+Warning:    Clauses of variable/3 are not together in the source-file
+Warning:    Earlier definition at dining-philosophers.pl:168
+Warning:    Current predicate: choose_color/2
+Warning:    Use :- discontiguous variable/3. to suppress this message
+ERROR: dining-philosophers.pl:353:20: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:358:9: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:362:8: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:378:20: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:391:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: dining-philosophers.pl:391:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: dining-philosophers.pl:394:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: dining-philosophers.pl:394:
+Warning:    Goal (directive) failed: user:pce_begin_class(fork,line,"to help philosopphers to eat")
+Warning: dining-philosophers.pl:395:
+Warning:    Clauses of variable/4 are not together in the source-file
+Warning:    Earlier definition at dining-philosophers.pl:67
+Warning:    Current predicate: variable/3
+Warning:    Use :- discontiguous variable/4. to suppress this message
+ERROR: dining-philosophers.pl:396:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: dining-philosophers.pl:399:19: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:407:8: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:412:14: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:417:12: Syntax error: Operator expected
+ERROR: dining-philosophers.pl:449:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: dining-philosophers.pl:449:
+Warning:    Goal (directive) failed: user:pce_end_class
+

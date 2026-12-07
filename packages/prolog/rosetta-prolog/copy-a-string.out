@@ -1,0 +1,7 @@
+Warning: copy-a-string.pl:1:
+Warning:    Singleton variables: [B]
+Warning: copy-a-string.pl:2:
+Warning:    Singleton variables: [A]
+ERROR: copy-a-string.pl:2:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

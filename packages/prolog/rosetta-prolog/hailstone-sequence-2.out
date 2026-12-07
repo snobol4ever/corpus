@@ -1,0 +1,3 @@
+ERROR: hailstone-sequence-2.pl:1:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

@@ -1,0 +1,9 @@
+[PCE fatal: @display/display: Failed to connect to X-server at `': malformed DISPLAY address: 
+*********************************************************************
+* You MUST be running the X11 Windowing environment.  If you are,   *
+* check the setting of your DISPLAY environment variable as well    *
+* the access rights to your X11 server.  See xauth(1) and xhost(1). *
+*********************************************************************
+	in: 	<No exception goal>
+]
+Host stack:

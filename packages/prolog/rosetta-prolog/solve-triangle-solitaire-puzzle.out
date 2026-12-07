@@ -1,0 +1,5 @@
+ERROR: solve-triangle-solitaire-puzzle.pl:1:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: solve-triangle-solitaire-puzzle.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+

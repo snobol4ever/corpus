@@ -1,0 +1,11 @@
+Warning: horners-rule-for-polynomial-evaluation-2.pl:1:
+Warning:    Singleton variables: [V]
+ERROR: horners-rule-for-polynomial-evaluation-2.pl:1:
+ERROR:    catch/3: Unknown procedure: horner/3
+Warning: horners-rule-for-polynomial-evaluation-2.pl:1:
+Warning:    Goal (directive) failed: user:horner([-19,7,-4,6],3,_4154)
+Warning: horners-rule-for-polynomial-evaluation-2.pl:2:
+Warning:    Singleton variables: [V]
+ERROR: horners-rule-for-polynomial-evaluation-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

@@ -1,0 +1,18 @@
+Warning: last-list-item-4.pl:1:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-4.pl:1:
+ERROR:    catch/3: Unknown procedure: last_list_item_heap/2
+Warning: last-list-item-4.pl:1:
+Warning:    Goal (directive) failed: user:last_list_item_heap([6,81,243,14,25,49,123,69,11],_4238)
+Warning: last-list-item-4.pl:2:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-4.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: last-list-item-4.pl:4:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-4.pl:4:
+ERROR:    '<meta-call>'/1: Unknown procedure: last_list_item_heap/2
+Warning: last-list-item-4.pl:4:
+Warning:    Goal (directive) failed: user:(debug(last_list_item_heap),last_list_item_heap([6,81,243,14,25,49,123,69,11],_9120))
+ERROR: last-list-item-4.pl:6:11: Syntax error: Operator expected
+

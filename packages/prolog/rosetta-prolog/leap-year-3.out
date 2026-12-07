@@ -1,0 +1,7 @@
+Warning: leap-year-3.pl:1:
+Warning:    Singleton variables: [L]
+Warning: leap-year-3.pl:2:
+Warning:    Singleton variables: [L]
+ERROR: leap-year-3.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

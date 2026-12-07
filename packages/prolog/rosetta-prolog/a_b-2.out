@@ -1,0 +1,8 @@
+ERROR: a_b-2.pl:1:
+ERROR:    catch/3: Unknown procedure: plus/0
+ERROR:      However, there are definitions for:
+ERROR:            plus/3
+Warning: a_b-2.pl:1:
+Warning:    Goal (directive) failed: user:plus
+ERROR: a_b-2.pl:2:0: Syntax error: Operand expected, unquoted comma or bar found
+

@@ -1,0 +1,18 @@
+ERROR: tic-tac-toe-1.pl:1:
+ERROR:    source_sink `'min-max.pl'' does not exist
+Warning: tic-tac-toe-1.pl:1:
+Warning:    Goal (directive) failed: user:use_module('min-max.pl')
+ERROR: tic-tac-toe-1.pl:53:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: tic-tac-toe-1.pl:53:
+Warning:    Goal (directive) failed: user:pce_begin_class(tic_tac_toe_box,box,"Graphical window with text")
+ERROR: tic-tac-toe-1.pl:57:19: Syntax error: Operator expected
+ERROR: tic-tac-toe-1.pl:69:12: Syntax error: Operator expected
+ERROR: tic-tac-toe-1.pl:74:16: Syntax error: Operator expected
+ERROR: tic-tac-toe-1.pl:82:26: Syntax error: Operator expected
+ERROR: tic-tac-toe-1.pl:93:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: tic-tac-toe-1.pl:93:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: tic-tac-toe-1.pl:99:21: Syntax error: Operator expected
+

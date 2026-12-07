@@ -1,0 +1,8 @@
+Warning: remove-duplicate-elements-4.pl:1:
+Warning:    Singleton variables: [Xs]
+ERROR: remove-duplicate-elements-4.pl:1:
+ERROR:    solution_sequences:distinct/2: Arguments are not sufficiently instantiated
+Warning: remove-duplicate-elements-4.pl:1:
+Warning:    Goal (directive) failed: user:distinct([_4056,_4056,1,2,3,2,3,4],_4218)
+ERROR: remove-duplicate-elements-4.pl:2:21: Syntax error: Unexpected end of file
+

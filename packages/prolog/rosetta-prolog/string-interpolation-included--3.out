@@ -1,0 +1,5 @@
+Warning: string-interpolation-included--3.pl:1:
+Warning:    Singleton variables: [Extra,Atom]
+ERROR: string-interpolation-included--3.pl:1:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

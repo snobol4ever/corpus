@@ -1,0 +1,14 @@
+Warning: menu-2.pl:1:
+Warning:    Singleton variables: [String]
+ERROR: menu-2.pl:1:
+ERROR:    catch/3: Unknown procedure: rosetta_menu/2
+Warning: menu-2.pl:1:
+Warning:    Goal (directive) failed: user:rosetta_menu(["fee fie","huff and puff","mirror mirror","tick tock"],_4170)
+ERROR: menu-2.pl:3:1: Syntax error: Illegal start of term
+ERROR: menu-2.pl:9:1: Syntax error: Illegal start of term
+ERROR: menu-2.pl:15:1: Syntax error: Illegal start of term
+Warning: menu-2.pl:20:
+Warning:    Singleton variables: [String]
+ERROR: menu-2.pl:20:
+ERROR:    No permission to modify static procedure `(=)/2'
+

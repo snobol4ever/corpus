@@ -1,0 +1,4 @@
+ERROR: collections-2.pl:2:
+ERROR:    No permission to modify static procedure `(',')/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:400
+

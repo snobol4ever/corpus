@@ -1,0 +1,11 @@
+Warning: chemical-calculator-2.pl:1:
+Warning:    Singleton variables: [Weight]
+ERROR: chemical-calculator-2.pl:1:
+ERROR:    call_dcg/3: Unknown procedure: chemical/3
+Warning: chemical-calculator-2.pl:1:
+Warning:    Goal (directive) failed: user:phrase(chemical(_4056),[40,67,72,51,41,50,67,72,67,79,79,72])
+Warning: chemical-calculator-2.pl:2:
+Warning:    Singleton variables: [Weight]
+ERROR: chemical-calculator-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

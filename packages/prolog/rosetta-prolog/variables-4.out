@@ -1,0 +1,6 @@
+ERROR: variables-4.pl:1:
+ERROR:    catch/3: Unknown procedure: mortal/1
+Warning: variables-4.pl:1:
+Warning:    Goal (directive) failed: user:mortal(zeus)
+ERROR: variables-4.pl:2:3: Syntax error: Unexpected end of file
+

@@ -1,0 +1,9 @@
+ERROR: execute-a-markov-algorithm-2.pl:1:
+ERROR:    source_sink `'markov.pl'' does not exist
+Warning: execute-a-markov-algorithm-2.pl:1:
+Warning:    Goal (directive) failed: user:use_module('markov.pl')
+ERROR: execute-a-markov-algorithm-2.pl:2:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: execute-a-markov-algorithm-2.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+

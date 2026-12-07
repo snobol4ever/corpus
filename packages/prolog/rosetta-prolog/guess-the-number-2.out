@@ -1,0 +1,11 @@
+ERROR: guess-the-number-2.pl:1:
+ERROR:    catch/3: Unknown procedure: main/1
+ERROR:      However, there are definitions for:
+ERROR:            main/0
+Warning: guess-the-number-2.pl:1:
+Warning:    Goal (directive) failed: user:main
+ERROR: guess-the-number-2.pl:2:6: Syntax error: Operator expected
+ERROR: guess-the-number-2.pl:3:6: Syntax error: Operator expected
+ERROR: guess-the-number-2.pl:4:6: Syntax error: Operator expected
+ERROR: guess-the-number-2.pl:5:5: Syntax error: Operator expected
+

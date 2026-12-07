@@ -1,0 +1,41 @@
+ERROR: call-a-foreign-language-function-4.pl:1:
+ERROR:    source_sink `plffi' does not exist
+Warning: call-a-foreign-language-function-4.pl:1:
+Warning:    Goal (directive) failed: user:[plffi]
+ERROR: call-a-foreign-language-function-4.pl:3:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: call-a-foreign-language-function-4.pl:5:
+Warning:    Singleton variables: [X]
+ERROR: call-a-foreign-language-function-4.pl:5:
+ERROR:    catch/3: Unknown procedure: strdup/2
+Warning: call-a-foreign-language-function-4.pl:5:
+Warning:    Goal (directive) failed: user:strdup('Booger!',_6890)
+Warning: call-a-foreign-language-function-4.pl:6:
+Warning:    Singleton variables: [X]
+ERROR: call-a-foreign-language-function-4.pl:6:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: call-a-foreign-language-function-4.pl:8:
+Warning:    Singleton variables: [X]
+ERROR: call-a-foreign-language-function-4.pl:8:
+ERROR:    catch/3: Unknown procedure: strdup/2
+Warning: call-a-foreign-language-function-4.pl:8:
+Warning:    Goal (directive) failed: user:strdup(booger,_11518)
+Warning: call-a-foreign-language-function-4.pl:9:
+Warning:    Singleton variables: [X]
+ERROR: call-a-foreign-language-function-4.pl:9:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: call-a-foreign-language-function-4.pl:11:
+ERROR:    catch/3: Unknown procedure: strdup/2
+Warning: call-a-foreign-language-function-4.pl:11:
+Warning:    Goal (directive) failed: user:strdup(booger,booger)
+ERROR: call-a-foreign-language-function-4.pl:12:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: call-a-foreign-language-function-4.pl:14:
+ERROR:    '<meta-call>'/1: Unknown procedure: strdup/2
+Warning: call-a-foreign-language-function-4.pl:14:
+Warning:    Goal (directive) failed: user:(_2542=booger,strdup(booger,_2542))
+Warning: call-a-foreign-language-function-4.pl:15:
+Warning:    Singleton variables: [X]
+ERROR: call-a-foreign-language-function-4.pl:15:
+ERROR:    No permission to modify static procedure `(=)/2'
+

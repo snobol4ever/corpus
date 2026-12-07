@@ -1,0 +1,5 @@
+ERROR: first-class-functions.pl:1:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: first-class-functions.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+

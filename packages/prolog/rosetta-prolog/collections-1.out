@@ -1,0 +1,5 @@
+Warning: collections-1.pl:2:
+Warning:    Singleton variables: [L4]
+ERROR: collections-1.pl:2:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

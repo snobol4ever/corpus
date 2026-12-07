@@ -1,0 +1,11 @@
+Warning: happy-numbers-2.pl:1:
+Warning:    Singleton variables: [L]
+ERROR: happy-numbers-2.pl:1:
+ERROR:    catch/3: Unknown procedure: happy_numbers/2
+Warning: happy-numbers-2.pl:1:
+Warning:    Goal (directive) failed: user:happy_numbers(_4050,8)
+Warning: happy-numbers-2.pl:2:
+Warning:    Singleton variables: [L]
+ERROR: happy-numbers-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

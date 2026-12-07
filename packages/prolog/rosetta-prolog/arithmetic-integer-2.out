@@ -1,0 +1,8 @@
+ERROR: arithmetic-integer-2.pl:1:
+ERROR:    catch/3: Unknown procedure: arithmetic_integer/0
+Warning: arithmetic-integer-2.pl:1:
+Warning:    Goal (directive) failed: user:arithmetic_integer
+ERROR: arithmetic-integer-2.pl:2:0: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: arithmetic-integer-2.pl:3:0: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: arithmetic-integer-2.pl:4:14: Syntax error: Operator expected
+

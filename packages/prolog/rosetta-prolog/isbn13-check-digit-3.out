@@ -1,0 +1,8 @@
+ERROR: isbn13-check-digit-3.pl:1:
+ERROR:    call_dcg/3: Unknown procedure: isbn13/2
+Warning: isbn13-check-digit-3.pl:1:
+Warning:    Goal (directive) failed: user:(_4318=[57,55,56,45,48,51,48,54,52,48,_4252,_4272,53,55],phrase(isbn13,_4318))
+ERROR: isbn13-check-digit-3.pl:2:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+

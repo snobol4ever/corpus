@@ -1,0 +1,5 @@
+ERROR: loops-while-2.pl:1:
+ERROR:    catch/3: Unknown procedure: while/1
+Warning: loops-while-2.pl:1:
+Warning:    Goal (directive) failed: user:while(1024)
+
