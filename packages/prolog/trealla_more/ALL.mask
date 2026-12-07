@@ -1,0 +1,1 @@
+*	PART:((?:[^\s:]*/)?)[^/\s:]+\.(?:pl|pro|P)	the directory the program was run in is named on swipl's error and warning lines (the scratch folder the answer was cut in, /tmp/s4e/.../f/; t removes its own run folder from SCRIP's lines, leaving the path below it; the oracle's message is otherwise graded whole)
