@@ -11022,18 +11022,18 @@ end
 (join "\n" (map row (range 1 6)))
 #------------------------------------------------------------------ 428 anagrams
 procedure main(args)
-    every writeSet(!getLongestAnagramSets())
+    every writeSet(!getLongestAnagramSets());
 end
 
 procedure getLongestAnagramSets()
-    wordSets := table()
-    longestWSet := 0
-    longSets := set()
+    wordSets := table();
+    longestWSet := 0;
+    longSets := set();
 
     every word := !&input do {
-        wChars := csort(word)
-        /wordSets[wChars] := set()
-        insert(wordSets[wChars], word)
+        wChars := csort(word);
+        /wordSets[wChars] := set();
+        insert(wordSets[wChars], word);
 
         if 1 < *wordSets[wChars} == longestWSet then
             insert(longSets, wordSets[wChars])
@@ -11055,6 +11055,7 @@ procedure csort(w)
     every (s := "") ||:= (find(c := !cset(w),w),c)
     return s
 end
+
 #----------------------------------------------------- 429 anonymous-recursion-1
 procedure main(A)
    every write("fib(",a := numeric(!A),")=",fib(a));

@@ -1,16 +1,16 @@
 procedure main(args)
-    every writeSet(!getLongestAnagramSets())
+    every writeSet(!getLongestAnagramSets());
 end
 
 procedure getLongestAnagramSets()
-    wordSets := table()
-    longestWSet := 0
-    longSets := set()
+    wordSets := table();
+    longestWSet := 0;
+    longSets := set();
 
     every word := !&input do {
-        wChars := csort(word)
-        /wordSets[wChars] := set()
-        insert(wordSets[wChars], word)
+        wChars := csort(word);
+        /wordSets[wChars] := set();
+        insert(wordSets[wChars], word);
 
         if 1 < *wordSets[wChars} == longestWSet then
             insert(longSets, wordSets[wChars])
