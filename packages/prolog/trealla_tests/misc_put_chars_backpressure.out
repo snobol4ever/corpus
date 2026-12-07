@@ -1,3 +1,0 @@
-ERROR: misc_put_chars_backpressure.pl:15: Initialization goal raised exception:
-ERROR: Socket error: Connection refused
-

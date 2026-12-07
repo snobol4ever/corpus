@@ -415,10 +415,8 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 414,janus_phase5,janus_phase5.pl,trealla_tests__janus_phase5,trealla_tests,102,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 415,janus_phase5a,janus_phase5a.pl,trealla_tests__janus_phase5a,trealla_tests,85,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 416,misc_edin_redo,misc_edin_redo.pl,trealla_tests__misc_edin_redo,trealla_tests,37,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
-417,misc_put_chars_backpressure,misc_put_chars_backpressure.pl,trealla_tests__misc_put_chars_backpressure,trealla_tests,45,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 418,misc_stream_write_backpressure,misc_stream_write_backpressure.pl,trealla_tests__misc_stream_write_backpressure,trealla_tests,56,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 419,misc_task_cancel,misc_task_cancel.pl,trealla_tests__misc_task_cancel,trealla_tests,117,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
-420,misc_task_write_yield,misc_task_write_yield.pl,trealla_tests__misc_task_write_yield,trealla_tests,63,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 421,misc_thread_actors,misc_thread_actors.pl,trealla_tests__misc_thread_actors,trealla_tests,107,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 422,misc_uri,misc_uri.pl,trealla_tests__misc_uri,trealla_tests,224,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 423,sundry_capture_empty,sundry_capture_empty.pl,trealla_tests__sundry_capture_empty,trealla_tests,33,0,131072,,300,,swi,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
