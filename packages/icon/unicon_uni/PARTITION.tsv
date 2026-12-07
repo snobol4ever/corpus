@@ -173,7 +173,7 @@ unidoc/UniToken_driver	chunk:07	dir:unidoc
 uscribe/bib_driver	chunk:06	dir:uscribe	
 uscribe/config_driver	chunk:06	dir:uscribe	
 uscribe/directive_driver	chunk:06	dir:uscribe	
-uscribe/inline_driver	chunk:07	dir:uscribe	
+uscribe/inline_driver	chunk:06	dir:uscribe	
 uscribe/labeltable_driver	chunk:07	dir:uscribe	
 uscribe/manifest_driver	chunk:07	dir:uscribe	
 uscribe/node_driver	chunk:07	dir:uscribe	
@@ -446,7 +446,7 @@ gui/yesnodialog_driver	chunk:04	dir:gui
 3d/bone_driver	chunk:05	dir:3d	
 3d/camera_driver	chunk:05	dir:3d	
 3d/face_driver	chunk:05	dir:3d	
-3d/graphics3dh_driver	chunk:06	dir:3d	
+3d/graphics3dh_driver	chunk:05	dir:3d	
 3d/material_driver	chunk:06	dir:3d	
 3d/matrix_driver	chunk:06	dir:3d	
 3d/mesh_driver	chunk:06	dir:3d	
@@ -655,7 +655,7 @@ ide/ivib/canvasoverlayitem_driver	chunk:03	dir:ide/ivib
 ide/ivib/canvasoverlayset_driver	chunk:03	dir:ide/ivib	
 ide/ivib/canvasoverlaysetdialog_driver	chunk:03	dir:ide/ivib	
 ide/ivib/canvasoverlaysetui_driver	chunk:03	dir:ide/ivib	
-shell/dist/ush	chunk:05	feat:want_rc	want_rc
+shell/dist/ush	chunk:07	dir:shell/dist	
 uflex/test/foo	chunk:07	feat:compare	compare want_rc
 parser/unigram.action_driver	chunk:06	dir:parser	
 progs/umake_driver	chunk:06	dir:progs	

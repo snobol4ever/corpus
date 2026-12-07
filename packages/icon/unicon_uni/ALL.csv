@@ -656,7 +656,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 655,ide/ivib/canvasoverlayset_driver,ide/ivib/canvasoverlayset_driver.icn,unicon_uni__ide/ivib/canvasoverlayset_driver,unicon_uni,6,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 656,ide/ivib/canvasoverlaysetdialog_driver,ide/ivib/canvasoverlaysetdialog_driver.icn,unicon_uni__ide/ivib/canvasoverlaysetdialog_driver,unicon_uni,7,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
 657,ide/ivib/canvasoverlaysetui_driver,ide/ivib/canvasoverlaysetui_driver.icn,unicon_uni__ide/ivib/canvasoverlaysetui_driver,unicon_uni,7,0,131072,4096,,--dialect=unicon --no-randomize,,,,,
-658,shell/dist/ush,shell/dist/ush.icn,unicon_uni__shell/dist/ush,unicon_uni,131,1,131072,4096,,--dialect=unicon --no-randomize,,,merged,,
+658,shell/dist/ush,shell/dist/ush.icn,unicon_uni__shell/dist/ush,unicon_uni,131,0,131072,4096,,--dialect=unicon --no-randomize,,,merged,,
 659,uflex/test/foo,uflex/test/foo.icn,unicon_uni__uflex/test/foo,unicon_uni,1,1,131072,4096,,--dialect=unicon --no-randomize,,,merged,,refusal-first-line
 660,parser/unigram.action_driver,parser/unigram.action_driver.icn,unicon_uni__parser/unigram.action_driver,unicon_uni,330,0,131072,4096,,--dialect=unicon --no-randomize,,,merged,,
 661,progs/umake_driver,progs/umake_driver.icn,unicon_uni__progs/umake_driver,unicon_uni,11,0,131072,4096,,--dialect=unicon --no-randomize,,,merged,,
