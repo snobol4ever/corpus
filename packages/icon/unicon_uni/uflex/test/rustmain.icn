@@ -1,3 +1,4 @@
+link rustlex
 global yylineno
 procedure main(argv)
     yylineno := 1;

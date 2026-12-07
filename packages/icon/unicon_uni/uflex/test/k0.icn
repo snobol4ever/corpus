@@ -1,3 +1,4 @@
+link k0lex
 global yylineno
 procedure main(argv)
     yylineno := 1;

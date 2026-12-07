@@ -1,3 +1,4 @@
+link go
 global yylineno
 procedure main(argv)
     yylineno := 1;

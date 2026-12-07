@@ -1,3 +1,4 @@
+link javalex
 global yylineno, yylval
 procedure main(argv)
    j0 := j0();

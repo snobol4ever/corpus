@@ -1,3 +1,4 @@
+link toy
 procedure main(argv)
     yyin := open(argv[1]) | stop("usage: toy file.p");
     yylex();
