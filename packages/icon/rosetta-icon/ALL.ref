@@ -56390,16 +56390,7 @@ Traceback:
    main()
    {5 / 0} from line 2 in halt-and-catch-fire.icn
 #---------------------------------------------------------------- 510 honeycombs
-
-Run-time error 121
-File honeycombs.icn; Line 89
-function not supported
-Traceback:
-   main(list_1 = [])
-   HoneyComb(4,5,30) from line 7 in honeycombs.icn
-   HexWidget(15,15,30,"V") from line 45 in honeycombs.icn
-   DrawCell(record HexWidgetData_1,"light yellow") from line 85 in honeycombs.icn
-   Fg("light yellow") from line 89 in honeycombs.icn
+Unable to open window
 #-------------------------------------------------------------------- 511 http-2
 http-2.icn:1: # "|" invalid declaration
 #---------------------------------------------------------- 512 huffman-coding-2
