@@ -1,0 +1,2 @@
+# ALL.mask -- line masks for prolog_sets, one row here: the fresh-variable name of PrologPuzzles/sudoku (FORMAT: entry<TAB>python-regex<TAB>reason; a row with an empty reason is REFUSED).
+PrologPuzzles/sudoku	(?<![A-Za-z0-9_])_G?[0-9]+(?![A-Za-z0-9_])	a fresh variable's written name is implementation-defined (ISO 7.10.5): the stored answer prints swipl's _8580, _8586 and so on (a stack-derived number, one per variable), and SCRIP prints _G0 for each unbound variable; only the name is masked; the other lines (the boards of start/0 and the write_square output) are graded whole
