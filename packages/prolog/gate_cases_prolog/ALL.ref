@@ -4461,7 +4461,6 @@ Termination dump:
 predicate user:main/0 static 1
 %--------- 393 test_gate_swi_runner_keeps_what_a_killed_mode4_run_printed__hangu
 Termination dump:
-predicate prolog:assertion_failed/2 dynamic 0
 %- 394 test_gate_pl_a_pipe_stream_has_a_position_as_swipl_and_phrase_from_file_reads_standard_input_through_it__rev
 three
 two words

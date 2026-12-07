@@ -1,5 +1,4 @@
 Termination dump:
-predicate user:'__aux_maplist/2_same_length+1'/2 static 2
 predicate user:format_/4 static 1
 predicate user:format_string/5 static 2
 predicate user:n_k_next/3 static 1

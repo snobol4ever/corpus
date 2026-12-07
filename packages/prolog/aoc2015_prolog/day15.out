@@ -1,6 +1,4 @@
 Termination dump:
-predicate user:'__aux_maplist/3_arg+1'/3 static 2
-predicate user:'__aux_maplist/4_ingredient_score+0'/3 static 2
 predicate user:attr_vals/2 static 1
 predicate user:best/2 static 1
 predicate user:best500/2 static 1

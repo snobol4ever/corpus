@@ -40,7 +40,6 @@ predicate day04:solve/1 static 2
 predicate day04:split_card_line/3 static 1
 predicate day04:sum_assoc/4 static 1
 predicate day04:sum_card_values/3 static 2
-predicate day05:'__aux_maplist/3_number_string+0'/2 static 2
 predicate day05:apply_map/4 static 1
 predicate day05:apply_maps/4 static 2
 predicate day05:apply_range_rules/5 static 2

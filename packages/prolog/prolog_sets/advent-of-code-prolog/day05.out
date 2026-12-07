@@ -7,7 +7,6 @@ predicate aocdata:input_lines/2 static 1
 predicate aocdata:remove_empty/2 static 3
 predicate aocdata:session_cookie/1 static 1
 predicate aocdata:stream_line/2 static 1
-predicate day05:'__aux_maplist/3_number_string+0'/2 static 2
 predicate day05:apply_map/4 static 1
 predicate day05:apply_maps/4 static 2
 predicate day05:apply_range_rules/5 static 2
