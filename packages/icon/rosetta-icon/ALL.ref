@@ -56221,8 +56221,8 @@ File count-the-coins-1.icn; Line 9
 procedure or integer expected
 offending value: &null
 Traceback:
-main()
-&null ! list_6 = [15,list_1(4)] from line 9 in count-the-coins-1.icn
+   main()
+   &null ! list_6 = [15,list_1(4)] from line 9 in count-the-coins-1.icn
 #------------------------------------------------------------- 466 create-a-file
 create-a-file.icn:1: # "every" invalid declaration
 #---------------------------------------------------- 467 create-an-html-table-2
