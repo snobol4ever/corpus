@@ -25429,3 +25429,53 @@ AND CAT DOG THE
 nan 2
 ```
 
+
+## regex__a_dynamic_variable_in_a_regex_matches_its_value_literally
+
+```Raku
+my $*D = "a-b";
+say so "xa-by" ~~ / $*D /;
+say so "xaby" ~~ / $*D /;
+my $u = "Usage: a-b <n>";
+$u ~~ s/ ($*D) /raku $0/;
+say $u;
+my $*E = "a.c";
+say so "abc" ~~ / $*E /;
+say so "a.c" ~~ / ^ $*E $ /;
+```
+
+```stdout
+True
+False
+Usage: raku a-b <n>
+False
+True
+```
+
+## xx__the_left_side_of_xx_is_evaluated_once_for_every_copy
+
+```Raku
+say("a")xx 3;
+say "after";
+my $i = 0;
+my @r = ($i++) xx 3;
+say @r;
+my $n = 0;
+sub f { ++$n }
+my @s = f() xx 3;
+say @s;
+say $n;
+print("b") xx 2;
+say "";
+```
+
+```stdout
+a
+a
+a
+after
+[0 1 2]
+[1 2 3]
+3
+bb
+```
