@@ -1,0 +1,5 @@
+# ISO_EXPECTED_REFUSALS.tsv -- rosetta_live_pascal: entries whose dialect is ISO that ISO 7185 refuses, each graded as an EXPECTED REFUSAL (CEO-1228;
+# PLAN.md section PASCAL, order 3: a seat names the clause and its sentence, the grader writes the row): PASS when SCRIP refuses with a first
+# diagnostic naming ISO 7185; an acceptance, or a refusal in other words, is red. name<TAB>what fpc does<TAB>the clause<TAB>who read it.
+Free_Pascal/Bernoulli-s-triangle/1	compiles rc=0 under fpc 3.2.2 -Miso	ISO 7185 6.1.7 violation: a character-string shall contain at least one string-element (line 13 writes '')	read by DEVELOPER-01 2026-12-07 16:34, ruled TRUE by the president
+Pascal/Dijkstra-s-algorithm/1	compiles rc=0 under fpc 3.2.2 -Miso and matches 1.out	ISO 7185 6.2.1 violation: a block's constant-definition-part shall precede its type-definition-part (type at line 3, const at line 26)	read by DEVELOPER-04 2026-12-07 16:41, ruled TRUE by the president

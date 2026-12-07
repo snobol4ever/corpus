@@ -1,0 +1,4 @@
+# ISO_EXPECTED_REFUSALS.tsv -- rosetta-fpc: entries whose ALL.dialect line is iso that ISO 7185 refuses, each graded as an EXPECTED REFUSAL (CEO-1228;
+# PLAN.md section PASCAL, order 3: a seat names the clause and its sentence, the grader writes the row): PASS when SCRIP refuses with a first
+# diagnostic naming ISO 7185; an acceptance, or a refusal in other words, is red. name<TAB>what fpc does<TAB>the clause<TAB>who read it.
+bernoullis-triangle	compiles rc=0 under fpc 3.2.2 -Miso and matches the answer	ISO 7185 6.1.7 violation: a character-string shall contain at least one string-element (line 13, write('':mid)); also 6.2.1 (var block at line 19 after procedure RowOut at line 9) and 6.8.3.9 (for at line 14 controls value parameter mid)	read by DEVELOPER-08 2026-12-07 16:43, ruled TRUE by the president

@@ -1,0 +1,4 @@
+# ISO_EXPECTED_REFUSALS.tsv -- pascaline: entries whose dialect is ISO that ISO 7185 refuses, each graded as an EXPECTED REFUSAL (CEO-1228;
+# PLAN.md section PASCAL, order 3: a seat names the clause and its sentence, the grader writes the row): PASS when SCRIP refuses with a first
+# diagnostic naming ISO 7185; an acceptance, or a refusal in other words, is red. name<TAB>what fpc does<TAB>the clause<TAB>who read it.
+plzero	compiles rc=0 under fpc 3.2.2 -Miso and matches plzero.out	ISO 7185 6.8.3.9 violation: the for-statement at line 423 (main block) controls ch, which getch (within getsym, in the main block's procedure-and-function-declaration-part) threatens at line 70 read(ch) and line 74 ch := line[cc]	read by DEVELOPER-01 2026-12-07 16:48, checked and ruled TRUE by the president
