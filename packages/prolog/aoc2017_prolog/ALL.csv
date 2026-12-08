@@ -23,3 +23,5 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 22,day24,day24.pl,aoc2017_prolog__day24,aoc2017_prolog,55,0,,,120,,swi,
 23,day25,day25.pl,aoc2017_prolog__day25,aoc2017_prolog,41,0,,,120,,swi,
 24,tools,tools.pl,aoc2017_prolog__tools,aoc2017_prolog,56,0,131072,4096,60,,swi,1
+25,day14,day14.pl,aoc2017_prolog__day14,aoc2017_prolog,98,0,,,120,,swi,
+26,day15,day15.pl,aoc2017_prolog__day15,aoc2017_prolog,56,0,,,120,,swi,
