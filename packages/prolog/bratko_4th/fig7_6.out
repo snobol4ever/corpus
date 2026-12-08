@@ -1,0 +1,13 @@
+ERROR: frequent.pl:31:
+ERROR:    No permission to modify static procedure `once/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:537
+Warning: frequent.pl:66:
+Warning:    Singleton variables: [First]
+ERROR: frequent.pl:87:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: frequent.pl:114:
+ERROR:    No permission to modify static procedure `copy_term/2'
+Warning: fig7_6.pl:20:
+Warning:    Singleton variables: [Y]
+ERROR: fig7_6.pl:23:3: Syntax error: Operator expected
