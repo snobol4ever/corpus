@@ -1,3 +1,14 @@
 {- 23 test_gate_pas_a_char_array_component_is_stored_read_and_copied_as_fpc_does__rd}
 hello
 world!
+{- 193 test_gate_pas_a_text_parameter_is_the_file_its_actual_names__tread}
+ab12 x
+second
+{- 404 test_gate_pas_the_input_buffer_variable_is_the_next_character__peek}
+ab
+
+cd
+{- 405 test_gate_pas_the_input_buffer_variable_is_the_next_character__walk}
+ab
+
+cd
