@@ -23,3 +23,10 @@ efg
 ab
 
 cd e
+{- 124 test_gate_pas_a_number_read_from_a_textfile_is_an_iso_signed_number__rr}
+10e+ 
+\ No newline at end of file
+{- 177 test_gate_pas_a_subrange_variable_is_given_only_values_of_its_subrange__rdg}
+ 10
+{- 279 test_gate_pas_an_unassigned_header_file_binds_to_stdio_only_under_iso_mode__hdrargs}
+stdin text
