@@ -1,0 +1,13 @@
+ERROR: election.pl:22:8: Syntax error: Operator expected
+ERROR: election.pl:25:8: Syntax error: Operator expected
+ERROR: election.pl:28:4: Syntax error: Operator expected
+ERROR: election.pl:32:8: Syntax error: Operator expected
+ERROR: election.pl:35:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: election.pl:40:8: Syntax error: Operator expected
+ERROR: election.pl:43:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: election.pl:51:8: Syntax error: Operator expected
+ERROR: election.pl:57:4: Syntax error: Operator expected
+ERROR: election.pl:71:4: Syntax error: Operator expected
+ERROR: election.pl:73:0: Syntax error: Unexpected end of file

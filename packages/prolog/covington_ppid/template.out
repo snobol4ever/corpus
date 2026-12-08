@@ -1,0 +1,28 @@
+ERROR: readstr.pl:60:0: Syntax error: Unexpected end of file
+ERROR: tokenize.pl:77:0: Syntax error: Unexpected end of file
+Warning: template.pl:15:
+Warning:    Using a non-error value for unknown in the global module
+Warning:    causes most of the development environment to stop working.
+Warning:    Please use :- dynamic or limit usage of unknown to a module.
+Warning:    See https://www.swi-prolog.org/howto/database.html
+
+
+TEMPLATE.PL at your service.
+Terminate by pressing Ctrl-C.
+>
+ERROR: template.pl:140:
+ERROR:    Stack limit (1.0Gb) exceeded
+ERROR:      Stack sizes: local: 0.8Gb, global: 0.1Gb, trail: 1Kb
+ERROR:      Stack depth: 17,504,202, last-call: 50%, Choice points: 14
+ERROR:      In:
+ERROR:        [17,504,202] user:readstring_aux(8752084, -1, _35022628)
+ERROR:        [17,504,200] user:readstring_aux(8752083, -1, _35022650)
+ERROR:        [17,504,198] user:readstring_aux(8752082, -1, _35022672)
+ERROR:        [17,504,196] user:readstring_aux(8752081, -1, _35022694)
+ERROR:        [17,504,194] user:readstring_aux(8752080, -1, _35022716)
+ERROR:    
+ERROR:    Use the --stack_limit=size[KMG] command line option or
+ERROR:    ?- set_prolog_flag(stack_limit, 2_147_483_648). to double the limit.
+Warning: template.pl:140:
+Warning:    Goal (directive) failed: user:start
+ERROR: template.pl:143:0: Syntax error: Unexpected end of file

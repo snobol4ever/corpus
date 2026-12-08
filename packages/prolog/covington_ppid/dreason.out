@@ -1,0 +1,6 @@
+Warning: dreason.pl:20:
+Warning:    Using a non-error value for unknown in the global module
+Warning:    causes most of the development environment to stop working.
+Warning:    Please use :- dynamic or limit usage of unknown to a module.
+Warning:    See https://www.swi-prolog.org/howto/database.html
+ERROR: dreason.pl:144:1: Syntax error: Unexpected end of file

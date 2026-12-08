@@ -1,0 +1,3 @@
+ERROR: birds.pl:27:4: Syntax error: Operator expected
+ERROR: birds.pl:30:4: Syntax error: Operator expected
+ERROR: birds.pl:43:0: Syntax error: Unexpected end of file
