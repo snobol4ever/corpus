@@ -3,5 +3,3 @@
 # SNOBOL4PP_EXTENSION_KEPT_BY_LON (Lon 2026-11-17 18:1x CST, in the JVM window; and 2026-11-18 10:5x CST: "You handle the difference in the test suite as a
 # PASS, since the oracle is unable to grade."): each entry is graded on the port, its output mismatch a PASS, and it stays in the denominator; its SPITBOL ref
 # stands. Evidence: the oracle's answer, CSNOBOL4's, the port's.
-metaprogramming-1_driver	SNOBOL4PP_EXTENSION_KEPT_BY_LON	sbl -bf ends metaprogramming-1.sno line 2, OPSYN('$','*',1), with ERROR 156 (opsyn first arg is not correct operator name); CSNOBOL4 (snobol4 -b) runs the file and its driver to the end with no error, rc 0, and so does snobol4jvm, whose -D1 dump then lists the file's state (measured 2026-11-18 on 3bf9b9f)
-metaprogramming-2_driver	SNOBOL4PP_EXTENSION_KEPT_BY_LON	sbl -bf ends metaprogramming-2.sno line 1, OPSYN('F','*',1), with ERROR 156 (opsyn first arg is not correct operator name); CSNOBOL4 (snobol4 -b) runs the file and its driver to the end with no error, rc 0, and so does snobol4jvm, whose -D1 dump then lists the file's state (measured 2026-11-18 on 3bf9b9f)
