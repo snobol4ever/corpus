@@ -1,18 +1,10 @@
-
-
-
-test.sno(10) : ERROR 022 -- undefined function called
-
-
-
-
-
-in file              test.sno
-in line              10
-in statement         4
-stmts executed       4
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  18840
-memory left (bytes)  1029728
-
+basic ... OK
+lowercase words ... OK
+punctuation ... OK
+all caps word ... OK
+punctuation without whitespace ... OK
+very long abbreviation ... OK
+consecutive delimiters ... OK
+apostrophes ... OK
+underscore emphasis ... OK
+9 tests. 9 passes, 0 failures.

@@ -1,38 +1,24 @@
 # exercism_snobol4
 
-SnoExercism: https://github.com/exercism/snobol4, the folder exercises (the Exercism SNOBOL4 track).
-Licence: MIT. Version ebd72a7 (2026-11-15). Read IN PLACE from `/home/packages/snobol4/exercism_snobol4/exercises` (`ALL.source`); no program of it is stored here.
+The Exercism SNOBOL4 track: https://github.com/exercism/snobol4, the folder exercises. Licence: MIT. Version 4830193 (2026-12-07), the 11 practice exercises:
+acronym, armstrong-numbers, bob, circular-buffer, collatz-conjecture, hello-world, isogram, leap, pangram, raindrops, triangle.
+Read IN PLACE from `/home/packages/snobol4/exercism_snobol4/exercises` (`ALL.source`); no program of it is stored here.
 
-The programs were CONVERTED IN PLACE by `sno_upcase_edition.py` (Lon 2026-11-15: "You can uppercase the keywords and function names" / "Just do a simple
-regex conversion instead. Keep the spacing identical." / one folder a collection): DOS line ends made LF; built-in function names, keywords, the predefined
-names, the goto letters and END, RETURN, FRETURN, NRETURN in upper case; an angle-bracket subscript with square brackets; a column-one `;`, `#`, `!` or `|`
-comment mark written `*`. One character for one; every string literal and user name is left as written.
-
-| | |
-|---|---|
-| programs read | 42 |
-| rows | 1, each answer `NAME.out` cut twice from `sbl -bf` with identical results |
-| declared out | 6 `NO_ORACLE_ANSWER` in `EXCLUDED.tsv`: 6 the oracle ends with an error |
-| owed | 35: 35 print nothing on standard output |
-
-No SCRIP reading was taken at the cut (Lon 2026-11-14: host the container with the oracle's answers, the grading comes later); the cycle grades it.
-Built by `util_build_package_suite.py corpus/packages/snobol4/exercism_snobol4 --lang snobol4 --mine CENSUS.tsv --twice` (the grader 2026-11-15).
-
-## RE-CUT 2026-11-15: AN ERROR FROM THE ORACLE IS AN ANSWER
-
-Lon, 2026-11-15 13:3x CST, in the grader's window, verbatim: "go scrutinize all excluded SNOBOL4 programs. SNOBOL4 should be rock solid." / "You do
-realize when the oracle produces and error then SCRIP should produce the same error. Yes? Do you get that?" So `CONTRACT.tsv` says `fatal gradable`
-and the package was cut again from `sbl -bf`, twice, with `--mine-silent-rc`. THE COUNTS ABOVE THIS SECTION ARE THE FIRST CUT'S; THESE STAND:
+THE ORACLE IS CSNOBOL4 (Lon 2026-12-08, `CONTRACT.tsv` oracle): the track is written for it (its `bin/verify-exercises` copies `.meta/example.sno` over
+the stub and runs `snobol4 test.sno`). Its test harness uses three things SPITBOL lacks: case folding, `IO_FINDUNIT()` and the four-argument
+`INPUT(.var, unit, options, file)`. They are met so that one text runs on CSNOBOL4, `sbl -bf` and SCRIP alike:
 
 | | |
 |---|---|
-| rows | 36: 1 print an answer; 35 print nothing and are graded by exit status |
-| declared out | 6 `NO_ORACLE_ANSWER` in `EXCLUDED.tsv`: 6 answer differently on two runs |
+| case | every name outside a string literal upper-cased, and a string that is a DEFINE prototype, a `$( )` name or a goto for CODE (`sno_upcase.py --fold`, kept at `/home/claude_president/.scratch/exercism`); `cmprep.sno` builds a label from DATATYPE's first letters, so its suffix is written `'.CMPREP'` |
+| `IO_FINDUNIT()` | a SCRIP extension since SCRIP 9ed2348d94, CSNOBOL4's own algorithm (256 down to 20, a free unit) |
+| `INPUT` | `inhale.sno` and `listtests.sno` call SPITBOL's three-argument form; `test.sno` includes `global.inc`, `is.inc`, `FENCE.inc`, `io.inc`, `assign.inc` first, and `io.inc` remaps `INPUT` to CSNOBOL4's form when it is not SPITBOL |
+| `bq.sno` | CSNOBOL4's snolib file the tests include (defined, never called), copied into `corpus/include` (Philip L. Budne, CSNOBOL4's licence) |
 
-## Re-cut 2026-11-16 01:xx CST (the grader)
+Each exercise is one entry, `practice/E/test`, run with the model solution standing as `E.sno`; its answer is the test run's report, cut twice from
+CSNOBOL4 with identical results. triangle prints nothing: its model solution jumps to `END` inside the code the test compiles, under CSNOBOL4 too.
 
-Entries added: `practice/acronym/test`, `practice/hello-world/test`, `practice/isogram/test`, `practice/leap/test`, `practice/pangram/test`, `practice/raindrops/test`. Each ends with SPITBOL's error and had read DIFFERS-BETWEEN-RUNS only because SPITBOL prints its three throughput lines (`stmt / microsec`, `millisec`, `second`) when a run takes 1 ms or more; those lines are its clock and are not graded (harness 71a90580f, skill snobol4 7). Every landed answer is byte-identical.
-
-## The library files are containers (2026-12-05)
-
-Each exercise's `lib/` holds five files with no END line (cmprep, inhale, listtests, nextword, whereami), spliced by `-INCLUDE` into their `_driver` programs, which are the entries that grade them. An END written in one would end its includer, so none is written (Lon 2026-12-05: "Make sure you write END lines in all those programs that could be useful to run."). The 30 files are INCLUDED_BY lines of `CONTAINERS.tsv` (`util_container_or_library.py verify` re-derives each), and their 30 entries, answers and `ALL.rc` lines are out; `ALL.csv` is renumbered and `PARTITION.tsv` built again at its own params (designer_03's second END list, ruled by officer_02).
+| | |
+|---|---|
+| entries | 11 |
+| SCRIP 9ed2348d94 | 11 PASS m3, 11 PASS m4 (the 2026-12-08 cut) |

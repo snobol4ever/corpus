@@ -1,18 +1,10 @@
-
-
-
-test.sno(10) : ERROR 022 -- undefined function called
-
-
-
-
-
-in file              test.sno
-in line              10
-in statement         4
-stmts executed       4
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  18560
-memory left (bytes)  1030008
-
+year not divisible by 4 in common year ... OK
+year divisible by 2, not divisible by 4 in common year ... OK
+year divisible by 4, not divisible by 100 in leap year ... OK
+year divisible by 4 and 5 is still a leap year ... OK
+year divisible by 100, not divisible by 400 in common year ... OK
+year divisible by 100 but not by 3 is still not a leap year ... OK
+year divisible by 400 is leap year ... OK
+year divisible by 400 but not by 125 is still a leap year ... OK
+year divisible by 200, not divisible by 400 in common year ... OK
+9 tests. 9 passes, 0 failures.

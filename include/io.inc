@@ -9,9 +9,9 @@
                OPSYN('input__', 'INPUT')
                OPSYN('output__', 'OUTPUT')
 *  Guard: OPSYN of INPUT/OUTPUT is forbidden under SPITBOL (error 248).
-*  Skip remap when FENCE is a built-in pattern (i.e., running under SPITBOL).
+*  Skip remap under SPITBOL, told as IsSpitbol() of is.inc tells it (FENCE is a built-in pattern in CSNOBOL4 2.x too, so it cannot tell).
                dPATTERN       =  REPLACE(DATATYPE(LEN(1)), &LCASE, &UCASE)
-               IDENT(REPLACE(DATATYPE(FENCE), &LCASE, &UCASE), dPATTERN)           :S(io_no_remap)
+               DIFFER(.NAME, 'NAME')                                                :S(io_no_remap)
                OPSYN('INPUT',  'input_')
                OPSYN('OUTPUT', 'output_')
 io_no_remap

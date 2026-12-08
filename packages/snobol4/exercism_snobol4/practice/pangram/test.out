@@ -1,18 +1,12 @@
-
-
-
-test.sno(10) : ERROR 022 -- undefined function called
-
-
-
-
-
-in file              test.sno
-in line              10
-in statement         4
-stmts executed       4
-execution time msec  0
-REGENERATIONS        0
-memory used (bytes)  19880
-memory left (bytes)  1028688
-
+empty sentence ... OK
+perfect lower case ... OK
+only lower case ... OK
+missing the letter "x" ... OK
+missing the letter "h" ... OK
+with underscores ... OK
+with numbers ... OK
+missing letters replaced by numbers ... OK
+mixed case and punctuation ... OK
+case insensitive ... OK
+a-m and A-M are 26 different characters but not a pangram ... OK
+11 tests. 11 passes, 0 failures.
