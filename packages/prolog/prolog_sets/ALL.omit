@@ -1,2 +1,0 @@
-PrologPuzzles/ifthen.pro: ORACLE-REFUSES: swipl reports 1 error line(s) loading or running it (first: ifthen.pro:31:28: Syntax error: Operator expected), so what it prints is not its answer
-advent-of-code-prolog/aocdata.pl: NEEDS-NETWORK: the source names library(http/http_client)

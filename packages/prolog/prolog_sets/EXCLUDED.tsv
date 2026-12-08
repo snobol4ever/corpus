@@ -1,4 +1,2 @@
 # EXCLUDED.tsv -- prolog-sets: the programs this package ships and does not grade, one row a program: name<TAB>CLASS<TAB>evidence,
 # the CLASS a word lib_excluded.sh accepts and the evidence the builder's measurement (ALL.omit), declared by util_declare_owed.py.
-PrologPuzzles/ifthen.pro	NO_ORACLE_ANSWER	ORACLE-REFUSES: swipl reports 1 error line(s) loading or running it (first: ifthen.pro:31:28: Syntax error: Operator expected), so what it prints is not its answer (the builder's measurement in ALL.omit; declared by util_declare_owed.py, row packages-owed-prolog-raku-cfo)
-advent-of-code-prolog/aocdata.pl	NEEDS_NETWORK	NEEDS-NETWORK: the source names library(http/http_client) (the builder's measurement in ALL.omit; declared by util_declare_owed.py, row packages-owed-prolog-raku-cfo)

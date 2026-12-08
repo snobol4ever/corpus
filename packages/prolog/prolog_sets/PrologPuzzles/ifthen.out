@@ -1,0 +1,6 @@
+Warning: PrologPuzzles/ifthen.pro:25:
+Warning:    Singleton variables: [L]
+ERROR: PrologPuzzles/ifthen.pro:31:28: Syntax error: Operator expected
+Warning: PrologPuzzles/ifthen.pro:41:
+Warning:    Singleton variables: [A]
+

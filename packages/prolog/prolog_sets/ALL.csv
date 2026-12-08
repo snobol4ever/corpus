@@ -164,3 +164,5 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 163,provers/nanocop/nanocop/nanocop,provers/nanocop/nanocop/nanocop.pl,,prolog_sets__provers/nanocop/nanocop/nanocop,prolog_sets,174,0,131072,4096,60,,swi,,1,merged
 164,provers/nanocop/nanocop/nanocop_main,provers/nanocop/nanocop/nanocop_main.pl,,prolog_sets__provers/nanocop/nanocop/nanocop_main,prolog_sets,53,0,131072,4096,60,,swi,,1,merged
 165,provers/nanocop/nanocop/nanocop_tptp2,provers/nanocop/nanocop/nanocop_tptp2.pl,,prolog_sets__provers/nanocop/nanocop/nanocop_tptp2,prolog_sets,144,0,131072,4096,60,,swi,,1,
+166,PrologPuzzles/ifthen,PrologPuzzles/ifthen.pro,,prolog_sets__PrologPuzzles/ifthen,prolog_sets,46,0,131072,4096,60,,swi,,,merged
+167,advent-of-code-prolog/aocdata,advent-of-code-prolog/aocdata.pl,,prolog_sets__advent-of-code-prolog/aocdata,prolog_sets,78,0,131072,4096,60,,swi,,,
