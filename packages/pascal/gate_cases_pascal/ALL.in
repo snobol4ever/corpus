@@ -12,3 +12,14 @@ cd
 ab
 
 cd
+{- 314 test_gate_pas_eoln_needs_a_defined_file_not_at_its_end__ei}
+line one
+{- 26 test_gate_pas_a_char_array_field_and_a_heading_file_pass_by_var_as_fpc_does__hdrfile}
+ab cd
+efg
+{- 176 test_gate_pas_a_subrange_variable_is_given_only_values_of_its_subrange__ok}
+ 4
+{- 312 test_gate_pas_eoln_needs_a_defined_file_not_at_its_end__ctl}
+ab
+
+cd e
