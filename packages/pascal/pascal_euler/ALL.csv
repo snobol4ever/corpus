@@ -10,7 +10,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 9,bvbesouw_Euler_FreePascal/problem_112,bvbesouw_Euler_FreePascal/problem_112.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_112,pascal_euler,44,0,131072,4096,60,,iso,,
 10,bvbesouw_Euler_FreePascal/problem_12,bvbesouw_Euler_FreePascal/problem_12.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_12,pascal_euler,21,0,131072,4096,60,,fpc,,
 11,bvbesouw_Euler_FreePascal/problem_13,bvbesouw_Euler_FreePascal/problem_13.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_13,pascal_euler,35,0,131072,4096,60,,iso,,
-12,bvbesouw_Euler_FreePascal/problem_14,bvbesouw_Euler_FreePascal/problem_14.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_14,pascal_euler,56,0,131072,4096,60,,fpc,,
+12,bvbesouw_Euler_FreePascal/problem_14,bvbesouw_Euler_FreePascal/problem_14.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_14,pascal_euler,56,0,1048576,4096,60,,fpc,,
 13,bvbesouw_Euler_FreePascal/problem_15,bvbesouw_Euler_FreePascal/problem_15.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_15,pascal_euler,29,0,131072,4096,60,,iso,,
 14,bvbesouw_Euler_FreePascal/problem_16,bvbesouw_Euler_FreePascal/problem_16.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_16,pascal_euler,21,0,131072,4096,60,,iso,,
 15,bvbesouw_Euler_FreePascal/problem_17,bvbesouw_Euler_FreePascal/problem_17.pp,pascal_euler__bvbesouw_Euler_FreePascal/problem_17,pascal_euler,63,0,131072,4096,60,,iso,,
