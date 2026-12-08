@@ -245,10 +245,7 @@
         "source": "scrip",
         "severity": "error",
         "fileLocation": "absolute",
-        "pattern": [
-          { "regexp": "^pascal parse error line (\\d+): (.*)$", "line": 1, "message": 2 },
-          { "regexp": "^pascal: parse error in (.+)$", "file": 1 }
-        ]
+        "pattern": { "regexp": "^(.+?):(\\d+)(?::\\d+(?:-\\d+)?)?: pascal: (.*)$", "file": 1, "line": 2, "message": 3 }
       },
       {
         "name": "scrip-raku",
