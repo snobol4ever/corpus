@@ -1,0 +1,12 @@
+empty sentence ... OK
+perfect lower case ... OK
+only lower case ... OK
+missing the letter "x" ... OK
+missing the letter "h" ... OK
+with underscores ... OK
+with numbers ... OK
+missing letters replaced by numbers ... OK
+mixed case and punctuation ... OK
+case insensitive ... OK
+a-m and A-M are 26 different characters but not a pangram ... OK
+11 tests. 11 passes, 0 failures.

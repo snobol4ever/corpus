@@ -1,0 +1,9 @@
+zero steps for one ... OK
+divide if even ... OK
+even and odd steps ... OK
+large number of even and odd steps ... OK
+zero is an error ... OK
+zero is an error ... OK
+negative value is an error ... OK
+negative value is an error ... OK
+8 tests. 8 passes, 0 failures.

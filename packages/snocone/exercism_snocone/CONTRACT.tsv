@@ -1,0 +1,3 @@
+# CONTRACT.tsv -- the run contract of exercism_snocone: key<TAB>value<TAB>evidence.
+oracle	transpile	Snocone has no oracle of its own: scrip --transpile writes the program back as SNOBOL4 (its import joined in) and sbl -bf runs it; each answer cut twice on t's staging, identical.
+fatal	gradable	Lon 2026-11-15 13:3x CST, in the grader's window, verbatim: "You do realize when the oracle produces and error then SCRIP should produce the same error. Yes? Do you get that?"; CEO-1344

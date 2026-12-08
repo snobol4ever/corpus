@@ -1,0 +1,22 @@
+all sides are equal ... OK
+any side is unequal ... OK
+no sides are equal ... OK
+all zero sides is not a triangle ... OK
+sides may be floats ... OK
+last two sides are equal ... OK
+first two sides are equal ... OK
+first and last sides are equal ... OK
+equilateral triangles are also isosceles ... OK
+no sides are equal ... OK
+first triangle inequality violation ... OK
+second triangle inequality violation ... OK
+third triangle inequality violation ... OK
+sides may be floats ... OK
+no sides are equal ... OK
+all sides are equal ... OK
+first and second sides are equal ... OK
+first and third sides are equal ... OK
+second and third sides are equal ... OK
+may not violate triangle inequality ... OK
+sides may be floats ... OK
+21 tests. 21 passes, 0 failures.

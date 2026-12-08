@@ -1,0 +1,12 @@
+# CONTAINERS.tsv -- files this package ships that are NOT PROGRAMS (name<TAB>KIND<TAB>measurement).
+practice/acronym/acronym.sc	INCLUDED_BY	practice/acronym/test.sc -- its import "acronym" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/armstrong-numbers/armstrong-numbers.sc	INCLUDED_BY	practice/armstrong-numbers/test.sc -- its import "armstrong-numbers" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/bob/bob.sc	INCLUDED_BY	practice/bob/test.sc -- its import "bob" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/circular-buffer/circular-buffer.sc	INCLUDED_BY	practice/circular-buffer/test.sc -- its import "circular-buffer" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/collatz-conjecture/collatz-conjecture.sc	INCLUDED_BY	practice/collatz-conjecture/test.sc -- its import "collatz-conjecture" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/hello-world/hello-world.sc	INCLUDED_BY	practice/hello-world/test.sc -- its import "hello-world" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/isogram/isogram.sc	INCLUDED_BY	practice/isogram/test.sc -- its import "isogram" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/leap/leap.sc	INCLUDED_BY	practice/leap/test.sc -- its import "leap" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/pangram/pangram.sc	INCLUDED_BY	practice/pangram/test.sc -- its import "pangram" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/raindrops/raindrops.sc	INCLUDED_BY	practice/raindrops/test.sc -- its import "raindrops" joins this file, the model solution, which is graded through it and is not a program on its own
+practice/triangle/triangle.sc	INCLUDED_BY	practice/triangle/test.sc -- its import "triangle" joins this file, the model solution, which is graded through it and is not a program on its own
