@@ -1,0 +1,3 @@
+ERROR: test_gate_pl_wall_us_arity1__w.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: wall_us/1
+
