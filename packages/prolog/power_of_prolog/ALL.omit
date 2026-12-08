@@ -1,2 +1,0 @@
-prolog/animal_server.pl: NEEDS-NETWORK: the source names library(http/http_unix_daemon)
-prolog/server.pl: NEEDS-NETWORK: the source names library(http/http_server)

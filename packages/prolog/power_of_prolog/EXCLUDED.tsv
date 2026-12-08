@@ -1,5 +1,2 @@
 # EXCLUDED.tsv -- power_of_prolog: the programs this package ships and does not grade, one row a program: name<TAB>CLASS<TAB>evidence,
 # the CLASS a word lib_excluded.sh accepts and the evidence the measurement that put the program out (the cfo 2026-11-14, row power_of_prolog-red-prolog-showcases-gallery).
-prolog/animal_client.pl	NEEDS_NETWORK	a socket client whose function is to talk to a network peer; under swipl 9.0.4 its one line is main raised error(socket_error(econnrefused,Connection refused),_G), the absence of the peer and not an answer (the cfo, 2026-11-14, swipl -q animal_client.pl drive.pl main)
-prolog/animal_server.pl	NEEDS_NETWORK	NEEDS-NETWORK: the source names library(http/http_unix_daemon) (the builder's measurement in ALL.omit; declared by util_declare_owed.py, row cycle-greased-lightning-grader; Lon 2026-11-17: "Do not worry about network programs. Just exclude them.")
-prolog/server.pl	NEEDS_NETWORK	NEEDS-NETWORK: the source names library(http/http_server) (the builder's measurement in ALL.omit; declared by util_declare_owed.py, row cycle-greased-lightning-grader; Lon 2026-11-17: "Do not worry about network programs. Just exclude them.")

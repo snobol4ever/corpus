@@ -42,3 +42,5 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 41,tist/jugs,tist/jugs.pl,power_of_prolog__tist/jugs,power_of_prolog,26,0,131072,,60,,swi,merged
 42,trs/trs,trs/trs.pl,power_of_prolog__trs/trs,power_of_prolog,418,0,131072,,60,,swi,merged
 43,zurg/zurg,zurg/zurg.pl,power_of_prolog__zurg/zurg,power_of_prolog,44,0,131072,,60,,swi,merged
+44,prolog/animal_server,prolog/animal_server.pl,power_of_prolog__prolog/animal_server,power_of_prolog,74,0,131072,,60,,swi,
+45,prolog/server,prolog/server.pl,power_of_prolog__prolog/server,power_of_prolog,16,0,131072,,60,,swi,
