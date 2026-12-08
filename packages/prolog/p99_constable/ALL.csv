@@ -5,3 +5,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 4,p4_binary_trees,p4_binary_trees.pl,p99_constable__p4_binary_trees,p99_constable,514,0,131072,,60,,swi
 5,p5_multiway_trees,p5_multiway_trees.pl,p99_constable__p5_multiway_trees,p99_constable,123,0,131072,,60,,swi
 6,p7_miscellaneous,p7_miscellaneous.pl,p99_constable__p7_miscellaneous,p99_constable,570,0,131072,,60,,swi
+7,p6_graphs,p6_graphs.pl,p99_constable__p6_graphs,p99_constable,431,0,131072,,60,,swi
