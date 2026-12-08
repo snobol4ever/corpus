@@ -268,3 +268,6 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 267,tatut_aoc2023-prolog/day6,tatut_aoc2023-prolog/day6.pl,,prolog_aoc__tatut_aoc2023-prolog/day6,prolog_aoc,39,0,131072,,60,,swi,,
 268,tatut_aoc2023-prolog/day8,tatut_aoc2023-prolog/day8.pl,,prolog_aoc__tatut_aoc2023-prolog/day8,prolog_aoc,54,0,2097152,1048576,120,,swi,,
 269,tatut_aoc2023-prolog/day9,tatut_aoc2023-prolog/day9.pl,,prolog_aoc__tatut_aoc2023-prolog/day9,prolog_aoc,27,0,131072,,60,,swi,,
+270,jesperes_advent-of-code-prolog/aocdata,jesperes_advent-of-code-prolog/aocdata.pl,,prolog_aoc__jesperes_advent-of-code-prolog/aocdata,prolog_aoc,78,0,131072,,60,,swi,,
+271,johnellis1392_advent-of-code-prolog/src/main,johnellis1392_advent-of-code-prolog/src/main.pl,,prolog_aoc__johnellis1392_advent-of-code-prolog/src/main,prolog_aoc,72,0,131072,,60,,swi,,
+272,johnellis1392_advent-of-code-prolog/src/util/http,johnellis1392_advent-of-code-prolog/src/util/http.pl,,prolog_aoc__johnellis1392_advent-of-code-prolog/src/util/http,prolog_aoc,28,0,131072,,60,,swi,,

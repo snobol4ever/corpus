@@ -898,7 +898,6 @@ javcasas_advent-of-code-2022/20.pl: NO-OUTPUT: nothing on standard output, exit 
 javcasas_advent-of-code-2022/21.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: 21.pl:2:
 javcasas_advent-of-code-2022/22.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: 22.pl:2:
 javcasas_advent-of-code-2022/25.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: 25.pl:2:
-jesperes_advent-of-code-prolog/aocdata.pl: NEEDS-NETWORK: the source names library(http/http_client)
 jesperes_advent-of-code-prolog/main.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 jesperes_advent-of-code-prolog/utils.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 jinwoo_aoc2023/day01.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
@@ -914,9 +913,7 @@ jinwoo_aoc2023/day10.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead e
 jinwoo_aoc2023/day11.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 jinwoo_aoc2023/util.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 johnellis1392_advent-of-code-prolog/src/aoc.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-johnellis1392_advent-of-code-prolog/src/main.pl: NEEDS-NETWORK: the source names library(http/http_client)
 johnellis1392_advent-of-code-prolog/src/util/dcg.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-johnellis1392_advent-of-code-prolog/src/util/http.pl: NEEDS-NETWORK: the source names library(http/http_open)
 johnellis1392_advent-of-code-prolog/src/util/lists.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 johnellis1392_advent-of-code-prolog/src/util/os.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 johnellis1392_advent-of-code-prolog/src/util/point.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
