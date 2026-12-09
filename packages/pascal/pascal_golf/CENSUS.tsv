@@ -5,7 +5,7 @@
 100/lynn_1531586411.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: lynn_1531586411.pas:1: error: syntax error before `main'
 121321/2Ayuko_2A_1319972080.pas	NEEDS-INPUT	its answer changes with what standard input holds
 123/ozy4dm_1179837464.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 11 and 11 bytes
-128_bits/scottg_1178313234.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: scottg_1178313234.pas:1: warning: missing string capacity -- assuming 255
+128_bits/scottg_1178313234.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 128_bits/uru_1272505920.pas	ENTRY	
 196_algorithm/uru_1262111141.pas	ENTRY	
 257/2Ayuko_2A_1318162767.pas	ENTRY	
@@ -23,8 +23,8 @@ ABBA/2Ayuko_2A_1319559416.pas	ENTRY
 ABBA/dcutter_1319657617.pas	ENTRY	
 ABBA/teebee_1319883030.pas	ENTRY	
 ABBA2/2Ayuko_2A_1319901269.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 10 and 13 bytes
-ABC/2Ayuko_2A_1332331077.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1332331077.pas:1: warning: missing program header
-ABC/uru_1332337133.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1332337133.pas:1: warning: missing program header
+ABC/2Ayuko_2A_1332331077.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+ABC/uru_1332337133.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 ALPHA_ASCII/2Ayuko_2A_1313052071.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.suh1KthuRn/2Ayuko_2A_1313052071: attempt to read past end of Input (error #454 at 40389d)
 ALPHA_ASCII/uru_1313065671.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.WBUbi0FQVH/uru_1313065671: attempt to read past end of Input (error #454 at 40389d)
 ASCII_Stars/uru_1232779217.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -52,20 +52,20 @@ Bezier_Curve/2Ayuko_2A_1329479190.pas	NO-OUTPUT	nothing on standard output, exit
 Big_Number/2Ayuko_2A_1270380187.pas	DOES-NOT-END	its output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) inside 30 s and the run was killed -- no answer
 Big_Number/Hex_1270416061.pas	ENTRY	
 Big_Number/dcutter_1270650340.pas	DOES-NOT-END	its output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) inside 30 s and the run was killed -- no answer
-Big_Number/uru_1270295956.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1270295956.pas:1: warning: missing program header
+Big_Number/uru_1270295956.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Big_primes/2Ayuko_2A_1303556994.pas	ENTRY	
 Big_primes/2Ayuko_2A_1389620228.pas	ENTRY	
 Big_primes/teebee_28_2Ayuko_2A_29_1389662469.pas	ENTRY	
 Bigger_Number/2Ayuko_2A_1270467935.pas	ENTRY	
 Bigger_power_of_two/uru_1288869457.pas	NEEDS-INPUT	its answer changes with what standard input holds
-Biggest_Number/2Ayuko_2A_1270507116.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1270507116.pas:1: warning: missing program header
-Biggest_Number/dcutter_1270740990.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1270740990.pas:1: warning: missing program header
-Biggest_Number/uru_1270469767.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1270469767.pas:1: warning: missing program header
+Biggest_Number/2Ayuko_2A_1270507116.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+Biggest_Number/dcutter_1270740990.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+Biggest_Number/uru_1270469767.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Binary_Multiplication/uru_1231245701.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 8 and 8 bytes
 Boolean/2Ayuko_2A_1301846598.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 4 and 5 bytes
 Buffalo/2Ayuko_2A_1265375059.pas	ENTRY	
 Buffalo/pooq_1265369930.pas	ENTRY	
-Buffalo/uru_1265462431.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1265462431.pas:1: warning: missing program header
+Buffalo/uru_1265462431.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 CGA_Palette/2Ayuko_2A_1314409029.pas	ENTRY	
 C_Quine/pooq_1570946014.pas	ENTRY	
 C_style_constants/2Ayuko_2A_1283936995.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -159,8 +159,8 @@ Factorial/2Ayuko_2A_1393678455.pas	NEEDS-INPUT	its answer changes with what stan
 Factorial1000/2Ayuko_2A_1332840664.pas	ENTRY	
 Factorization_corrected/2Ayuko_2A_1274582729.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.mPcRFlFHJi/2Ayuko_2A_1274582729: attempt to read past end of Input (error #454 at 403a06)
 Factorization_corrected/uru_1274584804.pas	NEEDS-INPUT	its answer changes with what standard input holds
-Factorize_me/2Ayuko_2A_1302424285.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1302424285.pas:1: warning: missing program header
-Factorize_me/2Ayuko_2A_1394273043.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1394273043.pas:1: warning: missing program header
+Factorize_me/2Ayuko_2A_1302424285.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+Factorize_me/2Ayuko_2A_1394273043.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Farey_sequence/2Ayuko_2A_1301931794.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Farey_sequence/2Ayuko_2A_1308752838.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Fifth_Identity/2Ayuko_2A_1308334543.pas	ENTRY	
@@ -180,11 +180,11 @@ Goldbach_partition/uru_1248944625.pas	ENTRY
 Golf_ball_pyramid/teebee_1334194672.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Googol_division/2Ayuko_2A_1280745770.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Gray_code/uru_1244290534.pas	ENTRY	standard input is the collection's Gray_code/input.txt
-Greeting_Animals/2Ayuko_2A_1307183351.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1307183351.pas:1: warning: missing program header
+Greeting_Animals/2Ayuko_2A_1307183351.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Half_Sierpinski/2Ayuko_2A_1271751794.pas	ENTRY	
-Half_Sierpinski/dcutter_1271669058.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1271669058.pas:1: warning: missing program header
+Half_Sierpinski/dcutter_1271669058.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Heavy_Rotation/uru_1295795153.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.zgUz0X8Vpz/uru_1295795153: attempt to read past end of Input (error #454 at 403ded)
-Hello_OCaml/2Ayuko_2A_1271064453.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1271064453.pas:1: warning: missing program header
+Hello_OCaml/2Ayuko_2A_1271064453.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Hello_broken_keyboard/McBusLuck_1603559333.pas	ENTRY	
 Hello_broken_keyboard/clock_1346656000.pas	ENTRY	
 Hello_broken_keyboard/teebee_1346964755.pas	ENTRY	
@@ -194,7 +194,7 @@ Hello_broken_keyboard/youknowone_1346508346.pas	ENTRY
 Hello_broken_keyboard/yt_1346437651.pas	ENTRY	
 Hello_transposable_world/2520_1426020437.pas	ENTRY	
 Hello_transposable_world/ikegami_1425611729.pas	ENTRY	
-Helloworldless_Hello_world/uru_1238753335.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1238753335.pas:1: warning: missing program header
+Helloworldless_Hello_world/uru_1238753335.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), iso, twice alike
 Hypotenuse_length/teebee_1463385067.pas	NEEDS-INPUT	its answer changes with what standard input holds
 IPv6_Compress/2Ayuko_2A_1271069170.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 27 and 27 bytes
 IPv6_prefix_representation/2Ayuko_2A_1323283979.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.MHzuDQ3Q4D/2Ayuko_2A_1323283979: value out of range (error #300 at 403bc2)
@@ -253,7 +253,7 @@ Month_Name/2Ayuko_2A_1316517291.pas	NEEDS-INPUT	its answer changes with what sta
 Month_Name/uru_1316424828.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Multifactorials/uru_1325224377.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Multiplication_Table/BioFALSE_1359412218.pas	ENTRY	
-Multiplication_Table/dcutter_1279479006.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1279479006.pas:1: warning: missing program header
+Multiplication_Table/dcutter_1279479006.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Multiplication_Table/uru_1279452926.pas	ENTRY	
 Multiply/uru_1230308039.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 4 and 4 bytes
 Multiply_long_version/uru_1232849275.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -270,7 +270,7 @@ Network_mask_v2/uru_1272282480.pas	NEEDS-INPUT	its answer changes with what stan
 Nice_Numbers/McBusLuck_1697916125.pas	ENTRY	
 No/Joon_Yorigami_1728184878.pas	ENTRY	standard input is the collection's No/input.txt
 Non_Decreasing_Digits/2Ayuko_2A_1303615510.pas	ENTRY	
-Non_trivial_powers_Revisted/2Ayuko_2A_1302189349.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1302189349.pas:1: warning: missing program header
+Non_trivial_powers_Revisted/2Ayuko_2A_1302189349.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Normal_Distribution_Table/uru_1266760124.pas	ENTRY	
 Not_Quine/teebee_1371956728.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.0lhLHRcWaK/teebee_1371956728: cannot open Input for reading (No such file or directory) (error #442 at 4039bb)
 Nothing/666_1196170817.pas	ENTRY	standard input is the collection's Nothing/input.txt
@@ -296,11 +296,11 @@ Oyster2/uru_1319116122.pas	NEEDS-INPUT	its answer changes with what standard inp
 PATHS/2Ayuko_2A_1299847418.pas	NEEDS-INPUT	its answer changes with what standard input holds
 PATHS/2Ayuko_2A_1393728842.pas	NEEDS-INPUT	its answer changes with what standard input holds
 PalindromemordnilaP/sean_1726006447.pas	ENTRY	standard input is the collection's PalindromemordnilaP/input.txt
-Peak_Detection/uru_1202398094.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1202398094.pas:1: warning: missing program header
+Peak_Detection/uru_1202398094.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), iso, twice alike
 Peak_Detection/uru_1248706719.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.HY7IpY6n7Z/uru_1248706719: attempt to read past end of Input (error #454 at 403a67)
 Perfect_power_logarithms/teebee_1479462744.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Permutations/uru_1248260353.pas	ENTRY	
-Plot_Circle/1249742050.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 1249742050.pas:1: warning: missing program header
+Plot_Circle/1249742050.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Plot_Circle/2Ayuko_2A_1292273933.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Plot_Circle/pooq_1231759710.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Plot_Circle/uru_1232272303.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -323,7 +323,7 @@ Print_nothing_2/pooq_1567828573.pas	ENTRY
 Print_numbers__Revised/uru_1230290900.pas	ENTRY	
 Print_out_a_lot__56K_BEWARE/2Ayuko_2A_1292454305.pas	ENTRY	
 Print_out_a_lot__56K_BEWARE/pooq_1258935565.pas	ENTRY	
-Print_reversed_ASCII/lynn_1531579306.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: lynn_1531579306.pas:1: warning: missing program header
+Print_reversed_ASCII/lynn_1531579306.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Print_your_source_code/lynn_1531579092.pas	ENTRY	
 Prove_the_Equation/pooq_1570952313.pas	ENTRY	
 PubSubHubbub/uru_1250781466.pas	ENTRY	
@@ -351,8 +351,8 @@ Reverse_Bits_FIXED/teebee_28_2Ayuko_2A_29_1389662286.pas	NEEDS-INPUT	its answer 
 Reversed_8bit_numbers/teebee_1422043506.pas	ENTRY	
 Roman_numeral/uru_1279856265.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Roman_numeral/uru_1279881680.pas	NEEDS-INPUT	its answer changes with what standard input holds
-Ruby/2Ayuko_2A_1295083665.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1295083665.pas:1: warning: missing program header
-Ruby/uru_1295271936.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1295271936.pas:1: warning: missing program header
+Ruby/2Ayuko_2A_1295083665.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+Ruby/uru_1295271936.pas	ORACLE-CRASHES	the oracle's program dies on a signal, rc -11 (NO_ORACLE_ANSWER) (2026-12-09, the cleaned source)
 Rule_30/uru_1247056885.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Runge_Kutta/pooq_1232347264.pas	ENTRY	
 Runge_Kutta/uru_1247665085.pas	ENTRY	
@@ -391,7 +391,7 @@ Tag_system/2Ayuko_2A_1331135457.pas	NO-OUTPUT	nothing on standard output, exit -
 Tak_z__FIXED/pooq_1235807502.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Tak_z__FIXED/uru_1235815649.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Telephone_Keypad_Letter_Mapping_Fixed/uru_1268776719.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 9 and 26 bytes
-Tetris/sample_implementation_1174099538.pas	DOES-NOT-END	no answer inside 30 s
+Tetris/sample_implementation_1174099538.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), fpc, twice alike
 Text_Compression/pooq_1230878108.pas	ENTRY	
 The_list_digit/2Ayuko_2A_1301830650.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 497 and 71 bytes
 The_same_birthday/teebee_1353202035.pas	ENTRY	
@@ -406,8 +406,8 @@ Transpose/uru_1244300513.pas	ENTRY	standard input is the collection's Transpose/
 Triangle/2Ayuko_2A_1283242648.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.3y4O0mJLZa/2Ayuko_2A_1283242648: attempt to read past end of Input (error #454 at 403974)
 Triangle/uru_1283056951.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Triangular_Text/uru_1346264831.pas	NEEDS-INPUT	its answer changes with what standard input holds
-Twelve_Days_of_Christmas/2Ayuko_2A_1292192424.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1292192424.pas:1: warning: missing program header
-Twelve_Days_of_Christmas/dcutter_1291021060.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1291021060.pas:1: warning: missing program header
+Twelve_Days_of_Christmas/2Ayuko_2A_1292192424.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+Twelve_Days_of_Christmas/dcutter_1291021060.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Twelve_Days_of_Christmas/uru_1291431124.pas	NO-OUTPUT	nothing on standard output, exit -11; a dead engine would earn the same; stderr: timeout: the monitored command dumped core
 Twin_primes/2Ayuko_2A_1393678266.pas	ENTRY	
 Twin_primes/uru_1240672736.pas	ENTRY	
@@ -437,8 +437,8 @@ Winged_Edge/clock_1345088988.pas	NEEDS-INPUT	its answer changes with what standa
 Winged_Edge/teebee_1345052513.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Winged_Edge_2/clock_1349286548.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Winged_Edge_2/teebee_1349257514.pas	NEEDS-INPUT	its answer changes with what standard input holds
-X/uru_1230989046.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1230989046.pas:1: warning: missing program header
-Y/uru_1230993520.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1230993520.pas:1: warning: missing program header
+X/uru_1230989046.pas	NO-OUTPUT	nothing on standard output; a dead engine would earn the same (2026-12-09, the cleaned source)
+Y/uru_1230993520.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 Yes/BioFALSE_1359472720.pas	ENTRY	standard input is the collection's Yes/input.txt
 Yes/uru_1296730623.pas	NEEDS-INPUT	its answer changes with what standard input holds
 Z/uru_1235990150.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -454,7 +454,7 @@ apple_lines/pooq_1231774337.pas	ENTRY	standard input is the collection's apple_l
 apple_lines/uru_1230978972.pas	ENTRY	standard input is the collection's apple_lines/input.txt
 area_of_triangle/uru_1257153603.pas	NEEDS-INPUT	its answer changes with what standard input holds
 area_of_triangle/uru_1257823814.pas	NEEDS-INPUT	its answer changes with what standard input holds
-asunder/uru_1249048059.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1249048059.pas:1: warning: missing program header
+asunder/uru_1249048059.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), iso, twice alike
 baker_problem/mugi666_1216183166.pas	ENTRY	standard input is the collection's baker_problem/input.txt
 baker_problem/uru_1227793596.pas	ENTRY	standard input is the collection's baker_problem/input.txt
 base_convert/2Ayuko_2A_1282574430.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -462,7 +462,7 @@ base_convert/uru_1282659404.pas	NEEDS-INPUT	its answer changes with what standar
 big_number_arithmetic/2Ayuko_2A_1284477118.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 6 and 6 bytes
 binary_alnum_symbol/pooq_1232470853.pas	ENTRY	
 binary_increment/2Ayuko_2A_1311154846.pas	NEEDS-INPUT	its answer changes with what standard input holds
-box_in_box/dcutter_1276766126.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1276766126.pas:1: warning: missing program header
+box_in_box/dcutter_1276766126.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 box_in_box/uru_1277479101.pas	ENTRY	
 box_in_box/uru_1277642087.pas	ENTRY	
 box_paint/2Ayuko_2A_1282473070.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -484,7 +484,7 @@ concat_all_signed_bytes/McBusLuck_1557861106.pas	ENTRY
 count_down/mugi666_1218163722.pas	ENTRY	standard input is the collection's count_down/input.txt
 count_down/uru_1230244596.pas	NEEDS-INPUT	its answer changes with what standard input holds
 create_table/uru_1256998907.pas	ENTRY	standard input is the collection's create_table/input.txt
-cut_string/2Ayuko_2A_1393678825.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1393678825.pas:1: warning: missing white space after `$define x'
+cut_string/2Ayuko_2A_1393678825.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 cut_string/uru_1231247822.pas	ENTRY	standard input is the collection's cut_string/input.txt
 cut_string/yt_1202807517.pas	ENTRY	standard input is the collection's cut_string/input.txt
 data_order/uru_1281105115.pas	ENTRY	standard input is the collection's data_order/input.txt
@@ -506,7 +506,7 @@ falling_number/2Ayuko_2A_1287133608.pas	ENTRY
 falling_number/2Ayuko_2A_1393727858.pas	ENTRY	
 find_anagrams/2Ayuko_2A_1321902693.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.ShfLoVjX2g/2Ayuko_2A_1321902693: attempt to read past end of Input (error #454 at 403949)
 find_anagrams/uru_1251725331.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.sd20iCLY6i/uru_1251725331: attempt to read past end of Input (error #454 at 403bba)
-find_minimum_cyclic_parts/uru_1250689431.pas	DIFFERS-BETWEEN-RUNS	exit 42 and 42, 111 and 74 bytes
+find_minimum_cyclic_parts/uru_1250689431.pas	DIFFERS-BETWEEN-RUNS	two runs of the oracle differ (2026-12-09, the cleaned source)
 happy_new_year/pooq_1230874991.pas	NO-OUTPUT	nothing on standard output, exit -11; a dead engine would earn the same; stderr: timeout: the monitored command dumped core
 happy_new_year/tiago_1231336675.pas	ENTRY	standard input is the collection's happy_new_year/input.txt
 happy_new_year/tiago_1231430040.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -524,9 +524,9 @@ leap_year/2Ayuko_2A_1299861882.pas	NEEDS-INPUT	its answer changes with what stan
 leap_year/pooq_1232530477.pas	NEEDS-INPUT	its answer changes with what standard input holds
 leap_year/uru_1246372066.pas	NEEDS-INPUT	its answer changes with what standard input holds
 main/uru_1227796827.pas	ENTRY	
-minus_infinity/2Ayuko_2A_1270507242.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1270507242.pas:1: warning: missing program header
-minus_infinity/dcutter_1270741204.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: dcutter_1270741204.pas:1: warning: missing program header
-minus_infinity/uru_1270547210.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1270547210.pas:1: warning: missing program header
+minus_infinity/2Ayuko_2A_1270507242.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+minus_infinity/dcutter_1270741204.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+minus_infinity/uru_1270547210.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 mix_lines/uru_1269707396.pas	NEEDS-INPUT	its answer changes with what standard input holds
 moo_FIXED/teebee_1297558178.pas	ENTRY	
 multiples/clock_1346909722.pas	ENTRY	
@@ -551,13 +551,13 @@ numof_1_bits_in_0_to_255/tryeng_1240447096.pas	ENTRY
 numof_1_bits_in_0_to_255/uru_1240748801.pas	NO-OUTPUT	nothing on standard output, exit -11; a dead engine would earn the same; stderr: timeout: the monitored command dumped core
 odd_lines/uru_1229605452.pas	NEEDS-INPUT	its answer changes with what standard input holds
 odd_lines/yt_1191286216.pas	DOES-NOT-END	no answer inside 30 s
-paper_sizes/uru_1247362924.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1247362924.pas:1: warning: missing program header
+paper_sizes/uru_1247362924.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 partition_by_parity/uru_1290175489.pas	NO-OUTPUT	nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.fFPx7MS7V2/uru_1290175489: attempt to read past end of Input (error #454 at 40392d)
 pascal_to_the_moon/arsonist_gaming_1694179796.pas	ENTRY	
 pascal_to_the_moon/haha_get_it_1677489939.pas	ENTRY	
-perfect_square_free/2Ayuko_2A_1287224783.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1287224783.pas:1: warning: missing program header
-perfect_square_free/2Ayuko_2A_1401102889.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1401102889.pas:1: warning: missing program header
-perfect_square_free/uru_1287672100.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: uru_1287672100.pas:1: warning: missing program header
+perfect_square_free/2Ayuko_2A_1287224783.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+perfect_square_free/2Ayuko_2A_1401102889.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
+perfect_square_free/uru_1287672100.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 permission_list/uru_1244303645.pas	ENTRY	stderr not graded: timeout: the monitored command dumped core
 permission_list/yt_1198134109.pas	ENTRY	stderr not graded: timeout: the monitored command dumped core
 permutation_date/uru_1293115553.pas	ENTRY	
@@ -586,7 +586,7 @@ seq/uru_1250995014.pas	ENTRY	standard input is the collection's seq/input.txt
 shell_game_EASY/2Ayuko_2A_1298138296.pas	NEEDS-INPUT	its answer changes with what standard input holds
 simple_language/pooq_1232345542.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 6 and 1 bytes
 simple_language/uru_1247229480.pas	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 6 and 1 bytes
-sort/2Ayuko_2A_1292185541.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1292185541.pas:1: warning: missing program header
+sort/2Ayuko_2A_1292185541.pas	NO-OUTPUT	nothing on standard output; a dead engine would earn the same (2026-12-09, the cleaned source)
 sort_by_first_occurrence/2Ayuko_2A_1319945338.pas	NEEDS-INPUT	its answer changes with what standard input holds
 sort_by_first_occurrence/uru_1321122061.pas	NEEDS-INPUT	its answer changes with what standard input holds
 sort_by_first_occurrence/uru_28_2Ayuko_2A_29_1321122707.pas	NEEDS-INPUT	its answer changes with what standard input holds
@@ -603,7 +603,7 @@ sum_input/uru_1231428264.pas	ENTRY	standard input is the collection's sum_input/
 sum_of_square_numbers/mugi666_1218163425.pas	ENTRY	standard input is the collection's sum_of_square_numbers/input.txt
 sum_of_square_numbers/uru_1228653101.pas	NEEDS-INPUT	its answer changes with what standard input holds
 swab/2Ayuko_2A_1292647638.pas	NEEDS-INPUT	its answer changes with what standard input holds
-terminal_colours/2Ayuko_2A_1298722425.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: 2Ayuko_2A_1298722425.pas:1: warning: missing program header
+terminal_colours/2Ayuko_2A_1298722425.pas	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), gpc, twice alike
 three_times_x_plus_one/lynn_1531579117.pas	ORACLE-REFUSES	fpc and gpc compile it in no mode of the ladder; the last says: lynn_1531579117.pas:1: warning: missing program header
 toggleCASE/2Ayuko_2A_1296963904.pas	NEEDS-INPUT	its answer changes with what standard input holds
 toggleCASE/uru_1295438713.pas	NEEDS-INPUT	its answer changes with what standard input holds

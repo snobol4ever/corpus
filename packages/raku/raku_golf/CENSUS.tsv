@@ -17,7 +17,7 @@
 123/kt3k_1183966544.raku	ORACLE-REFUSES	Error while compiling kt3k_1183966544.raku
 123/pooq_1281272002.raku	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 2 and 2 bytes
 128_bits/kt3k_1178434797.raku	ENTRY	
-128_bits/murky-satyr_1281599820.raku	ORACLE-REFUSES	Error while compiling murky-satyr_1281599820.raku
+128_bits/murky-satyr_1281599820.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 128_bits/ott_1185201113.raku	ORACLE-REFUSES	Argument to "say" seems to be malformed
 128_bits/pooq_1281500360.raku	ENTRY	
 1_11_14_20_f/Fleur_1667641371.raku	ENTRY	standard input is the collection's 1_11_14_20_f/input.txt
@@ -65,9 +65,9 @@ Another_Table/dcutter_1279539878.raku	ENTRY
 Apple_tree/pooq_1571001693.raku	ENTRY	standard input is the collection's Apple_tree/input.txt
 Big_Number/TAKO_2Fj0nKI_1270237902.raku	ENTRY	
 Big_Number/murky-satyr_1281244093.raku	NO-OUTPUT	nothing on standard output, exit 1; a dead engine would earn the same; stderr: Cannot modify an immutable Nil value
-Biggest_Number/TAKO_2Fj0nKI_1270486677.raku	ORACLE-REFUSES	Error while compiling TAKO_2Fj0nKI_1270486677.raku
-Biggest_Number/dcutter_1270562337.raku	ORACLE-REFUSES	Error while compiling dcutter_1270562337.raku
-Biggest_Number/prakash_1270482737.raku	ORACLE-REFUSES	Error while compiling prakash_1270482737.raku
+Biggest_Number/TAKO_2Fj0nKI_1270486677.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
+Biggest_Number/dcutter_1270562337.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
+Biggest_Number/prakash_1270482737.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Bloody_Mary/Fleur_1714049696.raku	ENTRY	standard input is the collection's Bloody_Mary/input.txt
 Bloody_Mary/teebee_1714442724.raku	ENTRY	standard input is the collection's Bloody_Mary/input.txt
 Boolean/murky-satyr_1301988877.raku	ENTRY	standard input is the collection's Boolean/input.txt
@@ -78,7 +78,7 @@ Brainfuck_FIXED_FIXED/morio___1571832838.raku	ENTRY	standard input is the collec
 Brainfuck_FIXED_FIXED/pooq_1571826465.raku	ENTRY	standard input is the collection's Brainfuck_FIXED_FIXED/input.txt
 Break_Lorem_Ipsum/jonathan_camacho_1428625371.raku	ENTRY	standard input is the collection's Break_Lorem_Ipsum/input.txt
 Break_Lorem_Ipsum_fixed/jonathan_camacho_1428624672.raku	ENTRY	standard input is the collection's Break_Lorem_Ipsum_fixed/input.txt
-Buffalo/dcutter_1265980930.raku	ORACLE-REFUSES	Error while compiling dcutter_1265980930.raku
+Buffalo/dcutter_1265980930.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Buffalo/murky-satyr_1281368506.raku	ORACLE-REFUSES	Error while compiling murky-satyr_1281368506.raku
 Calculator/murky-satyr_1281641517.raku	ORACLE-REFUSES	Error while compiling murky-satyr_1281641517.raku
 Calculator/pooq_1281473917.raku	ORACLE-REFUSES	Error while compiling pooq_1281473917.raku
@@ -101,13 +101,13 @@ Count_asterisks/dcutter_1274207773.raku	ENTRY	standard input is the collection's
 Count_asterisks/pooq_1281217644.raku	ENTRY	standard input is the collection's Count_asterisks/input.txt
 Count_in_Base_10/Fleur_1654060566.raku	ENTRY	
 Count_in_Base_2/Fleur_1654220506.raku	ENTRY	
-DiCaprio_Sequence/Fleur_1701993481.raku	ORACLE-REFUSES	Error while compiling Fleur_1701993481.raku
+DiCaprio_Sequence/Fleur_1701993481.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Dice_Antipodes/Fleur_1655346663.raku	ENTRY	standard input is the collection's Dice_Antipodes/input.txt
 Difference_of/Fleur_1751652860.raku	ENTRY	standard input is the collection's Difference_of/input.txt
 Difference_of/murky-satyr_1308038273.raku	ORACLE-REFUSES	Error while compiling murky-satyr_1308038273.raku
 Disagree/Hydrazer_1623412757.raku	ENTRY	standard input is the collection's Disagree/input.txt
 Disagree/yuruhiya_1615195247.raku	ENTRY	standard input is the collection's Disagree/input.txt
-Disagree/yuruhiya_1616458591.raku	ORACLE-REFUSES	Error while compiling yuruhiya_1616458591.raku
+Disagree/yuruhiya_1616458591.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Double_quote/pooq_1317008666.raku	ENTRY	standard input is the collection's Double_quote/input.txt
 Double_quote/teebee_1317073725.raku	ENTRY	standard input is the collection's Double_quote/input.txt
 Doubly_Triangular_Numbers/Fleur_1730433888.raku	ENTRY	
@@ -150,11 +150,11 @@ Legendre_constant/Fleur_1648788638.raku	ENTRY
 Levenshtein_Distance/dcutter_1269863214.raku	ORACLE-REFUSES	Error while compiling dcutter_1269863214.raku
 Levenshtein_Distance/pooq_1281414147.raku	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 2 and 2 bytes
 Life_game/pooq_1281450666.raku	ENTRY	standard input is the collection's Life_game/input.txt
-List_of_numbers_to_factor/dcutter_1294226810.raku	ORACLE-REFUSES	Error while compiling dcutter_1294226810.raku
+List_of_numbers_to_factor/dcutter_1294226810.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 MIDI_note_number_to_frequency/ludo_1464267900.raku	DOES-NOT-END	no answer inside 30 s
 MIDI_note_number_to_frequency/teebee_1464131924.raku	DOES-NOT-END	no answer inside 30 s
 Mental_calculation/Hydrazer_1623793241.raku	ENTRY	standard input is the collection's Mental_calculation/input.txt
-Merry_Christmas_2022/Fleur_1671170984.raku	ORACLE-REFUSES	Error while compiling Fleur_1671170984.raku
+Merry_Christmas_2022/Fleur_1671170984.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Mersenne/Fleur_1745593316.raku	ENTRY	standard input is the collection's Mersenne/input.txt
 Minimal_scheme_interpreter/pooq_1281436080.raku	ENTRY	standard input is the collection's Minimal_scheme_interpreter/input.txt
 Monster_group/pooq_1242633879.raku	ENTRY	
@@ -211,7 +211,7 @@ Print_Fractions/Fleur_1736486679.raku	ENTRY
 Print_HhX/lynn_1531577040.raku	ENTRY	
 Print_Nothing/Hydrazer_1623637288.raku	ENTRY	
 Print_Nothing_3/McBusLuck_1562672865.raku	NO-OUTPUT	nothing on standard output, exit 0; a dead engine would earn the same
-Print_O/lynn_1531577617.raku	ORACLE-REFUSES	Error while compiling lynn_1531577617.raku
+Print_O/lynn_1531577617.raku	ORACLE-REFUSES	the oracle refuses the cleaned source: ===SORRY!=== Error while compiling /tmp/claude-1000/s/945995089221/scratchpad/tmpbn6xz_ge/Print_O/lynn_1531577617.raku (2026-12-09, the cleaned source)
 Print_a_quine/Hydrazer_1623635079.raku	ENTRY	
 Print_a_teapot/2520_1469412680.raku	ENTRY	standard input is the collection's Print_a_teapot/input.txt
 Print_a_teapot/ludo_1469375985.raku	ENTRY	standard input is the collection's Print_a_teapot/input.txt
@@ -294,7 +294,7 @@ Ten_Count/teebee_1402089043.raku	ORACLE-REFUSES	Error while compiling teebee_140
 Test_prometeo/Fleur_1734043522.raku	ENTRY	standard input is the collection's Test_prometeo/input.txt
 Tetration_Mod/Hydrazer_1623670752.raku	ENTRY	standard input is the collection's Tetration_Mod/input.txt
 Text_Compression/pooq_1281259674.raku	ENTRY	
-The_Golden_Ratio/primo_1538470731.raku	ORACLE-REFUSES	Error while compiling primo_1538470731.raku
+The_Golden_Ratio/primo_1538470731.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 Timeout/jonathan_camacho_1426364925.raku	NO-OUTPUT	nothing on standard output, exit 0; a dead engine would earn the same
 Timeout/kt3k_1190005182.raku	ORACLE-REFUSES	Error while compiling kt3k_1190005182.raku
 Timeout/leonid_1220747278.raku	ORACLE-REFUSES	Error while compiling leonid_1220747278.raku
@@ -302,7 +302,7 @@ Timeout/murky-satyr_1281441321.raku	DOES-NOT-END	no answer inside 30 s
 Tinder_sequence/Fleur_1704900015.raku	ENTRY	
 Turn_a_1d_array_into_a_5d_array/ludo_1467509804.raku	ENTRY	standard input is the collection's Turn_a_1d_array_into_a_5d_array/input.txt
 Turn_a_1d_array_into_a_5d_array/tanon_1467120226.raku	ENTRY	standard input is the collection's Turn_a_1d_array_into_a_5d_array/input.txt
-Twelve_Days_of_Christmas/dcutter_1291021032.raku	ORACLE-REFUSES	Error while compiling dcutter_1291021032.raku
+Twelve_Days_of_Christmas/dcutter_1291021032.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 UPPERCASE/2520_1475395308.raku	ENTRY	standard input is the collection's UPPERCASE/input.txt
 Unsighned_int_Max/yuruhiya_1616577139.raku	ENTRY	
 Uppercase_the_string/2520_28alnum_29_1467805907.raku	ENTRY	standard input is the collection's Uppercase_the_string/input.txt
@@ -327,7 +327,7 @@ What_sound_does_a_duck_make/Fleur_1633918887.raku	ENTRY
 What_sound_does_a_duck_make/Fleur_1635231819.raku	ENTRY	
 Whitespaceless_Hello_world/leonid_1227409056.raku	ENTRY	
 Whitespaceless_Hello_world/pooq_1242635263.raku	ENTRY	
-Wide_Periodic_Table/dcutter_1279530392.raku	ORACLE-REFUSES	Error while compiling dcutter_1279530392.raku
+Wide_Periodic_Table/dcutter_1279530392.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 ZunDokoKiyoshi/Fleur_1658387360.raku	ENTRY	standard input is the collection's ZunDokoKiyoshi/input.txt; stderr not graded: Use of Nil in numeric context
 ZunDokoKiyoshi/teebee_1658365151.raku	ENTRY	standard input is the collection's ZunDokoKiyoshi/input.txt
 a/McBusLuck_1598596268.raku	ENTRY	standard input is the collection's a/input.txt
@@ -349,7 +349,7 @@ base_2_to_36/tails_1559116564.raku	ENTRY	standard input is the collection's base
 base_previous/Fleur_1689416679.raku	ENTRY	
 binary/Fleur_1674189525.raku	ENTRY	standard input is the collection's binary/input.txt
 binary/yuruhiya_1607327154.raku	ENTRY	standard input is the collection's binary/input.txt
-box_in_box/dcutter_1276766093.raku	ORACLE-REFUSES	Error while compiling dcutter_1276766093.raku
+box_in_box/dcutter_1276766093.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 bye/Fleur_1679749681.raku	ENTRY	
 certain_numbers_will_make_you_print_a_string_of_2s/Fleur_1704267917.raku	ENTRY	standard input is the collection's certain_numbers_will_make_you_print_a_string_of_2s/input.txt
 chemical_equation/pooq_1281501477.raku	DIFFERS-BETWEEN-RUNS	exit 0 and 0, 13 and 21 bytes
@@ -373,7 +373,7 @@ flipped_chessboard/Fleur_1720661826.raku	ENTRY	standard input is the collection'
 floor_log2/2520_1507366652.raku	ENTRY	standard input is the collection's floor_log2/input.txt
 floor_log2/tails_1507792271.raku	ENTRY	standard input is the collection's floor_log2/input.txt
 floor_log2/teebee_1508273297.raku	DOES-NOT-END	no answer inside 30 s
-flower/ais523_1242244975.raku	ORACLE-REFUSES	Error while compiling ais523_1242244975.raku
+flower/ais523_1242244975.raku	ORACLE-REFUSES	the oracle refuses the cleaned source: ===SORRY!=== Error while compiling /tmp/claude-1000/s/945995089221/scratchpad/tmpfff5jf7r/flower/ais523_1242244975.raku (2026-12-09, the cleaned source)
 frowny_or_smiley/Fleur_1690211492.raku	ENTRY	standard input is the collection's frowny_or_smiley/input.txt
 frowny_or_smiley/rotary-o_1690241465.raku	ENTRY	standard input is the collection's frowny_or_smiley/input.txt
 frowny_or_smiley/teebee_1690228193.raku	ENTRY	standard input is the collection's frowny_or_smiley/input.txt
@@ -404,8 +404,8 @@ make_100_ver2/Fleur_1655854645.raku	ENTRY	standard input is the collection's mak
 maximum_word/Fleur_1695617075.raku	ENTRY	standard input is the collection's maximum_word/input.txt; stderr not graded: Use of Nil.comb coerced to empty string
 middle_lines/Hydrazer_1623677704.raku	ENTRY	standard input is the collection's middle_lines/input.txt
 minesweeper/Hydrazer_1623504306.raku	NO-OUTPUT	nothing on standard output, exit 1; a dead engine would earn the same; stderr: Too few positionals passed; expected 2 arguments but got 1
-minus_infinity/TAKO_2Fj0nKI_1270492088.raku	ORACLE-REFUSES	Error while compiling TAKO_2Fj0nKI_1270492088.raku
-minus_infinity/dcutter_1270562458.raku	ORACLE-REFUSES	Error while compiling dcutter_1270562458.raku
+minus_infinity/TAKO_2Fj0nKI_1270492088.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
+minus_infinity/dcutter_1270562458.raku	ENTRY	re-cut 2026-12-09 on the cleaned source (gray spans decoded), rakudo, twice alike
 moo_FIXED/dcutter_1297692399.raku	ENTRY	
 moo_FIXED/murky-satyr_1308299611.raku	NO-OUTPUT	nothing on standard output, exit 1; a dead engine would earn the same; stderr: The spawned command 'apt-get moo' exited unsuccessfully (exit code: -1, signal: 254)
 moo_FIXED/teebee_1297642718.raku	NO-OUTPUT	nothing on standard output, exit 1; a dead engine would earn the same; stderr: The spawned command 'apt-get moo' exited unsuccessfully (exit code: -1, signal: 254)
