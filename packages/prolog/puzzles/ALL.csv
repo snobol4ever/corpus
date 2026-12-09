@@ -397,7 +397,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 396,hakank_sicstus_trains,hakank_sicstus_trains.pl,puzzles__hakank_sicstus_trains,puzzles,50,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 397,hakank_sicstus_tunapalooza,hakank_sicstus_tunapalooza.pl,puzzles__hakank_sicstus_tunapalooza,puzzles,120,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 398,hakank_sicstus_twin_letters,hakank_sicstus_twin_letters.pl,puzzles__hakank_sicstus_twin_letters,puzzles,110,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
-399,hakank_sicstus_volsay1,hakank_sicstus_volsay1.pl,puzzles__hakank_sicstus_volsay1,puzzles,35,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
+399,hakank_sicstus_volsay1,hakank_sicstus_volsay1.pl,puzzles__hakank_sicstus_volsay1,puzzles,35,0,131072,,300,,swi,fresh-vars,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 400,hakank_sicstus_volsay2,hakank_sicstus_volsay2.pl,puzzles__hakank_sicstus_volsay2,puzzles,35,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 401,hakank_sicstus_warehouse,hakank_sicstus_warehouse.pl,puzzles__hakank_sicstus_warehouse,puzzles,138,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 402,hakank_sicstus_who_killed_agatha,hakank_sicstus_who_killed_agatha.pl,puzzles__hakank_sicstus_who_killed_agatha,puzzles,175,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
