@@ -16246,3 +16246,159 @@ end.
 cdefghijklmnopqr zabcdefghijklmno
 ```
 
+
+## sections__a_class_var_is_one_variable_for_the_type_and_its_descendants
+
+```Pascal
+{$mode objfpc}
+type
+  TA = class
+  public
+    class var Tag: Integer;
+    var v: Integer;
+    class procedure Bump;
+  end;
+  TB = class(TA) end;
+class procedure TA.Bump; begin Inc(Tag) end;
+var a, b: TA; x: TB;
+begin
+  a := TA.Create; b := TA.Create; x := TB.Create;
+  TA.Tag := 3; a.v := 1; b.v := 2;
+  a.Tag := a.Tag + 1;
+  TB.Bump; x.Bump;
+  writeln(TA.Tag, ' ', b.Tag, ' ', TB.Tag, ' ', x.Tag, ' ', a.v, ' ', b.v);
+end.
+```
+
+```stdout
+6 6 6 6 1 2
+```
+
+## sections__a_visibility_word_or_var_ends_a_class_var_section
+
+```Pascal
+{$mode objfpc}
+type
+  TA = class
+    class var
+      N, M: Integer;
+    var
+      X: Integer;
+    procedure Put(k: Integer);
+  private
+    Y: Integer;
+  end;
+procedure TA.Put(k: Integer); begin N := N + k; M := k; X := k; Y := k * 2 end;
+var p, q: TA;
+begin
+  p := TA.Create; q := TA.Create;
+  p.Put(2); q.Put(5);
+  writeln(TA.N, ' ', TA.M, ' ', p.X, ' ', q.X, ' ', p.Y, ' ', q.Y);
+end.
+```
+
+```stdout
+7 5 2 5 4 10
+```
+
+## sections__a_class_const_is_read_through_name_instance_descendant_and_unqualified
+
+```Pascal
+{$mode objfpc}
+type
+  TA = class
+  strict private
+    const Priv = 7;
+  public
+    const Pub = 11; Pair = Priv + Pub;
+    function F: Integer;
+  end;
+  TB = class(TA) function G: Integer; end;
+function TA.F: Integer; begin Result := Priv * 2 end;
+function TB.G: Integer; begin Result := Pub + Pair end;
+var a: TA; b: TB;
+begin
+  a := TA.Create; b := TB.Create;
+  writeln(TA.Pub, ' ', a.Pub, ' ', TB.Pub, ' ', a.F, ' ', b.G, ' ', TA.Pair);
+end.
+```
+
+```stdout
+11 11 11 14 29 18
+```
+
+## sections__an_object_has_type_class_var_var_and_const_sections
+
+```Pascal
+{$mode objfpc}
+type
+  TOb = object
+  private
+    type TInt = Integer;
+    class var Cnt: TInt;
+    var X: TInt;
+    const K = 5;
+  public
+    procedure Put(v: TInt);
+    class property Total: TInt read Cnt;
+  end;
+procedure TOb.Put(v: TInt); begin X := v * K; Cnt := Cnt + X end;
+var a, b: TOb;
+begin
+  a.Put(1); b.Put(2);
+  writeln(TOb.Total, ' ', a.X, ' ', b.X, ' ', TOb.K, ' ', a.Total);
+end.
+```
+
+```stdout
+15 5 10 5 15
+```
+
+## sections__an_advanced_record_has_class_var_and_const_sections
+
+```Pascal
+{$mode objfpc}{$modeswitch advancedrecords}
+type
+  TR = record
+    const Base = 100;
+    class var Hits: Integer;
+    var V: Integer;
+    procedure Hit;
+  end;
+procedure TR.Hit; begin Inc(Hits); V := Base + Hits end;
+var r, s: TR;
+begin
+  r.Hit; s.Hit; s.Hit;
+  writeln(TR.Hits, ' ', r.Hits, ' ', r.V, ' ', s.V, ' ', TR.Base);
+end.
+```
+
+```stdout
+3 3 101 103 100
+```
+
+## sections__a_type_of_a_class_body_is_named_inside_the_class_and_by_it_outside
+
+```Pascal
+{$mode objfpc}
+type
+  TA = class
+  public
+    type TColor = (cRed, cGreen);
+    type TRange = 1..9;
+    var C: TColor;
+    procedure Next;
+  end;
+procedure TA.Next; var r: TRange; begin r := 7; if C = cRed then C := cGreen else C := cRed; writeln(Ord(C), ' ', r) end;
+var a: TA; k: TA.TColor;
+begin
+  a := TA.Create; a.Next; a.Next;
+  k := cGreen; writeln(Ord(k));
+end.
+```
+
+```stdout
+1 7
+0 7
+1
+```

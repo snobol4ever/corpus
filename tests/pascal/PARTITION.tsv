@@ -536,3 +536,9 @@ packed_arrays__pa05_params	core	core	array const for for_with_array function nes
 program_array_case_replace_1	core	core	array case chr const for for_with_array in label ord set_literal subrange succ type write
 front_end__pf18_enum_write	core	core	array for for_with_array function in nested_proc procedure record set set_literal subrange succ type write
 zeta_layout__zl07_pas_records_lists	core	core	array chr dispose for for_with_array in mod new nil ord packed pointer pointer_with_new procedure record round set_literal subrange type while
+sections__a_class_var_is_one_variable_for_the_type_and_its_descendants	core	core	procedure type var writeln
+sections__a_visibility_word_or_var_ends_a_class_var_section	core	core	procedure type var writeln
+sections__a_class_const_is_read_through_name_instance_descendant_and_unqualified	core	core	const function type var writeln
+sections__an_object_has_type_class_var_var_and_const_sections	core	core	const procedure read type var writeln
+sections__an_advanced_record_has_class_var_and_const_sections	core	core	const procedure record type var writeln
+sections__a_type_of_a_class_body_is_named_inside_the_class_and_by_it_outside	core	core	ord procedure type var writeln
