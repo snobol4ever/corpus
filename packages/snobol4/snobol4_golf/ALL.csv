@@ -73,7 +73,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 72,Repeated_Number/ninjalj_1360167935,Repeated_Number/ninjalj_1360167935.sno,snobol4_golf__Repeated_Number/ninjalj_1360167935,snobol4_golf,6,231,131072,4096,30,,
 73,SMRPG_Level_Up_Bonus/4spot1_1656766506,SMRPG_Level_Up_Bonus/4spot1_1656766506.sno,snobol4_golf__SMRPG_Level_Up_Bonus/4spot1_1656766506,snobol4_golf,6,0,131072,4096,30,,1
 74,SMRPG_Level_Up_Bonus/teebee_1656777961,SMRPG_Level_Up_Bonus/teebee_1656777961.sno,snobol4_golf__SMRPG_Level_Up_Bonus/teebee_1656777961,snobol4_golf,1,0,131072,4096,30,,
-75,Simple_Preprocessor/clock_1344588828,Simple_Preprocessor/clock_1344588828.sno,snobol4_golf__Simple_Preprocessor/clock_1344588828,snobol4_golf,4,231,131072,4096,30,,
+75,Simple_Preprocessor/clock_1344588828,Simple_Preprocessor/clock_1344588828.sno,snobol4_golf__Simple_Preprocessor/clock_1344588828,snobol4_golf,4,0,131072,4096,30,,
 76,Sokoban/clock_1342778505,Sokoban/clock_1342778505.sno,snobol4_golf__Sokoban/clock_1342778505,snobol4_golf,2,0,131072,4096,30,,
 77,Stalin_Sort/clock_1565621364,Stalin_Sort/clock_1565621364.sno,snobol4_golf__Stalin_Sort/clock_1565621364,snobol4_golf,2,0,131072,4096,30,,
 78,Stop_five_after_nonzero/teebee_1653251642,Stop_five_after_nonzero/teebee_1653251642.sno,snobol4_golf__Stop_five_after_nonzero/teebee_1653251642,snobol4_golf,1,0,131072,4096,30,,
@@ -117,7 +117,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 116,not_echo/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1629285837,not_echo/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1629285837.sno,snobol4_golf__not_echo/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1629285837,snobol4_golf,5,0,131072,4096,30,,
 117,odd_lines/chocobi_1332769176,odd_lines/chocobi_1332769176.sno,snobol4_golf__odd_lines/chocobi_1332769176,snobol4_golf,3,0,131072,4096,30,,
 118,print_current_date/pooq_1621650989,print_current_date/pooq_1621650989.sno,snobol4_golf__print_current_date/pooq_1621650989,snobol4_golf,2,0,131072,4096,30,,
-119,putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458,putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458.sno,snobol4_golf__putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458,snobol4_golf,2,231,131072,4096,30,,
+119,putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458,putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458.sno,snobol4_golf__putter_golf_for_Ruby_kaigi/40tttttanaka_1333382458,snobol4_golf,2,0,131072,4096,30,,
 120,sndige/4spot1_1650600054,sndige/4spot1_1650600054.sno,snobol4_golf__sndige/4spot1_1650600054,snobol4_golf,2,0,131072,4096,30,,
 121,sort_permutations/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1634808365,sort_permutations/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1634808365.sno,snobol4_golf__sort_permutations/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1634808365,snobol4_golf,2,0,131072,4096,30,,1
 122,sum_input/chocobi_1332768821,sum_input/chocobi_1332768821.sno,snobol4_golf__sum_input/chocobi_1332768821,snobol4_golf,3,0,131072,4096,30,,
@@ -128,8 +128,8 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 127,ttp/clock_1342805283,ttp/clock_1342805283.sno,snobol4_golf__ttp/clock_1342805283,snobol4_golf,2,0,131072,4096,30,,
 128,ttp2/clock_1342805305,ttp2/clock_1342805305.sno,snobol4_golf__ttp2/clock_1342805305,snobol4_golf,2,0,131072,4096,30,,
 129,uniq_chars/clock_1362669065,uniq_chars/clock_1362669065.sno,snobol4_golf__uniq_chars/clock_1362669065,snobol4_golf,6,231,131072,4096,30,,
-130,v/40tttttanaka_1333382557,v/40tttttanaka_1333382557.sno,snobol4_golf__v/40tttttanaka_1333382557,snobol4_golf,2,231,131072,4096,30,,
-131,v/shinh_1332431715,v/shinh_1332431715.sno,snobol4_golf__v/shinh_1332431715,snobol4_golf,2,231,131072,4096,30,,
+130,v/40tttttanaka_1333382557,v/40tttttanaka_1333382557.sno,snobol4_golf__v/40tttttanaka_1333382557,snobol4_golf,2,0,131072,4096,30,,
+131,v/shinh_1332431715,v/shinh_1332431715.sno,snobol4_golf__v/shinh_1332431715,snobol4_golf,2,0,131072,4096,30,,
 132,word_triangles/clock_1424826739,word_triangles/clock_1424826739.sno,snobol4_golf__word_triangles/clock_1424826739,snobol4_golf,5,0,131072,4096,30,,
 133,xnor/teebee_1676124386,xnor/teebee_1676124386.sno,snobol4_golf__xnor/teebee_1676124386,snobol4_golf,1,231,131072,4096,30,,
 134,zero_lines/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1628852566,zero_lines/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1628852566.sno,snobol4_golf__zero_lines/E9_B3_B4_E7_A5_9E_E8_A3_814.1_E5_8F_B7_1628852566,snobol4_golf,2,0,131072,4096,30,,1

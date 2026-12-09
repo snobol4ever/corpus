@@ -1,14 +1,18 @@
 
 
 
-macro spitbol version 4.0f
-x86-64  Wed Nov 18 18:16:08 2026
+clock_1344588828.sno(3) : ERROR 029 -- undefined operator referenced
 
 
 
-                                                                                                                page 1
 
-1       L S POS() SPAN(" <span class="gray">\x09</span>") =
-                                      !
-clock_1344588828.sno(1,31) : ERROR 220 -- syntax error: missing operator
+
+in file              clock_1344588828.sno
+in line              3
+in statement         3
+stmts executed       3
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  13752
+memory left (bytes)  1034816
 

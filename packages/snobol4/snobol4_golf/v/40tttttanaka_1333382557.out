@@ -1,14 +1,21 @@
 
 
 
-macro spitbol version 4.0f
-x86-64  Wed Nov 18 18:28:45 2026
+40tttttanaka_1333382557.sno(1) : ERROR 029 -- undefined operator referenced
 
 
 
-                                                                                                                page 1
 
-1       <span class="gray">\x09</span>OUTPUT ='v'
 
-40tttttanaka_1333382557.sno(1) : ERROR 214 -- bad label or misplaced continuation line
+in file              40tttttanaka_1333382557.sno
+in line              1
+in statement         1
+stmts executed       1
+execution time msec  3
+stmt / microsec      0
+stmt / millisec      0
+stmt / second        0
+REGENERATIONS        0
+memory used (bytes)  11264
+memory left (bytes)  1037304
 
