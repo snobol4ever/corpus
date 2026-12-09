@@ -1,2 +1,3 @@
 ERROR: /home/packages/prolog/prolog_sets/PrologPuzzles/aa6.pro:17:57: Syntax error: Illegal start of term
 Termination dump:
+predicate user:prolog_sets_drive/0 static 1
