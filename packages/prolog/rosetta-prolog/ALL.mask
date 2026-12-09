@@ -1,0 +1,1 @@
+amicable-pairs-2	PART:\((_G?[0-9]+)\)	fresh variable name on the directive-failed warning: swipl prints _N and SCRIP _GN; the name is the implementation's (ISO 7.10.5), the rule of the fresh-vars token; the rest of the line agrees with swipl 9.0.4 (checked by diff with the names masked)
