@@ -613,7 +613,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 612,interactive-programming-repl-,interactive-programming-repl-.pl,rosetta-prolog__interactive-programming-repl-,rosetta-prolog,21,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 613,isbn13-check-digit-2,isbn13-check-digit-2.pl,rosetta-prolog__isbn13-check-digit-2,rosetta-prolog,11,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 614,isbn13-check-digit-3,isbn13-check-digit-3.pl,rosetta-prolog__isbn13-check-digit-3,rosetta-prolog,12,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
-615,isbn13-check-digit-4,isbn13-check-digit-4.pl,rosetta-prolog__isbn13-check-digit-4,rosetta-prolog,12,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
+615,isbn13-check-digit-4,isbn13-check-digit-4.pl,rosetta-prolog__isbn13-check-digit-4,rosetta-prolog,12,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 616,josephus-problem-2,josephus-problem-2.pl,rosetta-prolog__josephus-problem-2,rosetta-prolog,5,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 617,json-1,json-1.pl,rosetta-prolog__json-1,rosetta-prolog,22,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 618,json-2,json-2.pl,rosetta-prolog__json-2,rosetta-prolog,19,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
