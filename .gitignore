@@ -28,3 +28,5 @@ tests/icon/tmp[0-9]*
 packages/snobol4/gimpel/asmtemp
 packages/snobol4/spitbol_x64_tests/*.spx
 packages/snobol4/spitbol_x64_tests/module.out
+# SCRIP's generated assembly (--compile --out=X.s) is never kept here: 214 such files, 2.39 GB, were removed 2026-12-10 (Lon: "Let's remove all the generated assembly.").
+*.s
