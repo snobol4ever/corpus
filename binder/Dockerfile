@@ -4,7 +4,7 @@
 # (demos/notebooks: a folder a demo, its notebook, its answer, its input and the data it reads) and nothing else of the
 # repository (binder/Dockerfile.dockerignore keeps the rest, about 2.6 GB, out of the build's context). The FROM names a
 # pinned tag, never latest.
-FROM ghcr.io/snobol4ever/scrip-binder:1bdbcaede2-O2
+FROM ghcr.io/snobol4ever/scrip-binder:ec0e8c8481-O2
 # NB_USER, NB_UID and HOME come from the image's own ENV (jovyan, 1000): the build-args the builder passes are not
 # redeclared here, so they never replace them.
 COPY --chown=${NB_UID}:${NB_UID} demos/notebooks/ ${HOME}/demos/
