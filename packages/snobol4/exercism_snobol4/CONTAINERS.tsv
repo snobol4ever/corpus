@@ -11,6 +11,13 @@ practice/acronym/lib/nextword.sno	INCLUDED_BY	practice/acronym/test.sno -- its -
 practice/acronym/lib/whereami.sno	INCLUDED_BY	practice/acronym/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/acronym/acronym.sno	OPENED_BY	practice/acronym/test.sno -- inhale('./acronym.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/acronym/.meta/example.sno	SCAFFOLDING	practice/acronym/test.sno -- the track's model solution, the source of acronym.sno
+practice/affine-cipher/lib/cmprep.sno	INCLUDED_BY	practice/affine-cipher/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/affine-cipher/lib/inhale.sno	INCLUDED_BY	practice/affine-cipher/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/affine-cipher/lib/listtests.sno	INCLUDED_BY	practice/affine-cipher/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/affine-cipher/lib/nextword.sno	INCLUDED_BY	practice/affine-cipher/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/affine-cipher/lib/whereami.sno	INCLUDED_BY	practice/affine-cipher/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/affine-cipher/affine-cipher.sno	OPENED_BY	practice/affine-cipher/test.sno -- inhale('./affine-cipher.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/affine-cipher/.meta/example.sno	SCAFFOLDING	practice/affine-cipher/test.sno -- the track's model solution, the source of affine-cipher.sno
 practice/armstrong-numbers/lib/cmprep.sno	INCLUDED_BY	practice/armstrong-numbers/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/armstrong-numbers/lib/inhale.sno	INCLUDED_BY	practice/armstrong-numbers/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/armstrong-numbers/lib/listtests.sno	INCLUDED_BY	practice/armstrong-numbers/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
@@ -53,6 +60,20 @@ practice/isogram/lib/nextword.sno	INCLUDED_BY	practice/isogram/test.sno -- its -
 practice/isogram/lib/whereami.sno	INCLUDED_BY	practice/isogram/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/isogram/isogram.sno	OPENED_BY	practice/isogram/test.sno -- inhale('./isogram.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/isogram/.meta/example.sno	SCAFFOLDING	practice/isogram/test.sno -- the track's model solution, the source of isogram.sno
+practice/kindergarten-garden/lib/cmprep.sno	INCLUDED_BY	practice/kindergarten-garden/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/kindergarten-garden/lib/inhale.sno	INCLUDED_BY	practice/kindergarten-garden/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/kindergarten-garden/lib/listtests.sno	INCLUDED_BY	practice/kindergarten-garden/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/kindergarten-garden/lib/nextword.sno	INCLUDED_BY	practice/kindergarten-garden/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/kindergarten-garden/lib/whereami.sno	INCLUDED_BY	practice/kindergarten-garden/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/kindergarten-garden/kindergarten-garden.sno	OPENED_BY	practice/kindergarten-garden/test.sno -- inhale('./kindergarten-garden.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/kindergarten-garden/.meta/example.sno	SCAFFOLDING	practice/kindergarten-garden/test.sno -- the track's model solution, the source of kindergarten-garden.sno
+practice/largest-series-product/lib/cmprep.sno	INCLUDED_BY	practice/largest-series-product/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/largest-series-product/lib/inhale.sno	INCLUDED_BY	practice/largest-series-product/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/largest-series-product/lib/listtests.sno	INCLUDED_BY	practice/largest-series-product/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/largest-series-product/lib/nextword.sno	INCLUDED_BY	practice/largest-series-product/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/largest-series-product/lib/whereami.sno	INCLUDED_BY	practice/largest-series-product/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/largest-series-product/largest-series-product.sno	OPENED_BY	practice/largest-series-product/test.sno -- inhale('./largest-series-product.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/largest-series-product/.meta/example.sno	SCAFFOLDING	practice/largest-series-product/test.sno -- the track's model solution, the source of largest-series-product.sno
 practice/leap/lib/cmprep.sno	INCLUDED_BY	practice/leap/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/leap/lib/inhale.sno	INCLUDED_BY	practice/leap/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/leap/lib/listtests.sno	INCLUDED_BY	practice/leap/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
@@ -60,6 +81,27 @@ practice/leap/lib/nextword.sno	INCLUDED_BY	practice/leap/test.sno -- its -INCLUD
 practice/leap/lib/whereami.sno	INCLUDED_BY	practice/leap/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/leap/leap.sno	OPENED_BY	practice/leap/test.sno -- inhale('./leap.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/leap/.meta/example.sno	SCAFFOLDING	practice/leap/test.sno -- the track's model solution, the source of leap.sno
+practice/line-up/lib/cmprep.sno	INCLUDED_BY	practice/line-up/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/line-up/lib/inhale.sno	INCLUDED_BY	practice/line-up/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/line-up/lib/listtests.sno	INCLUDED_BY	practice/line-up/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/line-up/lib/nextword.sno	INCLUDED_BY	practice/line-up/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/line-up/lib/whereami.sno	INCLUDED_BY	practice/line-up/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/line-up/line-up.sno	OPENED_BY	practice/line-up/test.sno -- inhale('./line-up.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/line-up/.meta/example.sno	SCAFFOLDING	practice/line-up/test.sno -- the track's model solution, the source of line-up.sno
+practice/matching-brackets/lib/cmprep.sno	INCLUDED_BY	practice/matching-brackets/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/matching-brackets/lib/inhale.sno	INCLUDED_BY	practice/matching-brackets/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/matching-brackets/lib/listtests.sno	INCLUDED_BY	practice/matching-brackets/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/matching-brackets/lib/nextword.sno	INCLUDED_BY	practice/matching-brackets/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/matching-brackets/lib/whereami.sno	INCLUDED_BY	practice/matching-brackets/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/matching-brackets/matching-brackets.sno	OPENED_BY	practice/matching-brackets/test.sno -- inhale('./matching-brackets.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/matching-brackets/.meta/example.sno	SCAFFOLDING	practice/matching-brackets/test.sno -- the track's model solution, the source of matching-brackets.sno
+practice/micro-blog/lib/cmprep.sno	INCLUDED_BY	practice/micro-blog/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/micro-blog/lib/inhale.sno	INCLUDED_BY	practice/micro-blog/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/micro-blog/lib/listtests.sno	INCLUDED_BY	practice/micro-blog/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/micro-blog/lib/nextword.sno	INCLUDED_BY	practice/micro-blog/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/micro-blog/lib/whereami.sno	INCLUDED_BY	practice/micro-blog/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/micro-blog/micro-blog.sno	OPENED_BY	practice/micro-blog/test.sno -- inhale('./micro-blog.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/micro-blog/.meta/example.sno	SCAFFOLDING	practice/micro-blog/test.sno -- the track's model solution, the source of micro-blog.sno
 practice/pangram/lib/cmprep.sno	INCLUDED_BY	practice/pangram/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/pangram/lib/inhale.sno	INCLUDED_BY	practice/pangram/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/pangram/lib/listtests.sno	INCLUDED_BY	practice/pangram/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
@@ -67,6 +109,13 @@ practice/pangram/lib/nextword.sno	INCLUDED_BY	practice/pangram/test.sno -- its -
 practice/pangram/lib/whereami.sno	INCLUDED_BY	practice/pangram/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/pangram/pangram.sno	OPENED_BY	practice/pangram/test.sno -- inhale('./pangram.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/pangram/.meta/example.sno	SCAFFOLDING	practice/pangram/test.sno -- the track's model solution, the source of pangram.sno
+practice/pig-latin/lib/cmprep.sno	INCLUDED_BY	practice/pig-latin/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/pig-latin/lib/inhale.sno	INCLUDED_BY	practice/pig-latin/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/pig-latin/lib/listtests.sno	INCLUDED_BY	practice/pig-latin/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/pig-latin/lib/nextword.sno	INCLUDED_BY	practice/pig-latin/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/pig-latin/lib/whereami.sno	INCLUDED_BY	practice/pig-latin/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/pig-latin/pig-latin.sno	OPENED_BY	practice/pig-latin/test.sno -- inhale('./pig-latin.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/pig-latin/.meta/example.sno	SCAFFOLDING	practice/pig-latin/test.sno -- the track's model solution, the source of pig-latin.sno
 practice/raindrops/lib/cmprep.sno	INCLUDED_BY	practice/raindrops/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/raindrops/lib/inhale.sno	INCLUDED_BY	practice/raindrops/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/raindrops/lib/listtests.sno	INCLUDED_BY	practice/raindrops/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
@@ -74,6 +123,34 @@ practice/raindrops/lib/nextword.sno	INCLUDED_BY	practice/raindrops/test.sno -- i
 practice/raindrops/lib/whereami.sno	INCLUDED_BY	practice/raindrops/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/raindrops/raindrops.sno	OPENED_BY	practice/raindrops/test.sno -- inhale('./raindrops.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/raindrops/.meta/example.sno	SCAFFOLDING	practice/raindrops/test.sno -- the track's model solution, the source of raindrops.sno
+practice/run-length-encoding/lib/cmprep.sno	INCLUDED_BY	practice/run-length-encoding/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/run-length-encoding/lib/inhale.sno	INCLUDED_BY	practice/run-length-encoding/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/run-length-encoding/lib/listtests.sno	INCLUDED_BY	practice/run-length-encoding/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/run-length-encoding/lib/nextword.sno	INCLUDED_BY	practice/run-length-encoding/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/run-length-encoding/lib/whereami.sno	INCLUDED_BY	practice/run-length-encoding/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/run-length-encoding/run-length-encoding.sno	OPENED_BY	practice/run-length-encoding/test.sno -- inhale('./run-length-encoding.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/run-length-encoding/.meta/example.sno	SCAFFOLDING	practice/run-length-encoding/test.sno -- the track's model solution, the source of run-length-encoding.sno
+practice/series/lib/cmprep.sno	INCLUDED_BY	practice/series/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/series/lib/inhale.sno	INCLUDED_BY	practice/series/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/series/lib/listtests.sno	INCLUDED_BY	practice/series/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/series/lib/nextword.sno	INCLUDED_BY	practice/series/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/series/lib/whereami.sno	INCLUDED_BY	practice/series/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/series/series.sno	OPENED_BY	practice/series/test.sno -- inhale('./series.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/series/.meta/example.sno	SCAFFOLDING	practice/series/test.sno -- the track's model solution, the source of series.sno
+practice/sgf-parsing/lib/cmprep.sno	INCLUDED_BY	practice/sgf-parsing/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sgf-parsing/lib/inhale.sno	INCLUDED_BY	practice/sgf-parsing/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sgf-parsing/lib/listtests.sno	INCLUDED_BY	practice/sgf-parsing/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sgf-parsing/lib/nextword.sno	INCLUDED_BY	practice/sgf-parsing/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sgf-parsing/lib/whereami.sno	INCLUDED_BY	practice/sgf-parsing/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sgf-parsing/sgf-parsing.sno	OPENED_BY	practice/sgf-parsing/test.sno -- inhale('./sgf-parsing.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/sgf-parsing/.meta/example.sno	SCAFFOLDING	practice/sgf-parsing/test.sno -- the track's model solution, the source of sgf-parsing.sno
+practice/sublist/lib/cmprep.sno	INCLUDED_BY	practice/sublist/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sublist/lib/inhale.sno	INCLUDED_BY	practice/sublist/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sublist/lib/listtests.sno	INCLUDED_BY	practice/sublist/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sublist/lib/nextword.sno	INCLUDED_BY	practice/sublist/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sublist/lib/whereami.sno	INCLUDED_BY	practice/sublist/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/sublist/sublist.sno	OPENED_BY	practice/sublist/test.sno -- inhale('./sublist.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/sublist/.meta/example.sno	SCAFFOLDING	practice/sublist/test.sno -- the track's model solution, the source of sublist.sno
 practice/triangle/lib/cmprep.sno	INCLUDED_BY	practice/triangle/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/triangle/lib/inhale.sno	INCLUDED_BY	practice/triangle/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/triangle/lib/listtests.sno	INCLUDED_BY	practice/triangle/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
@@ -81,3 +158,17 @@ practice/triangle/lib/nextword.sno	INCLUDED_BY	practice/triangle/test.sno -- its
 practice/triangle/lib/whereami.sno	INCLUDED_BY	practice/triangle/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
 practice/triangle/triangle.sno	OPENED_BY	practice/triangle/test.sno -- inhale('./triangle.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
 practice/triangle/.meta/example.sno	SCAFFOLDING	practice/triangle/test.sno -- the track's model solution, the source of triangle.sno
+practice/two-fer/lib/cmprep.sno	INCLUDED_BY	practice/two-fer/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/two-fer/lib/inhale.sno	INCLUDED_BY	practice/two-fer/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/two-fer/lib/listtests.sno	INCLUDED_BY	practice/two-fer/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/two-fer/lib/nextword.sno	INCLUDED_BY	practice/two-fer/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/two-fer/lib/whereami.sno	INCLUDED_BY	practice/two-fer/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/two-fer/two-fer.sno	OPENED_BY	practice/two-fer/test.sno -- inhale('./two-fer.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/two-fer/.meta/example.sno	SCAFFOLDING	practice/two-fer/test.sno -- the track's model solution, the source of two-fer.sno
+practice/wordy/lib/cmprep.sno	INCLUDED_BY	practice/wordy/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/wordy/lib/inhale.sno	INCLUDED_BY	practice/wordy/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/wordy/lib/listtests.sno	INCLUDED_BY	practice/wordy/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/wordy/lib/nextword.sno	INCLUDED_BY	practice/wordy/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/wordy/lib/whereami.sno	INCLUDED_BY	practice/wordy/test.sno -- its -INCLUDE splices this file, which is graded through it and is not a program on its own
+practice/wordy/wordy.sno	OPENED_BY	practice/wordy/test.sno -- inhale('./wordy.sno') reads it and CODE compiles it into the test run (the model solution, copied from .meta/example.sno)
+practice/wordy/.meta/example.sno	SCAFFOLDING	practice/wordy/test.sno -- the track's model solution, the source of wordy.sno

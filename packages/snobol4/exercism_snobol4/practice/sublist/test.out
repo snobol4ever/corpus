@@ -1,0 +1,19 @@
+empty lists ... OK
+empty list within non empty list ... OK
+non empty list contains empty list ... OK
+list equals itself ... OK
+different lists ... OK
+false start ... OK
+consecutive ... OK
+sublist at start ... OK
+sublist in middle ... OK
+sublist at end ... OK
+at start of superlist ... OK
+in middle of superlist ... OK
+at end of superlist ... OK
+first list missing element from second list ... OK
+second list missing element from first list ... OK
+first list missing additional digits from second list ... OK
+order matters to a list ... OK
+same digits but different numbers ... OK
+18 tests. 18 passes, 0 failures.
