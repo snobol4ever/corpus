@@ -388,7 +388,6 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 389,table_tests_abolish_neg_dag,xsb_tests__table_tests_abolish_neg_dag,xsb_tests,65,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
 390,table_tests_aggregs_test,xsb_tests__table_tests_aggregs_test,xsb_tests,287,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,0,0,1,0,0,0,1,0,1,1,1,0,1,1,1,0,0
 391,table_tests_aggregs_test_2,xsb_tests__table_tests_aggregs_test_2,xsb_tests,78,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,1,0,1,1,0,0,0
-392,table_tests_atc_test,xsb_tests__table_tests_atc_test,xsb_tests,183,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
 393,table_tests_bulk_trie_test,xsb_tests__table_tests_bulk_trie_test,xsb_tests,40,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,0,0,0
 394,table_tests_concomp,xsb_tests__table_tests_concomp,xsb_tests,55,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,1,0,1,1,0,0,0
 395,table_tests_dipti,xsb_tests__table_tests_dipti,xsb_tests,57,0,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,0
@@ -676,7 +675,6 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 693,sub_table_tests_abolish_cascade,xsb_tests__sub_table_tests_abolish_cascade,xsb_tests,71,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 694,sub_table_tests_abolish_cascade_pred,xsb_tests__sub_table_tests_abolish_cascade_pred,xsb_tests,91,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 696,sub_table_tests_aggregs_test,xsb_tests__sub_table_tests_aggregs_test,xsb_tests,282,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-697,sub_table_tests_atc_test,xsb_tests__sub_table_tests_atc_test,xsb_tests,183,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 698,sub_table_tests_bug,xsb_tests__sub_table_tests_bug,xsb_tests,13,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 699,sub_table_tests_bugtest,xsb_tests__sub_table_tests_bugtest,xsb_tests,21,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 700,sub_table_tests_cantrdat,xsb_tests__sub_table_tests_cantrdat,xsb_tests,3,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -719,3 +717,4 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 737,wfs_tests_wfsexs,xsb_tests__wfs_tests_wfsexs,xsb_tests,836,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 740,incremental_tests_test_iso_mult_visit_witness,xsb_tests__incremental_tests_test_iso_mult_visit_witness,xsb_tests,290,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 741,incremental_tests_s_test_iso_mult_visit_witness,xsb_tests__incremental_tests_s_test_iso_mult_visit_witness,xsb_tests,290,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+742,table_tests_atc_test_witness,xsb_tests__table_tests_atc_test_witness,xsb_tests,183,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
