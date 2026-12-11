@@ -75,6 +75,10 @@ r3(f,c,e):- undef.
 r3(g,c,e):- undef.
 r3(h,c,e):- undef.
 r3(i,c,e):- undef.
+% DRIVER (appended by the vendoring, CEO-700): XSB nonmt_tests/test.sh (commented out there) runs gentest.sh inc_atc_single_gc_deps "test."
+xsb_nonempty_line(L) :- string_length(L, N), N > 0. xsb_write_lines([]). xsb_write_lines([X|Xs]) :- write(X), nl, xsb_write_lines(Xs).
+xsb_sorted_output(G) :- with_output_to(string(S), catch(ignore(G), E, print_message(error, E))), split_string(S, '\n', '', L0), include(xsb_nonempty_line, L0, L1), msort(L1, L), xsb_write_lines(L).
+:- initialization(xsb_sorted_output((test))).
 end_of_file.
 
 %----------------
