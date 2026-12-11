@@ -636,7 +636,6 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 637,incremental_tests_test_iso_attr,xsb_tests__incremental_tests_test_iso_attr,xsb_tests,68,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 638,incremental_tests_test_iso_basic,xsb_tests__incremental_tests_test_iso_basic,xsb_tests,251,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 639,incremental_tests_test_iso_hash,xsb_tests__incremental_tests_test_iso_hash,xsb_tests,134,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-640,incremental_tests_test_iso_mult_visit,xsb_tests__incremental_tests_test_iso_mult_visit,xsb_tests,290,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 641,incremental_tests_test_iso_undef,xsb_tests__incremental_tests_test_iso_undef,xsb_tests,110,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 642,incremental_tests_test_lazy,xsb_tests__incremental_tests_test_lazy,xsb_tests,129,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 643,incremental_tests_test_maxans,xsb_tests__incremental_tests_test_maxans,xsb_tests,65,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -734,5 +733,4 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 735,table_tests_write_canonical_fv,xsb_tests__table_tests_write_canonical_fv,xsb_tests,38,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 736,wfs_tests_gen,xsb_tests__wfs_tests_gen,xsb_tests,48,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 737,wfs_tests_wfsexs,xsb_tests__wfs_tests_wfsexs,xsb_tests,836,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-738,nonmt_tests_test_iso_mult_visit,xsb_tests__nonmt_tests_test_iso_mult_visit,xsb_tests,290,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-739,incremental_tests_s_test_iso_mult_visit,xsb_tests__incremental_tests_s_test_iso_mult_visit,xsb_tests,290,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+740,incremental_tests_test_iso_mult_visit_witness,xsb_tests__incremental_tests_test_iso_mult_visit_witness,xsb_tests,290,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
