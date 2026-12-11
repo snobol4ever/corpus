@@ -545,7 +545,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 544,call-a-foreign-language-function-4,call-a-foreign-language-function-4.pl,rosetta-prolog__call-a-foreign-language-function-4,rosetta-prolog,15,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 545,catamorphism-1,catamorphism-1.pl,rosetta-prolog__catamorphism-1,rosetta-prolog,12,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 546,check-that-file-exists,check-that-file-exists.pl,rosetta-prolog__check-that-file-exists,rosetta-prolog,6,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
-547,chemical-calculator-2,chemical-calculator-2.pl,rosetta-prolog__chemical-calculator-2,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
+547,chemical-calculator-2,chemical-calculator-2.pl,rosetta-prolog__chemical-calculator-2,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 548,circular-primes,circular-primes.pl,rosetta-prolog__circular-primes,rosetta-prolog,43,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 549,closures-value-capture,closures-value-capture.pl,rosetta-prolog__closures-value-capture,rosetta-prolog,14,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 550,collections-1,collections-1.pl,rosetta-prolog__collections-1,rosetta-prolog,11,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
