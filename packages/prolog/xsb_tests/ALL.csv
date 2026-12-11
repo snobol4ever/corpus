@@ -734,3 +734,4 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 736,wfs_tests_gen,xsb_tests__wfs_tests_gen,xsb_tests,48,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 737,wfs_tests_wfsexs,xsb_tests__wfs_tests_wfsexs,xsb_tests,836,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 740,incremental_tests_test_iso_mult_visit_witness,xsb_tests__incremental_tests_test_iso_mult_visit_witness,xsb_tests,290,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+741,incremental_tests_s_test_iso_mult_visit_witness,xsb_tests__incremental_tests_s_test_iso_mult_visit_witness,xsb_tests,290,,0,131072,,300,,,ignore-all-space,,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
