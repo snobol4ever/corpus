@@ -666,7 +666,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 665,rpg-attributes-generator-2,rpg-attributes-generator-2.pl,rosetta-prolog__rpg-attributes-generator-2,rosetta-prolog,8,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 666,sedols-2,sedols-2.pl,rosetta-prolog__sedols-2,rosetta-prolog,5,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 667,sedols-3,sedols-3.pl,rosetta-prolog__sedols-3,rosetta-prolog,21,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
-668,set-2,set-2.pl,rosetta-prolog__set-2,rosetta-prolog,55,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
+668,set-2,set-2.pl,rosetta-prolog__set-2,rosetta-prolog,55,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 669,sha-1-2,sha-1-2.pl,rosetta-prolog__sha-1-2,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 670,shell-one-liner-1,shell-one-liner-1.pl,rosetta-prolog__shell-one-liner-1,rosetta-prolog,3,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 671,shell-one-liner-2,shell-one-liner-2.pl,rosetta-prolog__shell-one-liner-2,rosetta-prolog,3,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
