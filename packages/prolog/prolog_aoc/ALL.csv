@@ -155,7 +155,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 154,jinwoo_aoc2023/main,jinwoo_aoc2023/main.pl,,prolog_aoc__jinwoo_aoc2023/main,prolog_aoc,59,0,,,360,,swi,,,
 155,jwoudenberg_advent-of-code-2020/day1/solution,jwoudenberg_advent-of-code-2020/day1/solution.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day1/solution,prolog_aoc,29,0,,,60,,swi,,,
 156,jwoudenberg_advent-of-code-2020/day10/solution,jwoudenberg_advent-of-code-2020/day10/solution.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day10/solution,prolog_aoc,66,0,,,60,,swi,,,
-157,jwoudenberg_advent-of-code-2020/day11/solution-part1,jwoudenberg_advent-of-code-2020/day11/solution-part1.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day11/solution-part1,prolog_aoc,110,0,2097152,,450,,swi,,,
+157,jwoudenberg_advent-of-code-2020/day11/solution-part1,jwoudenberg_advent-of-code-2020/day11/solution-part1.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day11/solution-part1,prolog_aoc,110,0,1835008,,450,,swi,,,
 158,jwoudenberg_advent-of-code-2020/day12/solution,jwoudenberg_advent-of-code-2020/day12/solution.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day12/solution,prolog_aoc,113,0,,,60,,swi,,,
 159,jwoudenberg_advent-of-code-2020/day13/solution,jwoudenberg_advent-of-code-2020/day13/solution.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day13/solution,prolog_aoc,68,0,,,60,,swi,,,
 160,jwoudenberg_advent-of-code-2020/day2/solution,jwoudenberg_advent-of-code-2020/day2/solution.pl,,prolog_aoc__jwoudenberg_advent-of-code-2020/day2/solution,prolog_aoc,60,0,,,60,,swi,,,
@@ -239,7 +239,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 238,strguntbr_AoC2025/9,strguntbr_AoC2025/9.prolog,prolog,prolog_aoc__strguntbr_AoC2025/9,prolog_aoc,56,2,,,60,,swi,,,
 239,strguntbr_AoC2025/lib/solve,strguntbr_AoC2025/lib/solve.prolog,prolog,prolog_aoc__strguntbr_AoC2025/lib/solve,prolog_aoc,208,2,,,60,,swi,,,
 240,tatut_aoc2015-prolog/day1,tatut_aoc2015-prolog/day1.pl,,prolog_aoc__tatut_aoc2015-prolog/day1,prolog_aoc,18,0,,,60,,swi,,,
-241,tatut_aoc2015-prolog/day10,tatut_aoc2015-prolog/day10.pl,,prolog_aoc__tatut_aoc2015-prolog/day10,prolog_aoc,36,0,5242880,4194304,1800,,swi,,,9216
+241,tatut_aoc2015-prolog/day10,tatut_aoc2015-prolog/day10.pl,,prolog_aoc__tatut_aoc2015-prolog/day10,prolog_aoc,36,0,5242880,3932160,1800,,swi,,,9216
 242,tatut_aoc2015-prolog/day13,tatut_aoc2015-prolog/day13.pl,,prolog_aoc__tatut_aoc2015-prolog/day13,prolog_aoc,62,0,,,570,,swi,,,
 243,tatut_aoc2015-prolog/day14,tatut_aoc2015-prolog/day14.pl,,prolog_aoc__tatut_aoc2015-prolog/day14,prolog_aoc,99,0,,65536,60,,swi,,,
 244,tatut_aoc2015-prolog/day16,tatut_aoc2015-prolog/day16.pl,,prolog_aoc__tatut_aoc2015-prolog/day16,prolog_aoc,45,0,,,60,,swi,,,
@@ -255,7 +255,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 254,tatut_aoc2015-prolog/day7,tatut_aoc2015-prolog/day7.pl,,prolog_aoc__tatut_aoc2015-prolog/day7,prolog_aoc,54,0,,,60,,swi,,,
 255,tatut_aoc2015-prolog/day8,tatut_aoc2015-prolog/day8.pl,,prolog_aoc__tatut_aoc2015-prolog/day8,prolog_aoc,41,0,,16384,60,,swi,,,
 256,tatut_aoc2023-prolog/day1,tatut_aoc2023-prolog/day1.pl,,prolog_aoc__tatut_aoc2023-prolog/day1,prolog_aoc,44,0,,,60,,swi,,,
-257,tatut_aoc2023-prolog/day12,tatut_aoc2023-prolog/day12.pl,,prolog_aoc__tatut_aoc2023-prolog/day12,prolog_aoc,76,0,2097152,,120,,swi,,,
+257,tatut_aoc2023-prolog/day12,tatut_aoc2023-prolog/day12.pl,,prolog_aoc__tatut_aoc2023-prolog/day12,prolog_aoc,76,0,1835008,,120,,swi,,,
 258,tatut_aoc2023-prolog/day14,tatut_aoc2023-prolog/day14.pl,,prolog_aoc__tatut_aoc2023-prolog/day14,prolog_aoc,62,0,524288,,180,,swi,,,
 259,tatut_aoc2023-prolog/day16,tatut_aoc2023-prolog/day16.pl,,prolog_aoc__tatut_aoc2023-prolog/day16,prolog_aoc,43,0,524288,,120,,swi,,,
 260,tatut_aoc2023-prolog/day18,tatut_aoc2023-prolog/day18.pl,,prolog_aoc__tatut_aoc2023-prolog/day18,prolog_aoc,68,0,,,60,,swi,,,

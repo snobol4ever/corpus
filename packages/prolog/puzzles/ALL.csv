@@ -71,7 +71,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 70,hakank_swi_eq10,hakank_swi_eq10.pl,puzzles__hakank_swi_eq10,puzzles,52,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 71,hakank_swi_eq20,hakank_swi_eq20.pl,puzzles__hakank_swi_eq20,puzzles,84,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 72,hakank_swi_euler1,hakank_swi_euler1.pl,puzzles__hakank_swi_euler1,puzzles,100,0,131072,,300,,swi,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
-73,hakank_swi_euler10,hakank_swi_euler10.pl,puzzles__hakank_swi_euler10,puzzles,175,0,9765625,2097152,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,,4096
+73,hakank_swi_euler10,hakank_swi_euler10.pl,puzzles__hakank_swi_euler10,puzzles,175,0,1835008,2097152,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,,4096
 74,hakank_swi_euler11,hakank_swi_euler11.pl,puzzles__hakank_swi_euler11,puzzles,144,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 75,hakank_swi_euler12,hakank_swi_euler12.pl,puzzles__hakank_swi_euler12,puzzles,61,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 76,hakank_swi_euler13,hakank_swi_euler13.pl,puzzles__hakank_swi_euler13,puzzles,166,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
@@ -86,10 +86,10 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 85,hakank_swi_euler21,hakank_swi_euler21.pl,puzzles__hakank_swi_euler21,puzzles,81,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,,
 86,hakank_swi_euler22,hakank_swi_euler22.pl,puzzles__hakank_swi_euler22,puzzles,84,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 87,hakank_swi_euler23,hakank_swi_euler23.pl,puzzles__hakank_swi_euler23,puzzles,178,0,1048576,262144,3600,,swi,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,,
-88,hakank_swi_euler24,hakank_swi_euler24.pl,puzzles__hakank_swi_euler24,puzzles,104,0,9765625,4194304,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,,4096
+88,hakank_swi_euler24,hakank_swi_euler24.pl,puzzles__hakank_swi_euler24,puzzles,104,0,1835008,2097152,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,,4096
 89,hakank_swi_euler25,hakank_swi_euler25.pl,puzzles__hakank_swi_euler25,puzzles,121,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,0,0,0,,
 90,hakank_swi_euler26,hakank_swi_euler26.pl,puzzles__hakank_swi_euler26,puzzles,120,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,,
-91,hakank_swi_euler27,hakank_swi_euler27.pl,puzzles__hakank_swi_euler27,puzzles,82,0,2097152,65536,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,
+91,hakank_swi_euler27,hakank_swi_euler27.pl,puzzles__hakank_swi_euler27,puzzles,82,0,1769472,65536,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,
 92,hakank_swi_euler28,hakank_swi_euler28.pl,puzzles__hakank_swi_euler28,puzzles,65,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 93,hakank_swi_euler29,hakank_swi_euler29.pl,puzzles__hakank_swi_euler29,puzzles,53,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
 94,hakank_swi_euler3,hakank_swi_euler3.pl,puzzles__hakank_swi_euler3,puzzles,50,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,
