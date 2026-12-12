@@ -5,7 +5,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 4,day14,day14.pl,aoc2015_prolog__day14,aoc2015_prolog,99,0,,65536,120,,swi,
 5,day15,day15.pl,aoc2015_prolog__day15,aoc2015_prolog,68,0,,4096,60,,swi,1
 6,day16,day16.pl,aoc2015_prolog__day16,aoc2015_prolog,45,0,,,120,,swi,
-7,day17,day17.pl,aoc2015_prolog__day17,aoc2015_prolog,62,0,,2097152,900,,swi,
+7,day17,day17.pl,aoc2015_prolog__day17,aoc2015_prolog,62,0,,1835008,900,,swi,
 8,day19,day19.pl,aoc2015_prolog__day19,aoc2015_prolog,49,0,,,120,,swi,
 9,day2,day2.pl,aoc2015_prolog__day2,aoc2015_prolog,21,0,,,120,,swi,
 10,day20,day20.pl,aoc2015_prolog__day20,aoc2015_prolog,45,0,,,120,,swi,

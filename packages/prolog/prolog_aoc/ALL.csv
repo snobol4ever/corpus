@@ -1,6 +1,6 @@
 rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,dialect,stderr,in_files,mem_mb
 1,Annoiiyed_aoc-2025/solutions/day-01,Annoiiyed_aoc-2025/solutions/day-01.pl,,prolog_aoc__Annoiiyed_aoc-2025/solutions/day-01,prolog_aoc,59,0,,524288,60,,swi,,,
-2,Annoiiyed_aoc-2025/solutions/day-02-part-1,Annoiiyed_aoc-2025/solutions/day-02-part-1.pl,,prolog_aoc__Annoiiyed_aoc-2025/solutions/day-02-part-1,prolog_aoc,51,0,,2097152,60,,swi,,,
+2,Annoiiyed_aoc-2025/solutions/day-02-part-1,Annoiiyed_aoc-2025/solutions/day-02-part-1.pl,,prolog_aoc__Annoiiyed_aoc-2025/solutions/day-02-part-1,prolog_aoc,51,0,,1835008,60,,swi,,,
 3,Annoiiyed_aoc-2025/solutions/day-02-part-2,Annoiiyed_aoc-2025/solutions/day-02-part-2.pl,,prolog_aoc__Annoiiyed_aoc-2025/solutions/day-02-part-2,prolog_aoc,47,0,,,60,,swi,,,
 4,EJSteen_AdventOfCode2022/Day1/main,EJSteen_AdventOfCode2022/Day1/main.pl,,prolog_aoc__EJSteen_AdventOfCode2022/Day1/main,prolog_aoc,49,0,,,60,,swi,,,
 5,EJSteen_AdventOfCode2022/Day2/main,EJSteen_AdventOfCode2022/Day2/main.pl,,prolog_aoc__EJSteen_AdventOfCode2022/Day2/main,prolog_aoc,59,0,,16384,60,,swi,,,
