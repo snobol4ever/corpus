@@ -262,7 +262,7 @@ rank,entry,path,language,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout
 261,tatut_aoc2023-prolog/day19,tatut_aoc2023-prolog/day19.pl,,prolog_aoc__tatut_aoc2023-prolog/day19,prolog_aoc,140,0,,16384,60,,swi,,,
 262,tatut_aoc2023-prolog/day2,tatut_aoc2023-prolog/day2.pl,,prolog_aoc__tatut_aoc2023-prolog/day2,prolog_aoc,46,0,,,60,,swi,,,
 263,tatut_aoc2023-prolog/day20,tatut_aoc2023-prolog/day20.pl,,prolog_aoc__tatut_aoc2023-prolog/day20,prolog_aoc,150,0,524288,524288,60,,swi,,,
-264,tatut_aoc2023-prolog/day21,tatut_aoc2023-prolog/day21.pl,,prolog_aoc__tatut_aoc2023-prolog/day21,prolog_aoc,56,0,6291456,,240,,swi,,,
+264,tatut_aoc2023-prolog/day21,tatut_aoc2023-prolog/day21.pl,,prolog_aoc__tatut_aoc2023-prolog/day21,prolog_aoc,56,0,6291456,,600,,swi,,,7680
 265,tatut_aoc2023-prolog/day3,tatut_aoc2023-prolog/day3.pl,,prolog_aoc__tatut_aoc2023-prolog/day3,prolog_aoc,104,0,,,60,,swi,,,
 266,tatut_aoc2023-prolog/day5,tatut_aoc2023-prolog/day5.pl,,prolog_aoc__tatut_aoc2023-prolog/day5,prolog_aoc,135,0,,,60,,swi,,,
 267,tatut_aoc2023-prolog/day6,tatut_aoc2023-prolog/day6.pl,,prolog_aoc__tatut_aoc2023-prolog/day6,prolog_aoc,39,0,,,60,,swi,,,
