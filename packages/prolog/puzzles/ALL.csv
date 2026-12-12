@@ -124,7 +124,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 123,hakank_swi_exodus,hakank_swi_exodus.pl,puzzles__hakank_swi_exodus,puzzles,141,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,
 124,hakank_swi_extract_from_indices,hakank_swi_extract_from_indices.pl,puzzles__hakank_swi_extract_from_indices,puzzles,103,0,131072,,300,,swi,fresh-vars,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,0,
 125,hakank_swi_fancy,hakank_swi_fancy.pl,puzzles__hakank_swi_fancy,puzzles,61,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,
-126,hakank_swi_farmer,hakank_swi_farmer.pl,puzzles__hakank_swi_farmer,puzzles,75,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,0,
 127,hakank_swi_farmer2,hakank_swi_farmer2.pl,puzzles__hakank_swi_farmer2,puzzles,64,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,
 128,hakank_swi_fib,hakank_swi_fib.pl,puzzles__hakank_swi_fib,puzzles,35,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,
 129,hakank_swi_fill_a_pix,hakank_swi_fill_a_pix.pl,puzzles__hakank_swi_fill_a_pix,puzzles,162,0,131072,,300,,swi,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,1,1,0,0,
@@ -403,3 +402,4 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 402,hakank_sicstus_who_killed_agatha,hakank_sicstus_who_killed_agatha.pl,puzzles__hakank_sicstus_who_killed_agatha,puzzles,175,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 403,hakank_sicstus_xkcd,hakank_sicstus_xkcd.pl,puzzles__hakank_sicstus_xkcd,puzzles,64,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
 404,hakank_sicstus_young_tableaux,hakank_sicstus_young_tableaux.pl,puzzles__hakank_sicstus_young_tableaux,puzzles,198,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged
+405,hakank_swi_farmer_witness,hakank_swi_farmer_witness.pl,puzzles__hakank_swi_farmer_witness,puzzles,82,0,131072,,300,,swi,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,0,
