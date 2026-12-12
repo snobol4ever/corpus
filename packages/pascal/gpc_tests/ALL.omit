@@ -512,6 +512,8 @@ pcerroro.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine wou
 pmodtest.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 pretty.pas: NEEDS-INPUT: its answer changes with what standard input holds
 procs.pas: NEEDS-INPUT: its answer changes with what standard input holds
+readb16.pas: C_INTERFACE: calls libc strcmp (read1.inc:50, read2.inc:124), measured on gpc
+readg16.pas: C_INTERFACE: calls libc strcmp (read1.inc:50, read2.inc:124), measured on gpc
 redefu.pas: LIBRARY: the source names Unit ReDefU;
 rphil1.pas: LIBRARY: the source names UNIT TestUnit1;
 rphil6u.pas: LIBRARY: the source names UNIT RPhil6Test1;

@@ -2931,7 +2931,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 2930,readb13,readb13.pas,gpc_tests__readb13,gpc_tests,18,0,131072,4096,60,,gpc
 2931,readb14,readb14.pas,gpc_tests__readb14,gpc_tests,18,0,131072,4096,60,,gpc
 2932,readb15,readb15.pas,gpc_tests__readb15,gpc_tests,18,0,131072,4096,60,,gpc
-2933,readb16,readb16.pas,gpc_tests__readb16,gpc_tests,18,0,131072,4096,60,,gpc
 2934,readc01,readc01.pas,gpc_tests__readc01,gpc_tests,21,0,131072,4096,60,,gpc
 2935,readc02,readc02.pas,gpc_tests__readc02,gpc_tests,21,0,131072,4096,60,,gpc
 2936,readc03,readc03.pas,gpc_tests__readc03,gpc_tests,21,0,131072,4096,60,,gpc
@@ -2979,7 +2978,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 2978,readg13,readg13.pas,gpc_tests__readg13,gpc_tests,13,0,131072,4096,60,,gpc
 2979,readg14,readg14.pas,gpc_tests__readg14,gpc_tests,13,0,131072,4096,60,,gpc
 2980,readg15,readg15.pas,gpc_tests__readg15,gpc_tests,13,0,131072,4096,60,,gpc
-2981,readg16,readg16.pas,gpc_tests__readg16,gpc_tests,13,0,131072,4096,60,,gpc
 2982,real,real.pas,gpc_tests__real,gpc_tests,8,0,131072,4096,60,,iso
 2983,redef,redef.pas,gpc_tests__redef,gpc_tests,12,0,131072,4096,60,,gpc
 2984,redefp,redefp.pas,gpc_tests__redefp,gpc_tests,11,0,131072,4096,60,,gpc
