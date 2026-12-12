@@ -604,7 +604,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 603,fjf1063g,fjf1063g.pas,gpc_tests__fjf1063g,gpc_tests,7,0,131072,4096,60,,gpc
 604,fjf1063h,fjf1063h.pas,gpc_tests__fjf1063h,gpc_tests,7,0,131072,4096,60,,gpc
 605,fjf1063i,fjf1063i.pas,gpc_tests__fjf1063i,gpc_tests,34,0,131072,4096,60,,gpc
-606,fjf1063j,fjf1063j.pas,gpc_tests__fjf1063j,gpc_tests,17,0,131072,4096,60,,iso
+606,fjf1063j,fjf1063j.pas,gpc_tests__fjf1063j,gpc_tests,17,0,131072,4096,60,,gpc
 607,fjf1063k,fjf1063k.pas,gpc_tests__fjf1063k,gpc_tests,34,0,131072,4096,60,,gpc
 608,fjf1063l,fjf1063l.pas,gpc_tests__fjf1063l,gpc_tests,17,0,131072,4096,60,,iso
 609,fjf1063m,fjf1063m.pas,gpc_tests__fjf1063m,gpc_tests,34,0,131072,4096,60,,gpc
