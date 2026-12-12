@@ -1,6 +1,7 @@
 # the fpc mode that cut each entry's ref (CONTRACT.tsv dialect=any-fpc-mode): name<TAB>mode
-100-doors	iso
-10001th-prime	iso
+# fpc-iso (the CHAIRMAN 2026-12-12, harness fb7bff999): fpc -Miso cut the ref; a cut mode names no dialect, so SCRIP reads it as --dialect=fpc-iso (iso without the token refusals). A row left iso is a written ISO_EXPECTED_REFUSALS row, frozen for Lon.
+100-doors	fpc-iso
+10001th-prime	fpc-iso
 a_b	fpc-default
 abbreviations-easy	delphi
 abstract-type-1	objfpc
@@ -14,9 +15,9 @@ array-concatenation-3	delphi
 associative-array-iteration	delphi
 bacon-cipher	objfpc
 bernoullis-triangle	iso
-bin-given-limits	iso
+bin-given-limits	fpc-iso
 binary-coded-decimal	objfpc
-binary-digits	iso
+binary-digits	fpc-iso
 binary-strings	fpc-default
 binomial-transform	objfpc
 bitwise-operations	objfpc
@@ -41,7 +42,7 @@ digital-root-multiplicative-digital-root	delphi
 dividuus-numbers	delphi
 dns-query	fpc-default
 doubly-linked-list-element-removal	iso
-duffinian-numbers	iso
+duffinian-numbers	fpc-iso
 ethiopian-multiplication	delphi
 execute-hq9_	fpc-default
 exponential-digital-sums	delphi
@@ -79,7 +80,7 @@ magic-numbers	delphi
 map-range-1	iso
 map-range-2	fpc-default
 maximum-difference-between-adjacent-elements-of-list	iso
-memory-layout-of-a-data-structure	iso
+memory-layout-of-a-data-structure	fpc-iso
 minimum-multiple-of-m-where-digital-sum-equals-m	delphi
 n-queens-minimum-and-knights-and-bishops	delphi
 n-smooth-numbers	delphi
@@ -98,17 +99,17 @@ pancake-numbers	iso
 pandigital-prime	fpc-default
 parallel-calculations	objfpc
 penholodigital-squares	delphi
-population-count	iso
+population-count	fpc-iso
 prime-decomposition-1	iso
 prime-decomposition-2	iso
 prime-triangle	delphi
 queue-definition	delphi
-quine	iso
+quine	fpc-iso
 radical-of-an-integer	delphi
 search-a-list-of-records	objfpc
 self-contained-numbers	fpc-default
-shape-machine	iso
-show-ascii-table	iso
+shape-machine	fpc-iso
+show-ascii-table	fpc-iso
 show-the-decimal-value-of-a-number-of-1s-appended-with-a-3-then-squared	fpc-default
 shuffle-groups	delphi
 sieve-of-eratosthenes-1	objfpc
@@ -123,7 +124,7 @@ stack-2	objfpc
 string-prepend	fpc-default
 sub-unit-squares	fpc-default
 sudan-function	delphi
-sum-digits-of-an-integer	iso
+sum-digits-of-an-integer	fpc-iso
 sum-of-divisors	iso
 sum-of-square-and-cube-digits-of-an-integer-are-primes	objfpc
 sum-of-the-digits-of-n-is-substring-of-n	delphi
