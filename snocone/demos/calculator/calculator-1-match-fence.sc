@@ -1,7 +1,7 @@
 // calculator-1-match-fence.sc -- recursive-descent expression grammar, MATCH-ONLY with FENCE (Snocone).
 // Equivalent of calculator-1-match-fence.sno; same output, same oracle ref.
 // Run: scrip calculator-1-match-fence.sc < calculator.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM   =  0;
 I       =  SPAN('0123456789');
 V       =  ANY(&LCASE);

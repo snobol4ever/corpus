@@ -3,7 +3,7 @@
 // the TREEBANK_MATCH_FENCE(N) kernel, the *BENCH marker and the OUTPUT = TREEBANK_MATCH_FENCE(1) driver.
 // Equivalent of treebank-match-fence.sno; same output, same oracle ref.
 // Run: scrip treebank-match-fence.sc < treebank.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM       =   0;
 delim       =   SPAN(' ' CHAR(10));
 word        =   NOTANY('( )' CHAR(10))
@@ -13,11 +13,11 @@ group       =   '('
                 ARBNO(delim FENCE(*group | word))
                 ')';
 treebank    =   POS(0) ARBNO(ARBNO(*group FENCE) delim FENCE) RPOS(0);
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 // TREEBANK_MATCH_FENCE(N) -- run the recognizer N times over the slurped source and report the
 // number of bytes it matched.  N=1 is what the standalone driver below asks for;
 // the timed twin built by the benchmark wrapper asks for many.
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 function TREEBANK_MATCH_FENCE(N) {
     ZI      =   1;
 ZBL:
@@ -29,7 +29,7 @@ ZBAD:
     TREEBANK_MATCH_FENCE = 'Pattern match failed';
     return;
 }
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 INPUT(.INPUT, 9, '[-f0 -r4194304]');
 src         =   INPUT;
 // *BENCH kernel=TREEBANK_MATCH_FENCE check=1 bud=1000 flr=20

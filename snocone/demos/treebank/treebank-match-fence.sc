@@ -1,7 +1,7 @@
 // treebank-match-fence.sc -- Penn-treebank bracket parser, MATCH-ONLY with FENCE (Snocone).
 // Equivalent of treebank-match-fence.sno; same output, same oracle ref.
 // Run: scrip treebank-match-fence.sc < treebank.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM       =   0;
 delim       =   SPAN(' ' CHAR(10));
 word        =   NOTANY('( )' CHAR(10))

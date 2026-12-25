@@ -1,7 +1,7 @@
 // treebank-match.sc -- Penn-treebank bracket parser, MATCH-ONLY variant (Snocone).
 // Equivalent of treebank-match.sno; same output, same oracle ref (treebank-match.ref).
 // Run: scrip treebank-match.sc < treebank.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM       =   0;
 delim       =   SPAN(' ' CHAR(10));
 word        =   NOTANY('( )' CHAR(10))

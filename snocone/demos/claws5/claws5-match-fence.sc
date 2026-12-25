@@ -1,7 +1,7 @@
 // claws5-match-fence.sc -- CLAWS5 tokenizer, MATCH-ONLY with FENCE (Snocone).
 // Equivalent of claws5-match-fence.sno; same output, same oracle ref.
 // Run: scrip claws5-match-fence.sc < claws5.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM   =   0;
 claws   =   POS(0)
                 ARBNO(

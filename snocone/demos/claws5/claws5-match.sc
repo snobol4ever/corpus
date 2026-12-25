@@ -1,7 +1,7 @@
 // claws5-match.sc -- CLAWS5 POS-tagged corpus tokenizer, MATCH-ONLY variant (Snocone).
 // Equivalent of claws5-match.sno; same output, same oracle ref (claws5-match.ref).
 // Run: scrip claws5-match.sc < claws5.input
-//------------------------------------------------------------------------------
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 &TRIM   =   0;
 claws   =   POS(0)
                 ARBNO(
