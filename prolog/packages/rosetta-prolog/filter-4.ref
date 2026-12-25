@@ -1,0 +1,5 @@
+ERROR: filter-4.pl:1:
+ERROR:    source_sink `lambda' does not exist
+Warning: filter-4.pl:1:
+Warning:    Goal (directive) failed: user:use_module(lambda)
+

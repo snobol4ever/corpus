@@ -1,0 +1,9 @@
+
+Run-time error 112
+File image.icn; Line 66
+invalid type to size operation
+offending value: &null
+Traceback:
+   main(list_1 = [])
+   dump(&null) from line 11 in image.icn
+   {*&null} from line 66 in image.icn

@@ -1,0 +1,27 @@
+        &TRIM       =   0
+        delim       =   SPAN(' ' CHAR(10))
+        word        =   NOTANY('( )' CHAR(10))
++                       BREAK('( )' CHAR(10))
+        group       =   '('
++                       word
++                       ARBNO(delim FENCE(*group | word))
++                       ')'
+        treebank    =   POS(0) ARBNO(ARBNO(*group FENCE) delim FENCE) RPOS(0)
+*------------------------------------------------------------------------------
+* TREEBANK_MATCH_FENCE(N) -- run the recognizer N times over the slurped source and report the
+* number of bytes it matched.  N=1 is what the standalone driver below asks for;
+* the timed twin built by the benchmark wrapper asks for many.
+*------------------------------------------------------------------------------
+        DEFINE('TREEBANK_MATCH_FENCE(N)')  :(TREEBANK_MATCH_FENCE_END)
+TREEBANK_MATCH_FENCE  ZI = 1
+ZBL     src ? treebank  :F(ZBAD)
+        ZI = LT(ZI, N) ZI + 1  :S(ZBL)
+        TREEBANK_MATCH_FENCE = 'matched bytes=' SIZE(src)  :(RETURN)
+ZBAD    TREEBANK_MATCH_FENCE = 'Pattern match failed'  :(RETURN)
+TREEBANK_MATCH_FENCE_END
+*------------------------------------------------------------------------------
+        INPUT(.INPUT, 9, '[-f0 -r4194304]')
+        src = INPUT
+*BENCH kernel=TREEBANK_MATCH_FENCE check=1 bud=1000 flr=20
+        OUTPUT = TREEBANK_MATCH_FENCE(1)
+END

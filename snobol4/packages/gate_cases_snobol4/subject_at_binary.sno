@@ -1,0 +1,13 @@
+        DEFINE('F(A,B)')                       :(FE)
+F       F = A B                                 :(RETURN)
+FE      OPSYN('@','F',2)
+        'ab' @ 'cd' 'bc'                        :S(Y)F(N)
+Y       OUTPUT = 'yes'                          :(T2)
+N       OUTPUT = 'no'
+T2      X = 'ab' @ 'cd' 'q'
+        OUTPUT = X
+        N = 3
+        N * 2 '6'                               :S(Y2)F(N2)
+Y2      OUTPUT = 'yes2'                         :(END)
+N2      OUTPUT = 'no2'
+END

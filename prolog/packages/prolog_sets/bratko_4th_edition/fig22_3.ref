@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:bulb/4 static 4
+predicate user:circuit1/3 static 1
+predicate user:circuit2/9 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:qsum/3 static 13
+predicate user:switch/3 static 2

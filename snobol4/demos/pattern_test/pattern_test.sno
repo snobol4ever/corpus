@@ -1,0 +1,4 @@
+        STR = 'hello world'
+        STR 'hello' . X =
+        OUTPUT = X
+END

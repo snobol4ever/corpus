@@ -1,0 +1,21 @@
+*       # Function using replace( )
+        DEFINE('rot13(s)u1,u2,l1,l2') :(rot13_end)
+rot13   &UCASE LEN(13) . u1 REM . u2
+        &LCASE LEN(13) . l1 REM . l2
+        rot13 = REPLACE(s,&UCASE &LCASE,u2 u1 l2 l1) :(RETURN)
+rot13_end
+
+*       # Function using pattern
+        DEFINE('rot13s(s)c')
+        alfa = &UCASE &UCASE &LCASE &LCASE :(rot13s_end)
+rot13s  s LEN(1) . c = :F(RETURN)
+        alfa BREAK(c) LEN(13) LEN(1) . c
+        rot13s = rot13s c :(rot13s)
+rot13s_end
+
+*       # Test and display both
+        str = rot13("I abjure the $19.99 trinket!")
+        OUTPUT = str; OUTPUT = rot13(str)
+        str = rot13s("He's a real Nowhere Man.")
+        OUTPUT = str; OUTPUT = rot13s(str)
+END

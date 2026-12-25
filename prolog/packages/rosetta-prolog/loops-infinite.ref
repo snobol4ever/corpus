@@ -1,0 +1,3 @@
+ERROR: loops-infinite.pl:1:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

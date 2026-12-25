@@ -1,0 +1,13 @@
+class TempAssert procedure TempAssert 0
+class Assertion procedure Assertion 7
+class AssertHistory procedure AssertHistory 5
+class Always procedure Always 7
+class Sometime procedure Sometime 7
+class AlwaysP procedure AlwaysP 7
+class SometimeP procedure SometimeP 7
+class Since procedure Since 7
+class Previous procedure Previous 7
+class AlwaysF procedure AlwaysF 7
+class SometimeF procedure SometimeF 7
+class Next procedure Next 7
+class Until procedure Until 7

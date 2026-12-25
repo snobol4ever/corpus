@@ -1,0 +1,5 @@
+        DEFINE('trfact(n,f)') :(trfact_end)
+trfact  trfact = LE(n,0) f :S(RETURN)
+        trfact = trfact(n - 1, n * f) :(RETURN)
+trfact_end
+END

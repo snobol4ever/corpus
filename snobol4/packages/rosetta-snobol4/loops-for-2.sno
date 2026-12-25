@@ -1,0 +1,4 @@
+outer	b = a = ?LT(a,5) a + 1	:F(END)
+inner	t = t ?(b = (GT(b,0) b - 1)) "*"	:S(inner)
+	t SPAN("*") . TERMINAL = 	:(outer)
+END

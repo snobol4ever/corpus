@@ -1,0 +1,5 @@
+ERROR: check-that-file-exists.pl:1:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: check-that-file-exists.pl:4:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

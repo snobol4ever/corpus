@@ -1,0 +1,16 @@
+	string = "abcdefghijklmnopqrstuvwxyz"
+	n = 12
+	m = 5
+	known_char = "q"
+	known_str = "pq"
+*  starting from n characters in and of m length;
+	string LEN(n - 1) LEN(m) . OUTPUT	
+* starting from n characters in, up to the end of the string;
+	string LEN(n - 1) REM . OUTPUT
+* whole string minus last character;
+	string RTAB(1) . OUTPUT
+* starting from a known character within the string and of m length;
+	string BREAK(known_char) LEN(m) . OUTPUT
+* starting from a known substring <= m within the string and of m length.
+	string (known_str LEN(m - SIZE(known_str))) . OUTPUT
+END

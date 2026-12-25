@@ -1,0 +1,5 @@
+ERROR: balanced-ternary-3.pl:6:
+ERROR:    source_sink `'bt_add.pl'' does not exist
+Warning: balanced-ternary-3.pl:6:
+Warning:    Goal (directive) failed: 'bt_mult.pl':use_module('bt_add.pl')
+

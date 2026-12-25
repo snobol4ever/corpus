@@ -1,0 +1,3 @@
+ERROR: poker-hand-analyser.pl:1: Initialization goal raised exception:
+ERROR: Type error: `list' expected, found `" 2♥  2♦ 2♣ k♣  q♦"' (a string)
+

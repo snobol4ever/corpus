@@ -1,0 +1,4 @@
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/sea.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_ft8l0wfe/f/sea.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))

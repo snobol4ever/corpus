@@ -1,0 +1,3 @@
+ERROR: sudoku-2.pl:1: Initialization goal raised exception:
+ERROR: apply:maplist_/2: Unknown procedure: fd_domain/3
+

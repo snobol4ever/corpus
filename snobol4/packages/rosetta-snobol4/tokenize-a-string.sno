@@ -1,0 +1,17 @@
+        DEFINE('split(chs,str)i,j,t,w2') :(split_end)
+split   t = TABLE()
+sp1     str POS(0) (BREAK(chs) | REM) $ t[i = i + 1]
++           SPAN(chs) (BREAK(chs) | '') . w2  = w2 :S(sp1)
+*       t<i> = differ(str,'') str ;* Uncomment for CSnobol
+        split = ARRAY(i)
+sp2     split[j = j + 1] = t[j] :S(sp2)F(RETURN)
+split_end
+
+        DEFINE('join(ch,a)i,') :(join_end)
+join    join = join a[i = i + 1]
+        join = join ?a[i + 1] ch :S(join)F(RETURN)
+join_end
+
+*       # Test and display
+        OUTPUT = join('.',split(',','Hello,How,Are,You,Today'))
+END

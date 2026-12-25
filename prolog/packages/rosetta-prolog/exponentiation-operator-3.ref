@@ -1,0 +1,21 @@
+ERROR: exponentiation-operator-3.pl:1:10: Syntax error: Operator expected
+Warning: exponentiation-operator-3.pl:2:
+Warning:    Singleton variables: [X]
+ERROR: exponentiation-operator-3.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: exponentiation-operator-3.pl:4:10: Syntax error: Operator expected
+Warning: exponentiation-operator-3.pl:5:
+Warning:    Singleton variables: [X]
+ERROR: exponentiation-operator-3.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: exponentiation-operator-3.pl:7:12: Syntax error: Operator expected
+Warning: exponentiation-operator-3.pl:8:
+Warning:    Singleton variables: [X]
+ERROR: exponentiation-operator-3.pl:8:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: exponentiation-operator-3.pl:10:12: Syntax error: Operator expected
+Warning: exponentiation-operator-3.pl:11:
+Warning:    Singleton variables: [X]
+ERROR: exponentiation-operator-3.pl:11:
+ERROR:    No permission to modify static procedure `(=)/2'
+

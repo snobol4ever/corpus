@@ -1,0 +1,5 @@
+ERROR: execute-a-markov-algorithm-1.pl:3:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: execute-a-markov-algorithm-1.pl:3:
+Warning:    Goal (directive) failed: 'markov.pl':use_module(library(lambda))
+

@@ -1,0 +1,3 @@
+ERROR: array-length.pl:1:0: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: array-length.pl:5:3: Syntax error: Unexpected end of file
+

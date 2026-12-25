@@ -1,0 +1,21 @@
+*       # Get user X,Y dimensions
+        OUTPUT = 'Enter X,Y:'; xy = TRIM(INPUT)
+        xy BREAK(',') . x ',' REM . y
+
+*       # Define and create array, 1-based
+        arr = ARRAY(x ',' y) ;* Or arr = ARRAY(xy)
+
+*       # Display array prototype
+        OUTPUT = 'Prototype: ' PROTOTYPE(arr)
+
+*       # Assign elements, angle or square brackets
+*       # Same array can hold ints, strings, etc.
+        arr[x,y] = 99; arr[1,1] = 'dog'
+
+*       # Display elements
+        OUTPUT = 'arr[' xy '] = ' arr[x,y]
+        OUTPUT = 'arr[1,1] = ' arr[1,1]
+
+*       # Release array for garbage collection
+        arr =
+END

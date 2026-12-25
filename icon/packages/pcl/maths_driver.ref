@@ -1,0 +1,11 @@
+procedure ceiling procedure ceiling 1
+procedure clamp procedure clamp 3
+procedure floor procedure floor 1
+procedure round procedure round 1
+procedure maths_truncate procedure maths_truncate 1
+procedure extended_euclidean_algorithm procedure extended_euclidean_algorithm 2
+procedure gcd procedure gcd 2
+procedure lcm procedure lcm 2
+procedure euler_totient procedure euler_totient 1
+procedure primes_generator procedure primes_generator 1
+procedure prime_factors procedure prime_factors 1

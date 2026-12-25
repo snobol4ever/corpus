@@ -1,0 +1,17 @@
+% xi2_table_as_intern (officer_04 2026-12-02; intern step 2): `:- table p/N as intern` interns each call's arguments before the lookup and each
+% answer before it is added, so a copy into or out of the table is a pointer copy (tables.tex 530-535). test_table_as_intern's buildlist at 20000,
+% and the manual's own example, the left-recursive DCG bas/2 over one b and 20000 a's: both linear when interned, quadratic when copied, and so both
+% fit the declared 128 MB only when interned. Ref cut from XSB 5.0.0, twice, the same.
+:- import length/2 from basics.
+:- table buildlist/2 as intern.
+buildlist(0,[]) :- !.
+buildlist(N,[N|T]) :- N1 is N - 1, buildlist(N1,T).
+:- table bas/2 as intern.
+bas --> [b].
+bas --> bas, [a].
+as(0, []) :- !.
+as(N, [a|T]) :- N1 is N - 1, as(N1, T).
+test :- buildlist(20000, L), length(L, N), L = [H|_], writeln(buildlist(N, H)), fail.
+test :- as(20000, As), (bas([b|As], []) -> writeln(bas(yes)) ; writeln(bas(no))), fail.
+test :- as(3, As), findall(R, bas([b|As], R), Rs), length(Rs, K), writeln(bas_rests(K)), fail.
+test.

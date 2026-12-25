@@ -1,0 +1,3 @@
+g(a)
+g(f(a))
+h_caught(table_error)

@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_global_contiguity.pl:57:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_global_contiguity.pl:71:13: Syntax error: Operator expected
+ERROR: hakank_sicstus_global_contiguity.pl:76: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

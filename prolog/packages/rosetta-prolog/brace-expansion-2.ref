@@ -1,0 +1,31 @@
+Warning: brace-expansion-2.pl:1:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:1:
+ERROR:    catch/3: Unknown procedure: brace_expansion/2
+Warning: brace-expansion-2.pl:1:
+Warning:    Goal (directive) failed: user:brace_expansion("~/{Downloads,Pictures}/*.{jpg,gif,png}",_4066)
+Warning: brace-expansion-2.pl:2:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: brace-expansion-2.pl:4:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:4:
+ERROR:    catch/3: Unknown procedure: brace_expansion/2
+Warning: brace-expansion-2.pl:4:
+Warning:    Goal (directive) failed: user:brace_expansion("It{{em,alic}iz,erat}e{d,}, please.",_8922)
+Warning: brace-expansion-2.pl:5:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: brace-expansion-2.pl:7:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:7:
+ERROR:    catch/3: Unknown procedure: brace_expansion/2
+Warning: brace-expansion-2.pl:7:
+Warning:    Goal (directive) failed: user:brace_expansion("{,{,gotta have{ ,\\, again\\, }}more }cowbell!",_13160)
+Warning: brace-expansion-2.pl:8:
+Warning:    Singleton variables: [Out]
+ERROR: brace-expansion-2.pl:8:
+ERROR:    No permission to modify static procedure `(=)/2'
+

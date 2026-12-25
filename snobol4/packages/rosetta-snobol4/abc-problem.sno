@@ -1,0 +1,68 @@
+* Program: abc.sbl,
+* To run: sbl -r abc.sbl
+* Comment: Tested using the Spitbol for Linux version of SNOBOL4
+
+* Read in blocks to construct the blocks string
+in1
+   line = REPLACE(INPUT,&LCASE,&UCASE) :F(in1end)
+   line ? BREAKX(' ') . pre ' ' REM . post :F(in1end)
+   blocks = blocks "," pre post
+   :(in1)
+in1end
+
+* Function to determine if a word can be constructed with the given blocks
+   DEFINE('abc(blocks,word)s,i,let')
+      abcpat = (BREAKX(',') ',') . pre (*let LEN(1) | LEN(1) *let) REM . post
+   :(abc_end)
+abc
+   EQ(SIZE(word),0) :S(abc3)
+   s = REPLACE(word,&LCASE,&UCASE)
+   i = 0
+abc2
+   i = LT(i,SIZE(s)) i + 1 :F(abc4)
+   let = SUBSTR(s,i,1)
+   blocks ? abcpat = pre post :F(abc3)
+   :(abc2)
+abc3
+   abc = 'False' :(abc5)
+abc4
+   abc = 'True'  :(abc5)
+abc5
+   OUTPUT = LPAD('can_make_word("' word '"): ',26) abc
+   abc = ""
+   :(RETURN)
+abc_end
+
+* Check words
+*  output = abc(blocks,"")
+*  output = abc(blocks," ")
+   OUTPUT = abc(blocks,'A')
+   OUTPUT = abc(blocks,'bark')
+   OUTPUT = abc(blocks,'BOOK')
+   OUTPUT = abc(blocks,'TrEAT')
+   OUTPUT = abc(blocks,'COMMON')
+   OUTPUT = abc(blocks,'SQUAD')
+   OUTPUT = abc(blocks,'CONFUSE')
+
+* The blocks are entered below, after the following END label
+END
+b o
+X K
+D Q
+C P
+N A
+G T
+R E
+T G
+Q D
+F S
+J W
+H U
+V I
+A N
+O B
+E R
+F S
+L Y
+P C
+Z M

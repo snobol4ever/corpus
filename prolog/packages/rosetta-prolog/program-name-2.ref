@@ -1,0 +1,3 @@
+ERROR: program-name-2.pl:1:
+ERROR:    multifile/1: Type error: `predicate_indicator' expected, found `this_is_one_of_my_files' (an atom)
+

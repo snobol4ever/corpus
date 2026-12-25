@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_photo_problem.pl:71:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_photo_problem.pl:107:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_photo_problem.pl:156: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: photo/1
+

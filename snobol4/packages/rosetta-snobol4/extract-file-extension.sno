@@ -1,0 +1,22 @@
+* Program: extract_extension.sbl
+* To run: sbl extract_extension.sbl
+* Description: Extract file extension
+* Comment: Tested using the Spitbol for Linux version of SNOBOL4
+
+	filenames =
++	"http://example.com/download.tar.gz,"
++	"CharacterModel.3DS,"
++	".desktop,"
++	"document,"
++	"document.txt_backup,"
++	"/etc/pam.d/login"
+
+	epat = ((SPAN(&LCASE &UCASE '0123456789') ".") | "") . ext
+p0
+	filenames ? (BREAK(',') . s ',') | (LEN(1) REM) . s = ""  :F(END)
+	REVERSE(s) ? epat
+	ext = REVERSE(ext)
+	OUTPUT  = ""
+	OUTPUT = "Extension from file '" s "' is '" ext "'"
+	:(p0)
+END

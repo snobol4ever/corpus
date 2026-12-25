@@ -1,0 +1,22 @@
+ERROR: /tmp/s4e/developer_07/mine_itvksnoo/f/abnf.pl:62:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_07/mine_itvksnoo/f/abnf.pl:62:
+Warning:    Goal (directive) failed: abnf:use_module(library(dcgs))
+Termination dump:
+predicate abnf:abnf_alpha/3 static 52
+predicate abnf:abnf_bit/3 static 2
+predicate abnf:abnf_char/3 static 1
+predicate abnf:abnf_cr/2 static 1
+predicate abnf:abnf_crlf/2 static 1
+predicate abnf:abnf_ctl/3 static 1
+predicate abnf:abnf_digit/3 static 10
+predicate abnf:abnf_dquote/2 static 1
+predicate abnf:abnf_hexdig/3 static 7
+predicate abnf:abnf_htab/2 static 1
+predicate abnf:abnf_lf/2 static 1
+predicate abnf:abnf_lwsp/2 static 3
+predicate abnf:abnf_octet/3 static 1
+predicate abnf:abnf_sp/2 static 1
+predicate abnf:abnf_vchar/3 static 1
+predicate abnf:abnf_wsp/2 static 2
+predicate user:trealla_more_drive/0 static 1

@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:achieves/2 static 1
+predicate user:apply/3 static 1
+predicate user:delete_all/3 static 3
+predicate user:plan/4 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:satisfied/2 static 2
+predicate user:select/3 static 1

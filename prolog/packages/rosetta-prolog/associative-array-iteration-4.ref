@@ -1,0 +1,11 @@
+Warning: associative-array-iteration-4.pl:1:
+Warning:    Singleton variables: [Xs]
+ERROR: associative-array-iteration-4.pl:1:
+ERROR:    findall_loop/4: Unknown procedure: mymap/2
+Warning: associative-array-iteration-4.pl:1:
+Warning:    Goal (directive) failed: user:findall(_4084,mymap(_4084,value1),_4108)
+Warning: associative-array-iteration-4.pl:2:
+Warning:    Singleton variables: [Xs]
+ERROR: associative-array-iteration-4.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

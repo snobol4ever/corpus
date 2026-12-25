@@ -1,0 +1,3 @@
+ERROR: Prolog initialisation failed:
+ERROR: module/2: No permission to redefine module `lists' (Already loaded from /usr/lib/swi-prolog/library/lists.pl)
+Termination dump:

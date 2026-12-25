@@ -1,0 +1,8 @@
+type n
+key Return
+wait
+type 2026
+key Return
+wait
+key Return
+wait

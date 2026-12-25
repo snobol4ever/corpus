@@ -1,0 +1,5 @@
+class Timezone procedure util__Timezone -1
+procedure init_timezone procedure util__init_timezone 0
+procedure get_system_timezone procedure util__get_system_timezone 0
+procedure get_utc_timezone procedure util__get_utc_timezone 0
+procedure get_known_timezone procedure util__get_known_timezone 1

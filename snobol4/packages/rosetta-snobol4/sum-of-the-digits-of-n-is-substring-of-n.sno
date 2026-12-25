@@ -1,0 +1,14 @@
+        DEFINE('digsum(n)')             :(digsum_end)
+digsum  digsum = 0
+dsloop  digsum = digsum + REMDR(n,10)
+        n = NE(n,0) n / 10              :S(dsloop)F(RETURN)
+digsum_end
+
+        DEFINE('sumsub(n)')             :(sumsub_end)
+sumsub  n digsum(n)                     :S(RETURN)F(FRETURN)
+sumsub_end
+
+        i = 0
+loop    OUTPUT = sumsub(i) i
+        i = LT(i,999) i + 1             :S(loop)
+END

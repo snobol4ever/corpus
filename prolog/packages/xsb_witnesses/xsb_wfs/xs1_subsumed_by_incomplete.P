@@ -1,0 +1,7 @@
+% xs1_subsumed_by_incomplete (officer_04 2026-12-02): the cause of sub_tests_pilegaard. A call subsumed by a subsumptive table that is still INCOMPLETE consumes its answers (XSB), never opens its own table. Under variant tabling p(f(X)), p(f(f(X))), ... never end (XSB variant pilegaard: 5 GB then PANIC pdl overflow). XSB 5.0.0: [a], 14.8 MB, 0.56 s. SCRIP 0715e4471: HARD CAP at 131072k after 44 s, since tabling.pl:127 $tbl_sfind takes a subsumer only when complete.
+:- compiler_options([spec_off]).
+:- table p/1 as subsumptive.
+p(a).
+p(X) :- q(X).
+q(X) :- p(f(X)).
+test :- findall(X, p(X), L), sort(L, S), writeln(S).

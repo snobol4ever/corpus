@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_pythagoras.pl:25:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_pythagoras.pl:43:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_pythagoras.pl:47: Initialization goal raised exception:
+ERROR: pythagoras/2: Unknown procedure: domain/3
+

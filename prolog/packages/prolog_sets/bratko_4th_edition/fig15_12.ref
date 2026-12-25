@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:albatross/2 static 3
+predicate user:albert/2 static 2
+predicate user:animal/2 static 1
+predicate user:bird/2 static 3
+predicate user:kiwi/2 static 5
+predicate user:prolog_sets_drive/0 static 1
+predicate user:ross/2 static 2

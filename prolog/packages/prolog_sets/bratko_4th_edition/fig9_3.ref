@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:prolog_sets_drive/0 static 1
+predicate user:quicksort/2 static 1
+predicate user:quicksort2/2 static 2

@@ -1,0 +1,9 @@
+'abc' ? SUCCEED . n
+'abc' ? SUCCEED $ n
+'abc' ? (SUCCEED 'a') . n
+'abc' ? FENCE . n
+'abc' ? (FENCE . n) 'x'
+'abc' ? ('a' FENCE) . n 'b'
+'abc' ? ('a' FENCE) . n 'x'
+'abc' ? (SUCCEED . n 'a') . m
+'abc' ? ('a' | FENCE) $ n 'b'

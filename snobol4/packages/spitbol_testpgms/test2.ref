@@ -1,0 +1,15 @@
+
+
+
+macro spitbol version 4.0f
+x86-64  Tue Nov 17 17:37:06 2026
+
+
+
+SPITBOL TEST PROGRAM #2 -- DIAGNOSTICS PHASE TWO                                                                page 1
+
+
+259     .                                                          ERROR()
+
+test2.spt(238) : ERROR 214 -- bad label or misplaced continuation line
+

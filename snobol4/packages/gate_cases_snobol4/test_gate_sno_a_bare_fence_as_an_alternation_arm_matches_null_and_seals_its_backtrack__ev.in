@@ -1,0 +1,8 @@
+'z' ? 'q' | FENCE
+'z' ? ('q' | FENCE) 'z'
+'ab' ? ('x' | FENCE | 'a') 'a'
+'yz' ? ('q' | FENCE) 'z'
+'ab' ? ('x' | FENCE | 'a') 'b'
+'z' ? ANY('xyz') POS(3) | FENCE
+'z' ? ('q' | FENCE) | 'z'
+'z' ? ARBNO('q' | FENCE) 'z'

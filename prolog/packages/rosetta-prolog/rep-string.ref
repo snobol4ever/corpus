@@ -1,0 +1,7 @@
+ERROR: rep-string.pl:1:
+ERROR:    source_sink `library(func)' does not exist
+Warning: rep-string.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(func))
+ERROR: rep-string.pl:12:26: Syntax error: Operator expected
+ERROR: rep-string.pl:31:41: Syntax error: Operator expected
+

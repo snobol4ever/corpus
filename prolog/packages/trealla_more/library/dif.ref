@@ -1,0 +1,21 @@
+ERROR: /tmp/s4e/developer_07/mine_buur2f1r/f/dif.pl:8:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: /tmp/s4e/developer_07/mine_buur2f1r/f/dif.pl:8:
+Warning:    Goal (directive) failed: dif:use_module(library(atts))
+ERROR: /tmp/s4e/developer_07/mine_buur2f1r/f/dif.pl:9:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_07/mine_buur2f1r/f/dif.pl:9:
+Warning:    Goal (directive) failed: dif:use_module(library(dcgs))
+ERROR: /tmp/s4e/developer_07/mine_buur2f1r/f/dif.pl:12:13: Syntax error: Operator expected
+Termination dump:
+predicate dif:append_goals/2 static 2
+predicate dif:attribute_goals/3 static 1
+predicate dif:dif/2 static 1
+predicate dif:dif_set_variables/3 static 2
+predicate dif:gather_dif_goals/4 static 2
+predicate dif:put_dif_att/3 static 1
+predicate dif:reinforce_goals/2 static 2
+predicate dif:remove_goal/3 static 2
+predicate dif:vars_remove_goal/2 static 2
+predicate dif:verify_attributes/3 static 1
+predicate user:trealla_more_drive/0 static 1

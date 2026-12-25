@@ -1,0 +1,28 @@
+asking a question ... OK
+shouting ... OK
+forceful question ... OK
+silence ... OK
+stating something ... OK
+asking a numeric question ... OK
+asking gibberish ... OK
+question with no letters ... OK
+non-letters with question ... OK
+prattling on ... OK
+ending with whitespace ... OK
+multiple line question ... OK
+multiple line question ... OK
+shouting gibberish ... OK
+shouting a statement containing a question mark ... OK
+shouting numbers ... OK
+shouting with special characters ... OK
+shouting with no exclamation mark ... OK
+prolonged silence ... OK
+alternate silence ... OK
+other whitespace ... OK
+talking forcefully ... OK
+using acronyms in regular speech ... OK
+no letters ... OK
+statement containing question mark ... OK
+starting with whitespace ... OK
+non-question ending with whitespace ... OK
+27 tests. 27 passes, 0 failures.

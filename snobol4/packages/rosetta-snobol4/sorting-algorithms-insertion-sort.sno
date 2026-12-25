@@ -1,0 +1,20 @@
+* read data into an array
+	A = TABLE()
+	i = 0
+readln	A[i = i + 1] = TRIM(INPUT)	:S(readln)
+	aSize = i - 1
+
+* sort array
+	i = 1
+loop1	value = A[i]
+	j = i - 1
+loop2	GT(j,0) GT(A[j],value)	:F(done2)
+	A[j + 1] = A[j]
+	j = j - 1	:(loop2)
+done2	A[j + 1] = value	
+	i = ?LT(i,aSize) i + 1	:S(loop1)
+	i = 1
+
+* output sorted data
+while	OUTPUT = A[i]; i = ?LT(i,aSize) i + 1	:S(while)
+END

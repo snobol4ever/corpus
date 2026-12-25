@@ -1,0 +1,4 @@
+ERROR: hash-from-two-arrays.pl:14:0: Syntax error: Operator expected
+Warning: hash-from-two-arrays.pl:19:
+Warning:    Goal (directive) failed: user:(make_hash_pure([un,deux,trois],[[a,b,c],[d,e,f],[g,h,i]],_5878),findall(_5948,(member(_5948,_5878),assert(_5948)),_5878))
+

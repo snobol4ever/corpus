@@ -1,0 +1,7 @@
+DUPL('ab', SIZE('xyz' ? 'y'))
+REPLACE('abc', ('xyz' ? 'y'), 'Y')
+'zzk' ? ('k' | ('xyz' ? 'y'))
+LPAD('ab', SIZE('xyz' ? ('x' | 'y')) + 3, '*')
+"b" ? LEN(1)^ LEN(2)
+FENCE
+'(matched [things])' ?&STLIMIT | (']' ? *']')

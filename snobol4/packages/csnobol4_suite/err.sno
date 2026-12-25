@@ -1,0 +1,7 @@
+	&ERRLIMIT = 2
+	a[1] =
+	OUTPUT = &ERRTYPE
+	OUTPUT = &ERRTEXT
+* should be the same as before if &errtext reference ok
+	OUTPUT = &ERRTYPE
+END

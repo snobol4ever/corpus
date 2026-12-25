@@ -1,0 +1,17 @@
+	DEFINE("f(a,b)x")				:(f_end)
+f	OUTPUT = "f: " x
+	x = a
+	g(b)
+	OUTPUT = "f: " x				:(RETURN)
+f_end
+
+	DEFINE("g(a)x")					:(g_end)
+g	OUTPUT = "g: " x
+	x = a
+	OUTPUT = "g: " x				:(RETURN)
+g_end
+
+	x = 0
+	f('a','b')
+	OUTPUT = "main: " x
+END

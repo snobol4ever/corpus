@@ -1,0 +1,21 @@
+% xi1_intern_term (officer_04 2026-12-02; intern step 1): intern_term/2 as XSB's manual states it (tables.tex 493-545): a ground term is stored once
+% in a global area and every instance points to that one representation. The semantics are read first (ground, non-ground, identity, unification,
+% atomic); then 20000 lists each built on the interned list before it are interned and all kept, which fits the declared 128 MB only if an interned
+% subterm is shared, never copied; and 4000 lists of 4000, each built afresh and equal, are interned and all kept, which fits only if equal terms
+% are stored once (an intern_term/2 that returned its argument would keep 4000 copies). Ref cut from XSB 5.0.0, twice, the same.
+:- import intern_term/2 from machine.
+:- import length/2 from basics.
+t(N,G) :- catch((G -> writeln(N-yes) ; writeln(N-no)), E, (E = error(F,_) -> writeln(N-err(F)) ; writeln(N-err(E)))).
+grow(K, N, P, Ls, Ls) :- K > N, !, P = _.
+grow(K, N, P, Ls0, Ls) :- intern_term([K|P], Q), K1 is K + 1, grow(K1, N, Q, [Q|Ls0], Ls).
+fresh(0, L, L) :- !.
+fresh(K, L0, L) :- K1 is K - 1, fresh(K1, [K|L0], L).
+same_many(0, _, Ls, Ls) :- !.
+same_many(K, N, Ls0, Ls) :- fresh(N, [], F), intern_term(F, Q), K1 is K - 1, same_many(K1, N, [Q|Ls0], Ls).
+test :- t(ground, (intern_term(f(a,[1,2]),I), writeln(I))),
+        t(nonground, (intern_term(f(X,a),I2), I2 = f(V,W), writeln(W), (var(V), var(X) -> writeln(still_var) ; true))),
+        t(same, (intern_term(g([1,2,3]),A), intern_term(g([1,2,3]),B), A == B)),
+        t(unify, (intern_term(h(1),C), C = h(Y), writeln(Y))),
+        t(atomic, (intern_term(abc,E2), writeln(E2))),
+        t(keep_all, (grow(1, 20000, [], [], Ls), length(Ls, Len), writeln(Len), Ls = [Last|_], length(Last, LL), writeln(LL), Last = [H|_], writeln(H))),
+        t(keep_equal, (same_many(4000, 4000, [], Ms), length(Ms, MN), writeln(MN), Ms = [M1, M2|_], M1 == M2, length(M1, ML), writeln(ML))).

@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_mankell.pl:93:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_mankell.pl:97: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: showall/1
+

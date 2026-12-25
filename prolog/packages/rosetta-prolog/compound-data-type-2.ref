@@ -1,0 +1,14 @@
+Warning: compound-data-type-2.pl:1:
+Warning:    Singleton variables: [X,Y]
+ERROR: compound-data-type-2.pl:1:
+ERROR:    catch/3: Unknown procedure: point/2
+ERROR:      However, there are definitions for:
+ERROR:            print/1
+ERROR:            print/2
+Warning: compound-data-type-2.pl:1:
+Warning:    Goal (directive) failed: user:point(_4050,_4052)
+Warning: compound-data-type-2.pl:2:
+Warning:    Singleton variables: [X,Y]
+ERROR: compound-data-type-2.pl:2:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

@@ -1,0 +1,23 @@
+ERROR: issues_test1157.pl:2:
+ERROR:    source_sink `library(quads)' does not exist
+Warning: issues_test1157.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(quads))
+ERROR: issues_test1157.pl:6:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:7:5: Syntax error: Operator expected
+ERROR: issues_test1157.pl:9:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:10:8: Syntax error: Operator expected
+ERROR: issues_test1157.pl:14:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:15:15: Syntax error: Operator expected
+ERROR: issues_test1157.pl:17:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:18:8: Syntax error: Operator expected
+ERROR: issues_test1157.pl:22:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:23:8: Syntax error: Operator expected
+ERROR: issues_test1157.pl:25:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:26:8: Syntax error: Operator expected
+ERROR: issues_test1157.pl:30:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:31:6: Syntax error: Operator expected
+ERROR: issues_test1157.pl:35:2: Syntax error: Operator expected
+ERROR: issues_test1157.pl:36:8: Syntax error: Operator expected
+ERROR: issues_test1157.pl:1: Initialization goal raised exception:
+ERROR: '$c_call_prolog'/0: Unknown procedure: run_quads/0
+

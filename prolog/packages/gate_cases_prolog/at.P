@@ -1,0 +1,2 @@
+:- import put_attr/3, get_attr/3 from machine.
+a1(V) :- put_attr(X, ct, v(a)), get_attr(X, ct, V).

@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:attribute/2 static 3
+predicate user:example/2 static 12
+predicate user:prolog_sets_drive/0 static 1

@@ -1,0 +1,18 @@
+        DEFINE('eck(n)i,j')                     :(eck_end)
+eck     eck = ARRAY(n,0)
+        i = 0
+eouter  i = LT(i,n - 1) i + 1                   :F(RETURN)
+        j = i
+einner  j = GT(j,0) j - 1                       :F(eouter)
+        eck[i + 1] = EQ(eck[i],eck[j]) i - j    :S(eouter)F(einner)
+eck_end
+
+        DEFINE('list(arr,start,stop)')          :(list_end)
+list    list = list arr[start] ' '
+        start = LT(start,stop) start + 1        :S(list)F(RETURN)
+list_end
+
+        ecks = eck(1000)
+        OUTPUT = list(ecks, 1, 10)
+        OUTPUT = list(ecks, 991, 1000)
+END

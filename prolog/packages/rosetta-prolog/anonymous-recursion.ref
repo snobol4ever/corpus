@@ -1,0 +1,6 @@
+ERROR: anonymous-recursion.pl:1:
+ERROR:    source_sink `lambda' does not exist
+Warning: anonymous-recursion.pl:1:
+Warning:    Goal (directive) failed: user:use_module(lambda)
+ERROR: anonymous-recursion.pl:21:13: Syntax error: Operator expected
+

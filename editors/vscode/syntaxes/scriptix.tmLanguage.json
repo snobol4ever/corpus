@@ -1,0 +1,11 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/markdown.mjs; change the source, not this file.",
+ "name": "SCRIPtix",
+ "scopeName": "text.scriptix",
+ "patterns": [
+  {
+   "include": "text.html.markdown"
+  }
+ ]
+}

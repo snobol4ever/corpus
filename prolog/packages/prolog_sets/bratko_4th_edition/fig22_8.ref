@@ -1,0 +1,21 @@
+Termination dump:
+predicate user:compare_lands/4 static 1
+predicate user:correspond/1 static 4
+predicate user:correspond/3 static 1
+predicate user:deriv/2 static 1
+predicate user:legal_trans/2 static 1
+predicate user:mplus/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:qdir/2 static 3
+predicate user:qdirsum/3 static 1
+predicate user:qmag/1 static 1
+predicate user:qmag/2 static 2
+predicate user:qsum/3 static 13
+predicate user:relative_qmag/3 static 2
+predicate user:simulate/2 static 2
+predicate user:simulate/3 static 1
+predicate user:sum/3 static 1
+predicate user:system_trans/2 static 2
+predicate user:transition/2 static 14
+op(100,xfx,..)
+op(500,xfx,:)

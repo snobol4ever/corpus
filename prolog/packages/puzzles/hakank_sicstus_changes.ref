@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_changes.pl:61:25: Syntax error: Operator expected
+ERROR: hakank_sicstus_changes.pl:66: Initialization goal raised exception:
+ERROR: changes/3: Unknown procedure: domain/3
+

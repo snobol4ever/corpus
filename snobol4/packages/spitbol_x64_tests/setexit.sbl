@@ -1,0 +1,15 @@
+    SETEXIT(.errtrace)
+    &ERRLIMIT = 100
+
+    n1 = 1.0
+    n0 = 0.1e-308
+*    a = n1 / n0         :f(oops)
+    r = EVAL('n1 / n0') :s(END)f(oops)
+oops
+    OUTPUT = "oops"       :(END)
+errtrace
+    OUTPUT = 'trace'
+    OUTPUT = ">> error #" &ERRTYPE ", " &ERRTEXT
+    SETEXIT(.errtrace)
+    (DIFFER(&ERRTYPE,20) DIFFER(&ERRTYPE,23) DIFFER(&ERRTYPE,24) DIFFER(&ERRTYPE,38)) :s(CONTINUE)f(ABORT)
+END

@@ -1,0 +1,9 @@
+% xr3_answer_abstract_declared (officer_04 2026-12-02): the size declared by table ... as answer_abstract(1) holds for its predicate
+% with no max_table_answer_size flag set: the same answers as the flag at 1.
+:- import numbervars/1 from num_vars.
+:- set_prolog_flag(max_table_answer_size_action, bounded_rationality).
+:- table l/1 as answer_abstract(1).
+l(a).
+l(f(X)) :- l(X).
+test :- l(X), get_residual(l(X), R), copy_term(l(X)-R, A), numbervars(A), writeln(A), fail.
+test.

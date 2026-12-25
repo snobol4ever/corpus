@@ -1,0 +1,11 @@
+#  drag_driver.icn -- the grading vehicle for gprocs/drag.icn: Drag() of a painted rectangle, the mouse moving it by the events of drag_driver.events; the pixels read after.
+link wopen
+link drag
+procedure main()
+   WOpen("size=100,100") | stop("no window");
+   Fg("red");
+   FillRectangle(&window, 10, 10, 20, 20);
+   Drag(&window, 10, 10, 20, 20);
+   write("old: ", Pixel(&window, 15, 15, 1, 1));
+   write("new: ", Pixel(&window, 45, 45, 1, 1));
+end

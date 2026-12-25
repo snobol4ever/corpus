@@ -1,0 +1,8 @@
+Warning: /tmp/s4e/developer_01/mine_r4fy8jt3/f/fig7_6.pl:20:
+Warning:    Singleton variables: [Y]
+ERROR: /tmp/s4e/developer_01/mine_r4fy8jt3/f/fig7_6.pl:23:3: Syntax error: Operator expected
+Termination dump:
+predicate user:no_attack/3 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:safe/1 static 2
+predicate user:solution/1 static 1

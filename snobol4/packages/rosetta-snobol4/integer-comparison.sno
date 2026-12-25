@@ -1,0 +1,8 @@
+*       # Get user input
+        OUTPUT = 'Enter X,Y:'
+        TRIM(INPUT) BREAK(',') . x ',' REM . y
+
+        OUTPUT = LT(x,y) x ' is less than ' y :S(END)
+        OUTPUT = EQ(x,y) x ' is equal to '  y :S(END)
+        OUTPUT = GT(x,y) x ' is greater than ' y
+END

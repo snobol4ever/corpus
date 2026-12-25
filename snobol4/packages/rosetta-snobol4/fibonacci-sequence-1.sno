@@ -1,0 +1,8 @@
+  DEFINE("fib(a)")  :(fib_end)
+fib   fib = LT(a,2) a   :S(RETURN)
+   fib = fib(a - 1) + fib(a - 2) :(RETURN)
+fib_end
+
+while a = TRIM(INPUT)   :F(END)
+   OUTPUT = a " " fib(a)   :(while)
+END

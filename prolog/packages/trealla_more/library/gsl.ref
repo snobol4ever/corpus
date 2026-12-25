@@ -1,0 +1,115 @@
+ERROR: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:113:
+ERROR:    catch/3: Unknown procedure: gsl:foreign_struct/2
+Warning: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:113:
+Warning:    Goal (directive) failed: gsl:foreign_struct(gsl_vector_view,[ulong,ulong,ptr,ptr,sint])
+ERROR: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:114:
+ERROR:    catch/3: Unknown procedure: gsl:foreign_struct/2
+Warning: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:114:
+Warning:    Goal (directive) failed: gsl:foreign_struct(gsl_matrix_view,[ulong,ulong,ulong,ptr,ptr,sint])
+ERROR: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:116:
+ERROR:    catch/3: Unknown procedure: gsl:use_foreign_module/2
+Warning: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:116:
+Warning:    Goal (directive) failed: gsl:use_foreign_module('libgslcblas.so',[])
+ERROR: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:118:
+ERROR:    catch/3: Unknown procedure: gsl:use_foreign_module/2
+Warning: /tmp/s4e/developer_07/mine_er029o8v/f/gsl.pl:118:
+Warning:    Goal (directive) failed: gsl:use_foreign_module('libgsl.so',[gsl_set_error_handler_off([],ptr),gsl_vector_alloc([ulong],ptr),gsl_vector_calloc([ulong],ptr),gsl_vector_free([ptr],void),gsl_vector_memcpy([ptr,ptr],sint),gsl_vector_swap([ptr,ptr],sint),gsl_vector_ptr([ptr,ulong],ptr),gsl_vector_const_ptr([ptr,ulong],ptr),gsl_vector_set([ptr,ulong,double],void),gsl_vector_get([ptr,ulong],double),gsl_vector_set_all([ptr,double],void),gsl_vector_set_zero([ptr],void),gsl_vector_set_basis([ptr,ulong],sint),gsl_vector_fwrite([ptr,ptr],sint),gsl_vector_fread([ptr,ptr],sint),gsl_vector_add([ptr,ptr],sint),gsl_vector_sub([ptr,ptr],sint),gsl_vector_mul([ptr,ptr],sint),gsl_vector_div([ptr,ptr],sint),gsl_vector_scale([ptr,double],sint),gsl_vector_add_constant([ptr,double],sint),gsl_vector_sum([ptr],double),gsl_vector_subvector([ptr,ulong,ulong],gsl_vector_view),gsl_matrix_alloc([ulong,ulong],ptr),gsl_matrix_calloc([ulong,ulong],ptr),gsl_matrix_free([ptr],void),gsl_matrix_memcpy([ptr,ptr],sint),gsl_matrix_swap([ptr,ptr],sint),gsl_matrix_ptr([ptr,ulong,ulong],ptr),gsl_matrix_const_ptr([ptr,ulong,ulong],ptr),gsl_matrix_set([ptr,ulong,ulong,double],void),gsl_matrix_get([ptr,ulong,ulong],double),gsl_matrix_set_all([ptr,double],void),gsl_matrix_set_zero([ptr],void),gsl_matrix_set_identity([ptr],void),gsl_matrix_minmax([ptr,-double,-double],void),gsl_matrix_max([ptr],double),gsl_matrix_min([ptr],double),gsl_matrix_transpose_memcpy([ptr,ptr],sint),gsl_matrix_transpose([ptr],sint),gsl_matrix_fwrite([ptr,ptr],sint),gsl_matrix_fread([ptr,ptr],sint),gsl_matrix_get_row([ptr,ptr,ulong],sint),gsl_matrix_get_col([ptr,ptr,ulong],sint),gsl_matrix_set_row([ptr,ulong,ptr],sint),gsl_matrix_set_col([ptr,ulong,ptr],sint),gsl_matrix_swap_rows([ptr,ulong,ulong],sint),gsl_matrix_swap_cols([ptr,ulong,ulong],sint),gsl_matrix_swap_rowcol([ptr,ulong,ulong],sint),gsl_matrix_swap_add([ptr,ptr],sint),gsl_matrix_swap_sub([ptr,ptr],sint),gsl_matrix_swap_mul_elements([ptr,ptr],sint),gsl_matrix_swap_div_elements([ptr,ptr],sint),gsl_matrix_scale([ptr,double],sint),gsl_matrix_scale_columns([ptr,ptr],sint),gsl_matrix_scale_rows([ptr,ptr],sint),gsl_matrix_add_constant([ptr,double],sint),gsl_matrix_submatrix([ptr,ulong,ulong,ulong,ulong],gsl_matrix_view),gsl_matrix_row([ptr,ulong],gsl_vector_view),gsl_matrix_column([ptr,ulong],gsl_vector_view),gsl_matrix_subrow([ptr,ulong,ulong,ulong],gsl_vector_view),gsl_matrix_subcolumn([ptr,ulong,ulong,ulong],gsl_vector_view),gsl_matrix_diagonal([ptr],gsl_vector_view),gsl_matrix_subdiagonal([ptr,ulong],gsl_vector_view),gsl_matrix_superdiagonal([ptr,ulong],gsl_vector_view),gsl_permutation_calloc([ulong],ptr),gsl_permutation_alloc([ulong],ptr),gsl_permutation_init([ptr],void),gsl_permutation_free([ptr],void),gsl_eigen_symmv_calloc([ulong],ptr),gsl_eigen_symmv_alloc([ulong],ptr),gsl_eigen_symmv([ptr,ptr,ptr,ptr],void),gsl_eigen_symmv_free([ptr],void),gsl_eigen_symmv_sort([ptr,ptr,sint],void),gsl_linalg_LU_decomp([ptr,ptr,-sint],sint),gsl_linalg_LU_solve([ptr,ptr,ptr,ptr],sint),gsl_linalg_LU_det([ptr,sint],double)])
+ERROR: Exported procedure gsl:gsl_vector_fwrite/3 is not defined
+ERROR: Exported procedure gsl:gsl_eigen_symmv/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_get_row/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_get/3 is not defined
+ERROR: Exported procedure gsl:gsl_linalg_LU_solve/5 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_swap_rows/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_const_ptr/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_transpose_memcpy/3 is not defined
+ERROR: Exported procedure gsl:gsl_permutation_init/1 is not defined
+ERROR: Exported procedure gsl:gsl_vector_alloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_subdiagonal/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set_identity/1 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_swap/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_diagonal/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_row/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_free/1 is not defined
+ERROR: Exported procedure gsl:gsl_vector_sum/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_scale_columns/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_mul/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_sub/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_fread/3 is not defined
+ERROR: Exported procedure gsl:gsl_linalg_LU_det/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_set_all/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_fread/3 is not defined
+ERROR: Exported procedure gsl:gsl_eigen_symmv_free/1 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set_col/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_memcpy/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_min/2 is not defined
+ERROR: Exported procedure gsl:gsl_permutation_free/1 is not defined
+ERROR: Exported procedure gsl:gsl_vector_calloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set_zero/1 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_superdiagonal/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_submatrix/6 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_ptr/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_subcolumn/5 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_scale/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_add/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_div/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_subvector/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_set_zero/1 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set_row/4 is not defined
+ERROR: Exported procedure gsl:gsl_eigen_symmv_sort/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_swap/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_fwrite/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_free/1 is not defined
+ERROR: Exported procedure gsl:gsl_eigen_symmv_calloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_max/2 is not defined
+ERROR: Exported procedure gsl:gsl_permutation_calloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_set_all/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_const_ptr/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_alloc/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_add_constant/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_swap_rowcol/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_subrow/5 is not defined
+ERROR: Exported procedure gsl:gsl_vector_scale/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_div_elements/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_add/3 is not defined
+ERROR: Exported procedure gsl:gsl_linalg_LU_decomp/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_set_basis/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_get_col/4 is not defined
+ERROR: Exported procedure gsl:gsl_vector_set/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_transpose/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_get/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_minmax/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_ptr/3 is not defined
+ERROR: Exported procedure gsl:gsl_permutation_alloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_set_error_handler_off/1 is not defined
+ERROR: Exported procedure gsl:gsl_eigen_symmv_alloc/2 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_column/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_memcpy/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_scale_rows/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_calloc/3 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_swap_columns/4 is not defined
+ERROR: Exported procedure gsl:gsl_matrix_mul_elements/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_add_constant/3 is not defined
+ERROR: Exported procedure gsl:gsl_vector_sub/3 is not defined
+Termination dump:
+predicate gsl:check_error_/3 static 1
+predicate gsl:gslConst/2 static 4
+predicate gsl:mat_eigen/3 static 1
+predicate gsl:mat_from_list/2 static 1
+predicate gsl:mat_lup_det/2 static 1
+predicate gsl:mat_random/3 static 1
+predicate gsl:mat_read/4 static 1
+predicate gsl:mat_to_list/2 static 1
+predicate gsl:mat_to_list_col_/5 static 2
+predicate gsl:mat_to_list_row_/5 static 2
+predicate gsl:mat_write/2 static 1
+predicate gsl:new_col_/4 static 2
+predicate gsl:new_row_/3 static 2
+predicate gsl:vec_from_list/2 static 1
+predicate gsl:vec_from_list_/3 static 2
+predicate gsl:vec_random/2 static 1
+predicate gsl:vec_read/3 static 1
+predicate gsl:vec_to_list/2 static 1
+predicate gsl:vec_to_list_/4 static 2
+predicate gsl:vec_write/2 static 1
+predicate user:trealla_more_drive/0 static 1

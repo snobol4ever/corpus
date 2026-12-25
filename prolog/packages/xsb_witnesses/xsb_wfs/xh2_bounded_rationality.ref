@@ -1,0 +1,6 @@
+r([[[[A|B]]]],[l([[[[C|D]]]]),tnot brat_undefined])
+r([[[[A|B]]]],[tnot brat_undefined])
+r([[[a]]],[])
+r([[a]],[])
+r([a],[])
+r(a,[])

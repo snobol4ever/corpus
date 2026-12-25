@@ -1,0 +1,8 @@
+* copy a to b
+          b = a = "test"
+          OUTPUT = a
+          OUTPUT = b
+* change the copy
+          b "t" = "T"
+          OUTPUT = b
+END

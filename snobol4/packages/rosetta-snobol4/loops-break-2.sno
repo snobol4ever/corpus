@@ -1,0 +1,5 @@
+* rand(n) -> real x | 0 <= x < n
+-include 'random.sno'
+
+loop    NE(OUTPUT = CONVERT(rand(20)'integer'),10) :S(loop)
+END

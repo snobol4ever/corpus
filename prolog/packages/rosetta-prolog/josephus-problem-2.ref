@@ -1,0 +1,21 @@
+Warning: josephus-problem-2.pl:1:
+Warning:    Singleton variables: [Survivors]
+ERROR: josephus-problem-2.pl:1:
+ERROR:    catch/3: Unknown procedure: josephus/3
+Warning: josephus-problem-2.pl:1:
+Warning:    Goal (directive) failed: user:josephus(41,3,_4068)
+Warning: josephus-problem-2.pl:2:
+Warning:    Singleton variables: [Survivors]
+ERROR: josephus-problem-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: josephus-problem-2.pl:4:
+Warning:    Singleton variables: [Survivors]
+ERROR: josephus-problem-2.pl:4:
+ERROR:    catch/3: Unknown procedure: josephus/4
+Warning: josephus-problem-2.pl:4:
+Warning:    Goal (directive) failed: user:josephus(41,3,5,_8782)
+Warning: josephus-problem-2.pl:5:
+Warning:    Singleton variables: [Survivors]
+ERROR: josephus-problem-2.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+

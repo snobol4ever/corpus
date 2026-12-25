@@ -1,0 +1,27 @@
+# CONVERSION-PROOF.tsv -- pl_icon_examples: each Icon file and what the stock Arizona translator (icont 9.5.25a with newline insertion, /home/packages/icon/icon-master/bin/icont.bak-2026-10-01-stock-newline-insertion) says
+# of the original against the converted text: the .u1 and .u2 of icont -s -c compared byte for byte (the grader 2026-11-15; util_icon_semicolons.py, never tracked)
+# 2026-12-20 (the design session): vidgets/randweav-2.icn stood here with 0 semicolons added though its file had none; it now has 83. Each semicolon stands where Unicon's own lexer puts one at a line end (uni/unicon/unilex.icn: behind a token that can end an expression when the next line begins with one that can begin an expression). Proved by unicon -c of the one reference ($HOME/oracles/bin/unicon-one): the text before, the text after, and the text after under a translator for which a line break means nothing ($HOME/build/president/icon-oracle-1/unicon-one-semi) give the same code, the records of line and column included.
+file	verdict	semicolons_added
+algorithms/chapter-1.icn	same-code	58
+algorithms/chapter-2.icn	same-code	150
+algorithms/chapter-3.icn	same-code	22
+algorithms/chapter-6.icn	same-code	94
+examples/binary-repetition-code.icn	same-code	28
+examples/chip8.icn	same-code	122
+examples/diff.icn	same-code	33
+examples/markov-chain.icn	same-code	27
+graphs/floyd-warshall.icn	same-code	10
+id3/id3.icn	same-code	96
+vidgets/barchart-eg.icn	same-code	10
+vidgets/button.icn	same-code	18
+vidgets/hello.icn	same-code	7
+vidgets/lines.icn	same-code	9
+vidgets/list.icn	same-code	10
+vidgets/menu.icn	same-code	9
+vidgets/message.icn	same-code	5
+vidgets/pane.icn	same-code	12
+vidgets/radio.icn	same-code	8
+vidgets/randweav-2.icn	same-code	83
+vidgets/slider.icn	same-code	7
+vidgets/temperature.icn	same-code	17
+vidgets/text.icn	same-code	7

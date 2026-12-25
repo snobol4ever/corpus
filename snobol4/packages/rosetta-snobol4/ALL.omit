@@ -1,0 +1,4 @@
+environment-variables.sno: READS-THE-ENVIRONMENT: its answer holds PATH of the process that runs it
+ethiopian-multiplication.sno: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 420 and 420 bytes
+loops-infinite.sno: DOES-NOT-END: no answer inside 60 s
+system-time.sno: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 18 and 18 bytes

@@ -1,0 +1,13 @@
+#  linddraw_driver.icn -- the grading vehicle for gprocs/linddraw.icn: linddraw() of Koch's curve as an L-system of two generations, a pixel read at its start.
+link wopen
+link linddraw
+procedure main()
+   local rewrite;
+   WOpen("size=120,120") | stop("no window");
+   rewrite := table();
+   rewrite["F"] := "F+F-F-F+F";
+   rewrite["+"] := "+";
+   rewrite["-"] := "-";
+   linddraw(10, 110, "F", rewrite, 4, 90.0, 2, 0);
+   write("start: ", Pixel(&window, 10, 110, 1, 1));
+end

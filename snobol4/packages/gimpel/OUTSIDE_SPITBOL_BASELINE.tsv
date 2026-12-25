@@ -1,0 +1,8 @@
+# OUTSIDE_SPITBOL_BASELINE.tsv -- gimpel: the drivers the ONE ORACLE (sbl -bf) does not answer. Re-derived 2026-09-27 (coo) when the package
+# became Catspaw's (Mark Emmer's) SPITBOL form, verbatim under lower-case names (Lon 2026-09-27, CEO-1319/1320): every row re-measured on
+# the new files. Each row names its driver (the library is the program, graded through its driver, CEO-1269); the library's own row is in
+# UNGRADABLE.tsv, or UNGRADED.tsv when the work is ours to do. These stay IN the denominator as debt (CEO-749); none is EXCLUDED.
+# The rows before the re-vendor, and their source checks, are in this file's git history.
+# Re-derived 2026-10-02 (ceo, CEO-1413): NONE. sbl -bf answers all 145 drivers, rc=0, no ERROR line, each against a ref cut from
+# it (timer and timegc through ALL.mask's engine-clock rows). The ten rows of 2026-09-27 are in git history.
+# name<TAB>class<TAB>SPITBOL's own refusal, measured

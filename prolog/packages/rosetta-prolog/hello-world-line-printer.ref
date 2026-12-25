@@ -1,0 +1,3 @@
+ERROR: hello-world-line-printer.pl:1: Initialization goal raised exception:
+ERROR: open/3: No permission to open source_sink `"/dev/lp0"' (Permission denied)
+

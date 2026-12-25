@@ -1,0 +1,18 @@
+        DEFINE('UC(STR)')
+        DEFINE('LC(STR)')
+        DEFINE('UCFIRST(STR)')
+        DEFINE('SWAPC(STR)')                               :(CASES.END)
+UC      UC = REPLACE(STR,&LCASE,&UCASE)                    :(RETURN)
+LC      LC = REPLACE(STR,&UCASE,&LCASE)                    :(RETURN)
+UCFIRST STR LEN(1) . ch = UC(ch) ; UCFIRST = STR           :(RETURN)
+SWAPC   SWAPC = REPLACE(STR, &UCASE &LCASE, &LCASE &UCASE) :(RETURN)
+CASES.END
+
+*       # Test and display
+        str = 'alphaBETA'
+        OUTPUT = str
+        OUTPUT = LC(str)
+        OUTPUT = UC(str)
+        OUTPUT = UCFIRST(str)
+        OUTPUT = SWAPC(str)
+END

@@ -1,0 +1,16 @@
+#  tiler_driver.icn -- the grading vehicle for gprocs/tiler.icn: tileimg() of an image the driver writes itself, read back as a string.
+link wopen
+link tiler
+procedure main()
+   local w1, w2, f, img;
+   w1 := WOpen("size=8,8") | stop("no window");
+   Fg("green");
+   FillRectangle(w1, 0, 0, 8, 8);
+   WriteImage(w1, "t.gif");
+   f := open("t.gif", "rb") | stop("no image");
+   img := reads(f, 100000);
+   close(f);
+   w2 := WOpen("size=24,24") | stop("no window");
+   tileimg(w2, img);
+   write("tiled: ", Pixel(w2, 10, 10, 1, 1));
+end

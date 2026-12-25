@@ -1,0 +1,83 @@
+Warning: set-2.pl:3:
+Warning:    Singleton variables: [A,B]
+Warning: set-2.pl:4:
+Warning:    Singleton variables: [A,B]
+ERROR: set-2.pl:4:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: set-2.pl:9:
+Warning:    Singleton variables: [A]
+Warning: set-2.pl:9:
+Warning:    Goal (directive) failed: user:ord_memberchk(2,$_12264)
+ERROR: set-2.pl:10:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: set-2.pl:14:
+Warning:    Singleton variables: [A,B,Union]
+ERROR: set-2.pl:14:
+ERROR:    ordsets:ord_union/3: No rule matches ordsets:ord_union($_678,$_682,_674)
+Warning: set-2.pl:14:
+Warning:    Goal (directive) failed: user:ord_union($_316,$_320,_328)
+Warning: set-2.pl:15:
+Warning:    Singleton variables: [Union]
+ERROR: set-2.pl:15:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: set-2.pl:19:
+Warning:    Singleton variables: [A,B,Intersection]
+Warning: set-2.pl:19:
+Warning:    Goal (directive) failed: user:ord_intersection($_3892,$_3938,_3980)
+Warning: set-2.pl:20:
+Warning:    Singleton variables: [Intersection]
+ERROR: set-2.pl:20:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: set-2.pl:24:
+Warning:    Singleton variables: [A,B,Diff]
+ERROR: set-2.pl:24:
+ERROR:    ordsets:ord_subtract/3: No rule matches ordsets:ord_subtract($_8884,$_8888,_8880)
+Warning: set-2.pl:24:
+Warning:    Goal (directive) failed: user:ord_subtract($_7550,$_7596,_7638)
+Warning: set-2.pl:25:
+Warning:    Singleton variables: [Diff]
+ERROR: set-2.pl:25:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: set-2.pl:29:
+Warning:    Singleton variables: [A,B]
+Warning: set-2.pl:29:
+Warning:    Goal (directive) failed: user:ord_subset($_12018,$_12064)
+ERROR: set-2.pl:30:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+Warning: set-2.pl:32:
+Warning:    Singleton variables: [B]
+Warning: set-2.pl:32:
+Warning:    Goal (directive) failed: user:ord_subset([2,4],$_330)
+ERROR: set-2.pl:33:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: set-2.pl:37:
+Warning:    Singleton variables: [A,B]
+Warning: set-2.pl:37:
+Warning:    Goal (directive) failed: user:($_1934== $_1982)
+ERROR: set-2.pl:38:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+Warning: set-2.pl:40:
+Warning:    Singleton variables: [A]
+Warning: set-2.pl:40:
+Warning:    Goal (directive) failed: user:($_4790==[1,2,3,4])
+ERROR: set-2.pl:41:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: set-2.pl:51:
+Warning:    Singleton variables: [A,NewA]
+Warning: set-2.pl:51:
+Warning:    Goal (directive) failed: user:ord_add_element($_7436,19,_7492)
+Warning: set-2.pl:52:
+Warning:    Singleton variables: [NewA]
+ERROR: set-2.pl:52:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: set-2.pl:54:
+Warning:    Singleton variables: [NewA,NewerA]
+Warning: set-2.pl:54:
+Warning:    Goal (directive) failed: user:ord_del_element($_11110,3,_11166)
+Warning: set-2.pl:55:
+Warning:    Singleton variables: [NewerA]
+ERROR: set-2.pl:55:
+ERROR:    No permission to modify static procedure `(=)/2'
+

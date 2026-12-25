@@ -1,0 +1,5 @@
+ERROR: boolean-values.pl:1:
+ERROR:    '<meta-call>'/1: Unknown procedure: bool_is_true/0
+Warning: boolean-values.pl:1:
+Warning:    Goal (directive) failed: user:((_4042=true;_4042=false),(_4042->bool_is_true;bool_is_false))
+

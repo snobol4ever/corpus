@@ -1,0 +1,149 @@
+Warning: issues_test1099.pl:17:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:18:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:18:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:27:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:28:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:28:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:32:
+Warning:    Singleton variables: [A,B]
+Warning: issues_test1099.pl:33:
+Warning:    Singleton variables: [A,B]
+ERROR: issues_test1099.pl:33:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:38:
+Warning:    Singleton variables: [G]
+Warning: issues_test1099.pl:39:
+Warning:    Singleton variables: [G]
+ERROR: issues_test1099.pl:39:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1099.pl:44:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:48:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:49:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:49:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:53:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:54:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:54:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:58:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:59:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:59:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1099.pl:64:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:68:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:69:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:69:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:74:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:75:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:75:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:79:
+Warning:    Singleton variables: [C]
+Warning: issues_test1099.pl:80:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:80:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:85:
+Warning:    Singleton variables: [C]
+ERROR: issues_test1099.pl:86:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:93:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:94:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:94:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:96:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:97:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:97:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:99:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:100:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:100:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:102:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:103:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:103:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:120:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:121:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:123:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:124:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:124:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:129:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:130:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:130:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:132:
+Warning:    Singleton variables: [X]
+Warning: issues_test1099.pl:133:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1099.pl:133:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: '<meta-call>'/1: Unknown procedure: end_of_file/0
+Warning: Goal (directive) failed: user:(read(_2524),_2524)
+Warning: issues_test1099.pl:144:
+Warning:    Singleton variables: [G_0]
+ERROR: issues_test1099.pl:144:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:148:
+Warning:    Singleton variables: [E]
+Warning: issues_test1099.pl:149:
+Warning:    Singleton variables: [E]
+ERROR: issues_test1099.pl:149:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1099.pl:154:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: issues_test1099.pl:158:
+Warning:    Singleton variables: [E]
+Warning: issues_test1099.pl:159:
+Warning:    Singleton variables: [E]
+ERROR: issues_test1099.pl:159:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: '<meta-call>'/1: Unknown procedure: end_of_file/0
+Warning: Goal (directive) failed: user:(read(_11914),_11914)
+Warning: issues_test1099.pl:170:
+Warning:    Singleton variables: [G_0]
+ERROR: issues_test1099.pl:170:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: '<meta-call>'/1: Unknown procedure: end_of_file/0
+Warning: Goal (directive) failed: user:(read(_14860),_14860)
+Warning: issues_test1099.pl:173:
+Warning:    Singleton variables: [G_0]
+ERROR: issues_test1099.pl:173:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1099.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

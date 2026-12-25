@@ -1,0 +1,3 @@
+ERROR: test_gate_pl_a_library_reaching_with_output_to_pulls_its_stream_sink_road__w.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: write_to_atom/2
+

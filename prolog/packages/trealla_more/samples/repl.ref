@@ -1,0 +1,4 @@
+ERROR: samples/repl.pl:6:
+ERROR:    source_sink `library(format)' does not exist
+Warning: samples/repl.pl:6:
+Warning:    Goal (directive) failed: repl:use_module(library(format))

@@ -1,0 +1,16 @@
+ERROR: proper-divisors-2.pl:1:
+ERROR:    catch/3: Unknown procedure: show_proper_divisors_of_range/2
+Warning: proper-divisors-2.pl:1:
+Warning:    Goal (directive) failed: user:show_proper_divisors_of_range(1,10)
+ERROR: proper-divisors-2.pl:2:6: Syntax error: Operator expected
+Warning: proper-divisors-2.pl:13:
+Warning:    Singleton variables: [Result]
+ERROR: proper-divisors-2.pl:13:
+ERROR:    catch/3: Unknown procedure: find_most_proper_divisors_in_range/3
+Warning: proper-divisors-2.pl:13:
+Warning:    Goal (directive) failed: user:find_most_proper_divisors_in_range(1,20000,_7026)
+Warning: proper-divisors-2.pl:14:
+Warning:    Singleton variables: [Result]
+ERROR: proper-divisors-2.pl:14:
+ERROR:    No permission to modify static procedure `(=)/2'
+

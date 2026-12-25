@@ -1,0 +1,10 @@
+
+loadfunc("load1.zip","proc1a"): load1.zip: cannot open shared object file: No such file or directory
+
+Run-time error 216
+File loadfunc.icn; Line 22
+external function not found
+Traceback:
+main()
+iconprocs() from line 12 in loadfunc.icn
+loadfunc("load1.zip\x00","proc1a\x00") from line 22 in loadfunc.icn

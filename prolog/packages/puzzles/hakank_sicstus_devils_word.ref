@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_devils_word.pl:41:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_devils_word.pl:58:52: Syntax error: Operator expected
+ERROR: hakank_sicstus_devils_word.pl:87: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: convert_list/2
+

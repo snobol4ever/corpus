@@ -1,0 +1,31 @@
+Warning: rpg-attributes-generator-2.pl:1:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:1:
+ERROR:    catch/3: Unknown procedure: generate_stats/1
+Warning: rpg-attributes-generator-2.pl:1:
+Warning:    Goal (directive) failed: user:generate_stats(_4036)
+Warning: rpg-attributes-generator-2.pl:2:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: rpg-attributes-generator-2.pl:4:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:4:
+ERROR:    catch/3: Unknown procedure: generate_stats/1
+Warning: rpg-attributes-generator-2.pl:4:
+Warning:    Goal (directive) failed: user:generate_stats(_8802)
+Warning: rpg-attributes-generator-2.pl:5:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: rpg-attributes-generator-2.pl:7:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:7:
+ERROR:    catch/3: Unknown procedure: generate_stats/1
+Warning: rpg-attributes-generator-2.pl:7:
+Warning:    Goal (directive) failed: user:generate_stats(_12948)
+Warning: rpg-attributes-generator-2.pl:8:
+Warning:    Singleton variables: [Stats]
+ERROR: rpg-attributes-generator-2.pl:8:
+ERROR:    No permission to modify static procedure `(=)/2'
+

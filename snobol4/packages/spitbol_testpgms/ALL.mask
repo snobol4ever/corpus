@@ -1,0 +1,29 @@
+# ALL.mask -- CEO-409 line masks for spitbol_testpgms, declared beside the data (RULES.md; ceo CEO-409, CEO-1293, CEO-1316).
+# FORMAT: entry<TAB>pattern<TAB>reason; pattern is a python regex, L<n>, or ORACLE-ONLY:<exact line>. An empty reason is REFUSED.
+# ⭐ An optional fourth column engine=NAME[,NAME] offers a row only to the engines it names (ceo CEO-1864 (1)). The six test1 rows
+# below are SCRIP's alone, engine=scrip: SCRIP keeps VALUE (CEO-1293), while sbl -bf and snobol4dotnet raise error 22 at statement
+# 137 (CEO-1858 (3)), so a port is graded on the oracle's whole stream, the trap line and the four counts included.
+#
+# ⭐ EARNED BY RULING, NOT BY NONDETERMINISM (ceo CEO-1293, 2026-09-26; CEO-1316, 2026-09-27): Lon, in-chat to hq_snobol4,
+# "Keep the VALUE function we like new features." test1's statement 137, TEST = DIFFER(VALUE('B'),B) STARS, is a SNOBOL4+
+# function sbl -bf lacks: the oracle traps error 22 (undefined function called) there and we do not. That is the WHOLE of test1's
+# divergence, measured 2026-09-27 under test1's declared --stlimit against sbl -bf live: the one trap line, and four counts that move
+# by exactly that one trap. The oracle stays LIVE and nothing here is a hand-edited ref (CEO-1293).
+# ⭐ ORACLE-ONLY (CEO-1316 (2)): the trap line exists only in the ORACLE's stream, and CEO-409's replace-never-delete cannot reach a
+# line one side lacks. An ORACLE-ONLY row removes ONE line, matched by exact text, from the oracle's stream only; a missing or extra
+# line on our side still reds, and the kind is admitted only for the CEO-1293 kept-enhancement class (its reason must cite CEO-1293).
+# The four count rows are ordinary replace masks: both sides print the line, the numbers differ by one.
+test1	ORACLE-ONLY:****  ERROR AT  137      &ERRTYPE =      22 ****	CEO-1293 kept enhancement, Lon: "Keep the VALUE function we like new features." -- statement 137, DIFFER(VALUE('B'),B): sbl -bf has no VALUE and traps error 22, we define it, so this trap line is the oracle's alone	engine=scrip
+test1	^\*\*\*\*    NUMBER OF ERRORS DETECTED +\d+    \*\*\*\*$	CEO-1293: the program's trap count, which the one statement-137 trap moves by one (29 in sbl -bf, 28 here)	engine=scrip
+test1	^DIAGNOSTICS = \d+$	CEO-1293: the same trap count as the program's DIAGNOSTICS variable in its end-of-run DUMP	engine=scrip
+test1	^&ERRLIMIT = \d+$	CEO-1293: &ERRLIMIT counts down once per trapped error, so the one statement-137 trap moves it by one (975 vs 976)	engine=scrip
+test1	^&TRACE = \d+$	CEO-1293: the program's ERRORS handler decrements &TRACE once per trap, so it moves by the same one (999971 vs 999972)	engine=scrip
+test1	^&STCOUNT = \d+$	CEO-1293: &STCOUNT counts the statements executed, and sbl -bf's statement-137 VALUE trap moves the count by three, the statements of its ERRORS handler that ours never enters (370 vs 367; measured equal, 367 both, with the VALUE call replaced by $'B')	engine=scrip
+test2	^(macro spitbol|snobol4dotnet|snobol4jvm) version [0-9][0-9.a-z]*$	CEO-1344 ORACLE-IDENTITY (CEO-1352, the -LIST listing's version line takes an identity mask; CEO-1858 item 4 and CEO-1864 (3): sbl refuses test2 at compile and prints its listing page on stdout, whose version line names the engine -- "macro spitbol version 4.0f" under sbl -bf, "snobol4dotnet version 0.1" under snobol4dotnet, which keeps its own name; read only by a port's compile-refusal arm, since SCRIP refuses with nothing on stdout) CEO-1907 (the ceo 2026-10-22, on hq_jvm's ask): snobol4jvm keeps its own name on that line too, "snobol4jvm version 0.2.0", so the mask admits it.
+test2	^x86-64  [A-Z][a-z][a-z] [A-Z][a-z][a-z] [ 0-9][0-9] [0-9][0-9]:[0-9][0-9]:[0-9][0-9] [0-9]{4}$	CEO-409 CLOCK (CEO-1352: the -LIST listing's date-time line takes a clock mask, as SourceLines001-003 of snobol4/packages/dotnet/ALL.mask): the wall-clock time test2's listing page was printed, never equal between two runs a second apart (hq_dotnet measured sbl 02:40:31 against the engine's 02:41:15 on the same line); read only by a port's compile-refusal arm, since SCRIP refuses with nothing on stdout
+# the run summary of a SPITBOL fatal block (CEO-1344), copied from gate_cases_snobol4 by the grader 2026-11-15: an error from the oracle is an answer (Lon) and SCRIP renders the block with a dash where SPITBOL prints its own counters
+*	^memory used \(bytes\)  ([0-9]+|-)$	SPITBOL's own allocator arithmetic: a quantity of the engine's heap bookkeeping, not of the program's data. Deterministic per program (five identical runs; unmoved by -s2m/-s8m/-m2m) and therefore earned under CEO-420 clause (b), not clause (a): two programs with byte-identical output read 11320 and 16456. No correct implementation can produce SPITBOL's figure by computing anything, only by transcribing it. CEO-1344: SCRIP's rendered fatal block carries a dash where it carries no figure, so the placeholder lands on both sides.
+*	^memory left \(bytes\)  ([0-9]+|-)$	The same allocator arithmetic from the other side, and the same demonstration: 1037248 vs 1032112 for two programs whose output is byte-identical. Masked with its twin or not at all -- masking one and grading the other would grade the arena size, which is neither engine's answer to anything the program asked. CEO-1344: the rendered block's dash is admitted.
+*	^stmts executed       ([0-9]+|-)$	CEO-1344 (a SPITBOL fatal is gradable, the coo 2026-09-28): SPITBOL's own statement counter, printed in its fatal block -- oracle-internal until SCRIP reports its own count; SCRIP's rendered block carries a dash.
+*	^execution time msec  ([0-9]+|-)$	CEO-1344: SPITBOL's own clock reading in its fatal block, a duration and never a program's answer; SCRIP's rendered block carries a dash.
+*	^REGENERATIONS        ([0-9]+|-)$	CEO-1344: SPITBOL's own collector count in its fatal block, engine bookkeeping and not the program's data; SCRIP's rendered block carries a dash.

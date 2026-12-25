@@ -1,0 +1,11 @@
+% xh2_bounded_rationality (officer_04 2026-12-02): under max_table_answer_size_action bounded_rationality and size 3, an answer whose
+% substitution reaches depth 5 is abstracted (each subterm at depth 5 a fresh variable) and stored undefined, its delay list ending in
+% tnot brat_undefined, so a table whose answers grow without bound completes.
+:- import numbervars/1 from num_vars.
+:- set_prolog_flag(max_table_answer_size_action, bounded_rationality).
+:- set_prolog_flag(max_table_answer_size, 3).
+:- table l/1.
+l(a).
+l([X]) :- l(X).
+test :- l(X), get_residual(l(X), R), copy_term(r(X,R), A), numbervars(A), writeln(A), fail.
+test.

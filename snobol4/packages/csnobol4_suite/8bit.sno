@@ -1,0 +1,12 @@
+* 6/1/94 -plb
+	DEFINE("ascii(n)")				:(eascii)
+ascii	&ALPHABET (POS(0) TAB(n)) LEN(1) . ascii	:s(RETURN)f(FRETURN)
+eascii
+
+	OUTPUT = ascii(65) ascii(66) ascii(67)
+	OUTPUT = ascii(1) ascii(127) ascii(128) ascii(255)
+
+	delim = ascii(255)
+	test = delim 'hello world' delim
+	test delim BREAK(delim) . OUTPUT delim
+END

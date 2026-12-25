@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_miss_manners.pl:73:27: Syntax error: Operator expected
+ERROR: hakank_sicstus_miss_manners.pl:386: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: miss_manners/1
+

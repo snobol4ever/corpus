@@ -1,0 +1,12 @@
+class Shared_Variable procedure threads__Shared_Variable 2
+procedure channel procedure threads__channel 2
+class Thread procedure threads__Thread 2
+class Task procedure threads__Task 4
+class Threads procedure threads__Threads 1
+procedure MakePool procedure threads__MakePool 1
+procedure stopWork procedure threads__stopWork 1
+procedure worker procedure threads__worker 1
+procedure Dispatch procedure threads__Dispatch -2
+procedure IsIdle procedure threads__IsIdle 0
+procedure ClosePool procedure threads__ClosePool 0
+procedure TLS procedure threads__TLS 1

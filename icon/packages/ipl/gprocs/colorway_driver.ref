@@ -1,0 +1,20 @@
+cw_ui_atts: 2 attributes
+   size=134,169
+   bg=gray-white
+cw_active before: &null
+active_cb returned &null
+cw_active after: 1
+cw_active reset: &null
+way_cb(no match) returned &null
+way_cb(near miss) returned &null
+file_cb(no match) returned &null
+file_cb(near miss) returned &null
+
+Run-time error 140
+File colorway.icn; Line 233
+window expected
+offending value: &null
+Traceback:
+main()
+shortcuts("q") from line 28 in colorway_driver.icn
+bad keyword reference from line 233 in colorway.icn

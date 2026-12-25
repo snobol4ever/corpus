@@ -1,0 +1,26 @@
+        DEFINE('uc(str)') :(uc_end)
+uc      uc = REPLACE(str,&LCASE,&UCASE) :(RETURN)
+uc_end
+
+        DEFINE('lc(str)') :(lc_end)
+lc      lc = REPLACE(str,&UCASE,&LCASE) :(RETURN)
+lc_end
+
+        DEFINE('ucfirst(str)ch') :(ucfirst_end)
+ucfirst str LEN(1) . ch = uc(ch)
+        ucfirst = str :(RETURN)
+ucfirst_end
+
+        DEFINE('swapc(str)') :(swapc_end)
+swapc   str = REPLACE(str,&UCASE &LCASE, &LCASE &UCASE)
+        swapc = str :(RETURN)
+swapc_end
+
+*       # Test and display
+        str = 'alphaBETA'
+        OUTPUT = str
+        OUTPUT = lc(str)
+        OUTPUT = uc(str)
+        OUTPUT = ucfirst(str)
+        OUTPUT = swapc(str)
+END

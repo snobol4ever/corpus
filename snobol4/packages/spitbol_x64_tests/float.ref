@@ -1,0 +1,7 @@
+5.              expect 5.
+-1.             expect -1.
+6.              expect 6.
+0.666666666666667expect 0.666..
+-2.             expect -2.
+1.4142135623731 expect sqrt(2)
+0.909297426825682expect sin(2)

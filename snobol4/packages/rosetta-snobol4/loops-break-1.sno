@@ -1,0 +1,5 @@
+	INPUT(.random,io_findunit(),1,"/dev/urandom")
+while	&ALPHABET random @rand
+	OUTPUT = rand = rand - (rand / 20) * 20
+	EQ(rand,10)	 :F(while)
+END

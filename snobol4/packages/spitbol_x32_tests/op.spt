@@ -1,0 +1,285 @@
+  &TRIM = &ANCHOR = 1
+
+loop
+	LINE  = INPUT ' '	:f(END)
+
+ OUTPUT = TRIM(LINE)	:(loop)
+* flc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'flc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'flc' '}' sep2 last
+* add
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'add' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'add' '}' sep2 last
+* adi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'adi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'adi' '}' sep2 last
+* adr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'adr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'adr' '}' sep2 last
+* anb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'anb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'anb' '}' sep2 last
+* aov
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'aov' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'aov' '}' sep2 last
+* atn
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'atn' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'atn' '}' sep2 last
+* bod
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bod' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bod' '}' sep2 last
+* bev
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bev' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bev' '}' sep2 last
+* bct
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bct' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bct' '}' sep2 last
+* beq
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'beq' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'beq' '}' sep2 last
+* bge
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bge' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bge' '}' sep2 last
+* bgt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bgt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bgt' '}' sep2 last
+* bhi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bhi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bhi' '}' sep2 last
+* ble
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ble' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ble' '}' sep2 last
+* blo
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'blo' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'blo' '}' sep2 last
+* blt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'blt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'blt' '}' sep2 last
+* bne
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bne' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bne' '}' sep2 last
+* bnz
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bnz' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bnz' '}' sep2 last
+* brn
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'brn' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'brn' '}' sep2 last
+* bri
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bri' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bri' '}' sep2 last
+* bsw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bsw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bsw' '}' sep2 last
+* btw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'btw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'btw' '}' sep2 last
+* bze
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'bze' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'bze' '}' sep2 last
+* ceq
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ceq' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ceq' '}' sep2 last
+* chk
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'chk' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'chk' '}' sep2 last
+* chp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'chp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'chp' '}' sep2 last
+* cmb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cmb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cmb' '}' sep2 last
+* cmc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cmc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cmc' '}' sep2 last
+* cne
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cne' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cne' '}' sep2 last
+* cos
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cos' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cos' '}' sep2 last
+* csc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'csc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'csc' '}' sep2 last
+* ctb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ctb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ctb' '}' sep2 last
+* ctw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ctw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ctw' '}' sep2 last
+* cvd
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cvd' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cvd' '}' sep2 last
+* cvm
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'cvm' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'cvm' '}' sep2 last
+* dac
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dac' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dac' '}' sep2 last
+* dbc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dbc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dbc' '}' sep2 last
+* dca
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dca' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dca' '}' sep2 last
+* dcv
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dcv' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dcv' '}' sep2 last
+* def
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'def' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'def' '}' sep2 last
+* dic
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dic' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dic' '}' sep2 last
+* drc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'drc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'drc' '}' sep2 last
+* dtc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dtc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dtc' '}' sep2 last
+* dvi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dvi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dvi' '}' sep2 last
+* dvr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'dvr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'dvr' '}' sep2 last
+* ejc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ejc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ejc' '}' sep2 last
+* else
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'else' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'else' '}' sep2 last
+* end
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'end' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'end' '}' sep2 last
+* enp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'enp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'enp' '}' sep2 last
+* ent
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ent' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ent' '}' sep2 last
+* equ
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'equ' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'equ' '}' sep2 last
+* erb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'erb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'erb' '}' sep2 last
+* err
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'err' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'err' '}' sep2 last
+* esw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'esw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'esw' '}' sep2 last
+* etx
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'etx' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'etx' '}' sep2 last
+* exi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'exi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'exi' '}' sep2 last
+* exp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'exp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'exp' '}' sep2 last
+* fi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'fi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'fi' '}' sep2 last
+* ica
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ica' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ica' '}' sep2 last
+* icp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'icp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'icp' '}' sep2 last
+* icv
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'icv' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'icv' '}' sep2 last
+* ieq
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ieq' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ieq' '}' sep2 last
+* if
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'if' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'if' '}' sep2 last
+* iff
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'iff' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'iff' '}' sep2 last
+* ige
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ige' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ige' '}' sep2 last
+* igt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'igt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'igt' '}' sep2 last
+* ile
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ile' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ile' '}' sep2 last
+* ilt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ilt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ilt' '}' sep2 last
+* ine
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ine' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ine' '}' sep2 last
+* ino
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ino' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ino' '}' sep2 last
+* inp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'inp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'inp' '}' sep2 last
+* inr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'inr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'inr' '}' sep2 last
+* iov
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'iov' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'iov' '}' sep2 last
+* itr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'itr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'itr' '}' sep2 last
+* jsr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'jsr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'jsr' '}' sep2 last
+* lch
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lch' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lch' '}' sep2 last
+* lct
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lct' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lct' '}' sep2 last
+* lcp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lcp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lcp' '}' sep2 last
+* lcw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lcw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lcw' '}' sep2 last
+* ldi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ldi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ldi' '}' sep2 last
+* ldr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ldr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ldr' '}' sep2 last
+* lei
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lei' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lei' '}' sep2 last
+* lnf
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lnf' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lnf' '}' sep2 last
+* lsh
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lsh' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lsh' '}' sep2 last
+* lsx
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'lsx' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'lsx' '}' sep2 last
+* mcb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mcb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mcb' '}' sep2 last
+* mfi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mfi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mfi' '}' sep2 last
+* mli
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mli' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mli' '}' sep2 last
+* mlr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mlr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mlr' '}' sep2 last
+* mnz
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mnz' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mnz' '}' sep2 last
+* mov
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mov' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mov' '}' sep2 last
+* mti
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mti' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mti' '}' sep2 last
+* mvc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mvc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mvc' '}' sep2 last
+* mvw
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mvw' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mvw' '}' sep2 last
+* mwb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'mwb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'mwb' '}' sep2 last
+* ngi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ngi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ngi' '}' sep2 last
+* ngr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ngr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ngr' '}' sep2 last
+* nzb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'nzb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'nzb' '}' sep2 last
+* orb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'orb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'orb' '}' sep2 last
+* plc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'plc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'plc' '}' sep2 last
+* ppm
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ppm' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ppm' '}' sep2 last
+* prc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'prc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'prc' '}' sep2 last
+* psc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'psc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'psc' '}' sep2 last
+* req
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'req' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'req' '}' sep2 last
+* rge
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rge' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rge' '}' sep2 last
+* rgt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rgt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rgt' '}' sep2 last
+* rle
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rle' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rle' '}' sep2 last
+* rlt
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rlt' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rlt' '}' sep2 last
+* rmi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rmi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rmi' '}' sep2 last
+* rne
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rne' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rne' '}' sep2 last
+* rno
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rno' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rno' '}' sep2 last
+* rov
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rov' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rov' '}' sep2 last
+* rsh
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rsh' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rsh' '}' sep2 last
+* rsx
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rsx' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rsx' '}' sep2 last
+* rti
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rti' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rti' '}' sep2 last
+* rtn
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'rtn' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'rtn' '}' sep2 last
+* sbi
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sbi' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sbi' '}' sep2 last
+* sbr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sbr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sbr' '}' sep2 last
+* sch
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sch' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sch' '}' sep2 last
+* scp
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'scp' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'scp' '}' sep2 last
+* sec
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sec' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sec' '}' sep2 last
+* sin
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sin' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sin' '}' sep2 last
+* sqr
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sqr' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sqr' '}' sep2 last
+* ssl
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ssl' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ssl' '}' sep2 last
+* sss
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sss' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sss' '}' sep2 last
+* sti
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sti' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sti' '}' sep2 last
+* str
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'str' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'str' '}' sep2 last
+* sub
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'sub' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'sub' '}' sep2 last
+* tan
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'tan' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'tan' '}' sep2 last
+* then
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'then' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'then' '}' sep2 last
+* trc
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'trc' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'trc' '}' sep2 last
+* ttl
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'ttl' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'ttl' '}' sep2 last
+* undef
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'undef' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'undef' '}' sep2 last
+* wtb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'wtb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'wtb' '}' sep2 last
+* xob
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'xob' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'xob' '}' sep2 last
+* zer
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'zer' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'zer' '}' sep2 last
+* zgb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'zgb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'zgb' '}' sep2 last
+* zrb
+ LINE BREAKX(' .,') . pre LEN(1) . sep1 'zrb' ANY(' ,.') . sep2 REM . last =   pre sep1 '{' 'zrb' '}' sep2 last
+END

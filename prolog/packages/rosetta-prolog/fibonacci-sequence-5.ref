@@ -1,0 +1,5 @@
+ERROR: fibonacci-sequence-5.pl:1:
+ERROR:    toplevel: procedure `fib' does not exist (DWIM could not correct goal)
+Warning: fibonacci-sequence-5.pl:1:
+Warning:    Goal (directive) failed: user:listing(fib)
+

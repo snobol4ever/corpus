@@ -1,0 +1,12 @@
+	DEFINE('gcd(i,j)')	:(gcd_end)
+gcd	?EQ(i,0)	:S(FRETURN)
+	?EQ(j,0)	:S(FRETURN)
+
+loop	gcd = REMDR(i,j)
+	gcd = ?EQ(gcd,0) j	:S(RETURN)
+	i = j
+	j = gcd			:(loop)
+gcd_end
+
+	OUTPUT = gcd(1071,1029)
+END

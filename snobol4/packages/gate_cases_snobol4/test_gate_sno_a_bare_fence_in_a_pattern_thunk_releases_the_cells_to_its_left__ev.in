@@ -1,0 +1,10 @@
+'ab' ? TAB(0) FENCE 0
+'ab' ? TAB(1) FENCE 0
+'' ? TAB(0) FENCE 0
+'ab' ? (TAB(0)) FENCE 0
+'a1' ? TAB(1) FENCE 1
+'abc' ? REM FENCE 0
+'abc' ? RTAB(1) FENCE 9
+'(a)b' ? BAL FENCE 'x'
+'abc' ? (TAB(1) FENCE) . X 9
+'abc' ? 'a' TAB(2) FENCE 0

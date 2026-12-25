@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_lichtenstein_coloring.pl:179:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_lichtenstein_coloring.pl:253:23: Syntax error: Operator expected
+ERROR: hakank_sicstus_lichtenstein_coloring.pl:262:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_lichtenstein_coloring.pl:266: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

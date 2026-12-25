@@ -1,0 +1,13 @@
+ERROR: /tmp/s4e/developer_10/mine_u61o2pns/f/uuid.pl:37:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_10/mine_u61o2pns/f/uuid.pl:37:
+Warning:    Goal (directive) failed: uuid:use_module(library(dcgs))
+Termination dump:
+predicate user:trealla_more_drive/0 static 1
+predicate uuid:byte_bits/2 static 2
+predicate uuid:byte_bits_/2 static 3
+predicate uuid:byte_bits__/2 static 2
+predicate uuid:uuid_/3 static 1
+predicate uuid:uuid_string/2 static 1
+predicate uuid:uuidv4/1 static 1
+predicate uuid:uuidv4_string/1 static 1

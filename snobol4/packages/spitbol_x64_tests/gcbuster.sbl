@@ -1,0 +1,21 @@
+        &ABEND = 1      ; &DUMP = 1
+        DATA('THING(A,B)')
+MAKE    LIST = THING(N,LIST)
+        N = N + 1 LT(N,100000) :s(MAKE)
+        OUTPUT = 'starting garbage collection'
+        OUTPUT = COLLECT()
+        OUTPUT = COLLECT()
+TEST    OUTPUT = NE(A(LIST),N) 'oops'   :s(END)
+        LIST = B(LIST)
+        N = N - 1 GT(N,0) :s(TEST)
+        &ABEND = 0      ; &DUMP = 1
+        OUTPUT = 'test succeeded'
+     MEMINCB = HOST(-1, 0)
+     DATABTS = HOST(-1, 1)
+     BASEMEM = HOST(-1, 2)
+     TOPMEM  = HOST(-1, 3)
+     STACKSIZ = HOST(-1,4)
+     STACKCUR = HOST(-1,5)
+     WORDSIZE = HOST(-1,6)
+     STACKMAX = HOST(-1,7)
+END

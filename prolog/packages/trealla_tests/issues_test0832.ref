@@ -1,0 +1,7 @@
+ERROR: issues_test0832.pl:2:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: issues_test0832.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: issues_test0832.pl:1: Initialization goal raised exception:
+ERROR: Type error: `callable' expected, found `1' (an integer)
+

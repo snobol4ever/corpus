@@ -1,0 +1,4 @@
+ERROR: abc-problem-2.pl:1:
+ERROR:    source_sink `abathslib(protelog/composer)' does not exist
+ERROR: abc-problem-2.pl:9:19: Syntax error: Operator expected
+

@@ -1,0 +1,9 @@
+
+Run-time error 182
+File collate.icn; Line 11
+illegal recursion in initial clause
+Traceback:
+   main()
+   collate(&cset,&cset) from line 2 in collate.icn
+   collate("\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f...","\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f...") from line 22 in collate.icn
+   {escan"\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f..."} from line 11 in collate.icn

@@ -1,0 +1,3 @@
+ERROR: misc_edin_redo.pl:15: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: redo/1
+

@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_tourist_site_competition.pl:80:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_tourist_site_competition.pl:99:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_tourist_site_competition.pl:151:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_tourist_site_competition.pl:183:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_tourist_site_competition.pl:186: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

@@ -1,0 +1,5 @@
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/minatotask.pl:63:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: /tmp/s4e/designer_06/mine_ft8l0wfe/f/minatotask.pl:63:
+Warning:    Goal (directive) failed: zdd:use_module(library(atts))
+ERROR: /tmp/s4e/designer_06/mine_ft8l0wfe/f/minatotask.pl:66:13: Syntax error: Operator expected

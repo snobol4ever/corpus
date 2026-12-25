@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_coins3.pl:47:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins3.pl:118:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins3.pl:149:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins3.pl:157:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins3.pl:161: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

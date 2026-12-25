@@ -1,0 +1,13 @@
+# UNGRADABLE.tsv -- spitbol_testpgms: the lockdown bucket. MIRRORS OUTSIDE_SPITBOL_BASELINE.tsv beside it
+# ROW FOR ROW; the runner compares the two every run and says so aloud when they drift. That file is THE
+# RECORD and carries the source check; this one is what keeps the four inventory numbers summing to shipped.
+# Edit them together. Written coo 2026-09-08.
+# ⛔ Every reason here is ORACLE-SIDE ONLY. lib_inventory.sh REFUSES(2) a reason that names our own compiler,
+# because being unable to grade something is a statement about us and never a property of the program -- and
+# it reads the WHOLE FILE, comments included, so even a rule cited by title can trip it if the title carries
+# that name. Cite such rules by description.
+# Columns: name <TAB> REASON <TAB> evidence.
+# 2026-09-27, ceo CEO-1316: test4 to test8 left this bucket with their record in OUTSIDE_SPITBOL_BASELINE.tsv -- the oracle's
+# answer for each is a fatal post-mortem, and that answer is now graded (the record's header says how). test2 stays.
+# 2026-09-27, ceo CEO-1323: test2 left this bucket with its record in OUTSIDE_SPITBOL_BASELINE.tsv -- sbl's compile refusal is now
+# graded by code and line (the record's header says how). The bucket is empty.

@@ -1,0 +1,37 @@
+# PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
+# params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
+# shape: entries=33 features=2 ubiquitous=1(package) distinctive=1 core=3 clusters=30 chunks=1 sizes=30
+entry	part	cluster	shells
+attribs_driver	chunk:01	family:attribs_driver	
+clip_driver	chunk:01	family:clip_driver	
+colrspec_driver	chunk:01	family:colrspec_driver	
+event_driver	chunk:01	family:event_driver	
+getcolrs_driver	chunk:01	family:getcolrs_driver	
+lindterp_driver	chunk:01	family:lindterp_driver	
+overlay_driver	chunk:01	family:overlay_driver	
+pixelmap_driver	chunk:01	family:pixelmap_driver	
+popular_driver	core	core	want_rc
+rawimage_driver	chunk:01	family:rawimage_driver	
+repeats_driver	chunk:01	family:repeats_driver	
+rgbcomp_driver	chunk:01	family:rgbcomp_driver	
+winsnap_driver	chunk:01	family:winsnap_driver	
+wipe_driver	chunk:01	family:wipe_driver	
+xutils_driver	chunk:01	family:xutils_driver	
+imgcolor_driver	chunk:01	family:imgcolor_driver	
+rgbrec_driver	chunk:01	family:rgbrec_driver	
+wattrib_driver	chunk:01	family:wattrib_driver	
+mirror_driver	chunk:01	family:mirror_driver	
+xplane_driver	chunk:01	family:xplane_driver	
+tile_driver	chunk:01	family:tile_driver	
+tiler_driver	chunk:01	family:tiler_driver	
+bevel_driver	chunk:01	family:bevel_driver	
+drawcolr_driver	chunk:01	family:drawcolr_driver	
+xformimg_driver	core	core	want_rc
+drawcard_driver	chunk:01	family:drawcard_driver	
+bitplane_driver	core	core	want_rc
+drag_driver	chunk:01	family:drag_driver	
+select_driver	chunk:01	family:select_driver	
+linddraw_driver	chunk:01	family:linddraw_driver	
+drawlab_driver	chunk:01	family:drawlab_driver	
+weavegif_driver	chunk:01	family:weavegif_driver	
+interact_driver	chunk:01	family:interact_driver	

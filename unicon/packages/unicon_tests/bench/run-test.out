@@ -1,0 +1,45 @@
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.8 GHz     
+
+benchmark                 Elapsed time h:m:s
+concord concord.test                     0.033
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.8 GHz     
+
+benchmark                 Elapsed time h:m:s
+deal 500                                 0.079
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.8 GHz     
+
+benchmark                 Elapsed time h:m:s
+ipxref ipxref.test                       0.032
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.9 GHz     
+
+benchmark                 Elapsed time h:m:s
+queens 9                                 0.064
+
+OS           Word Size    Main Memory 
+UNIX         64 bit       30.003 GB   
+
+C Compiler   CPU                              clock       
+gcc 13.3.0   16x AMD Ryzen 7 PRO 8840U w/ Rad 1.9 GHz     
+
+benchmark                 Elapsed time h:m:s
+rsg rsg.test                             0.144

@@ -1,0 +1,7 @@
+record test_results record constructor test_results 4
+procedure test_start procedure test_start 1
+procedure test_finish procedure test_finish 0
+procedure test_approx_equals procedure test_approx_equals 4
+procedure test_equals procedure test_equals 4
+procedure test_fails procedure test_fails 2
+procedure test_succeeds procedure test_succeeds 2

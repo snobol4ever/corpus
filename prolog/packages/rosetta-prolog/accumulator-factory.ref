@@ -1,0 +1,6 @@
+ERROR: accumulator-factory.pl:1:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: accumulator-factory.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+ERROR: accumulator-factory.pl:5:6: Syntax error: Operator expected
+

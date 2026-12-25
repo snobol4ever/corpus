@@ -1,0 +1,7 @@
+Warning: arithmetic-geometric-mean.pl:4:
+Warning:    Singleton variables: [Res]
+Warning: arithmetic-geometric-mean.pl:5:
+Warning:    Singleton variables: [Res]
+ERROR: arithmetic-geometric-mean.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+

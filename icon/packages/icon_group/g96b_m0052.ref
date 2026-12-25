@@ -1,0 +1,9 @@
+
+procedure	main()
+	local	l, s;
+	every l := !s do
+		insert(s, l);
+end
+	while(l := read()) do
+		write(l);
+	s := set();	

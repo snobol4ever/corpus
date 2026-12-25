@@ -1,0 +1,8 @@
+# CONTAINERS.tsv -- files this package ships that are NOT PROGRAMS: they leave the shipped population, each named with the
+# measurement that makes it one (ceo CEO-1272, 2026-09-25; split out of the retired UNGRADABLE class CONTAINER_OR_LIBRARY by
+# SCRIP scripts/util_container_or_library.py, which lib_inventory.sh re-runs as `verify` on every inventory -- a row whose
+# measurement no longer re-derives refuses the inventory). Columns: name<TAB>KIND<TAB>measurement. KIND is one of INCLUDED_BY,
+# OPENED_BY, LOADED_BY (the measurement's first word is the file that splices, opens or loads it), SCAFFOLDING, NO_DEFINITION,
+# MULTI_PROGRAM.
+# A LIBRARY (callable code, no entry point) is NOT a container: it is UNGRADED NEEDS_DRIVER in UNGRADED.tsv (CEO-1269).
+drive.pl	LOADED_BY	elisa -- the driver ALL.launch names for both the scrip and the oracle run of the entry elisa: each run loads drive.pl around elisa.pl, and drive.pl calls the predicate ALL.args names (elisa) once

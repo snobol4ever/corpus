@@ -1,0 +1,20 @@
+ERROR: yin-and-yang.pl:5:16: Syntax error: Operator expected
+ERROR: yin-and-yang.pl:27:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: yin-and-yang.pl:27:
+Warning:    Goal (directive) failed: user:pce_begin_class(semi_disk,path,"Semi disk with color ")
+ERROR: yin-and-yang.pl:29:28: Syntax error: Operator expected
+ERROR: yin-and-yang.pl:41:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: yin-and-yang.pl:41:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: yin-and-yang.pl:48:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: yin-and-yang.pl:48:
+Warning:    Goal (directive) failed: user:pce_begin_class(disk,ellipse,"disk with color ")
+ERROR: yin-and-yang.pl:50:25: Syntax error: Operator expected
+ERROR: yin-and-yang.pl:56:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: yin-and-yang.pl:56:
+Warning:    Goal (directive) failed: user:pce_end_class
+

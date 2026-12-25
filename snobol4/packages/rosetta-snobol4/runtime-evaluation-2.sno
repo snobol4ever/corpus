@@ -1,0 +1,2 @@
+     compiled = CODE(' output = "Hello, world."')  :s[compiled]
+END

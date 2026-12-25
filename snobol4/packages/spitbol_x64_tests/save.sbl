@@ -1,0 +1,4 @@
+    OUTPUT = 'writing save file'
+    EXIT(-3,'save.spx')
+    OUTPUT = 'Resuming after save'
+END

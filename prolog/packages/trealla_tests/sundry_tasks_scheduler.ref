@@ -1,0 +1,3 @@
+ERROR: sundry_tasks_scheduler.pl:23: Initialization goal raised exception:
+ERROR: forall/2: Unknown procedure: call_task/2
+

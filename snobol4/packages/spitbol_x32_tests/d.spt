@@ -1,0 +1,52 @@
+*
+
+	&ANCHOR = &TRIM = 1
+	lastline = 
+*	state is null when normal text, non-null when processing block
+*	comment
+	inside.comment  =
+					:(loop)
+copy.comment	
+	thisline = TRIM(' ' SUBSTR(thisline,2))
+COPY
+	OUTPUT = thisline
+loop
+	thisline = nextline
+	nextline = TRIM(INPUT)	:f(END)
+	lines = lines + 1
+ 	OUTPUT = LPAD( lines,5) ' ' 'this  ' thisline '$'
+ 	OUTPUT = LPAD( lines,5) ' ' 'next  ' nextline '$'
+ 	OUTPUT = LPAD( lines,5) ' ' inside.comment
+	
+*	gt(lines,27200)		:s(copy.rest)
+*	gt(lines,1000)		:s(end)
+	DIFFER(inside.comment)	:s(in.comment)
+* here looking for start of block
+	IDENT(nextline)		:s(COPY)
+* turn line with only initial comment characer into null line
+	thisline = IDENT(thisline,'*') 	:s(COPY)
+	DIFFER(SUBSTR(nextline,1,1), '{')		:s(COPY)
+	OUTPUT = 'BLOCK comment start at ' lines
+	inside.comment = 'yes'
+* if opener stands alone, just copy it out
+	EQ(SIZE(thisline),1)			:s(COPY)
+* here to swap opener in next line with this line
+	OUTPUT = '{'
+	OUTPUT = ' ' SUBSTR(nextline,2)
+	nextline = INPUT		:(loop)
+
+in.comment
+* here if inside block comment
+	IDENT(thisline)			:s(COPY)
+	LEQ(SUBSTR(thisline,1,1), '*')	:s(copy.comment)
+	LEQ(SUBSTR(thisline,1,1), ' ')	:s(copy.comment)
+	OUTPUT = 'BLOCK comment end ' lines
+	OUTPUT = '}'	
+	inside.comment =		:(COPY)
+copy.rest
+	OUTPUT = thisline
+	OUTPUT = nextline
+copy.r
+	OUTPUT = INPUT	:s(copy.r)
+* initial state
+END

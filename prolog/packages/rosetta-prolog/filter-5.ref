@@ -1,0 +1,11 @@
+Warning: filter-5.pl:1:
+Warning:    Singleton variables: [L]
+ERROR: filter-5.pl:1:
+ERROR:    catch/3: Unknown procedure: filter/3
+Warning: filter-5.pl:1:
+Warning:    Goal (directive) failed: user:filter(\_4086^(_4086 mod 2=:=0),[1,2,3,4,5,6,7,8,9],_4440)
+Warning: filter-5.pl:2:
+Warning:    Singleton variables: [L]
+ERROR: filter-5.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

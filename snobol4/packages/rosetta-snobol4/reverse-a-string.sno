@@ -1,0 +1,2 @@
+	OUTPUT = REVERSE(REVERSE("reverse"))
+END

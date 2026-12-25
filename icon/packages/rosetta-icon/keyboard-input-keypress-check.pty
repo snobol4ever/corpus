@@ -1,0 +1,1 @@
+the program reads one key with kbhit() and getch() after a delay of one second; on the terminal road the key is typed ahead of the program, so the program reads it at once and no clock is in the answer

@@ -1,0 +1,26 @@
+ERROR: fizzbuzz-4.pl:7:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: fizzbuzz-4.pl:7:
+Warning:    Goal (directive) failed: fizz_buzz:use_module(library(reif))
+ERROR: fizzbuzz-4.pl:10:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: fizzbuzz-4.pl:10:
+Warning:    Goal (directive) failed: fizz_buzz:use_module(library(clpz))
+ERROR: fizzbuzz-4.pl:11:
+ERROR:    source_sink `library(between)' does not exist
+Warning: fizzbuzz-4.pl:11:
+Warning:    Goal (directive) failed: fizz_buzz:use_module(library(between))
+ERROR: fizzbuzz-4.pl:12:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: fizzbuzz-4.pl:12:
+Warning:    Goal (directive) failed: fizz_buzz:use_module(library(iso_ext))
+ERROR: fizzbuzz-4.pl:13:
+ERROR:    source_sink `library(si)' does not exist
+Warning: fizzbuzz-4.pl:13:
+Warning:    Goal (directive) failed: fizz_buzz:use_module(library(si))
+ERROR: fizzbuzz-4.pl:50:18: Syntax error: Operator expected
+ERROR: fizzbuzz-4.pl:59:5: Syntax error: Operator expected
+ERROR: Exported procedure fizz_buzz:integer_fizzbuzz/2 is not defined
+ERROR: fizzbuzz-4.pl:69: Initialization goal raised exception:
+ERROR: fizz_buzz:integer_fizzbuzz_below_100/2: Unknown procedure: fizz_buzz:integer_fizzbuzz/2
+

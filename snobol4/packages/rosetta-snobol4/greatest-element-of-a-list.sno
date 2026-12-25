@@ -1,0 +1,4 @@
+while   a = TRIM(INPUT)     :F(stop)
+        max = GT(a,max) a   :(while)
+stop    OUTPUT = max
+END

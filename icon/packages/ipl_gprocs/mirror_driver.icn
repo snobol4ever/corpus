@@ -1,0 +1,11 @@
+#  mirror_driver.icn -- the grading vehicle for gprocs/mirror.icn: mirror() of a painted block of a window, a pixel read on each side.
+link wopen
+link mirror
+procedure main()
+   WOpen("size=40,30") | stop("no window");
+   Fg("red");
+   FillRectangle(&window, 0, 0, 10, 10);
+   mirror(&window, 0, 0, 10, 10);
+   write("left: ", Pixel(&window, 2, 2, 1, 1));
+   write("right: ", Pixel(&window, 15, 5, 1, 1));
+end

@@ -1,0 +1,14 @@
+Termination dump:
+predicate si:atom_si/1 static 1
+predicate si:atomic_si/1 static 1
+predicate si:character_si/1 static 1
+predicate si:chars_si/1 static 1
+predicate si:dif_si/2 static 1
+predicate si:failnochars/2 static 1
+predicate si:integer_si/1 static 1
+predicate si:list_si/1 static 1
+predicate si:not_si/1 static 1
+predicate si:term_si/1 static 1
+predicate si:when_condition_si/1 static 5
+predicate si:when_si/2 static 1
+predicate user:trealla_more_drive/0 static 1

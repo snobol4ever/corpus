@@ -1,0 +1,337 @@
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:15:
+ERROR:    public/1: No permission to modify static procedure `true/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:16:
+ERROR:    public/1: No permission to modify static procedure `fail/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:16:
+ERROR:    public/1: No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:17:
+ERROR:    public/1: No permission to modify static procedure `!/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:19:
+ERROR:    public/1: No permission to modify static procedure `(',')/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:400
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:20:
+ERROR:    public/1: No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:21:
+ERROR:    public/1: No permission to modify static procedure `(->)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:401
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:22:
+ERROR:    public/1: No permission to modify static procedure `call/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:501
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:24:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:27:
+ERROR:    No permission to modify static procedure `fail/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:28:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:30:
+ERROR:    No permission to modify static procedure `!/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:34:
+ERROR:    No permission to modify static procedure `(',')/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:400
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:36:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:37:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:39:
+ERROR:    No permission to modify static procedure `(->)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:401
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:41:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:42:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:44:
+ERROR:    No permission to modify static procedure `call/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:501
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:114:
+ERROR:    public/1: No permission to modify static procedure `catch/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:564
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:114:
+ERROR:    public/1: No permission to modify static procedure `throw/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:117:
+ERROR:    No permission to modify static procedure `catch/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:564
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:120:
+ERROR:    No permission to modify static procedure `throw/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:148:
+ERROR:    public/1: No permission to modify static procedure `(=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:149:
+ERROR:    public/1: No permission to modify static procedure `(\=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:151:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:154:
+ERROR:    No permission to modify static procedure `(\=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `var/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `atom/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `integer/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `float/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `atomic/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `compound/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `nonvar/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:160:
+ERROR:    public/1: No permission to modify static procedure `number/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:162:
+ERROR:    public/1: No permission to modify static procedure `ground/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:162:
+ERROR:    public/1: No permission to modify static procedure `callable/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:164:
+ERROR:    No permission to modify static procedure `var/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:166:
+ERROR:    No permission to modify static procedure `atom/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:168:
+ERROR:    No permission to modify static procedure `integer/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:170:
+ERROR:    No permission to modify static procedure `float/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:172:
+ERROR:    No permission to modify static procedure `atomic/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:174:
+ERROR:    No permission to modify static procedure `nonvar/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:176:
+ERROR:    No permission to modify static procedure `number/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:183:
+ERROR:    No permission to modify static procedure `ground/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:185:
+ERROR:    No permission to modify static procedure `compound/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:187:
+ERROR:    No permission to modify static procedure `callable/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:188:
+ERROR:    No permission to modify static procedure `callable/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:189:
+ERROR:    No permission to modify static procedure `callable/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:194:
+ERROR:    public/1: No permission to modify static procedure `(==)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:195:
+ERROR:    public/1: No permission to modify static procedure `(\==)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:196:
+ERROR:    public/1: No permission to modify static procedure `(@<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:197:
+ERROR:    public/1: No permission to modify static procedure `(@>)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:198:
+ERROR:    public/1: No permission to modify static procedure `(@=<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:199:
+ERROR:    public/1: No permission to modify static procedure `(@>=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:201:
+ERROR:    public/1: No permission to modify static procedure `compare/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:206:
+ERROR:    No permission to modify static procedure `(==)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:209:
+ERROR:    No permission to modify static procedure `(\==)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:212:
+ERROR:    No permission to modify static procedure `(@<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:215:
+ERROR:    No permission to modify static procedure `(@>)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:218:
+ERROR:    No permission to modify static procedure `(@=<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:221:
+ERROR:    No permission to modify static procedure `(@>=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:227:
+ERROR:    No permission to modify static procedure `compare/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:238:
+ERROR:    public/1: No permission to modify static procedure `(=..)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:239:
+ERROR:    public/1: No permission to modify static procedure `copy_term/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:241:
+ERROR:    No permission to modify static procedure `(=..)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:243:
+ERROR:    No permission to modify static procedure `copy_term/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:248:
+ERROR:    public/1: No permission to modify static procedure `(is)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:263:
+ERROR:    No permission to modify static procedure `(is)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:305:
+ERROR:    public/1: No permission to modify static procedure `(=:=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:306:
+ERROR:    public/1: No permission to modify static procedure `(=\=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:307:
+ERROR:    public/1: No permission to modify static procedure `(<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:308:
+ERROR:    public/1: No permission to modify static procedure `(=<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:309:
+ERROR:    public/1: No permission to modify static procedure `(>)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:310:
+ERROR:    public/1: No permission to modify static procedure `(>=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:312:
+ERROR:    No permission to modify static procedure `(=:=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:315:
+ERROR:    No permission to modify static procedure `(=\=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:318:
+ERROR:    No permission to modify static procedure `(<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:321:
+ERROR:    No permission to modify static procedure `(=<)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:324:
+ERROR:    No permission to modify static procedure `(>)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:327:
+ERROR:    No permission to modify static procedure `(>=)/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:333:
+ERROR:    public/1: No permission to modify static procedure `clause/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:337:
+ERROR:    No permission to modify static procedure `clause/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:447:
+ERROR:    public/1: No permission to modify static procedure `assertz/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:448:
+ERROR:    public/1: No permission to modify static procedure `asserta/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:449:
+ERROR:    public/1: No permission to modify static procedure `retract/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:450:
+ERROR:    public/1: No permission to modify static procedure `abolish/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:451:
+ERROR:    public/1: No permission to modify static procedure `retractall/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:455:
+ERROR:    No permission to modify static procedure `assertz/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:463:
+ERROR:    No permission to modify static procedure `assertz/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:465:
+ERROR:    No permission to modify static procedure `asserta/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:473:
+ERROR:    No permission to modify static procedure `asserta/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:475:
+ERROR:    No permission to modify static procedure `abolish/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:484:
+ERROR:    No permission to modify static procedure `abolish/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:486:
+ERROR:    No permission to modify static procedure `retract/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:496:
+ERROR:    No permission to modify static procedure `retractall/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:505:
+ERROR:    No permission to modify static procedure `retractall/1'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:668:
+ERROR:    public/1: No permission to modify static procedure `findall/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:89
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:669:
+ERROR:    public/1: No permission to modify static procedure `bagof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:179
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:670:
+ERROR:    public/1: No permission to modify static procedure `setof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:257
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:673:
+ERROR:    No permission to modify static procedure `findall/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:89
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:676:
+ERROR:    No permission to modify static procedure `findall/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:89
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:689:
+ERROR:    No permission to modify static procedure `bagof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:179
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:691:
+ERROR:    No permission to modify static procedure `bagof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:179
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:694:
+ERROR:    No permission to modify static procedure `setof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:257
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:697:
+ERROR:    No permission to modify static procedure `setof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:257
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:823:
+ERROR:    public/1: No permission to modify static procedure `read/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:828:
+ERROR:    No permission to modify static procedure `read/2'
+Warning: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1119:
+Warning:    Singleton variables: [S0]
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1127:
+ERROR:    public/1: No permission to modify static procedure `write/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1128:
+ERROR:    public/1: No permission to modify static procedure `writeq/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1129:
+ERROR:    public/1: No permission to modify static procedure `write_canonical/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1130:
+ERROR:    public/1: No permission to modify static procedure `write_term/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1132:
+ERROR:    No permission to modify static procedure `write/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1135:
+ERROR:    No permission to modify static procedure `writeq/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1138:
+ERROR:    No permission to modify static procedure `write_canonical/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1141:
+ERROR:    No permission to modify static procedure `write_term/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1144:
+ERROR:    No permission to modify static procedure `write_term/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1347:
+ERROR:    public/1: No permission to modify static procedure `op/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1348:
+ERROR:    public/1: No permission to modify static procedure `current_op/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1351:
+ERROR:    No permission to modify static procedure `op/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1356:
+ERROR:    No permission to modify static procedure `op/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1410:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1468:
+ERROR:    public/1: No permission to modify static procedure `(\+)/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:530
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1469:
+ERROR:    public/1: No permission to modify static procedure `once/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:537
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1470:
+ERROR:    public/1: No permission to modify static procedure `repeat/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1472:
+ERROR:    No permission to modify static procedure `(\+)/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:530
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1473:
+ERROR:    No permission to modify static procedure `(\+)/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:530
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1475:
+ERROR:    No permission to modify static procedure `repeat/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1476:
+ERROR:    No permission to modify static procedure `repeat/0'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1478:
+ERROR:    No permission to modify static procedure `once/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:537
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1485:
+ERROR:    public/1: No permission to modify static procedure `sub_atom/5'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1495:
+ERROR:    No permission to modify static procedure `sub_atom/5'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1534:
+ERROR:    public/1: No permission to modify static procedure `set_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1535:
+ERROR:    public/1: No permission to modify static procedure `current_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1537:
+ERROR:    No permission to modify static procedure `set_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1539:
+ERROR:    No permission to modify static procedure `set_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1541:
+ERROR:    No permission to modify static procedure `set_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1543:
+ERROR:    No permission to modify static procedure `set_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1562:
+ERROR:    No permission to modify static procedure `current_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1565:
+ERROR:    No permission to modify static procedure `current_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1569:
+ERROR:    No permission to modify static procedure `current_prolog_flag/2'
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1575:
+ERROR:    public/1: No permission to modify static procedure `halt/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4316
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1578:
+ERROR:    No permission to modify static procedure `halt/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4316
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1766:
+ERROR:    public/1: No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1767:
+ERROR:    public/1: No permission to modify static procedure `numbervars/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/syspred.pl:1434
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1774:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1775:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: /tmp/s4e/designer_06/mine_7ly6j451/f/builtins.pl:1783:
+ERROR:    No permission to modify static procedure `numbervars/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/syspred.pl:1434
+Warning: drive.pl:6:
+Warning:    Goal (directive) failed: user:initialization(prolog_cafe_drive,main)
+

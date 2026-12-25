@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_strimko2.pl:51:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_strimko2.pl:110:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_strimko2.pl:197: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: strimko/1
+

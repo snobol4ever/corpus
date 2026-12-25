@@ -1,0 +1,1 @@
+# qmazer draws its maze with random and the clock (GenerateMaze, shuffled directions, Unicon seeds &random from the clock): pin the clock and the entropy so the screen is the same on every run (MEASURED 2026-12-02 on the graphics oracle: two pinned runs, the same md5)

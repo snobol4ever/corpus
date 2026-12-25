@@ -1,0 +1,2 @@
+     DATA("listnode(next,prev,datafield1,datafield2)")
+END

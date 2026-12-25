@@ -1,0 +1,15 @@
+# ALL.mask -- line masks for icon_v8_tests (FORMAT: entry<TAB>python-regex<TAB>reason), read by corpus_suite_harness.py read_mask_sidecar().
+check	^"[0-9]{2}:[0-9]{2}:[0-9]{2}"$	image(&clock): a clock reading, never the answer; MEASURED: two runs a second apart differ in this line alone
+check	^"[0-9]{4}/[0-9]{2}/[0-9]{2}"$	image(&date): the day the run is made, never the answer
+check	^"[A-Z][a-z]+day, [A-Z][a-z]+ [0-9]{1,2}, [0-9]{4} +[0-9]{1,2}:[0-9]{2} [ap]m"$	image(&dateline): the moment the run is made, never the answer
+check	^"socrates"$	image(&host): the machine's own name, a system value (the cycle grades on socrates)
+check	^"Icon Version .*"$	image(&version): the implementation's own name and date, a system value
+version7	^socrates$	write(&host): the machine's own name, a system value
+check	L104	image(&time), the milliseconds of processor time since the program began, a bare number no regex can take alone (iconx 0, SCRIP 87 with its own translation counted): a simple variance, masked by its line (Lon 2026-11-17 16:2x CST: "A simple variance should be MASKED.")
+version7	^CCompiler .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^Physical memory: .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^Revision .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^Arch .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^CPU cores .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^Binaries at .*$	the machine's own line of &features under unicon (CCompiler, memory, revision, arch, cores, install path); a machine value, masked on both sides by its line, not its number (the 2026-12-05 cure of icon-scrip-features-prints-the-five-machine-lines-of-unicons-features)
+version7	^Unicon Version .*$	write(&version) under unicon 13.3 (the recut oracle of version7, 2026-12-05): the implementation's own name and date, a system value

@@ -1,0 +1,13 @@
+Termination dump:
+predicate user:already_asked/1 dynamic 0
+predicate user:ask_user/3 static 1
+predicate user:display_rule_chain/2 static 2
+predicate user:explore/3 static 5
+predicate user:is_true/2 static 1
+predicate user:process_answer/4 static 3
+predicate user:prolog_sets_drive/0 static 1
+op(200,xfy,and)
+op(300,xfy,or)
+op(700,xfx,then)
+op(800,fx,if)
+op(800,xfx,<=)

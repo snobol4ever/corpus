@@ -1,0 +1,6 @@
+ERROR: test_gate_pl_a_closure_called_inside_a_module_costs_instructions_linear_in_the_list_not_quadratic__m1.pl:4:19: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: test_gate_pl_a_closure_called_inside_a_module_costs_instructions_linear_in_the_list_not_quadratic__m1.pl:2: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: cm:main/1
+ERROR:   However, there are definitions for:
+ERROR:         cm:main/0
+

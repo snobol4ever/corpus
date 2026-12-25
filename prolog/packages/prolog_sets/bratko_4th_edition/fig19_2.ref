@@ -1,0 +1,13 @@
+Termination dump:
+predicate user:assign_processors/2 static 2
+predicate user:initialize_bound/0 static 1
+predicate user:no_conflict/2 static 1
+predicate user:prec/2 static 8
+predicate user:prec_constr/2 static 2
+predicate user:precedence_constr/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:resource/2 dynamic 1
+predicate user:resource_constr/2 static 2
+predicate user:schedule/2 static 1
+predicate user:tasks/1 static 1
+predicate user:update_bound/2 static 1

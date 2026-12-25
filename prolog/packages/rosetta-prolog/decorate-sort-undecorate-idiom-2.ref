@@ -1,0 +1,11 @@
+Warning: decorate-sort-undecorate-idiom-2.pl:1:
+Warning:    Singleton variables: [Sorted]
+ERROR: decorate-sort-undecorate-idiom-2.pl:1:
+ERROR:    catch/3: Unknown procedure: schwartzian_transform/3
+Warning: decorate-sort-undecorate-idiom-2.pl:1:
+Warning:    Goal (directive) failed: user:schwartzian_transform(atom_length,['Rosetta','Code',is,a,programming,chrestomathy,site],_4214)
+Warning: decorate-sort-undecorate-idiom-2.pl:2:
+Warning:    Singleton variables: [Sorted]
+ERROR: decorate-sort-undecorate-idiom-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+

@@ -1,0 +1,17 @@
+ERROR: hunt-the-wumpus.pl:49:
+ERROR:    source_sink `console' does not exist
+Warning: hunt-the-wumpus.pl:49:
+Warning:    Goal (directive) failed: wumpus:use_module(console)
+ERROR: hunt-the-wumpus.pl:50:
+ERROR:    source_sink `library(advanced/arith)' does not exist
+Warning: hunt-the-wumpus.pl:50:
+Warning:    Goal (directive) failed: wumpus:use_module(library(advanced/arith))
+ERROR: hunt-the-wumpus.pl:51:
+ERROR:    source_sink `library(basic/lists)' does not exist
+Warning: hunt-the-wumpus.pl:51:
+Warning:    Goal (directive) failed: wumpus:use_module(library(basic/lists))
+ERROR: hunt-the-wumpus.pl:52:
+ERROR:    source_sink `library(basic/random)' does not exist
+Warning: hunt-the-wumpus.pl:52:
+Warning:    Goal (directive) failed: wumpus:use_module(library(basic/random))
+

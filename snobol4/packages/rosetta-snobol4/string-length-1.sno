@@ -1,0 +1,2 @@
+	OUTPUT = "Byte length: " SIZE(TRIM(INPUT))
+END

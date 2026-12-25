@@ -1,0 +1,10 @@
+#  drawlab_driver.icn -- the grading vehicle for gprocs/drawlab.icn: drawlab() of the regular-star record and its table, the window closed by drawlab_driver.events.
+link drawlab
+link rstars
+link rstartbl
+global size
+procedure main()
+   size := 200;
+   drawlab(rstar, rstartbl, "regular stars");
+   write("drawn");
+end

@@ -1,0 +1,4 @@
+	nums = "0123456789"
+	INPUT SPAN(nums) . a BREAK(nums) SPAN(nums) . b
+	OUTPUT = a + b
+END

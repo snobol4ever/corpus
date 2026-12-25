@@ -1,0 +1,510 @@
+#--------------------------------------------------------- 1 accumulator-factory
+          a     b  
+genAcc:     7     9
+genAcc:     9    12
+genAcc:  13.5  13.3
+#--------------------------------------------------------- 2 animation-1-three-ticks
+screen 1024x768 md5 8b6d31bfa1962bcb5257ad7e91d69a34
+#--------------------------------------------------------- 3 arithmetic-complex
+c1: (1.5,3i)
+c2: (1.5,1.5i)
+
+Run-time error 102
+File arithmetic-complex.icn; Line 6
+numeric expected
+offending value: math__Complex_1
+Traceback:
+   main()
+   {math__Complex_1 + math__Complex_2} from line 6 in arithmetic-complex.icn
+#--------------------------------------------------------- 4 arrays-2
+1
+hello
+2
+3
+5
+#--------------------------------------------------------- 5 barnsley-fern-seeded
+screen 1024x768 md5 8b3b030cb50b27a001bb233ba40965a0
+#--------------------------------------------------------- 6 currency
+
+Run-time error 102
+File currency.icn; Line 7
+numeric expected
+offending value: math__FxPt_1
+Traceback:
+   main()
+   {math__FxPt_1 * 4000000000000000} from line 7 in currency.icn
+#--------------------------------------------------------- 7 hello-world-graphical
+screen 1024x768 md5 717f286fdda4d8f0f7f1d32d68dd8ebd
+#--------------------------------------------------------- 8 image-noise-seeded
+screen 1024x768 md5 aa1e1aaf8780df76c9a6e3c0757e80a3
+#--------------------------------------------------------- 9 queue-definition
+Popped value: 1
+Popped value: 2
+Popped value: 3
+Popped value: 4
+Popped value: 5
+empty queue
+empty queue
+#--------------------------------------------------------- 10 simple-windowed-application
+screen 1024x768 md5 e6c785302510d06589dae3d84d2462c5
+#--------------------------------------------------------- 11 singly-linked-list-element-definition-1
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 12 singly-linked-list-element-definition-2
+
+Run-time error 106
+File singly-linked-list-element-definition-2.icn; Line 2
+procedure or integer expected
+offending value: &null
+Traceback:
+   main()
+   &null(2) from line 2 in singly-linked-list-element-definition-2.icn
+#--------------------------------------------------------- 13 singly-linked-list-element-insertion
+
+Run-time error 117 in startup code
+missing main procedure
+#--------------------------------------------------------- 14 undefined-values
+L1
+L2
+P1
+S1
+main
+undeftest
+write
+localnames
+paramnames
+staticnames
+globalnames
+#--------------------------------------------------------- 15 unix-ls
+.
+..
+#--------------------------------------------------------- 16 vector
+
+Run-time error 102
+File vector.icn; Line 4
+numeric expected
+offending value: vector_1
+Traceback:
+   main()
+   {vector_1 + vector_2} from line 4 in vector.icn
+#--------------------------------------------------------- 17 walsh-matrix
+  1  1
+  1 -1
+#--------------------------------------------------------- 18 web-scraping
+Unable to open http://tycho.usno.navy.mil/cgi-bin/timer.pl
+#--------------------------------------------------------- 19 window-creation
+screen 1024x768 md5 fe28a15d383626bfe208ffc6d012412f
+#--------------------------------------------------------- 20 sockets
+Unable to connect to :0:0
+#--------------------------------------------------------- 21 topological-sort
+
+	(std synopsys ieee)
+	(std_cell_lib gtech ramlib dware)
+	(dw01 dw02 dw05 dw06 dw07)
+	(dw03 des_system_lib dw04)
+#--------------------------------------------------------------------- 22 arrays
+arrays.icn:1: # "L" invalid declaration
+#------------------------------------------------------------------- 23 arrays-1
+arrays-1.icn:1: # "l" invalid declaration
+#------------------------------------------------------------------- 24 arrays-3
+arrays-3.icn:1: # "L" invalid declaration
+#------------------------------------------------------------ 25 circular-primes
+First 19 circular primes are:
+ 2 3 5 7 11 13 17 37 79 113 197 199 337 1193 3779 11939 19937 193939 199933 
+Next 3 are: R(19) R(23) R(317)
+R(5003) is not prime
+#---------------------------------------------------------- 26 deceptive-numbers
+ 91 259 451 481 703 1729 2821 2981 3367 4141
+#------------------------------------------------------------ 27 documentation-1
+error: empty file
+#------------------------------------------------------------ 28 documentation-2
+documentation-2.icn:7: # "" missing semicolon
+#------------------------------------------------------------ 29 documentation-3
+documentation-3.icn:8: # "" missing semicolon
+#--------------------------------------------------------------- 30 emirp-primes
+ 13 17 31 37 71 73 79 97 107 113 149 157 167 179 199 311 337 347 359 389
+Emirps between 7700 and 8000: 7717 7757 7817 7841 7867 7879 7901 7927 7949 7951 7963
+10000th emirp: 948349
+#--------------------------------------------- 31 equal-prime-and-composite-sums
+(3,2): 10
+(33,51): 1988
+(80,147): 14697
+(175,361): 83292
+(660,1582): 1503397
+(2143,5699): 18859052
+#----------------------------------------------------------- 32 factorial-primes
+ (1!+1,2)
+ (2!+1,3)
+ (3!-1,5)
+ (3!+1,7)
+ (4!-1,23)
+ (6!-1,719)
+ (7!-1,5039)
+ (11!+1,39916801)
+ (12!-1,479001599)
+ (14!-1,87178291199)
+#------------------------------------------------------------- 33 fermat-numbers
+First 10 Fermat numbers:
+  0 3 is prime
+  1 5 is prime
+  2 17 is prime
+  3 257 is prime
+  4 65537 is prime
+  5 4294967297 factors: [641 x 6700417]
+  6 18446744073709551617 factors: [274177 x 67280421310721]
+  7 340282366920938463463374607431768211457
+  8 115792089237316195423570985008687907853269984665640564039457584007913129639937
+  9 13407807929942597099574024998205846127479365820592393377723561443721764030073546976801874298166903427690031858186486050853753882811946569946433649006084097
+#--------------------------------------------------------------- 34 pell-numbers
+Pell numbers:
+ 0 1 2 5 12 29 70 169 408 985 
+
+Pell-Lucas numbers:
+ 2 2 6 14 34 82 198 478 1154 2786 
+
+Rational approximations to sqrt(2):
+ (1/1) = 1.0
+ (3/2) = 1.5
+ (7/5) = 1.4
+ (17/12) = 1.416666666666667
+ (41/29) = 1.413793103448276
+ (99/70) = 1.414285714285714
+ (239/169) = 1.414201183431953
+ (577/408) = 1.41421568627451
+ (1393/985) = 1.414213197969543
+ (3363/2378) = 1.41421362489487
+
+(Pell Prime Index,Pell Prime):
+ (2,2)
+ (3,5)
+ (5,29)
+ (11,5741)
+ (13,33461)
+ (29,44560482149)
+ (41,1746860020068409)
+ (53,68480406462161287469)
+ (59,13558774610046711780701)
+ (89,4125636888562548868221559797461449)
+
+NSW numbers:
+ 1 7 41 239 1393 8119 47321 275807 1607521 9369319 
+
+Triangles:
+ (3,4,5)
+ (20,21,29)
+ (119,120,169)
+ (696,697,985)
+ (4059,4060,5741)
+ (23660,23661,33461)
+ (137903,137904,195025)
+ (803760,803761,1136689)
+ (4684659,4684660,6625109)
+ (27304196,27304197,38613965)
+#-------------------------------------------------------- 35 ultra-useful-primes
+ a(1) = 1
+ a(2) = 3
+ a(3) = 5
+ a(4) = 15
+ a(5) = 5
+ a(6) = 59
+ a(7) = 159
+ a(8) = 189
+ a(9) = 569
+ a(10) = 105
+#------------------------------------------------------------ 36 wagstaff-primes
+The first 24 Wagstaff primes:
+ (2^3+1)/3 = 3
+ (2^5+1)/3 = 11
+ (2^7+1)/3 = 43
+ (2^11+1)/3 = 683
+ (2^13+1)/3 = 2731
+ (2^17+1)/3 = 43691
+ (2^19+1)/3 = 174763
+ (2^23+1)/3 = 2796203
+ (2^31+1)/3 = 715827883
+ (2^43+1)/3 = 2932031007403
+ (2^61+1)/3
+ (2^79+1)/3
+ (2^101+1)/3
+ (2^127+1)/3
+ (2^167+1)/3
+ (2^191+1)/3
+ (2^199+1)/3
+ (2^313+1)/3
+ (2^347+1)/3
+ (2^701+1)/3
+ (2^1709+1)/3
+ (2^2617+1)/3
+ (2^3539+1)/3
+ (2^5807+1)/3
+#----------------------------------------------- 37 walk-a-directory-recursively
+File walk-a-directory-recursively.icn; Line 32 # "main": inconsistent redeclaration
+File walk-a-directory-recursively.icn; Line 44 # "getdirs": inconsistent redeclaration
+#-------------------------------------------------------- 38 average-loop-length
+ n	avg	exp.	diff
+-----------------------------
+ 1   1.0000   1.0000  0.000%
+ 2   1.4994   1.0000 49.940%
+ 3   1.8899   1.0000 88.989%
+ 4   2.2200   1.0000 122.002%
+ 5   2.5118   1.0000 151.179%
+ 6   2.7741   1.0000 177.412%
+ 7   3.0181   1.0000 201.814%
+ 8   3.2429   1.0000 224.291%
+ 9   3.4589   1.0000 245.889%
+10   3.6598   1.0000 265.976%
+11   3.8496   1.0000 284.958%
+12   4.0377   1.0000 303.772%
+13   4.2125   1.0000 321.247%
+14   4.3828   1.0000 338.284%
+15   4.5450   1.0000 354.498%
+16   4.7063   1.0000 370.635%
+17   4.8563   1.0000 385.630%
+18   5.0088   1.0000 400.878%
+19   5.1529   1.0000 415.286%
+20   5.2932   1.0000 429.322%
+#------------------------------ 39 add-a-variable-to-a-class-instance-at-runtime
+c1:
+foo_1 := foo()
+   foo_1.a := 1
+   foo_1.b := 2
+new c1:
+R_tempconstructor_1 := tempconstructor()
+   R_tempconstructor_1.__s := R_tempconstructor_1
+   R_tempconstructor_1.__m := R_foo__methods_1 := foo__methods()
+   R_tempconstructor_1.a := 1
+   R_tempconstructor_1.b := 2
+   R_tempconstructor_1.c := 8
+   R_tempconstructor_1.d := 9
+newest c1:
+R_tempconstructor_1 := tempconstructor()
+   R_tempconstructor_1.__s := R_tempconstructor_1
+   R_tempconstructor_1.__m := R_foo__methods_1 := foo__methods()
+   R_tempconstructor_1.a := 1
+   R_tempconstructor_1.b := 2
+   R_tempconstructor_1.c := 8
+   R_tempconstructor_1.d := 9
+   R_tempconstructor_1.e := 7
+#----------------------------------------------------------- 40 ascending-primes
+ 2 3 5 7 13 17 19 23 29 37 47 59 67 79 89 127 137 139 149 157 167 179 239 257 269 347 349 359 367 379 389 457 467 479 569 1237 1249 1259 1279 1289 1367 1459 1489 1567 1579 1789 2347 2357 2389 2459 2467 2579 2689 2789 3457 3467 3469 4567 4679 4789 5689 12347 12379 12457 12479 12569 12589 12689 13457 13469 13567 13679 13789 15679 23459 23567 23689 23789 25679 34589 34679 123457 123479 124567 124679 125789 134789 145679 234589 235679 235789 245789 345679 345689 1234789 1235789 1245689 1456789 12356789 23456789
+#------------------------------------------------- 41 calculating-the-value-of-e
+computed e 2.718281828459046
+keyword &e 2.718281828459045
+#----------------------------------------------------------------- 42 deepcopy-2
+
+Run-time error 106
+File deepcopy-2.icn; Line 8
+procedure or integer expected
+offending value: &null
+Traceback:
+   main()
+   &null((variable = list_1 = [9,8,7,...,set_1(1),table_1(2),Class1_1])) from line 8 in deepcopy-2.icn
+#---------------------------------------------------------- 43 descending-primes
+ 2 3 5 7 31 41 43 53 61 71 73 83 97 421 431 521 541 631 641 643 653 743 751 761 821 853 863 941 953 971 983 5431 6421 6521 7321 7541 7621 7643 8431 8521 8543 8641 8731 8741 8753 8761 9421 9431 9521 9631 9643 9721 9743 9851 9871 75431 76421 76541 76543 86531 87421 87541 87631 87641 87643 94321 96431 97651 98321 98543 98621 98641 98731 764321 865321 876431 975421 986543 987541 987631 8764321 8765321 9754321 9875321 97654321 98764321 98765431
+#-------------------------------------------------------- 44 dijkstras-algorithm
+Enter edges as 'n1,n2,weight' (blank line terminates)
+
+Run-time error 103
+File dijkstras-algorithm.icn; Line 22
+string expected
+offending value: &null
+Traceback:
+   main(list_1 = [])
+   getGraph() from line 2 in dijkstras-algorithm.icn
+   {&null ? ..} from line 22 in dijkstras-algorithm.icn
+#----------------------------------------------------------- 45 find-uri-in-text
+stop:
+http://en.wikipedia.org/wiki/Erich_K
+http://mediawiki.org/).
+http://mediawiki.org/)
+http://mediawiki.org/
+parser:
+http://en.wikipedia.org/wiki/-)
+http://en.wikipedia.org/wiki/-
+ftp://domain.name/path(balanced_brackets)/foo.html
+ftp://domain.name/path(balanced_brackets)/ending.in.dot.
+ftp://domain.name/path(balanced_brackets)/ending.in.dot
+ftp://domain.name/path(unbalanced_brackets/ending.in.dot.
+ftp://domain.name/path(unbalanced_brackets/ending.in.dot
+ftp://domain.name/path/embedded?punct/uation.
+ftp://domain.name/path/embedded?punct/uation
+ftp://domain.name/dangling_close_paren)
+ftp://domain.name/dangling_close_paren
+here:
+foo://domain.hld/))))
+foo://domain.hld/
+#---------------------------------------------------------------- 46 forest-fire
+Unable to open Window
+#----------------------------------------------------------- 47 general-fizzbuzz
+
+Run-time error 101
+File general-fizzbuzz.icn; Line 10
+integer expected or out of range
+offending value: &null
+Traceback:
+   main(list_1 = [])
+   {1 to &null by 1} from line 10 in general-fizzbuzz.icn
+#---------------------------------------------------------- 48 history-variables
+x current value is: 7
+Number of saved values is: 3
+3 most recent x values from newest to oldest:  7 hat cat
+x value was: 7
+x value was: hat
+x value was: cat
+Number of saved values is now: 0
+#------------------------------------------------- 49 holidays-related-to-easter
+Christian holidays, related to Easter, for each centennial from 400 to 2100 CE:
+400 Easter: Sun 2 Apr Ascension: Thu 11 May Pentecost: Sun 21 May Trinity: Sun 28 May Corpus: Thu 1 Jun 
+500 Easter: Sun 4 Apr Ascension: Thu 13 May Pentecost: Sun 23 May Trinity: Sun 30 May Corpus: Thu 3 Jun 
+600 Easter: Sun 13 Apr Ascension: Thu 22 May Pentecost: Sun 1 Jun Trinity: Sun 8 Jun Corpus: Thu 12 Jun 
+700 Easter: Sun 15 Apr Ascension: Thu 24 May Pentecost: Sun 3 Jun Trinity: Sun 10 Jun Corpus: Thu 14 Jun 
+800 Easter: Sun 23 Apr Ascension: Thu 1 Jun Pentecost: Sun 11 Jun Trinity: Sun 18 Jun Corpus: Thu 22 Jun 
+900 Easter: Sun 28 Mar Ascension: Thu 6 May Pentecost: Sun 16 May Trinity: Sun 23 May Corpus: Thu 27 May 
+1000 Easter: Sun 30 Mar Ascension: Thu 8 May Pentecost: Sun 18 May Trinity: Sun 25 May Corpus: Thu 29 May 
+1100 Easter: Sun 8 Apr Ascension: Thu 17 May Pentecost: Sun 27 May Trinity: Sun 3 Jun Corpus: Thu 7 Jun 
+1200 Easter: Sun 9 Apr Ascension: Thu 18 May Pentecost: Sun 28 May Trinity: Sun 4 Jun Corpus: Thu 8 Jun 
+1300 Easter: Sun 18 Apr Ascension: Thu 27 May Pentecost: Sun 6 Jun Trinity: Sun 13 Jun Corpus: Thu 17 Jun 
+1400 Easter: Sun 20 Apr Ascension: Thu 29 May Pentecost: Sun 8 Jun Trinity: Sun 15 Jun Corpus: Thu 19 Jun 
+1500 Easter: Sun 1 Apr Ascension: Thu 10 May Pentecost: Sun 20 May Trinity: Sun 27 May Corpus: Thu 31 May 
+1600 Easter: Sun 2 Apr Ascension: Thu 11 May Pentecost: Sun 21 May Trinity: Sun 28 May Corpus: Thu 1 Jun 
+1700 Easter: Sun 11 Apr Ascension: Thu 20 May Pentecost: Sun 30 May Trinity: Sun 6 Jun Corpus: Thu 10 Jun 
+1800 Easter: Sun 13 Apr Ascension: Thu 22 May Pentecost: Sun 1 Jun Trinity: Sun 8 Jun Corpus: Thu 12 Jun 
+1900 Easter: Sun 15 Apr Ascension: Thu 24 May Pentecost: Sun 3 Jun Trinity: Sun 10 Jun Corpus: Thu 14 Jun 
+2000 Easter: Sun 23 Apr Ascension: Thu 1 Jun Pentecost: Sun 11 Jun Trinity: Sun 18 Jun Corpus: Thu 22 Jun 
+2100 Easter: Sun 28 Mar Ascension: Thu 6 May Pentecost: Sun 16 May Trinity: Sun 23 May Corpus: Thu 27 May 
+
+Christian holidays, related to Easter, for years from 2010 to 2020 CE:
+2010 Easter: Sun 4 Apr Ascension: Thu 13 May Pentecost: Sun 23 May Trinity: Sun 30 May Corpus: Thu 3 Jun 
+2011 Easter: Sun 24 Apr Ascension: Thu 2 Jun Pentecost: Sun 12 Jun Trinity: Sun 19 Jun Corpus: Thu 23 Jun 
+2012 Easter: Sun 8 Apr Ascension: Thu 17 May Pentecost: Sun 27 May Trinity: Sun 3 Jun Corpus: Thu 7 Jun 
+2013 Easter: Sun 31 Mar Ascension: Thu 9 May Pentecost: Sun 19 May Trinity: Sun 26 May Corpus: Thu 30 May 
+2014 Easter: Sun 20 Apr Ascension: Thu 29 May Pentecost: Sun 8 Jun Trinity: Sun 15 Jun Corpus: Thu 19 Jun 
+2015 Easter: Sun 5 Apr Ascension: Thu 14 May Pentecost: Sun 24 May Trinity: Sun 31 May Corpus: Thu 4 Jun 
+2016 Easter: Sun 27 Mar Ascension: Thu 5 May Pentecost: Sun 15 May Trinity: Sun 22 May Corpus: Thu 26 May 
+2017 Easter: Sun 16 Apr Ascension: Thu 25 May Pentecost: Sun 4 Jun Trinity: Sun 11 Jun Corpus: Thu 15 Jun 
+2018 Easter: Sun 1 Apr Ascension: Thu 10 May Pentecost: Sun 20 May Trinity: Sun 27 May Corpus: Thu 31 May 
+2019 Easter: Sun 21 Apr Ascension: Thu 30 May Pentecost: Sun 9 Jun Trinity: Sun 16 Jun Corpus: Thu 20 Jun 
+2020 Easter: Sun 12 Apr Ascension: Thu 21 May Pentecost: Sun 31 May Trinity: Sun 7 Jun Corpus: Thu 11 Jun 
+#--------------------------------------------------------------------- 50 json-1
+null
+&null
+#------------------------------------- 51 largest-number-divisible-by-its-digits
+9867312
+#---------------------------------------------------------------- 52 map-range-1
+Value 0 in [0, 10] maps to -1.0 in [-1, 0]
+Value 1 in [0, 10] maps to -0.9 in [-1, 0]
+Value 2 in [0, 10] maps to -0.8 in [-1, 0]
+Value 3 in [0, 10] maps to -0.7 in [-1, 0]
+Value 4 in [0, 10] maps to -0.6 in [-1, 0]
+Value 5 in [0, 10] maps to -0.5 in [-1, 0]
+Value 6 in [0, 10] maps to -0.4 in [-1, 0]
+Value 7 in [0, 10] maps to -0.3 in [-1, 0]
+Value 8 in [0, 10] maps to -0.2 in [-1, 0]
+Value 9 in [0, 10] maps to -0.09999999999999998 in [-1, 0]
+Value 10 in [0, 10] maps to 0.0 in [-1, 0]
+#--------------------------------------------- 53 matrix-exponentiation-operator
+M^0:
+
+Run-time error 102
+File matrix-exponentiation-operator.icn; Line 7
+numeric expected
+offending value: Matrix_1
+Traceback:
+   main()
+   {Matrix_1 ^ 0} from line 7 in matrix-exponentiation-operator.icn
+#------------------------------------------------------------ 54 maze-generation
+screen 1024x768 md5 596b9e147e827c2ec9ab14afd9727d8a
+#--------------------------------------------------------- 55 md5-implementation
+Message(length=43) = "The quick brown fox jumps over the lazy dog"
+Digest = 9E107D9D372BB6826BD81D3542A419D6 matches reference hash
+
+Message(length=44) = "The quick brown fox jumps over the lazy dog."
+Digest = E4D909C290D0FB1CA068FFADDF22CBD0 matches reference hash
+
+Message(length=0) = ""
+Digest = D41D8CD98F00B204E9800998ECF8427E matches reference hash
+
+Message(length=1) = "a"
+Digest = CC175B9C0F1B6A831C399E269772661 matches reference hash
+
+Message(length=3) = "abc"
+Digest = 900150983CD24FB0D6963F7D28E17F72 matches reference hash
+
+Message(length=14) = "message digest"
+Digest = F96B697D7CB7938D525A2F31AAF161D0 matches reference hash
+
+Message(length=26) = "abcdefghijklmnopqrstuvwxyz"
+Digest = C3FCD3D76192E4007DFB496CCA67E13B matches reference hash
+
+Message(length=62) = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+Digest = D174AB98D277D9F5A5611C2C9F419D9F matches reference hash
+
+Message(length=80) = "12345678901234567890123456789012345678901234567890123456789012345678901234567890"
+Digest = 57EDF4A22BE3C955AC49DA2E2107B67A matches reference hash
+#------------------------------------------------------------------- 56 nth-root
+3-th root of 125 = 5.0
+3-th root of 27 = 3.0
+10-th root of 1024 = 2.0
+4-th root of 39.0625 = 2.5
+
+Run-time error 204
+File nth-root.icn; Line 18
+real overflow, underflow, or division by zero
+Traceback:
+   main()
+   showroot(3.402584077894253e+38,10) from line 6 in nth-root.icn
+   root(3.402584077894253e+38,10,1e-14) from line 10 in nth-root.icn
+   {3.402584077894253e+37 ^ 10} from line 18 in nth-root.icn
+#--------------------------------------- 57 pathological-floating-point-problems
+Sequence convergence
+
+100 digits of intermediate precision
+i:   3  18.5000000000000000
+i:   4   9.3783783783783792
+i:   5   7.8011527377521616
+i:   6   7.1544144809752488
+i:   7   6.8067847369236328
+i:   8   6.5926327687044376
+i:  20   6.0435521101892688
+i:  30   6.0067860930312056
+i:  50   6.0001758466271864
+i: 100  99.9999999999998464
+i: 200 100.0000000000000000
+
+300 digits of intermediate precision
+i:   3  18.5000000000000000
+i:   4   9.3783783783783792
+i:   5   7.8011527377521600
+i:   6   7.1544144809752488
+i:   7   6.8067847369236320
+i:   8   6.5926327687044376
+i:  20   6.0435521101892688
+i:  30   6.0067860930312056
+i:  50   6.0001758466271864
+i: 100   6.0000000193194776
+i: 200   6.0000000000000000
+
+Chaotic Banking Society of Euler
+Starting balance:       $1.718281828459045...
+Balance after 25 years: $0.0399
+#------------------------------------------------------------ 58 perfect-shuffle
+For deck of size 8 it takes 3 perfect shuffles.
+For deck of size 24 it takes 11 perfect shuffles.
+For deck of size 52 it takes 8 perfect shuffles.
+For deck of size 100 it takes 30 perfect shuffles.
+For deck of size 1020 it takes 1018 perfect shuffles.
+For deck of size 1024 it takes 10 perfect shuffles.
+For deck of size 10000 it takes 300 perfect shuffles.
+#----------------------------------------------------------- 59 polymorphic-copy
+This is S's a
+#---------------------------------------------------- 62 synchronous-concurrency
+count is 0
+#--------------------------------------------- 63 take-notes-on-the-command-line
+no notes file yet
+#-------------------------------------------------------- 64 tokenize-a-string-2
+Hello.How.Are.You.Today.
+#---------------------------------------- 65 topological-sort-extracted-top-item
+the inverse topological ordering is:
+#------------------------------------------------------------------ 66 wireworld
+Unable to open Window

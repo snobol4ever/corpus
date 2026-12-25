@@ -1,0 +1,13 @@
+procedure flag_read procedure flag_read 1
+procedure opt_read procedure opt_read 1
+procedure opt_write procedure opt_write 2
+procedure rev procedure rev 1
+procedure min procedure min 2
+procedure max procedure max 2
+procedure list2string procedure list2string 1
+procedure util_read_icon procedure util_read_icon 2
+procedure read_gif_icon procedure read_gif_icon 2
+procedure read_imagefile_icon procedure read_imagefile_icon 2
+procedure read_xpm_icon procedure read_xpm_icon 2
+procedure read_string_icon procedure read_string_icon 2
+procedure util_check_attribs procedure util_check_attribs 2

@@ -1,0 +1,9 @@
+Termination dump:
+predicate charsio:ccode/1 static 2
+predicate charsio:char_type/2 static 1
+predicate charsio:ctype/1 static 29
+predicate charsio:fabricate_var_name/3 static 1
+predicate charsio:get_line_to_chars/3 static 1
+predicate charsio:get_n_chars/3 static 1
+predicate charsio:get_single_char/1 static 1
+predicate user:trealla_more_drive/0 static 1

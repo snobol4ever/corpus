@@ -1,0 +1,2 @@
+kwds	PART:^\s*&regions:\s*(\d+)\s*$	the keyword &regions is the memory region size of this machine and run (unicon 13.3: 299207802 and 293678448 on two runs of one program), a machine value (skill suites-and-grading section 4, THE MACHINE'S OWN VALUE IS MASKED)
+kwds	PART:^\s*&progname:\s*(.*?)\s*$	the keyword &progname is the path the run was started by (./kwds on the oracle), a value of the run, masked in both streams

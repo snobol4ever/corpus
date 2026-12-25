@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_bin_packing2.pl:72:40: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing2.pl:93:40: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing2.pl:116:40: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing2.pl:140:38: Syntax error: Operator expected
+ERROR: hakank_sicstus_bin_packing2.pl:197: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

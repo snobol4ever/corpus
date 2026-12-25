@@ -1,0 +1,17 @@
+* @title case folding resolves lowercase indirect and apply names
+* @attribution Snoflake [PLB28][PLB30]
+* @expect >>>
+* APRIL
+* MAY
+* dup ran
+* <<<
+          month = 'APRIL'
+          name = 'month'
+          OUTPUT = $name
+          $name = 'MAY'
+          OUTPUT = month
+          DEFINE('dup()')               :(end_dup)
+dup       OUTPUT = 'dup ran'            :(RETURN)
+end_dup
+          APPLY('dup', null)
+END

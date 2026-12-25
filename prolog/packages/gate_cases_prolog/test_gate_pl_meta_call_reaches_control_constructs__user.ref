@@ -1,0 +1,6 @@
+ERROR: test_gate_pl_meta_call_reaches_control_constructs__user.pl:1:
+ERROR:    No permission to modify static procedure `(',')/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:400
+ERROR: test_gate_pl_meta_call_reaches_control_constructs__user.pl:2: Initialization goal raised exception:
+ERROR: '<meta-call>'/1: Unknown procedure: p/0
+

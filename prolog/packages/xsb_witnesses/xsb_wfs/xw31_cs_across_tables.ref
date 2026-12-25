@@ -1,0 +1,6 @@
+ans(m_1_1,m_1_1(a),[m_1_2(a)])
+ans(p_cs,p_cs(A),[p_wfs(A)])
+done(a_wfs)
+done(cf_1)
+done(m_1_1)
+done(p_cs)

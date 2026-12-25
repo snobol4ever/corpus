@@ -1,0 +1,3 @@
+ERROR: sundry_task_recv_blocking.pl:29: Initialization goal raised exception:
+ERROR: timeout_fires/0: Unknown procedure: recv/2
+

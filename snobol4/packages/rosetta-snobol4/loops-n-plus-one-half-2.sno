@@ -1,0 +1,6 @@
+        OUTPUT('out',1,'-[-r1]')
+loop    i = LT(i,10) i + 1 :F(END)
+        out = i
+        EQ(i,10) :S(END)
+        out = ',' :(loop)
+END

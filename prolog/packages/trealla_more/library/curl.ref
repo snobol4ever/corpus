@@ -1,0 +1,11 @@
+ERROR: /tmp/s4e/developer_07/mine_o1uhwr3_/f/curl.pl:8:
+ERROR:    catch/3: Unknown procedure: curl:use_foreign_module/2
+Warning: /tmp/s4e/developer_07/mine_o1uhwr3_/f/curl.pl:8:
+Warning:    Goal (directive) failed: curl:use_foreign_module('libcurl.so',[curl_easy_init([],ptr),curl_easy_setopt([ptr,uint,ptr],sint),curl_easy_perform([ptr],sint),curl_easy_cleanup([ptr],void)])
+ERROR: Exported procedure curl:curl_easy_cleanup/1 is not defined
+ERROR: Exported procedure curl:curl_easy_setopt/4 is not defined
+ERROR: Exported procedure curl:curl_easy_perform/2 is not defined
+ERROR: Exported procedure curl:curl_easy_init/1 is not defined
+Termination dump:
+predicate curl:curlopt/3 static 313
+predicate user:trealla_more_drive/0 static 1

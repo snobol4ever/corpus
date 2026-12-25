@@ -1,0 +1,6 @@
+ERROR: issues_test0911.pl:5:14: Syntax error: end_of_file_in_quasi_quotation
+ERROR: issues_test0911.pl:1: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

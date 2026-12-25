@@ -1,0 +1,6 @@
+Termination dump:
+predicate user:df/4 static 3
+predicate user:idastar/2 static 1
+predicate user:idastar0/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:update_next_bound/1 static 1

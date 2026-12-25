@@ -1,0 +1,26 @@
+-INCLUDE 'basename.sno'
+
+	OUTPUT = basename('a', '/')
+	OUTPUT = basename('a/b', '/')
+	OUTPUT = basename('a/b/c', '/')
+	OUTPUT = basename('a/b/c/', '/')
+
+	OUTPUT = basename('a/b', '/\')
+	OUTPUT = basename('a/b/c', '/\')
+	OUTPUT = basename('a/b/c/', '/\')
+
+	OUTPUT = basename('a\b', '\')
+	OUTPUT = basename('a\b\c', '\')
+	OUTPUT = basename('a\b\c\', '\')
+
+	OUTPUT = basename('a\b', '/\')
+	OUTPUT = basename('a\b\c', '/\')
+	OUTPUT = basename('a\b\c\', '/\')
+
+	OUTPUT = basename('a\b', '/\')
+	OUTPUT = basename('a/b\c', '/\')
+	OUTPUT = basename('a\b/c\', '/\')
+
+
+
+END

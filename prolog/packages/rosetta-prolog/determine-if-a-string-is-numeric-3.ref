@@ -1,0 +1,14 @@
+ERROR: determine-if-a-string-is-numeric-3.pl:1:
+ERROR:    catch/3: Unknown procedure: test_strings/1
+Warning: determine-if-a-string-is-numeric-3.pl:1:
+Warning:    Goal (directive) failed: user:test_strings(["123","0.123","-123.1","NotNum","1."])
+ERROR: determine-if-a-string-is-numeric-3.pl:2:9: Syntax error: Operator expected
+ERROR: determine-if-a-string-is-numeric-3.pl:3:11: Syntax error: Operator expected
+ERROR: determine-if-a-string-is-numeric-3.pl:4:12: Syntax error: Operator expected
+ERROR: determine-if-a-string-is-numeric-3.pl:5:14: Syntax error: Operator expected
+ERROR: determine-if-a-string-is-numeric-3.pl:6:
+ERROR:    Type error: `callable' expected, found `1' (an integer)
+ERROR: determine-if-a-string-is-numeric-3.pl:6:6: Syntax error: Operator expected
+ERROR: determine-if-a-string-is-numeric-3.pl:7:
+ERROR:    No permission to modify static procedure `true/0'
+

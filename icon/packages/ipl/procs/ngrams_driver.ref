@@ -1,0 +1,28 @@
+bigrams by count:
+7 n-grams, never rising in count: yes
+at       3
+ca       1
+he       2
+ma       1
+on       1
+sa       1
+th       2
+bigrams by count, distinct counts:
+aa       4
+ab       1
+trigrams by key:
+ana       3
+and       1
+ban       2
+dan       1
+nan       1
+nda       1
+digits only, n=1:
+3       3
+2       2
+1       1
+n longer than every word:
+(none)
+ngramset 7: abr aca ada bra cad dab rac
+ngramset c='lo' 2: ll lo
+empty ngramset 0

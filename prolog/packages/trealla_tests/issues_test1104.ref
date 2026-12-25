@@ -1,0 +1,10 @@
+ERROR: issues_test1104.pl:17:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: issues_test1104.pl:17:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: issues_test1104.pl:72:28: Syntax error: Operator expected
+ERROR: issues_test1104.pl:18: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

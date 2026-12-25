@@ -1,0 +1,11 @@
+*       # Get var name from user
+        OUTPUT = 'Enter variable name:'
+        invar = TRIM(INPUT)
+
+*       # Get value from user, assign
+        OUTPUT = 'Enter value:'
+        $invar = TRIM(INPUT)
+
+*       Display
+        OUTPUT = invar ' == ' $invar
+END

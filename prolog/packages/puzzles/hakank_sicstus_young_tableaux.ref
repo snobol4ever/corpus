@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_young_tableaux.pl:85:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_young_tableaux.pl:144:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_young_tableaux.pl:171:21: Syntax error: Operator expected
+ERROR: hakank_sicstus_young_tableaux.pl:194:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_young_tableaux.pl:198: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: young_tableaux/2
+

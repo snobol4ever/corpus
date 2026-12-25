@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_place_number_puzzle.pl:55:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_place_number_puzzle.pl:104: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: place_number/1
+

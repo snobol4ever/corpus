@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:prolog_sets_drive/0 static 1
+predicate user:solve/1 static 1
+predicate user:solve/3 static 4

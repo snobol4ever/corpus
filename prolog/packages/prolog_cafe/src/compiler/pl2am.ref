@@ -1,0 +1,4 @@
+ERROR: /tmp/s4e/designer_06/mine_7hqkpx8x/f/pl2am.pl:173:
+ERROR:    catch/3: Unknown procedure: (package)/1
+Warning: /tmp/s4e/designer_06/mine_7hqkpx8x/f/pl2am.pl:173:
+Warning:    Goal (directive) failed: user:(package'com.googlecode.prolog_cafe.compiler.pl2am')

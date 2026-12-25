@@ -1,0 +1,4 @@
+	OUTPUT = RPAD("hello",10,"!")
+	OUTPUT = LPAD("world",10)
+	OUTPUT = RPAD("long",2)
+END

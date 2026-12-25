@@ -1,0 +1,67 @@
+# UNGRADED.tsv -- ipl: shipped, GRADABLE, ref not cut yet. This file must reach zero rows.
+# THE PACKAGE LOCKDOWN (Lon 2026-09-06). Columns: path <TAB> CLASS <TAB> reason (never empty).
+# CLASS vocabulary is UNGRADED's own (hq_T ruling 2026-09-06) -- what is OWED, a task somebody
+# can pick up. It is NOT UNGRADABLE's vocabulary, which records what the ORACLE or the PACKAGE
+# did and owes nobody work. A class may not drift between the two files.
+# ⛔ PATHS, NEVER BARE BASENAMES: this package ships the same basename in two directories
+#    (procs/gener.icn + progs/gener.icn; progs/repeats.icn + gprocs/repeats.icn; also morse,
+#    spokes). A bare name makes the ruling land on whichever the census reached first.
+# ⛔ 2026-09-08 coo: the 66 ORACLE_FAIL rows that stood here were RULED UNGRADABLE by the ceo (17:39 CDT)
+# and moved to UNGRADABLE.tsv as ORACLE_REFUSES -- iconx itself refuses them, so nobody owes work.
+#
+# ⛔⭐ 91 ROWS ARRIVED HERE FROM UNGRADABLE.tsv ON 2026-09-09 (hq_P, ceo CEO-452), AND THE REASON IS THE MOST
+# EXPENSIVE KIND OF INSTRUMENT ERROR: they were classed ORACLE_REFUSES, and the oracle does not refuse them.
+# icont resolves `link` through the IPATH environment variable; cut without it, every progs/ program that
+# links a procs/ helper -- which is this library's NORMAL SHAPE -- fails to compile, and that failure was
+# recorded as the oracle's verdict on the program. Re-asked with IPATH set, 91 of the 92 compile. The one
+# that still refuses is progs/qei.icn, whose reason was hand-re-measured the same morning; it stays put.
+# ⛔ AND "IT STAYS PUT" LASTED ONE DAY -- qei JOINED THEM 2026-09-10, one row below, by the SAME defect wearing
+# the other face. The 91 were re-asked of the oracle with the environment fixed; qei was re-asked correctly and
+# still refused, so the row read as confirmed -- but nobody asked the oracle the OTHER question, whether the
+# file it refused was the file upstream ships. It is not: ours carries our conversion's semicolons and upstream
+# compiles rc=0. ⭐ A RE-MEASUREMENT THAT REPEATS THE ORIGINAL QUESTION CAN ONLY EVER CONFIRM; the control that
+# breaks the tie is a DIFFERENT question (diff against upstream), which is the same lesson as the `-I` control
+# two paragraphs down, one level up.
+# ⛔ THE DIRECTION IS WHAT MAKES IT SERIOUS: an over-broad ORACLE_REFUSES moves OUR reds out of the
+# denominator under the oracle's name, which is exactly the failure the POPULATION LAW exists to prevent.
+# 26 of the 91 run CLEAN under a bare driver and 5 of those already produce output -- there is ground truth
+# for them today. Every class below is measured, never inferred: compiled with IPATH in a staged copy, run
+# once with /dev/null on stdin and a 20s cap, and bucketed by what the oracle actually did.
+# ⭐ AND THE AUDIT'S FIRST ATTEMPT WAS ITSELF WRONG IN THE SAME WAY, which is why the positive control is
+# not optional: it passed `-I` to icont, which has no such option, so all 92 rows "confirmed" -- confirming
+# only the bad flag. Three known-good programs run through the same invocation caught it in one command.
+# ⭐ SOME OF THESE WILL COME BACK, AND THAT IS THE WORK RATHER THAN A DEFECT OF THIS MOVE: `bj` wants a
+# terminal ("/bin/stty: 'standard input': Inappropriate ioctl for device"), `crypt` prompts for a password,
+# `applyfnc` and `comfiles` want arguments. Those end in UNGRADABLE again under a MEASURED class -- and the
+# difference that matters is that somebody will have looked. UNGRADED is where a row waits for a ruling;
+# ORACLE_REFUSES was a ruling nobody had made.
+# ⛔ WHAT I DID **NOT** RECLASSIFY, because the probe cannot see it: the 8 NONDETERMINISTIC rows still in
+# UNGRADABLE.tsv. Seven of them give byte-identical output twice one second apart -- and that proves
+# nothing, because `daystil` is date-dependent and `htget` fetches over the network. The package header's
+# own rule (two runs ONE SECOND APART, from env.icn) catches SECOND-resolution clock dependence and is
+# blind to DAY-resolution and to the network. A probe that answers a narrower question than the reader
+# thinks it asked is the same shape as the `-I` error above, one level up, so those rows stay as they are.
+# ⛔⭐ 2026-09-10 hq_P: progs/qei.icn ARRIVED HERE FROM UNGRADABLE.tsv/ORACLE_REFUSES, hq_P's own row of the day
+# before. An oracle's refusal is evidence about THE FILE YOU HANDED IT, never about the program upstream shipped, and
+# the two are the same file only if somebody checked. Nobody had. See jcon_tests/OUTSIDE_ARIZONA_BASELINE.tsv header
+# THE CONTROL ARM for the class and the rule now standing over every ORACLE_REFUSES row in an Icon package.
+# ✅⭐ CLOSED 2026-09-11 hq_R -- THE ROW BELOW IS DELETED, AND BOTH OF ITS PREDECESSORS WERE RIGHT ABOUT
+# THE FILE THEY MEASURED. hq_P's 09-09 ORACLE_REFUSES quoted icont truthfully; its 09-10 correction
+# (NEEDS_VENDORED_SOURCE) named the real cause -- the `$else;` was our own 826-file conversion's, not the IPL's.
+# That repair then LANDED as SCRIP-side corpus `913053a48` ("delete the semicolons our conversion added that
+# icont refuses", CEO-488), and nothing re-asked this row afterwards: icont v9.5.25a now compiles our copy
+# rc=0, so the work this row records as owed had already been done by a commit that never knew the row existed.
+# ⛔ THE SHAPE WORTH KEEPING: a work-owed row is a claim with an expiry nobody sets. Its reason was measured,
+# quoted and correct on the day it was written, and it went stale not by being wrong but by being CURED
+# ELSEWHERE -- so re-reading it, however carefully, could only ever re-confirm it. Only re-ASKING the oracle
+# could retire it, and a row that reads as authoritative is exactly the kind nobody thinks to re-ask.
+# qei is now run-graded: progs/qei.dat (a 3-line deterministic session) + progs/qei.std cut from the Arizona
+# oracle under the declared isolation environment, SCRIP byte-identical 10/10 reps in BOTH modes.
+# ✅ CLOSED 2026-10-01 hq_icon: the 7 NEEDS_DRIVER rows below (emptygen eventgen gen identgen recog
+# sandgen tokgen) are DRIVERED -- procs/NAME_driver.icn links NAME, supplies the missing program()/Mp()
+# (recog_driver.icn supplies init()/goal(), the shape progs/pargen.ref's own output takes), and the .ref
+# is cut from the real Arizona oracle via util_cut_icon_ipl_refs.sh --dir procs --apply, LIVE/MINTED, all
+# 7 confirmed byte-identical against SCRIP in both modes before landing. ALL.csv already carried each
+# library's settings row (heap_kb/stack_kb/compile_args) from the original NEEDS_DRIVER census, so the
+# driver's .ref grades under its library's existing key (CEO-1269) -- util_icon_package_units.py missing
+# reads 0, no new row owed.

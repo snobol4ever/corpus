@@ -1,0 +1,11 @@
+Termination dump:
+predicate leantap:iterate/4 static 2
+predicate leantap:prove/2 static 2
+predicate leantap:prove/5 static 5
+predicate leantap:prove/7 static 5
+predicate leantap:prove_uv/2 static 2
+predicate unify:not_occurs_in/2 static 1
+predicate unify:not_occurs_in_args/3 static 1
+predicate unify:unify/2 static 1
+predicate unify:unify_args/3 static 1
+predicate user:prolog_sets_drive/0 static 1

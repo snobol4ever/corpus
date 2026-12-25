@@ -1,0 +1,2 @@
+:- export mp1/1.
+mp1(Y) :- arc(1, Y).

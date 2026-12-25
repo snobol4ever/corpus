@@ -1,0 +1,7 @@
+Warning: generic-swap.pl:3:
+Warning:    Singleton variables: [X,Y]
+Warning: generic-swap.pl:4:
+Warning:    Singleton variables: [X,Y]
+ERROR: generic-swap.pl:4:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

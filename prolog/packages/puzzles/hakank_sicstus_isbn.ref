@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_isbn.pl:55:33: Syntax error: Operator expected
+ERROR: hakank_sicstus_isbn.pl:80: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

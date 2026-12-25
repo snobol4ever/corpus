@@ -1,0 +1,3 @@
+memlog returned: integer
+non-negative: yes
+after allocation: integer positive

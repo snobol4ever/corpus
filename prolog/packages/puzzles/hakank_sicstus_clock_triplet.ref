@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_clock_triplet.pl:67:28: Syntax error: Operator expected
+ERROR: hakank_sicstus_clock_triplet.pl:84: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: clock_triplet/4
+

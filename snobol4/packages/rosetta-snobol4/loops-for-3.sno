@@ -1,0 +1,3 @@
+	a = "*****";
+a	a LEN(x = x + 1) . OUTPUT	:S(a)
+END

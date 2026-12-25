@@ -1,0 +1,328 @@
+100-prisoners-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+100-prisoners-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+15-puzzle-game: oracle timed out -- non-terminating or too slow for the grading timeout
+15-puzzle-solver-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+15-puzzle-solver-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+2048: oracle timed out -- non-terminating or too slow for the grading timeout
+21-game: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+abc-problem: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+add-a-variable-to-a-class-instance-at-runtime-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+add-a-variable-to-a-class-instance-at-runtime-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+almost-prime: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+anagrams: oracle produced EMPTY output -- refusing to mint a vacuous ref
+anagrams-deranged-anagrams: oracle produced EMPTY output -- refusing to mint a vacuous ref
+angle-difference-between-two-bearings: oracle produced EMPTY output -- refusing to mint a vacuous ref
+animation: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+append-a-record-to-the-end-of-a-text-file: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+append-numbers-at-same-position-in-strings: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+approximate-equality: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+arena-storage-pool-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+arithmetic-complex: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+arithmetic-integer: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+array-length: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+attractive-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+bernoulli-numbers: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+binary-digits-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+binary-search-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+binary-search-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+binary-strings: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+bioinformatics-base-count-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+bitmap: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+bitmap-flood-fill: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+boyer-moore-string-search-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+boyer-moore-string-search-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+bulls-and-cows: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+call-a-function-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+call-a-function-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+catalan-numbers-pascals-triangle: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+chaocipher: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+chaos-game: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+character-codes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+chinese-zodiac: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+chowla-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+closest-pair-problem: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+collections-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+collections-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+collections-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+collections-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+collections-5: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+collections-7: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+combinations-with-repetitions: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+comments: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+compare-length-of-two-strings: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+compile-time-calculation: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+compound-data-type: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+concurrent-computing: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+conditional-structures-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+conditional-structures-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+conditional-structures-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+convert-seconds-to-compound-duration: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+copy-a-string: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+count-in-octal-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+count-in-octal-2: oracle timed out -- non-terminating or too slow for the grading timeout
+create-a-file: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+create-a-two-dimensional-array-at-runtime: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+csv-data-manipulation: oracle produced EMPTY output -- refusing to mint a vacuous ref
+cuban-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+curzon-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+cyclops-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+date-manipulation: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+define-a-primitive-data-type: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+digit-fifth-powers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+dining-philosophers-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+dining-philosophers-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+dining-philosophers-3: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+dining-philosophers-4: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+doubly-linked-list-element-definition: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+doubly-linked-list-element-insertion-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+doubly-linked-list-element-insertion-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+dragon-curve-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+dragon-curve-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+elementary-cellular-automaton-random-number-generator: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+emirp-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+empty-directory: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+empty-program-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+empty-program-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+empty-string: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+enumerations: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+even-or-odd-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+even-or-odd-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+even-or-odd-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+even-or-odd-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+executable-library-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+executable-library-3: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+execute-a-system-command: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+exponentiation-with-infix-operators-in-or-operating-on-the-base: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+extensible-prime-generator-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+extensible-prime-generator-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+extensible-prime-generator-3: oracle timed out -- non-terminating or too slow for the grading timeout
+factorial-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+factorial-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+factorial-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+factorions: oracle timed out -- non-terminating or too slow for the grading timeout
+factors-of-an-integer-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+fast-fourier-transform: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+faulhabers-triangle: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fibonacci-matrix-exponentiation: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+fibonacci-sequence-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+fibonacci-sequence-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fibonacci-sequence-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fibonacci-sequence-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fibonacci-sequence-5: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fibonacci-sequence-6: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+filter: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+find-words-which-contains-more-than-3-e-vowels: oracle produced EMPTY output -- refusing to mint a vacuous ref
+finite-state-machine: oracle timed out -- non-terminating or too slow for the grading timeout
+first-class-functions-use-numbers-analogously: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+first-perfect-square-in-base-n-with-n-unique-digits-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+first-perfect-square-in-base-n-with-n-unique-digits-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+first-power-of-2-that-has-leading-decimal-digits-of-12-1: oracle timed out -- non-terminating or too slow for the grading timeout
+fixed-length-records: oracle produced EMPTY output -- refusing to mint a vacuous ref
+flow-control-structures-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+flow-control-structures-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+flow-control-structures-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+flow-control-structures-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+formatted-numeric-output: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+fraction-reduction: oracle timed out -- non-terminating or too slow for the grading timeout
+function-definition: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+generate-lower-case-ascii-alphabet: oracle produced EMPTY output -- refusing to mint a vacuous ref
+globally-replace-text-in-several-files: oracle produced EMPTY output -- refusing to mint a vacuous ref
+greatest-common-divisor-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+greatest-common-divisor-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+greatest-common-divisor-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+greatest-element-of-a-list: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+halt-and-catch-fire: oracle produced EMPTY output -- refusing to mint a vacuous ref
+hamming-numbers-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+hamming-numbers-3: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+happy-numbers-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+harshad-or-niven-series: oracle timed out -- non-terminating or too slow for the grading timeout
+hello-world-graphical: oracle timed out -- non-terminating or too slow for the grading timeout
+hello-world-line-printer: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+hello-world-standard-error: oracle produced EMPTY output -- refusing to mint a vacuous ref
+hexapawn: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+higher-order-functions-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+http-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+https: oracle produced EMPTY output -- refusing to mint a vacuous ref
+humble-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+hunt-the-wumpus: oracle timed out -- non-terminating or too slow for the grading timeout
+image-noise: oracle timed out -- non-terminating or too slow for the grading timeout
+implicit-type-conversion-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+implicit-type-conversion-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+increasing-gaps-between-consecutive-niven-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+increment-a-numerical-string: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+input-loop: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+integer-sequence-1: oracle timed out -- non-terminating or too slow for the grading timeout
+integer-sequence-2: oracle timed out -- non-terminating or too slow for the grading timeout
+isbn13-check-digit: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+isqrt-integer-square-root-of-x: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+keyboard-input-obtain-a-y-or-n-response: oracle timed out -- non-terminating or too slow for the grading timeout
+knapsack-problem-0-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+letter-frequency: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+literals-integer: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+logical-operations: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+long-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+longest-common-substring: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+longest-string-challenge-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+longest-string-challenge-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+loops-downward-for: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+loops-infinite-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+loops-infinite-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+lucas-lehmer-test-2: oracle timed out -- non-terminating or too slow for the grading timeout
+luhn-test-of-credit-card-numbers: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+lychrel-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+mad-libs: oracle produced EMPTY output -- refusing to mint a vacuous ref
+magnanimous-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+mandelbrot-set: oracle produced EMPTY output -- refusing to mint a vacuous ref
+maximum-difference-between-adjacent-elements-of-list: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+memory-allocation-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+memory-allocation-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+menu: oracle timed out -- non-terminating or too slow for the grading timeout
+mertens-function: oracle timed out -- non-terminating or too slow for the grading timeout
+mian-chowla-sequence: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+modular-exponentiation: oracle produced EMPTY output -- refusing to mint a vacuous ref
+modular-inverse: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+modulinos-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+modulinos-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+modulinos-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+modulinos-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+monte-carlo-methods: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+morse-code: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+multi-base-primes: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+n-body-problem-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+n-body-problem-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+n-queens-problem-2: oracle timed out -- non-terminating or too slow for the grading timeout
+n-queens-problem-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+next-special-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+nim-game: oracle timed out -- non-terminating or too slow for the grading timeout
+numbers-whose-count-of-divisors-is-prime: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+numbers-with-prime-digits-whose-sum-is-13-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+numeric-separator-syntax: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+numerical-integration: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+one-of-n-lines-in-a-file-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+opengl: oracle produced EMPTY output -- refusing to mint a vacuous ref
+palindrome-detection-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+palindrome-detection-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+parameterized-sql-statement: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+password-generator-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+password-generator-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+pells-equation: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+percolation-mean-run-density: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+perfect-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+perfect-totient-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+permutations-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+permutations-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+permuted-multiples: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+pig-the-dice-game: oracle timed out -- non-terminating or too slow for the grading timeout
+pointers-and-references-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+pointers-and-references-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+population-count-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+population-count-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+population-count-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+practical-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+primality-by-trial-division-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+primes-whose-sum-of-digits-is-25: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+primorial-numbers-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+priority-queue-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+priority-queue-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+priority-queue-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+program-name: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+program-termination: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+pythagorean-quadruples-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+random-number-generator-device-: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+random-numbers: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+read-a-configuration-file: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+read-a-file-character-by-character-utf8: oracle produced EMPTY output -- refusing to mint a vacuous ref
+read-a-file-line-by-line: oracle produced EMPTY output -- refusing to mint a vacuous ref
+real-constants-and-functions-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+real-constants-and-functions-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+remove-lines-from-a-file: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+remove-vowels-from-a-string-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+rename-a-file: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+reverse-a-string-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+reverse-a-string-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+reverse-a-string-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+reverse-a-string-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+rot-13: oracle produced EMPTY output -- refusing to mint a vacuous ref
+rpg-attributes-generator: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+safe-primes-and-unsafe-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sattolo-cycle: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+scope-modifiers: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+secure-temporary-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
+self-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+semiprime: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sequence-of-primes-by-trial-division: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sequence_-smallest-number-greater-than-previous-term-with-exactly-n-divisors: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+set: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+seven-sided-dice-from-five-sided-dice: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sexy-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+short-circuit-evaluation-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+short-circuit-evaluation-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+short-circuit-evaluation-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+show-the-epoch: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sierpinski-carpet: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sierpinski-triangle-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sierpinski-triangle-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sierpinski-triangle-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sieve-of-eratosthenes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+simple-windowed-application: oracle timed out -- non-terminating or too slow for the grading timeout
+singly-linked-list-element-definition: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+singly-linked-list-element-insertion-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+singly-linked-list-element-insertion-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sleeping-beauty-problem: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+smallest-numbers-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+smallest-numbers-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+smarandache-prime-digital-sequence: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sockets-2: oracle crashed (signal 13)
+solve-hanging-lantern-problem: oracle timed out -- non-terminating or too slow for the grading timeout
+sort-the-letters-of-string-in-alphabetical-order: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sort-three-variables: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-bubble-sort-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-bubble-sort-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-gnome-sort: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-merge-sort-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-patience-sort: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-shell-sort: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sorting-algorithms-sleep-sort: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+special-variables-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+special-variables-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+square-form-factorization: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+stack: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+stair-climbing-puzzle: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+statistics-normal-distribution: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+string-prepend: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+strip-control-codes-and-extended-characters-from-a-string: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+subleq: oracle timed out -- non-terminating or too slow for the grading timeout
+substring-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+substring-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+substring-3: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+substring-4: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+substring-top-and-tail: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sudoku: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sum-data-type: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+sum-of-squares: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+summation-of-primes: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+super-d-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+sylvesters-sequence: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+system-time-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+system-time-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+tau-function: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+terminal-control-clear-the-screen-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+terminal-control-clear-the-screen-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+test-integerness: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+totient-function-1: oracle timed out -- non-terminating or too slow for the grading timeout
+totient-function-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+transportation-problem: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+type-detection: oracle produced EMPTY output -- refusing to mint a vacuous ref
+unique-characters: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+unique-characters-in-each-string: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+untouchable-numbers: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+variable-size-set: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+window-creation: oracle produced EMPTY output -- refusing to mint a vacuous ref
+window-creation-x11: oracle timed out -- non-terminating or too slow for the grading timeout
+words-containing-the-substring: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+write-entire-file-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+write-entire-file-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+write-float-arrays-to-a-text-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
+xiaolin-wus-line-algorithm: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+xml-dom-serialization: oracle produced EMPTY output -- refusing to mint a vacuous ref
+zumkeller-numbers: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth

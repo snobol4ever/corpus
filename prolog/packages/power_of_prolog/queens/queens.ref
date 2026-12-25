@@ -1,0 +1,28 @@
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:11:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:11:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:13:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:13:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:14:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:14:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:15:
+ERROR:    source_sink `library(freeze)' does not exist
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:15:
+Warning:    Goal (directive) failed: user:use_module(library(freeze))
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:24:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:32:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:56:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:62:9: Syntax error: Operator expected
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:84:62: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:85:60: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:86:67: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:87:77: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:88:51: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:89:78: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:90:46: Deprecated ... \<newline><white>*.  Use \c
+ERROR: /tmp/s4e/designer_06/mine_fyuxwgso/f/queens.pl:95:9: Syntax error: Operator expected

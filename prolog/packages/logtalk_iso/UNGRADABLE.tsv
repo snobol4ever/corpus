@@ -1,0 +1,7 @@
+# logtalk_iso -- the .lgt files that are NOT conformance programs.
+# ⛔ Every one of the 192 tests.lgt IS graded, all 3617 cases: see scripts/test_prolog_logtalk_suite.sh,
+# whose board prints PASS+FAIL+OUTSIDE+UNGRADABLE+UNGRADED+DEFERRED == 3617. This sidecar is about the
+# FILE census only -- 400 .lgt ship, 192 hold cases, and these 208 are the vendor's driver objects, its
+# alternative entry objects, and its encoded data fixtures.
+# ⭐ NOTHING HERE IS EXCLUDED BECAUSE WE FAIL IT. Each row states what the FILE IS, measured by reading
+# it, and a row that named our own compiler would be a red moved out of a denominator.

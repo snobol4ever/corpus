@@ -1,0 +1,19 @@
+* create archive from list of files
+* give in standard input. For example
+*    ls *.[ch] | spitbol arcput.spt >ch.arc
+* will create ch.arc with a copy of all the .c and
+* .h files in the current directory
+
+    &TRIM = 1
+    &STLIMIT = 1200000
+loop
+    filename = INPUT			:f(END)
+    OUTPUT = '!@#$' filename 
+    TERMINAL = 'archiving ' filename
+    INPUT(.FILE, 1, filename)
+COPY
+    LINE = FILE				:f(done)
+    OUTPUT = TRIM(LINE)			:(COPY)
+done
+    ENDFILE(1)				:(loop)
+END

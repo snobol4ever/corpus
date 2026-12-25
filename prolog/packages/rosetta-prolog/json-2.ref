@@ -1,0 +1,11 @@
+ERROR: json-2.pl:1:
+ERROR:    catch/3: Unknown procedure: reading_JSON_term/0
+Warning: json-2.pl:1:
+Warning:    Goal (directive) failed: user:reading_JSON_term
+ERROR: json-2.pl:2:15: Syntax error: Operator expected
+ERROR: json-2.pl:10:
+ERROR:    catch/3: Unknown procedure: searalize_a_JSON_term/0
+Warning: json-2.pl:10:
+Warning:    Goal (directive) failed: user:searalize_a_JSON_term
+ERROR: json-2.pl:18:1: Syntax error: Operator expected
+

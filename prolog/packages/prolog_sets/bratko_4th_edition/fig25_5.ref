@@ -1,0 +1,14 @@
+Termination dump:
+predicate user:ask_user/1 static 1
+predicate user:askable/1 static 1
+predicate user:chain/3 dynamic 2
+predicate user:end_answers/1 dynamic 0
+predicate user:last_index/1 dynamic 1
+predicate user:next_index/1 static 1
+predicate user:prolog/1 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:prove_qu/1 static 5
+predicate user:supervised/2 dynamic 0
+predicate user:supervisor_chain/3 dynamic 1
+predicate user:user_answer/2 static 2
+predicate user:was_told/2 dynamic 0

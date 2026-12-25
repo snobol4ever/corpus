@@ -1,0 +1,3 @@
+        INPUT(.infile,20,"readfrom.txt")      :F(END)
+rdloop  OUTPUT = infile                       :S(rdloop)
+END

@@ -1,0 +1,9 @@
+* name_indirection -- reads and writes a variable 20000 times through a runtime-computed name.
+* bottleneck: $-indirection's by-name path; holder is never a literal name at the $ site.
+        target = 0
+        holder = 'target'
+        count = 1
+loop    $holder = $holder + 1
+        count = LT(count, 20000) count + 1              :S(loop)
+        OUTPUT = 'final value = ' $holder
+END

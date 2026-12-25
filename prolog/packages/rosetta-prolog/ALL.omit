@@ -1,0 +1,61 @@
+100-prisoners: oracle timed out -- non-terminating or too slow for the grading timeout
+aks-test-for-primes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+aks-test-for-primes-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+aks-test-for-primes-5: oracle produced EMPTY output -- refusing to mint a vacuous ref
+aks-test-for-primes-6: oracle produced EMPTY output -- refusing to mint a vacuous ref
+almost-prime-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+almost-prime-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+best-shuffle-2: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+bitmap-bresenhams-line-algorithm: oracle produced EMPTY output -- refusing to mint a vacuous ref
+bitmap-write-a-ppm-file-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+box-the-compass-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+bulls-and-cows-player-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+catamorphism-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+catamorphism-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+catamorphism-4: oracle produced EMPTY output -- refusing to mint a vacuous ref
+catamorphism-5: oracle produced EMPTY output -- refusing to mint a vacuous ref
+chat-server: oracle timed out -- non-terminating or too slow for the grading timeout
+chernicks-carmichael-numbers-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+chowla-numbers: oracle timed out -- non-terminating or too slow for the grading timeout
+closest-pair-problem-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+comments-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+comments-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+concurrent-computing: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+determine-if-a-string-is-numeric-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+exponentiation-operator-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+fibonacci-sequence-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+fibonacci-sequence-4: oracle produced EMPTY output -- refusing to mint a vacuous ref
+function-definition-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+function-definition-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+general-fizzbuzz-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+general-fizzbuzz-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+guess-the-number-1: oracle timed out -- non-terminating or too slow for the grading timeout
+guess-the-number-with-feedback-1: oracle timed out -- non-terminating or too slow for the grading timeout
+hailstone-sequence-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+hailstone-sequence-4: oracle produced EMPTY output -- refusing to mint a vacuous ref
+hailstone-sequence-5: oracle produced EMPTY output -- refusing to mint a vacuous ref
+hailstone-sequence-7: oracle produced EMPTY output -- refusing to mint a vacuous ref
+integer-comparison-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+long-primes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+longest-common-subsequence-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+longest-common-subsequence-4: oracle produced EMPTY output -- refusing to mint a vacuous ref
+middle-three-digits-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+morse-code-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+nonogram-solver-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+partition-an-integer-x-into-n-primes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+partition-function-p: oracle produced EMPTY output -- refusing to mint a vacuous ref
+password-generator: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+prime-decomposition-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+quaternion-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+sexy-primes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+sieve-of-eratosthenes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+sieve-of-eratosthenes-6: oracle produced EMPTY output -- refusing to mint a vacuous ref
+sieve-of-eratosthenes-9: oracle produced EMPTY output -- refusing to mint a vacuous ref
+solve-a-hopido-puzzle-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+sort-disjoint-sublist-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+spelling-of-ordinal-numbers-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+truncatable-primes-2: oracle produced EMPTY output -- refusing to mint a vacuous ref
+universal-turing-machine-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+universal-turing-machine-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+variables-1: oracle produced EMPTY output -- refusing to mint a vacuous ref
+zebra-puzzle-3: oracle produced EMPTY output -- refusing to mint a vacuous ref

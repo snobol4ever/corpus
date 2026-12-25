@@ -1,0 +1,36 @@
+ERROR: galton-box-animation.pl:12:13: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:32:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: galton-box-animation.pl:32:
+Warning:    Goal (directive) failed: user:pce_begin_class(pin,circle,"pin")
+ERROR: galton-box-animation.pl:34:19: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:40:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: galton-box-animation.pl:40:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: galton-box-animation.pl:44:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: galton-box-animation.pl:44:
+Warning:    Goal (directive) failed: user:pce_begin_class(tube,path,"tube where balls fall")
+ERROR: galton-box-animation.pl:49:22: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:62:12: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:69:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: galton-box-animation.pl:69:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: galton-box-animation.pl:73:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: galton-box-animation.pl:73:
+Warning:    Goal (directive) failed: user:pce_begin_class(ball,circle,"ball")
+ERROR: galton-box-animation.pl:84:17: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:102:10: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:106:14: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:111:13: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:117:21: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:136:21: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:157:21: Syntax error: Operator expected
+ERROR: galton-box-animation.pl:170:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: galton-box-animation.pl:170:
+Warning:    Goal (directive) failed: user:pce_end_class
+

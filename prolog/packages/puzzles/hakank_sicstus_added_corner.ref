@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_added_corner.pl:49: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

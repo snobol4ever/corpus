@@ -1,0 +1,16 @@
+* var_access -- drives five variables through a dependent update chain 1000 times.
+* bottleneck: natural variable read and write traffic.
+        a = 1
+        b = 2
+        c = 0
+        d = 0
+        e = 0
+        i = 1
+loop    a = a + 1
+        b = b + 2
+        c = a + b
+        d = c + a
+        e = d + b
+        i = LT(i, 1000) i + 1                           :S(loop)
+        OUTPUT = 'e after 1000 steps = ' e
+END

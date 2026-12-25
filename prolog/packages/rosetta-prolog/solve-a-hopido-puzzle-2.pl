@@ -1,0 +1,18 @@
+puzzle([	
+           p(1,0),p(2,0)       ,p(4,0),p(5,0),
+    p(0,1),p(1,1),p(2,1),p(3,1),p(4,1),p(5,1),p(6,1),	
+    p(0,2),p(1,2),p(2,2),p(3,2),p(4,2),p(5,2),p(6,2),
+           p(1,3),p(2,3),p(3,3),p(4,3),p(5,3),
+                  p(2,4),p(3,4),p(4,4),
+                         p(3,5)
+]).
+	
+test :-
+	puzzle(P),
+	XYs = [0,1,2,3,4,5,6],
+	hopido(P,S,XYs,XYs),
+	maplist(writeln,S).
+
+% DRIVER (hq_pascal 2026-10-10, DRIVERS.tsv): one Rosetta page split in blocks: this block's test/0 is the entry and calls hopido/4 of solve-a-hopido-puzzle-1 on this block's puzzle/1, so the driver takes that block over (CEO-1613) and calls test/0 once at load.
+:- include('solve-a-hopido-puzzle-1.pl').
+:- initialization(test).

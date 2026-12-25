@@ -1,0 +1,6 @@
+# scopepkg_driver.icn -- loads scopepkg.icn by link and writes what it declares, in the generator's shape with the link form (the count rule reads a link line; util_icon_library_drivers.py writes import for a package file); not a file of the collection
+link scopepkg
+procedure main()
+   write("class Test ", image(scopepkg__Test), " ", image(args(scopepkg__Test)) | "no-args");
+   write("procedure f1 ", image(scopepkg__f1), " ", image(args(scopepkg__f1)) | "no-args");
+end

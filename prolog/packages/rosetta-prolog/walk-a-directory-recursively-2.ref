@@ -1,0 +1,7 @@
+ERROR: walk-a-directory-recursively-2.pl:1:
+ERROR:    catch/3: Unknown procedure: test_run/0
+Warning: walk-a-directory-recursively-2.pl:1:
+Warning:    Goal (directive) failed: user:test_run
+ERROR: walk-a-directory-recursively-2.pl:2:19: Syntax error: Operator expected
+ERROR: walk-a-directory-recursively-2.pl:16:18: Syntax error: Unexpected end of file
+

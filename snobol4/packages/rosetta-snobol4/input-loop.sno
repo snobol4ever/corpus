@@ -1,0 +1,2 @@
+loop  OUTPUT = INPUT :S(loop)
+END

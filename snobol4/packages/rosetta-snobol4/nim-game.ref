@@ -1,0 +1,22 @@
+
+The mysterious game of Nim!
+Whoever takes the last token of twelve wins.
+
+There are 12 tokens remaining.  How many do you want to take?
+Enter a number between 1 and 3, blank line to exit.
+Invalid number.
+Invalid number.
+You selected 1 tokens leaving 11.
+Computer selects 3 tokens leaving 8.
+
+There are 8 tokens remaining.  How many do you want to take?
+Enter a number between 1 and 3, blank line to exit.
+You selected 1 tokens leaving 7.
+Computer selects 3 tokens leaving 4.
+
+There are 4 tokens remaining.  How many do you want to take?
+Enter a number between 1 and 3, blank line to exit.
+You selected 1 tokens leaving 3.
+Computer selects 3 tokens leaving 0.
+Computer wins.
+Bye!

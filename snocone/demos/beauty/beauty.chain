@@ -1,0 +1,16 @@
+snocone/include/global.sc
+snocone/include/trace.sc
+snocone/include/stack.sc
+snocone/include/tree.sc
+snocone/include/counter.sc
+snocone/include/match.sc
+snocone/include/assign.sc
+snocone/include/semantic.sc
+snocone/include/omega.sc
+snocone/include/case.sc
+snocone/include/Gen.sc
+snocone/include/Qize.sc
+snocone/include/TDump.sc
+snocone/include/XDump.sc
+snocone/include/ShiftReduce.sc
+snocone/include/ReadWrite.sc

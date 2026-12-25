@@ -1,0 +1,26 @@
+Traverse in Preoder
++
+sin
+8
+-
+3
+log
+5
+ 
+Traverse in Inorder
+8
+sin
++
+3
+log
+5
+-
+ 
+Traverse in Postorder
+8
+sin
+5
+log
+3
+-
++

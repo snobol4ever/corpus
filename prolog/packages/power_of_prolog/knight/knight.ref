@@ -1,0 +1,24 @@
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:15:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:15:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:17:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:17:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:18:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:18:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:37:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:43:29: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:47:15: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:79:9: Syntax error: Operator expected
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:88:45: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:89:70: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:90:63: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:91:56: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:92:65: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:93:70: Deprecated ... \<newline><white>*.  Use \c
+Warning: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:94:71: Deprecated ... \<newline><white>*.  Use \c
+ERROR: /tmp/s4e/designer_06/mine_2emvwz_s/f/knight.pl:113:9: Syntax error: Operator expected

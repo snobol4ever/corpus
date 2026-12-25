@@ -1,0 +1,24 @@
+% xec1_early_completion (designer_05 2026-12-04, row prolog-xsb-a-ground-table-completes-early-on-a-new-unconditional-answer; officer_04's design and probes of 2026-12-03 12:3x CST, e.P).
+% XSB 5.0.0 completes a ground tabled subgoal early when a NEW answer is unconditional, and prunes every choice point above its generator: the later clauses of the predicate and the
+% deriving body's own alternatives run no more (E1 and E5; E8 the same after a negative self-loop that suspends, avoid_flounder's shape). Controls: E2 only a conditional answer
+% runs the later clause, E3 a conditional answer first and then the unconditional one is not the first answer so XSB still runs the writer, E7 a call with a variable runs every clause.
+% The residual of p2, p3 and p8 is no line of this witness: get_residual's text is graded by the delay_tests entries. Ref cut from XSB 5.0.0 by the plan's gentest protocol, twice, the same.
+:- import member/2 from basics.
+:- table p1/1, p2/1, p3/1, p5/1, p7/1, p8/1, u/0.
+u :- tnot(u).
+p1(a).
+p1(X) :- writeln(e1_clause2_ran(X)).
+p2(_) :- tnot(u).
+p2(X) :- writeln(e2_clause2_ran(X)).
+p3(_) :- tnot(u).
+p3(a).
+p3(X) :- writeln(e3_clause3_ran(X)).
+p5(X) :- member(Y,[1,2,3]), writeln(e5_y(Y)), X = a.
+p5(X) :- writeln(e5_clause2_ran(X)).
+p7(a).
+p7(X) :- writeln(e7_clause2_ran).
+p8(X) :- tnot(p8(X)).
+p8(a).
+p8(X) :- writeln(e8_clause3_ran(X)).
+t(N,G) :- write(N), write(': '), (call(G) -> writeln(yes) ; writeln(no)).
+test :- t(e1,p1(a)), t(e2,p2(a)), t(e3,p3(a)), t(e5,p5(a)), (p7(_),fail;true), writeln(e7_done), t(e8,p8(a)).

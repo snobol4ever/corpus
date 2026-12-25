@@ -1,0 +1,57 @@
+test/calcscan.l
+5 9
+20 3
+14 5
+3 7
+18 6
+2 2
+7 10
+17 4
+6 1
+11 8
+2 "{ return  \"lineinc \"; }"
+3 "{ return \"left paren\"; }"
+5 "{  return \"whitespace\"; }"
+6 "{ return \"digit\"; }"
+7 "{   return \"unrecognized character\"; }"
+11 "{ return \"comment\";}"
+14 "{ return \"if\"; }"
+17 "{ return \"for\"; }"
+18 "{ return \"int\"; }"
+20 "{ return \"FALSE\"; }"
+2
+3
+5
+6
+7
+11
+14
+17
+18
+20
+ mynd 2
+ LINKED LIST OF accepted states
+ LINKED LIST 
+2
+11 node 2 2 saction "{ return  \"lineinc \"; }"
+3
+11 node 3 7 saction "{ return \"left paren\"; }"
+5
+11 node 5 9 saction "{  return \"whitespace\"; }"
+6
+11 node 6 1 saction "{ return \"digit\"; }"
+7
+11 node 7 10 saction "{   return \"unrecognized character\"; }"
+11
+11 node 11 8 saction "{ return \"comment\";}"
+14
+11 node 14 5 saction "{ return \"if\"; }"
+17
+11 node 17 4 saction "{ return \"for\"; }"
+18
+11 node 18 6 saction "{ return \"int\"; }"
+20
+11 node 20 3 saction "{ return \"FALSE\"; }"
+0
+11 node 0 0 saction ""
+END  LINKED LIST 

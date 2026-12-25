@@ -1,0 +1,8 @@
+Warning: order-by-pair-comparisons-2.pl:1:
+Warning:    Singleton variables: [Sorted]
+ERROR: order-by-pair-comparisons-2.pl:1:
+ERROR:    catch/3: Unknown procedure: ask_sort/2
+Warning: order-by-pair-comparisons-2.pl:1:
+Warning:    Goal (directive) failed: user:ask_sort(["violet","red","green","indigo","blue","yellow","orange"],_4240)
+ERROR: order-by-pair-comparisons-2.pl:2:10: Syntax error: Operator expected
+

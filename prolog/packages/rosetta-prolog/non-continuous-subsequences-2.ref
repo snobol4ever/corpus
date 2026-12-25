@@ -1,0 +1,8 @@
+Warning: non-continuous-subsequences-2.pl:1:
+Warning:    Singleton variables: [L]
+ERROR: non-continuous-subsequences-2.pl:1:
+ERROR:    catch/3: Unknown procedure: ncsubs/2
+Warning: non-continuous-subsequences-2.pl:1:
+Warning:    Goal (directive) failed: user:ncsubs([a,e,i,o,u],_4158)
+ERROR: non-continuous-subsequences-2.pl:2:128: Syntax error: Unexpected end of file
+

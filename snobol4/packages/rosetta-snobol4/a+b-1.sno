@@ -1,0 +1,3 @@
+	INPUT BREAK(" ") . a " " REM . b
+	OUTPUT = a + b
+END

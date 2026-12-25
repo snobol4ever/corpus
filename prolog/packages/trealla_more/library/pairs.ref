@@ -1,0 +1,9 @@
+Termination dump:
+predicate pairs:group_pairs_by_key/2 static 2
+predicate pairs:map_list_to_pairs/3 static 1
+predicate pairs:map_list_to_pairs2/3 static 2
+predicate pairs:pairs_keys/2 static 1
+predicate pairs:pairs_keys_values/3 static 2
+predicate pairs:pairs_values/2 static 1
+predicate pairs:same_key/4 static 2
+predicate user:trealla_more_drive/0 static 1

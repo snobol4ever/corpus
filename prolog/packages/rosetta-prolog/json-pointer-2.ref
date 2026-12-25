@@ -1,0 +1,3 @@
+ERROR: json-pointer-2.pl:1:13: Syntax error: Operator priority clash
+ERROR: json-pointer-2.pl:2:8: Syntax error: Operator expected
+

@@ -1,0 +1,4 @@
+ERROR: json-1.pl:1:
+ERROR:    source_sink `library(func)' does not exist
+ERROR: json-1.pl:9:10: Syntax error: Operator expected
+

@@ -1,0 +1,21 @@
+ERROR: issues_test1128.pl:15:
+ERROR:    source_sink `library(freeze)' does not exist
+Warning: issues_test1128.pl:15:
+Warning:    Goal (directive) failed: user:use_module(library(freeze))
+ERROR: issues_test1128.pl:17:2: Syntax error: Operator expected
+Warning: issues_test1128.pl:18:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1128.pl:18:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1128.pl:20:2: Syntax error: Operator expected
+ERROR: issues_test1128.pl:25:2: Syntax error: Operator expected
+Warning: issues_test1128.pl:26:
+Warning:    Clauses of maybe/0 are not together in the source-file
+Warning:    Earlier definition at issues_test1128.pl:21
+Warning:    Current predicate: ffalse/0
+Warning:    Use :- discontiguous maybe/0. to suppress this message
+ERROR: issues_test1128.pl:27:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1128.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

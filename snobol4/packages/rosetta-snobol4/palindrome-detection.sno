@@ -1,0 +1,17 @@
+        DEFINE('pal(str)') :(pal_end)
+pal     str NOTANY(&UCASE &LCASE) = :S(pal)
+        str = REPLACE(str,&UCASE,&LCASE)
+        LEQ(str,REVERSE(str)) :S(RETURN)F(FRETURN)
+pal_end
+
+        DEFINE('palchk(str)tf') :(palchk_end)
+palchk  OUTPUT = str;
+        tf = 'False'; tf = pal(str) 'True'
+        OUTPUT = 'Palindrome: ' tf :(RETURN)
+palchk_end
+
+*       # Test and display
+        palchk('Able was I ere I saw Elba')
+        palchk('In girum imus nocte et consumimur igni')
+        palchk('The quick brown fox jumped over the lazy dogs')
+END

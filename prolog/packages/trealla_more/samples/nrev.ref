@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:app/3 static 2
+predicate user:nrev/2 static 2
+predicate user:trealla_more_drive/0 static 1

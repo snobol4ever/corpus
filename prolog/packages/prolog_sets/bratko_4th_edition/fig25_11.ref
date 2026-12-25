@@ -1,0 +1,6 @@
+Termination dump:
+predicate user:--->/2 static 2
+predicate user:num/1 dynamic 4
+predicate user:prolog_sets_drive/0 static 1
+op(300,fx,num)
+op(800,xfx,--->)

@@ -1,0 +1,11 @@
+        OUTPUT = "Enter first integer:"
+  	first = INPUT
+	OUTPUT = "Enter second integer:"
+	second = INPUT
+	OUTPUT = "sum  = " first + second
+	OUTPUT = "diff = " first - second
+	OUTPUT = "prod = " first * second
+	OUTPUT = "quot = " (qout = first / second)
+	OUTPUT = "rem  = " first - (qout * second)
+	OUTPUT = "expo  = " first ** second
+END

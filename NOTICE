@@ -1,0 +1,115 @@
+SNOBOL4-corpus
+Copyright (c) 2026 Lon Jones Cherryholmes
+
+This corpus is dedicated to the public domain under CC0 1.0 Universal.
+See LICENSE for the full dedication text.
+
+---
+
+THIRD-PARTY CONTENT
+
+The files in programs/gimpel/ are derived from or reproduce programs
+originally published in:
+
+  James F. Gimpel, "Algorithms in SNOBOL4"
+  Wiley-Interscience, 1976
+  Redistributed by Catspaw, Inc.
+
+These programs are included for reference, testing, and educational purposes.
+Catspaw, Inc. redistributed them with permission from the original publisher.
+The CC0 dedication in LICENSE applies to original SNOBOL4-plus contributions
+in this repository; it does not retroactively affect the copyright status of
+Gimpel's original programs.
+
+The files in snobol4/packages/aisnobol/ are derived from programs originally
+published in:
+
+  Michael G. Shafto (ed.), "AI
+
+---
+
+The files pcom.pas and pint.pas in pascal/packages/ are the Pascal-P4 portable Pascal compiler
+and interpreter, originally written at:
+
+  Institut fuer Informatik, Eidgenoessische Technische Hochschule (ETH)
+  CH-8096 Zuerich
+
+  pcom.pas  - compiler, by Urs Ammann, Kesav Nori, and Christian Jacobi
+  pint.pas  - P-code assembler/interpreter, credited to
+              K. Jensen, N. Wirth, and Ch. Jacobi (ETH, May 1976)
+
+This code is documented in:
+
+  Steven Pemberton and Martin Daniels, "Pascal Implementation"
+  Ellis Horwood, Chichester, UK, 1982 (ISBN 0-13-653-0311)
+
+Pascal-P4 was distributed by ETH as a portable implementation kit intended
+to be copied, ported, and modified. The copy here is the Free Pascal / Delphi
+port by Christophe Staiesse (2013); the lex/yacc grammar in pascal/packages/
+grammar/ carries an MIT license. These files are included for reference,
+testing, and educational purposes. The CC0 dedication in LICENSE applies to
+original contributions in this repository; it does not retroactively affect
+the copyright status of the original ETH Pascal-P4 sources.
+
+---
+
+The files in icon/packages/jcon-compiler/ are the JCON translator and linker,
+a compiler for the Icon programming language written in Icon, originally from:
+
+  JCON — a Java implementation of Icon
+  Gregg Townsend and Todd Proebsting
+  Copyright 1998-1999 Arizona Board of Regents; all rights reserved.
+  http://www.cs.arizona.edu/icon/jcon/
+
+JCON's license permits use, copying, modification, and distribution provided
+the full notice travels with the copies; that notice is reproduced verbatim in
+icon/packages/jcon-compiler/COPYRIGHT. The only modification made here is the
+addition of statement-terminating semicolons required by the SCRIP Icon
+front-end (see that directory's README.md). These files are included for
+reference, testing, and educational purposes. The CC0 dedication in LICENSE
+applies to original contributions in this repository; it does not retroactively
+affect the copyright status of the original JCON sources.
+
+---
+
+The files in pascal/packages/p5/ are the ISO 7185 acceptance/rejection test
+suite and sample programs from Pascal-P5, originally from:
+
+  Pascal-P5 (github.com/samiam95124/Pascal-P5), commit f730c1c03de861dfcf1a
+  88c7b320268c3a456bcc, 2022-12-20
+  Scott A. Franco (formerly published as S. A. Moore)
+
+The author states on standardpascaline.org/p5.html that the acceptance test
+and Pascal-P5 generally are donated to the public domain ("I also donate this
+to public domain" / "free of copyright and charges. Use as you see fit."),
+while the redistributed package's own doc/the_p5_compiler.docx carries a
+2-clause-BSD-style notice under "Copyright (c) 2020, Scott A. Franco" that
+asks for the copyright notice to be retained on redistribution. Both are
+recorded in pascal/packages/p5/README.md. These files are included for
+reference, testing, and educational purposes. The CC0 dedication in LICENSE
+applies to original contributions in this repository; it does not
+retroactively affect the copyright status of the original Pascal-P5 sources,
+and redistribution of pascal/packages/p5/ should retain the author's
+copyright notice per the BSD-style terms above.
+
+---
+
+The files in raku/benchmarks/ are SCRIP-relevant kernels imported from:
+
+  raku-bench (github.com/japhb/raku-bench), HEAD
+  7cacc587106f16fd299bcbe7e47c90ca019fd8e5, 2021-03-22
+  Copyright 2012-2014, Geoffrey Broadwell
+
+raku-bench's own README states its content is licensed under the Artistic
+License 2.0, except benchmarks with a leading "rc-" prefix, which were
+modified from Rosetta Code (rosettacode.org) and carry Rosetta Code's GNU
+Free Documentation License 1.2 instead. Both license texts are reproduced
+verbatim in raku/benchmarks/LICENSE (Artistic 2.0) and
+raku/benchmarks/LICENSE-ROSETTACODE-GFDL-1.2; raku/benchmarks/README.md maps
+every imported file to which license covers it, records the (mechanical,
+non-semantic) modifications made to reach a self-contained deterministic
+form, and lists the upstream kernels excluded from this import and why. These
+files are included for reference, testing, and educational purposes. The CC0
+dedication in LICENSE applies to original contributions in this repository;
+it does not retroactively affect the copyright status of the original
+raku-bench or Rosetta Code sources.

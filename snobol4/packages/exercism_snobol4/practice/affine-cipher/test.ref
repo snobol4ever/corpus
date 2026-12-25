@@ -1,0 +1,17 @@
+encode yes ... OK
+encode no ... OK
+encode OMG ... OK
+encode O M G ... OK
+encode mindblowingly ... OK
+encode numbers ... OK
+encode deep thought ... OK
+encode all the letters ... OK
+encode with a not coprime to m ... OK
+decode exercism ... OK
+decode a sentence ... OK
+decode numbers ... OK
+decode all the letters ... OK
+decode with no spaces in input ... OK
+decode with too many spaces ... OK
+decode with a not coprime to m ... OK
+16 tests. 16 passes, 0 failures.

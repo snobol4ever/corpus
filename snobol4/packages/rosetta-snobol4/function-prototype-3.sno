@@ -1,0 +1,10 @@
+          DEFINE('multiply(a,b)acc1,acc2','mult_impl') :(mult_end)
+mult_impl acc1 = a
+          acc2 = b
+          multiply = acc1 * acc2                       :(RETURN)
+mult_end
+
+* Test
+          OUTPUT = multiply(10.1,12.2)
+          OUTPUT = multiply(10,12)
+END

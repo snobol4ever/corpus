@@ -1,0 +1,6 @@
+ERROR: samples/nqueens.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: samples/nqueens.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: samples/nqueens.pl:5:10: Syntax error: Operator expected
+ERROR: samples/nqueens.pl:13:10: Syntax error: Operator expected

@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_to_num.pl:82:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_to_num.pl:124:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_to_num.pl:132: Initialization goal raised exception:
+ERROR: toNum/3: Unknown procedure: exp_list/3
+ERROR:   However, there are definitions for:
+ERROR:         exp_list/2
+

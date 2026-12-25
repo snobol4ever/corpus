@@ -1,0 +1,3 @@
+ERROR: copy-stdin-to-stdout-1.pl:2: Initialization goal raised exception:
+ERROR: put_char/1: Type error: `character' expected, found `end_of_file' (an atom)
+

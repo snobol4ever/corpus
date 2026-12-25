@@ -1,0 +1,93 @@
+************************************************
+****	s n o b o l	 d i a g n o s t i c s ****
+****		 p h a s e    o	n e	       ****
+************************************************
+****	 any trace output indicates an error   ****
+************************************************
+****19******  test = '	error detected		***'
+****20******  test = '	error detected		***'
+****21******  test = '	error detected		***'
+****22******  test = '	error detected		***'
+****101*****  test = '	error detected		***'
+
+
+
+diag1.sno(174) : ERROR 022 -- undefined function called
+
+
+
+
+
+in file              diag1.sno
+in line              174
+in statement         124
+stmts executed       151
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  45416
+memory left (bytes)  1003152
+
+
+
+
+dump of natural variables
+
+BAL = PATTERN
+OUTPUT = '************************************************'
+a = node #6
+aa = 'a'
+b = node #7
+bb = 'b'
+c = ARRAY(2,2) #4
+cc = 'c'
+d = ARRAY(-1:1,2) #5
+e = 'e'
+f = 'f'
+stars = '	error detected		***'
+test = '	error detected		***'
+
+
+dump of keyword values
+
+&ANCHOR = 0
+&CASE = 0
+&CODE = 0
+&DUMP = 2
+&ERRLIMIT = 0
+&ERRTEXT = 'undefined function called'
+&ERRTYPE = 22
+&FILE = 'diag1.sno'
+&FNCLEVEL = 0
+&FTRACE = 0
+&FULLSCAN = 1
+&INPUT = 1
+&LASTFILE = 'diag1.sno'
+&LASTLINE = 173
+&LASTNO = 123
+&LINE = 174
+&MAXLNGTH = 16777216
+&OUTPUT = 1
+&PROFILE = 0
+&RTNTYPE = 'FRETURN'
+&STCOUNT = 151
+&STLIMIT = 2147483647
+&STNO = 124
+&TRACE = 999995
+&TRIM = 1
+
+ARRAY(2,2) #4
+c<1,2> = '*'
+
+ARRAY(-1:1,2) #5
+d<-1,1> = 0
+
+node #6
+val(a) = 'x'
+lson(a) = 'y'
+rson(a) = 'z'
+
+node #7
+lson(b) = node #6
+
+
+

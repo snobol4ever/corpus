@@ -1,0 +1,25 @@
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:8:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:11:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:11:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:13:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:13:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:42:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:51:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:76:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:77:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:78:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:79:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:80:34: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:81:34: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:82:34: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:139:12: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:147:13: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:154:20: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_kmqrsbxf/f/interp.pl:436:10: Syntax error: Operator expected

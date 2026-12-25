@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_futoshiki.pl:50:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_futoshiki.pl:84:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_futoshiki.pl:104:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_futoshiki.pl:182: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: futoshiki/1
+

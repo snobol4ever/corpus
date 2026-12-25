@@ -1,0 +1,33 @@
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/testing.pl:1:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_5hxm8g5o/f/testing.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:125:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:125:
+Warning:    Goal (directive) failed: presprover:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:126:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:126:
+Warning:    Goal (directive) failed: presprover:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:130:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:130:
+Warning:    Goal (directive) failed: presprover:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:224:24: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:227:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:238:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:253:31: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:262:26: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:271:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:526:31: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:715:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:759:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:764:31: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:806:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:812:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:824:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:828:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:831:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:833:36: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_5hxm8g5o/f/presprover.pl:1073:9: Syntax error: Operator expected

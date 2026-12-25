@@ -1,0 +1,5 @@
+ERROR: n-queens-problem-7.pl:5:
+ERROR:    catch/3: Unknown procedure: use_rendering/1
+Warning: n-queens-problem-7.pl:5:
+Warning:    Goal (directive) failed: user:use_rendering(chess)
+

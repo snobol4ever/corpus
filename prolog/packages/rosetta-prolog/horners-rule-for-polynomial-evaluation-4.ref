@@ -1,0 +1,2 @@
+ERROR: Prolog initialisation failed:
+ERROR: source_sink `library(dialect/fsyntax)' does not exist

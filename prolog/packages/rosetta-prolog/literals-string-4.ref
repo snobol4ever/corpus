@@ -1,0 +1,3 @@
+ERROR: literals-string-4.pl:2:
+ERROR:    No permission to modify static procedure `true/0'
+

@@ -1,0 +1,2 @@
+loop OUTPUT = "SPAM" :(loop)
+END

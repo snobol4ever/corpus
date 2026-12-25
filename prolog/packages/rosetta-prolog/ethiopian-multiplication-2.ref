@@ -1,0 +1,6 @@
+ERROR: ethiopian-multiplication-2.pl:1:
+ERROR:    source_sink `library(func)' does not exist
+Warning: ethiopian-multiplication-2.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(func))
+ERROR: ethiopian-multiplication-2.pl:12:19: Syntax error: Operator expected
+

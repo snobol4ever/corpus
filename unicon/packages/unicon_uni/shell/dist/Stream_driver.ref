@@ -1,0 +1,8 @@
+procedure Stream procedure Stream -3
+class Stream_Abstract procedure Stream_Abstract 0
+class Streamf procedure Streamf -1
+class StreamL procedure StreamL 1
+class StreamC procedure StreamC 2
+procedure coactrace procedure coactrace 3
+procedure cofailtrace procedure cofailtrace 2
+procedure service procedure service 3

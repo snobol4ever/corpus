@@ -1,0 +1,27 @@
+#  weavegif_driver.icn -- the grading vehicle for gprocs/weavegif.icn: weavegif() of a two-shaft draft written in the record's fields, the window it makes read at a pixel.
+link wopen
+link weavegif
+procedure main()
+   local draft, win;
+   draft := ISD_draft();
+   win := weavegif(draft, ["canvas=hidden"]) | stop("no weave");
+   write("weave: ", Pixel(win, 0, 0, 1, 1));
+end
+record isd_draft(name, width, height, shafts, treadles, threading, treadling, warp_colors, weft_colors, color_list, tieup)
+
+procedure ISD_draft()
+   local d;
+   d := isd_draft();
+   d.name := "t";
+   d.width := 4;
+   d.height := 4;
+   d.shafts := 2;
+   d.treadles := 2;
+   d.threading := [1, 2, 1, 2];
+   d.treadling := [1, 2, 1, 2];
+   d.warp_colors := [1, 2, 1, 2];
+   d.weft_colors := [2, 1, 2, 1];
+   d.color_list := ["red", "blue"];
+   d.tieup := [[1, 0], [0, 1]];
+   return d;
+end

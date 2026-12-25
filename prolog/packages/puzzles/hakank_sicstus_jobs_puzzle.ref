@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_jobs_puzzle.pl:97:35: Syntax error: Operator expected
+ERROR: hakank_sicstus_jobs_puzzle.pl:113: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

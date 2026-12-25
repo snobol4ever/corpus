@@ -1,0 +1,260 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/rebus.mjs; change the source, not this file.",
+ "name": "Rebus",
+ "scopeName": "source.reb",
+ "patterns": [
+  {
+   "begin": "#",
+   "end": "$",
+   "name": "comment.line.number-sign.reb",
+   "beginCaptures": {
+    "0": {
+     "name": "punctuation.definition.comment.reb"
+    }
+   }
+  },
+  {
+   "begin": "(?i:\\b(function|procedure)\\b)\\s+([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)\\s*(\\()",
+   "end": "\\)",
+   "name": "meta.function.reb",
+   "beginCaptures": {
+    "1": {
+     "name": "storage.type.function.reb"
+    },
+    "2": {
+     "name": "entity.name.function.reb"
+    },
+    "3": {
+     "name": "punctuation.section.parens.begin.reb"
+    }
+   },
+   "endCaptures": {
+    "0": {
+     "name": "punctuation.section.parens.end.reb"
+    }
+   },
+   "patterns": [
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.parameter.reb"
+    },
+    {
+     "match": ",",
+     "name": "punctuation.separator.comma.reb"
+    }
+   ]
+  },
+  {
+   "begin": "(?i:\\b(record)\\b)\\s+([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)\\s*(\\()",
+   "end": "\\)",
+   "name": "meta.record.reb",
+   "beginCaptures": {
+    "1": {
+     "name": "storage.type.record.reb"
+    },
+    "2": {
+     "name": "entity.name.type.reb"
+    },
+    "3": {
+     "name": "punctuation.section.parens.begin.reb"
+    }
+   },
+   "endCaptures": {
+    "0": {
+     "name": "punctuation.section.parens.end.reb"
+    }
+   },
+   "patterns": [
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.other.member.reb"
+    },
+    {
+     "match": ",",
+     "name": "punctuation.separator.comma.reb"
+    }
+   ]
+  },
+  {
+   "match": "(?i:\\b(?:function|procedure|record)\\b)",
+   "name": "storage.type.reb"
+  },
+  {
+   "match": "(?i:\\b(?:local|initial)\\b)",
+   "name": "storage.modifier.reb"
+  },
+  {
+   "match": "(?i:\\b(?:DEFAULT|REPEAT|RETURN|UNLESS|UNTIL|WHILE|CASE|ELSE|EXIT|FAIL|FROM|NEXT|STOP|THEN|END|FOR|BY|DO|IF|OF|TO)\\b)(?!\\()",
+   "name": "keyword.control.reb"
+  },
+  {
+   "include": "#strings"
+  },
+  {
+   "include": "#keywords"
+  },
+  {
+   "include": "#numbers"
+  },
+  {
+   "include": "#names"
+  },
+  {
+   "match": ":=:|\\|\\|:=|\\+:=|-:=|:=|<-|\\?-",
+   "name": "keyword.operator.assignment.reb"
+  },
+  {
+   "match": "~==|~=|>>=|<<=|>>|<<|>=|<=|==|=|<|>",
+   "name": "keyword.operator.comparison.reb"
+  },
+  {
+   "match": "\\|\\|",
+   "name": "keyword.operator.concatenation.reb"
+  },
+  {
+   "match": "\\*\\*|[-+*/%^]",
+   "name": "keyword.operator.arithmetic.reb"
+  },
+  {
+   "match": "\\+:|[|?.$@~!\\\\&]",
+   "name": "keyword.operator.reb"
+  },
+  {
+   "match": "\\(",
+   "name": "punctuation.section.parens.begin.reb"
+  },
+  {
+   "match": "\\)",
+   "name": "punctuation.section.parens.end.reb"
+  },
+  {
+   "match": "\\[",
+   "name": "punctuation.section.brackets.begin.reb"
+  },
+  {
+   "match": "\\]",
+   "name": "punctuation.section.brackets.end.reb"
+  },
+  {
+   "match": "\\{",
+   "name": "punctuation.section.block.begin.reb"
+  },
+  {
+   "match": "\\}",
+   "name": "punctuation.section.block.end.reb"
+  },
+  {
+   "match": ",",
+   "name": "punctuation.separator.comma.reb"
+  },
+  {
+   "match": ";",
+   "name": "punctuation.terminator.statement.reb"
+  },
+  {
+   "match": ":",
+   "name": "punctuation.separator.colon.reb"
+  }
+ ],
+ "repository": {
+  "strings": {
+   "patterns": [
+    {
+     "begin": "'",
+     "end": "'|$",
+     "name": "string.quoted.single.reb",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.reb"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.reb"
+      }
+     },
+     "patterns": []
+    },
+    {
+     "begin": "\"",
+     "end": "\"|$",
+     "name": "string.quoted.double.reb",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.reb"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.reb"
+      }
+     },
+     "patterns": []
+    }
+   ]
+  },
+  "keywords": {
+   "patterns": [
+    {
+     "match": "(&)(?i:ALPHABET|ERRLIMIT|FNCLEVEL|FULLSCAN|LASTFILE|LASTLINE|MAXLNGTH|COMPARE|ERRTEXT|ERRTYPE|PROFILE|RTNTYPE|STCOUNT|STLIMIT|SUCCEED|ANCHOR|FTRACE|LASTNO|MAXINT|OUTPUT|ABEND|ABORT|FENCE|INPUT|LCASE|TRACE|UCASE|CASE|CODE|DUMP|FAIL|FILE|LINE|STNO|TRIM|ARB|BAL|REM)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "variable.language.keyword.reb",
+     "captures": {
+      "1": {
+       "name": "punctuation.definition.variable.reb"
+      }
+     }
+    },
+    {
+     "match": "(&)[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.other.keyword.reb",
+     "captures": {
+      "1": {
+       "name": "punctuation.definition.variable.reb"
+      }
+     }
+    }
+   ]
+  },
+  "numbers": {
+   "patterns": [
+    {
+     "match": "(?<![A-Za-z0-9_.])(?:\\d+\\.\\d*(?:[eEdD][+-]?\\d+)?|\\d+[eEdD][+-]?\\d+)",
+     "name": "constant.numeric.float.reb"
+    },
+    {
+     "match": "(?<![A-Za-z0-9_.])\\d+",
+     "name": "constant.numeric.integer.reb"
+    }
+   ]
+  },
+  "names": {
+   "patterns": [
+    {
+     "match": "(?i:\\b(?:BREAKX|NOTANY|ARBNO|BREAK|FENCE|RPOS|RTAB|SPAN|ANY|LEN|POS|TAB))(?=\\()",
+     "name": "support.function.pattern.reb"
+    },
+    {
+     "match": "(?i:\\b(?:BACKSPACE|IDENTICAL|PROTOTYPE|DATATYPE|COLLECT|CONVERT|ENDFILE|INTEGER|REPLACE|REVERSE|SETEXIT|DEFINE|DETACH|DIFFER|OUTPUT|REWIND|STOPTR|SUBSTR|UNLOAD|APPLY|ARRAY|CLEAR|EJECT|FIELD|IDENT|INPUT|LOCAL|OPSYN|REMDR|RSORT|TABLE|TRACE|VALUE|ATAN|CHAR|CHOP|CODE|COPY|DATA|DATE|DUMP|DUPL|EVAL|EXIT|HOST|ITEM|LOAD|LPAD|RPAD|SIZE|SORT|SQRT|TIME|TRIM|ARG|COS|EXP|LEQ|LGE|LGT|LLE|LLT|LNE|SET|SIN|TAN|EQ|GE|GT|LE|LN|LT|NE))(?=\\()",
+     "name": "support.function.reb"
+    },
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*(?=\\()",
+     "name": "entity.name.function.call.reb"
+    },
+    {
+     "match": "\\b(?:SUCCEED|ABORT|FENCE|FLUSH|FAIL|ARB|BAL|REM)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "support.constant.pattern.reb"
+    },
+    {
+     "match": "\\b(?:TERMINAL|OUTPUT|INPUT)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "support.variable.io.reb"
+    },
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.other.reb"
+    }
+   ]
+  }
+ }
+}

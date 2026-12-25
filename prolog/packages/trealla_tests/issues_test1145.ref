@@ -1,0 +1,35 @@
+ERROR: issues_test1145.pl:2:
+ERROR:    source_sink `library(quads)' does not exist
+Warning: issues_test1145.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(quads))
+ERROR: issues_test1145.pl:8:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:9:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:11:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:12:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:16:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:17:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:19:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:20:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:24:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:25:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:32:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:33:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:37:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:38:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:43:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:44:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:46:2: Syntax error: Operator expected
+ERROR: issues_test1145.pl:47:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:52:3: Syntax error: Operator expected
+ERROR: issues_test1145.pl:53:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:55:3: Syntax error: Operator expected
+ERROR: issues_test1145.pl:56:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:58:3: Syntax error: Operator expected
+ERROR: issues_test1145.pl:59:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:61:3: Syntax error: Operator expected
+ERROR: issues_test1145.pl:62:5: Syntax error: Operator expected
+ERROR: issues_test1145.pl:66:3: Syntax error: Operator expected
+ERROR: issues_test1145.pl:67:15: Syntax error: Operator expected
+ERROR: issues_test1145.pl:1: Initialization goal raised exception:
+ERROR: '$c_call_prolog'/0: Unknown procedure: run_quads/0
+

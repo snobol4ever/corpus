@@ -1,0 +1,6 @@
+ERROR: modular-arithmetic.pl:1:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: modular-arithmetic.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(lambda))
+ERROR: modular-arithmetic.pl:4:19: Syntax error: Operator expected
+

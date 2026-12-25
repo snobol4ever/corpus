@@ -1,0 +1,7 @@
+ERROR: samples/test_quad.pl:2:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: samples/test_quad.pl:6:
+Warning:    Goal (directive) failed: user:fail
+ERROR: samples/test_quad.pl:7:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557

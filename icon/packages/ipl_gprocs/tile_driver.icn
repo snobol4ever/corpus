@@ -1,0 +1,13 @@
+#  tile_driver.icn -- the grading vehicle for gprocs/tile.icn: tile() of a painted small window over a larger one, a pixel read in and out of the tile.
+link wopen
+link tile
+procedure main()
+   local w1, w2;
+   w1 := WOpen("size=20,20") | stop("no window");
+   Fg("blue");
+   FillRectangle(w1, 0, 0, 20, 20);
+   w2 := WOpen("size=30,30") | stop("no window");
+   tile(w2, w1, 0, 0, 10, 10);
+   write("tiled: ", Pixel(w2, 5, 5, 1, 1));
+   write("untiled: ", Pixel(w2, 25, 25, 1, 1));
+end

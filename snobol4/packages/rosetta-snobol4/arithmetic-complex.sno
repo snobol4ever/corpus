@@ -1,0 +1,40 @@
+*       # Define complex datatype
+        DATA('complex(r,i)')
+
+*       # Addition
+        DEFINE('addx(x1,x2)a,b,c,d') :(addx_end)
+addx    a = r(x1); b = i(x1); c = r(x2); d = i(x2)
+        addx = complex(a + c, b + d) :(RETURN)
+addx_end
+
+*       # Multiplication
+        DEFINE('multx(x1,x2)a,b,c,d') :(multx_end)
+multx   a = r(x1); b = i(x1); c = r(x2); d = i(x2)
+        multx = complex(a * c - b * d, b * c + a * d) :(RETURN)
+multx_end
+
+*       # Negation
+        DEFINE('negx(x)') :(negx_end)
+negx    negx = complex(-r(x), -i(x)) :(RETURN)
+negx_end
+
+*       # Inverse
+        DEFINE('invx(x)d') :(invx_end)
+invx    d = (r(x) * r(x)) + (i(x) * i(x))
+        invx = complex(1.0 * r(x) / d, 1.0 * -i(x) / d) :(RETURN)
+invx_end
+
+*       # Print compex number: a+bi / a-bi
+        DEFINE('printx(x)sign') :(printx_end)
+printx  sign = GE(i(x),0) '+'
+        printx = r(x) sign i(x) 'i' :(RETURN)
+printx_end
+
+*       # Test and display
+        a = complex(1,1)
+        b = complex(3.14159, 1.2)
+        OUTPUT = printx( addx(a,b) )
+        OUTPUT = printx( multx(a,b) )
+        OUTPUT = printx( negx(a) ) ', ' printx( negx(b) )
+        OUTPUT = printx( invx(a) ) ', ' printx( invx(b) )
+END

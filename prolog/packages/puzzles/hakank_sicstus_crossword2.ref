@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_crossword2.pl:67:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_crossword2.pl:104:25: Syntax error: Operator expected
+ERROR: hakank_sicstus_crossword2.pl:153: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

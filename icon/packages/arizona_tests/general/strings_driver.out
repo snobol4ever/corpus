@@ -1,0 +1,14 @@
+cat("ab","cd","ef") = abcdef
+cat() = ""
+cat(1,2,3) = 123
+charcnt("banana",'an') = 5
+charcnt("banana",'xyz') = 0
+
+Run-time error 182
+File strings.icn; Line 198
+illegal recursion in initial clause
+Traceback:
+   main()
+   collate("abc","def") from line 12 in strings_driver.icn
+   collate("\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f...","\x80\x81\x82\x83\x84\x85\x86\x87\x88\x89\x8a\x8b\x8c\x8d\x8e\x8f...") from line 210 in strings.icn
+   {escan"\x00\x01\x02\x03\x04\x05\x06\x07\b\t\n\v\f\r\x0e\x0f..."} from line 198 in strings.icn

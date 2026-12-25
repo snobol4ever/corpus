@@ -1,0 +1,312 @@
+ERROR: library/builtins.pl:1:
+ERROR:    catch/3: Unknown procedure: pragma/2
+Warning: library/builtins.pl:1:
+Warning:    Goal (directive) failed: user:pragma(builtins,[once(true)])
+ERROR: library/builtins.pl:4:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: library/builtins.pl:4:
+Warning:    Goal (directive) failed: user:use_module(library(iso_ext))
+ERROR: library/builtins.pl:8:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:8:
+Warning:    Goal (directive) failed: user:help(halt,[iso(true)])
+ERROR: library/builtins.pl:10:
+ERROR:    No permission to modify static procedure `halt/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4316
+ERROR: library/builtins.pl:14:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:14:
+Warning:    Goal (directive) failed: user:help(halt(+integer),[iso(true)])
+ERROR: library/builtins.pl:16:
+ERROR:    No permission to modify static procedure `halt/1'
+ERROR: library/builtins.pl:20:36: Syntax error: Operator expected
+ERROR: library/builtins.pl:26:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: library/builtins.pl:35:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: library/builtins.pl:38:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: library/builtins.pl:64:16: Syntax error: Operator expected
+ERROR: library/builtins.pl:96:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:96:
+Warning:    Goal (directive) failed: user:help(writeln(+term),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:97:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:97:
+Warning:    Goal (directive) failed: user:help(writeln(+stream,+term),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:102:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:102:
+Warning:    Goal (directive) failed: user:help(predicate_property(+callable,+term),[iso(true)])
+ERROR: library/builtins.pl:107:32: Syntax error: Operator expected
+ERROR: library/builtins.pl:109:
+ERROR:    No permission to modify static procedure `predicate_property/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/syspred.pl:757
+ERROR: library/builtins.pl:113:
+ERROR:    No permission to modify static procedure `predicate_property/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/syspred.pl:757
+ERROR: library/builtins.pl:136:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:136:
+Warning:    Goal (directive) failed: user:help(evaluable_property(+callable,+term),[iso(true)])
+ERROR: library/builtins.pl:162:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:162:
+Warning:    Goal (directive) failed: user:help(current_prolog_flag(+callable,+term),[iso(true)])
+ERROR: library/builtins.pl:164:
+ERROR:    No permission to modify static procedure `current_prolog_flag/2'
+ERROR: library/builtins.pl:167:
+ERROR:    No permission to modify static procedure `current_prolog_flag/2'
+ERROR: library/builtins.pl:171:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:171:
+Warning:    Goal (directive) failed: user:help(argv(-list),[iso(false)])
+ERROR: library/builtins.pl:172:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:172:
+Warning:    Goal (directive) failed: user:help(raw_argv(-list),[iso(false)])
+ERROR: library/builtins.pl:240:27: Syntax error: Operator expected
+Warning: library/builtins.pl:279:
+Warning:    Local definition of user:flatten/2 overrides weak import from lists
+ERROR: library/builtins.pl:294:17: Syntax error: Operator expected
+ERROR: library/builtins.pl:317:
+ERROR:    No permission to modify static procedure `sort/2'
+ERROR: library/builtins.pl:320:20: Syntax error: Operator expected
+ERROR: library/builtins.pl:325:21: Syntax error: Operator expected
+ERROR: library/builtins.pl:327:
+ERROR:    No permission to modify static procedure `keysort/2'
+ERROR: library/builtins.pl:330:23: Syntax error: Operator expected
+ERROR: library/builtins.pl:335:32: Syntax error: Operator expected
+ERROR: library/builtins.pl:340:
+ERROR:    meta_predicate/1: No permission to modify static procedure `bagof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:179
+Warning: library/builtins.pl:340:
+Warning:    Goal (directive) failed: user:(meta_predicate bagof(-,0,?))
+ERROR: library/builtins.pl:341:21: Syntax error: Operator expected
+ERROR: library/builtins.pl:351:
+ERROR:    No permission to modify static procedure `bagof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:179
+ERROR: library/builtins.pl:360:
+ERROR:    meta_predicate/1: No permission to modify static procedure `setof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:257
+Warning: library/builtins.pl:360:
+Warning:    Goal (directive) failed: user:(meta_predicate setof(-,0,?))
+ERROR: library/builtins.pl:361:31: Syntax error: Operator expected
+ERROR: library/builtins.pl:371:
+ERROR:    No permission to modify static procedure `setof/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:257
+ERROR: library/builtins.pl:427:14: Syntax error: Operator expected
+ERROR: library/builtins.pl:428:22: Syntax error: Operator expected
+ERROR: library/builtins.pl:429:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:429:
+Warning:    Goal (directive) failed: user:help(get0(+term),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:430:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:430:
+Warning:    Goal (directive) failed: user:help(get0(+stream,+term),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:431:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:431:
+Warning:    Goal (directive) failed: user:help(put(+integer),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:432:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:432:
+Warning:    Goal (directive) failed: user:help(put(+stream,+integer),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:433:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:433:
+Warning:    Goal (directive) failed: user:help(see(+filename),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:434:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:434:
+Warning:    Goal (directive) failed: user:help(tell(+filename),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:435:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:435:
+Warning:    Goal (directive) failed: user:help(append(+filename),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:474:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:474:
+Warning:    Goal (directive) failed: user:help(print(+term),[iso(false)])
+ERROR: library/builtins.pl:475:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:475:
+Warning:    Goal (directive) failed: user:help(print(+stream,+term),[iso(false)])
+ERROR: library/builtins.pl:480:27: Syntax error: Operator expected
+ERROR: library/builtins.pl:482:
+ERROR:    No permission to modify static procedure `open/3'
+ERROR: library/builtins.pl:490:39: Syntax error: Operator expected
+ERROR: library/builtins.pl:491:39: Syntax error: Operator expected
+ERROR: library/builtins.pl:500:28: Syntax error: Operator expected
+ERROR: library/builtins.pl:504:28: Syntax error: Operator expected
+ERROR: library/builtins.pl:508:28: Syntax error: Operator expected
+ERROR: library/builtins.pl:512:33: Syntax error: Operator expected
+ERROR: library/builtins.pl:516:38: Syntax error: Operator expected
+ERROR: library/builtins.pl:520:38: Syntax error: Operator expected
+ERROR: library/builtins.pl:524:26: Syntax error: Operator expected
+ERROR: library/builtins.pl:528:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:528:
+Warning:    Goal (directive) failed: user:help(load_files(+list),[iso(false)])
+ERROR: library/builtins.pl:532:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:532:
+Warning:    Goal (directive) failed: user:help(load_files(+list),[iso(false)])
+ERROR: library/builtins.pl:536:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:536:
+Warning:    Goal (directive) failed: user:help(reconsult(+list),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:540:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:540:
+Warning:    Goal (directive) failed: user:help(deconsult(+list),[iso(false),deprecated(true)])
+ERROR: library/builtins.pl:544:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:544:
+Warning:    Goal (directive) failed: user:help(?=(+term,+term),[iso(false)])
+ERROR: library/builtins.pl:548:21: Syntax error: Operator expected
+ERROR: library/builtins.pl:561:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:561:
+Warning:    Goal (directive) failed: user:help(term_hash(+term,+list,-integer),[iso(false)])
+ERROR: library/builtins.pl:571:30: Syntax error: Operator expected
+ERROR: library/builtins.pl:596:35: Syntax error: Operator expected
+ERROR: library/builtins.pl:598:
+ERROR:    No permission to modify static procedure `numbervars/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/syspred.pl:1434
+ERROR: library/builtins.pl:616:
+ERROR:    meta_predicate/1: No permission to modify static procedure `with_mutex/2'
+Warning: library/builtins.pl:616:
+Warning:    Goal (directive) failed: user:(meta_predicate with_mutex(-,0))
+ERROR: library/builtins.pl:618:
+ERROR:    No permission to modify static procedure `with_mutex/2'
+ERROR: library/builtins.pl:633:
+ERROR:    No permission to modify static procedure `thread_get_message/1'
+ERROR: library/builtins.pl:637:
+ERROR:    No permission to modify static procedure `thread_peek_message/1'
+ERROR: library/builtins.pl:656:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:656:
+Warning:    Goal (directive) failed: user:help(pretty(+predicateindicator),[iso(false)])
+ERROR: library/builtins.pl:680:20: Syntax error: Operator expected
+ERROR: library/builtins.pl:682:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:686:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:688:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:690:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:693:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:696:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:699:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:702:
+ERROR:    No permission to modify static procedure `current_op/3'
+ERROR: library/builtins.pl:712:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:712:
+Warning:    Goal (directive) failed: user:help(sre_match_all_in_file(+pattern,+filename,-list),[iso(false)])
+ERROR: library/builtins.pl:721:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:721:
+Warning:    Goal (directive) failed: user:help(sre_match_all(+pattern,+text,-list),[iso(false)])
+ERROR: library/builtins.pl:736:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:736:
+Warning:    Goal (directive) failed: user:help(sre_match_all_pos_in_file(+pattern,+filename,-list),[iso(false)])
+ERROR: library/builtins.pl:745:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:745:
+Warning:    Goal (directive) failed: user:help(sre_match_all_pos(+pattern,+subst,-list),[iso(false)])
+ERROR: library/builtins.pl:765:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:765:
+Warning:    Goal (directive) failed: user:help(sre_subst_all_in_file(+pattern,+filename,+subst,-list),[iso(false)])
+ERROR: library/builtins.pl:774:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:774:
+Warning:    Goal (directive) failed: user:help(sre_subst_all(+pattern,+text,+subst,-text),[iso(false)])
+ERROR: library/builtins.pl:808:44: Syntax error: Operator expected
+ERROR: library/builtins.pl:813:37: Syntax error: Operator expected
+ERROR: library/builtins.pl:818:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:818:
+Warning:    Goal (directive) failed: user:help(process_wait(+integer,-term),[iso(false)])
+ERROR: library/builtins.pl:823:
+ERROR:    catch/3: Unknown procedure: help/2
+ERROR:      However, there are definitions for:
+ERROR:            help/0
+Warning: library/builtins.pl:823:
+Warning:    Goal (directive) failed: user:help(thread_join(+thread,-term),[iso(false)])

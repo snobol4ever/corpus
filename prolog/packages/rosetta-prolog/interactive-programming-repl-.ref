@@ -1,0 +1,13 @@
+ERROR: interactive-programming-repl-.pl:5:5: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:7:5: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:7:53: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:9:4: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:11:41: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:12:12: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:14:2: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:15:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: interactive-programming-repl-.pl:17:2: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:18:7: Syntax error: Operator expected
+ERROR: interactive-programming-repl-.pl:21:5: Syntax error: Unexpected end of file
+

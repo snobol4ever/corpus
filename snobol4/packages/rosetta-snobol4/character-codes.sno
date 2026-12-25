@@ -1,0 +1,14 @@
+        DEFINE('chr(n)') :(chr_end)
+chr     &ALPHABET TAB(n) LEN(1) . chr :S(RETURN)F(FRETURN)
+chr_end
+
+        DEFINE('asc(str)c') :(asc_end)
+asc     str LEN(1) . c
+        &ALPHABET BREAK(c) @asc :S(RETURN)F(FRETURN)
+asc_end
+
+*       # Test and display
+        OUTPUT = CHAR(65) ;* Built-in
+        OUTPUT = chr(65)
+        OUTPUT = asc('A')
+END

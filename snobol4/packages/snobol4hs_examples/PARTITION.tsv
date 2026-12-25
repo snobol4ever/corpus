@@ -1,0 +1,22 @@
+# PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
+# params: core_k=3 ubiquitous=0.5 chunk_entries=60 secs=/home/resources/progress/results.tsv
+# shape: entries=18 features=2 ubiquitous=1(package) distinctive=1 core=3 clusters=15 chunks=1 sizes=15
+entry	part	cluster	shells
+adding	chunk:01	family:adding	
+adding_driver	core	core	dump
+anchor	chunk:01	family:anchor	
+arith	chunk:01	family:arith	
+array	chunk:01	family:array	
+array_driver	core	core	dump
+assign	chunk:01	family:assign	
+basic	chunk:01	family:basic	
+copier	chunk:01	family:copier	
+define	chunk:01	family:define	
+fib	chunk:01	family:fib	
+indirect	chunk:01	family:indirect	
+keyword	chunk:01	family:keyword	
+keyword_driver	core	core	dump
+lettercount	chunk:01	family:lettercount	
+negation	chunk:01	family:negation	
+unevaluated	chunk:01	family:unevaluated	
+userdata	chunk:01	family:userdata	

@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_huey_dewey_louie.pl:43:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_huey_dewey_louie.pl:54: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: huey_dewey_louie/1
+

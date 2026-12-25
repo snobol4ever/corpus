@@ -1,0 +1,7 @@
+          DEFINE('multiply(a,b)') :(mul_end)
+multiply  multiply = a * b        :(RETURN)
+mul_end
+* Test
+          OUTPUT = multiply(10.1,12.2)
+          OUTPUT = multiply(10,12)
+END

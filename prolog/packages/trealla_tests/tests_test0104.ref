@@ -1,0 +1,7 @@
+ERROR: tests_test0104.pl:1:
+ERROR:    source_sink `library(freeze)' does not exist
+Warning: tests_test0104.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(freeze))
+ERROR: tests_test0104.pl:3: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: bb_put/2
+

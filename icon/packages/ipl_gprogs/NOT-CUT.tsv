@@ -1,0 +1,30 @@
+# NOT-CUT.tsv -- ipl_gprogs: the census's candidates (a window drawn, the program waiting, the screen the same twice) that did not become a row, and why
+program	why
+dd2unit	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/dd2unit of the ipl package, where it was never excluded
+drawup	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/drawup of the ipl package, where it was never excluded
+fractclr	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/fractclr of the ipl package, where it was never excluded
+lindcomp	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/lindcomp of the ipl package, where it was never excluded
+patfetch	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/patfetch of the ipl package, where it was never excluded
+rows2blp	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/rows2blp of the ipl package, where it was never excluded
+unitgenr	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/unitgenr of the ipl package, where it was never excluded
+wif2isd	never touches the window facility: its linked icode names none of the 48 window functions and it opens no window (icode_builtins.py, officer_01 2026-11-16); it is graded as the text program gprogs/wif2isd of the ipl package, where it was never excluded
+dd2draft	plain program graded in ipl as gprogs/dd2draft
+ddextend	plain program graded in ipl as gprogs/ddextend
+painterc	plain program graded in ipl as gprogs/painterc
+pgmtoims	plain program graded in ipl as gprogs/pgmtoims
+webimage	plain program graded in ipl as gprogs/webimage
+xbm2pat	plain program graded in ipl as gprogs/xbm2pat
+autotile	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/autotile (officer_04 2026-11-16, list E1)
+blp2rows	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/blp2rows (officer_04 2026-11-16, list E1)
+clrs2pdb	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/clrs2pdb (officer_04 2026-11-16, list E1)
+cquilts	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/cquilts (officer_04 2026-11-16, list E1)
+dd2wif	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/dd2wif (officer_04 2026-11-16, list E1)
+floats	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/floats (officer_04 2026-11-16, list E1)
+pextract	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/pextract (officer_04 2026-11-16, list E1)
+rows2isd	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/rows2isd (officer_04 2026-11-16, list E1)
+wifs2pdb	never touches the window facility: no window function in its own source, and ipl's measured test (its link closure) left it in ipl's denominator; it is graded there as the plain entry gprogs/wifs2pdb (officer_04 2026-11-16, list E1)
+dd2res	plain program graded in ipl as gprogs/dd2res (the cto 2026-11-16 12:53, PLAIN.list)
+fmap2pdb	plain program graded in ipl as gprogs/fmap2pdb (the cto 2026-11-16 12:53, PLAIN.list)
+gifs2pdb	plain program graded in ipl as gprogs/gifs2pdb (the cto 2026-11-16 12:53, PLAIN.list)
+imlreduc	plain program graded in ipl as gprogs/imlreduc (the cto 2026-11-16 12:53, PLAIN.list)
+uix	plain program graded in ipl as gprogs/uix (the cto 2026-11-16 12:53, PLAIN.list)

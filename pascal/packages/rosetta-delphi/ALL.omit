@@ -1,0 +1,22 @@
+assertions-2: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+assertions-3: oracle produced EMPTY output -- refusing to mint a vacuous ref
+call-a-foreign-language-function-1: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+classes: oracle produced EMPTY output -- refusing to mint a vacuous ref
+comments: fpc refuses to compile it in every mode (iso, default, objfpc, delphi, tp)
+create-a-two-dimensional-array-at-runtime: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+create-an-html-table-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+find-limit-of-recursion: oracle crashed (signal 11)
+finite-state-machine: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
+guess-the-number: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
+guess-the-number-with-feedback: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
+integer-sequence: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer
+loops-break: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+program-name: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+rename-a-file: oracle produced EMPTY output -- refusing to mint a vacuous ref
+repeat-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-bubble-sort: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-cocktail-sort: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-gnome-sort: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-insertion-sort-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sorting-algorithms-selection-sort-1: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+user-input-text: the oracle's output passed the harness's bound (S4E_OUTPUT_CAP_MB, 268435456 bytes) and the run was killed -- no answer

@@ -1,0 +1,29 @@
+        &TRIM   =   0
+        claws   =   POS(0)
++                   ARBNO(
++                     ( (SPAN('0123456789')) '_CRD :_PUN'
++                     | (NOTANY('_') BREAK('_'))
++                       '_'
++                       (ANY(&UCASE) SPAN('0123456789' &UCASE))
++                     )
++                     SPAN(' ' CHAR(10))
++                   )
++                   RPOS(0)
+*------------------------------------------------------------------------------
+* CLAWS5_MATCH(N) -- run the recognizer N times over the slurped source and report the
+* number of bytes it matched.  N=1 is what the standalone driver below asks for;
+* the timed twin built by the benchmark wrapper asks for many.
+*------------------------------------------------------------------------------
+        DEFINE('CLAWS5_MATCH(N)')  :(CLAWS5_MATCH_END)
+CLAWS5_MATCH  ZI = 1
+ZBL     src ? claws  :F(ZBAD)
+        ZI = LT(ZI, N) ZI + 1  :S(ZBL)
+        CLAWS5_MATCH = 'matched bytes=' SIZE(src)  :(RETURN)
+ZBAD    CLAWS5_MATCH = 'Pattern match failed'  :(RETURN)
+CLAWS5_MATCH_END
+*------------------------------------------------------------------------------
+        INPUT(.INPUT, 9, '[-f0 -r4194304]')
+        src = INPUT
+*BENCH kernel=CLAWS5_MATCH check=1 bud=1000 flr=20
+        OUTPUT = CLAWS5_MATCH(1)
+END

@@ -1,0 +1,949 @@
+*------------ 538 test_gate_builder_mines_a_snobol4_collection_by_spitbol__input
+hello_from_input
+*------------------------------- 539 test_gate_capture_stdin_and_red_exit__ambig
+a
+*--------------------------- 540 test_gate_capture_stdin_and_red_exit__echo_line
+hello_from_stdin_9271
+*---------------- 541 test_gate_demos_suite_grades_each_demo_in_both_modes__echo
+one
+two
+*------------ 542 test_gate_harness_road_lib_reads_the_per_process_verdict__echo
+abc
+*- 551 test_gate_sno_a_capture_over_succeed_or_a_bare_fence_reads_its_own_saved_cursor__ev
+'abc' ? SUCCEED . n
+'abc' ? SUCCEED $ n
+'abc' ? (SUCCEED 'a') . n
+'abc' ? FENCE . n
+'abc' ? (FENCE . n) 'x'
+'abc' ? ('a' FENCE) . n 'b'
+'abc' ? ('a' FENCE) . n 'x'
+'abc' ? (SUCCEED . n 'a') . m
+'abc' ? ('a' | FENCE) $ n 'b'
+*- 552 test_gate_sno_a_deferred_cset_argument_that_evaluates_to_null_or_a_pattern_raises_spitbols_error__e
+'xyz' ? ANY(*'')
+'xyz' ? NOTANY(*'')
+'xyz' ? SPAN(*'')
+'xyz' ? BREAK(*'')
+'xyz' ? BREAKX(*'')
+'xyz' ? SPAN(*LEN(1))
+'' ? ANY(*'')
+'' ? NOTANY(*'')
+'x' ? 'x' ANY(*'')
+'' ? ANY(*'a')
+'xyz' ? ANY(*'y')
+*- 553 test_gate_sno_a_failed_unary_minus_or_plus_takes_its_boxs_failure_exit__ev
+'abc' ? -ARB ABORT
+'abc' ? +ARB ABORT
+-ARB
++ARB
+'abc' ? (-ARB) LEN(1)
+'abc' ? FENCE(-ARB)
+-'abc'
++'abc'
+'abc' ? -&ARB
+'abc' ? ARB ABORT
+-'12'
+*- 554 test_gate_sno_a_fence_inside_a_match_keeps_its_state_in_the_match_frame__ev
+'z' ? FENCE('a') | ARB
+'z' ? FENCE('a') | BREAKX('*/')
+'' ? FENCE('1') | REM
+'z' ? FENCE('a') | 'z'
+'z' ? (FENCE('a') | 'b') 'c'
+'abc' ? FENCE(ARB 'c')
+'abc' ? FENCE(LEN(1)) | TAB(2)
+'xy' ? FENCE('x') FENCE('y') | ARB
+*- 555 test_gate_sno_a_match_inside_eval_that_fails_after_a_backtrack_point_returns_from_its_chain__ev
+'z' ? ARB FAIL
+'a' ? ABORT
+'z' ? BAL FAIL
+'1' ? TAB(0) | ARBNO(LEN(1))
+'ab' ? 'y' &ARB | &COMPARE
+'zz' ? REM FAIL
+'zz' ? TAB(1) FAIL
+'zz' ? RTAB(0) FAIL
+'zz' ? SPAN('z') FAIL
+'zz' ? BREAK('q') FAIL
+'zz' ? BREAKX('q') FAIL
+'zz' ? FENCE(ARB) FAIL
+'zz' ? FENCE(ARB)
+'zz' ? ABORT 'q'
+'zz' ? &BAL FAIL
+'zz' ? &REM FAIL
+'zz' ? &ABORT
+'zz' ? ARB
+'zz' ? FAIL
+*- 556 test_gate_sno_eval_of_text_that_does_not_compile_raises_spitbols_syntax_error__ev
+* 2
+- 0
+1 +
+ - 0
+-
+2+ 1
+'x' ? - 1
+0?2
+x+ 1
+2**3
+1'a'
+'a'1
+[1]
+(1
+1)
+(1]
+x[1
+x[1)
+f(1,2))
+f(1
+(1;2)
+x[1;2
+'abc
+\1
+{
+1x
+1..2
+1 'a'
+1e5
+.5
+-.5
+(.5)
+.'a'
+(b = ANY('ab')^ POS(2))
+(u = ')'?&OUTPUT FENCE(LEN(1)))
+(x = * FENCE(LEN(1)))
+(x = + 5)
+'a' ? (x = '[' - + TAB(2))
+(X = (1 +))
+(X = 'abc)
+(X = 1 2 ))
+X = (1
+( = 1)
+(X = = 1)
+(X =)
+(X = Y =)
+(X = ())
+(X = 1)
+X = 1
+*--------- 557 test_gate_sno_one_parser_one_dialect_refuses_what_sbl_refuses__ev
+1/TAB(2)
+&BAL** '0'
+1.5- 10
+'a''b'
+1 , 2
+99999999999999999999
+"a""b"
+'a' 'b'
+(1 , 2)
+f(1 , 2)
+9223372036854775807
+9223372036854775808
+-9223372036854775808
+-9223372036854775807
+-5
++7
+*-------------------- 558 test_gate_sno_rewind_on_an_unopened_unit_raises_174__d
+hello
+world
+*------------------ 559 test_gate_sno_terminal_read_fails_without_a_tty__w_input
+a
+b
+*- 569 test_gate_sno_an_array_or_table_as_a_pattern_operand_raises_the_operand_errors_of_spitbol_in_both_modes__b
+'0' ? t
+'ab' ? a
+LEN(2) | a
+a | LEN(2)
+a[1] ? t 'a'
+'a' | a | 'b'
+'a' | 'b' | a
+'a' ? 'a' | a
+'ab' ? ARBNO(t)
+'ab' ? FENCE(t)
+'ab' ? *t
+'ab' ? t . x
+'ab' ? a $ x
+LEN(1) | 'b'
+*- 570 test_gate_sno_an_operand_pushed_before_a_match_is_read_after_its_frame_is_whacked__ev
+"b" ? LEN(1)^ LEN(2)
+FENCE
+'(matched [things])' ?&STLIMIT | (']' ? *']')
+*- 571 test_gate_sno_any_notany_span_break_breakx_of_the_null_string_or_a_pattern_raise_spitbols_error__e
+'abc' ? ANY(*'b')
+'abc' ? BREAK(*'c')
+ANY('')
+NOTANY('')
+SPAN('')
+BREAK('')
+BREAKX('')
+'a' ? SPAN('')
+*+-BREAK('')
+&ALPHABET ?2.0 *-(NOTANY(''))
+ANY('') - &ANCHOR -LEN(1) ? ')'
+'abc' * -ANY('')
+ANY('ab')
+'abc' ? BREAK('c')
+'a5' ? ANY(5)
+BREAK(LEN(1))
+*- 572 test_gate_sno_code_of_text_that_does_not_compile_raises_spitbols_compile_error__cd
+ X = (1
+ X = 1 +
+ X = 'abc
+ X = 1 2 )
+ X = -POS(0)
+ X = 1 + 'a'
+ X = 1; Y = (2
+ X = 1 :S(L1
+ X = 1 :S(L1)S(L2)
+ X = 1 :(
+ X = 1 , 2
+ X = 99999999999999999999
+ X = 'a''b'
+ X = 1 :F(L1) junk
+ X= 1
+.X = 1
+ X = 1 :<C
+ X = 1 :S()
+ X = 1 :S(L1))
+ X = 1
+L X = 1
+ X = 1 :S(L1) F(L2)
+ X = 1 :S<L1>
+ :(L1)
+ X = 1 ;
+X=1
+ X =1
+*- 573 test_gate_sno_convert_takes_its_datatype_name_exactly_as_spitbol_does__ev
+CONVERT('1', 'integer')
+CONVERT('1', 'INTEGER')
+CONVERT('1', 'string')
+CONVERT('1', 'STRING')
+CONVERT('1.5', 'real')
+CONVERT('1.5', 'REAL')
+CONVERT('1', 'Integer')
+*- 574 test_gate_sno_a_bare_fence_as_an_alternation_arm_matches_null_and_seals_its_backtrack__ev
+'z' ? 'q' | FENCE
+'z' ? ('q' | FENCE) 'z'
+'ab' ? ('x' | FENCE | 'a') 'a'
+'yz' ? ('q' | FENCE) 'z'
+'ab' ? ('x' | FENCE | 'a') 'b'
+'z' ? ANY('xyz') POS(3) | FENCE
+'z' ? ('q' | FENCE) | 'z'
+'z' ? ARBNO('q' | FENCE) 'z'
+*- 575 test_gate_sno_a_bare_fence_in_a_pattern_thunk_releases_the_cells_to_its_left__ev
+'ab' ? TAB(0) FENCE 0
+'ab' ? TAB(1) FENCE 0
+'' ? TAB(0) FENCE 0
+'ab' ? (TAB(0)) FENCE 0
+'a1' ? TAB(1) FENCE 1
+'abc' ? REM FENCE 0
+'abc' ? RTAB(1) FENCE 9
+'(a)b' ? BAL FENCE 'x'
+'abc' ? (TAB(1) FENCE) . X 9
+'abc' ? 'a' TAB(2) FENCE 0
+*- 576 test_gate_sno_a_builtin_called_short_or_over_its_arity_pads_with_null_and_drops_extras__ev
+SIZE()
+SIZE(,)
+DUPL('ab')
+DUPL()
+TRIM()
+LPAD('a')
+RPAD('a')
+REVERSE()
+INTEGER()
+INTEGER(5, 6)
+CONVERT('1')
+*- 578 test_gate_sno_the_null_string_concatenated_with_an_unevaluated_expression_is_that_expression_in_both_modes__b
+'' **REM
+'' *'abc'
+'a' *'abc'
+'' ARB
+'' 1
+*----------- 579 test_gate_sno_unary_caret_is_an_undefined_operator_error_29__ev
+REM ^1
+POS(1) ^2
+&CASE /&BAL
+1.1 ^&INPUT
+0 ^0
+'' ^0
+^1
+2 ^3
+'a' ^'b'
+2 ^ 3
+!1
+*- 587 test_gate_sno_a_nul_in_a_string_arm_of_an_alternation_is_matched_whole_in_both_modes__b
+'z' ? (&ALPHABET | 2)
+'z' ? (&ALPHABET 1 | 2)
+'z' ? (&UCASE | 2)
+*- 588 test_gate_sno_a_pattern_builtin_numeric_argument_out_of_range_or_not_integer_raises_spitbols_error__e
+LEN(-1)
+LEN('x')
+POS(-1)
+POS('x')
+TAB(-1)
+TAB('x')
+RTAB(-1)
+RTAB('x')
+RPOS(-1)
+RPOS('x')
+REVERSE(POS(0))
+REVERSE(ARRAY(2))
+LEN(1)
+LEN(1.5)
+REVERSE('abc')
+REVERSE(12)
+*- 589 test_gate_sno_a_setexit_trap_enters_its_handler_on_the_statements_failure_path_without_nesting__many
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
++'a'
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+BAL + ARB
+*- 590 test_gate_sno_an_abort_inside_a_pattern_thunk_fails_the_match_without_a_crash__ev
+'1' ? *ABORT
+'1' ? *((ABORT))
+'1' ? LEN(1) *ABORT
+'1' ? BAL *ABORT
+'1' ? ARB *ABORT
+'12' ? (LEN(1) $ X *ABORT) | '1'
+'abc' ? *(LEN(1) ABORT) | 'b'
+']' ? *((ABORT)) &INPUT
+'12' ? '1' | *ABORT
+*- 591 test_gate_sno_an_argument_evaluated_before_a_match_in_a_later_argument_reads_its_own_slot__e
+DUPL('ab', SIZE('xyz' ? 'y'))
+REPLACE('abc', ('xyz' ? 'y'), 'Y')
+'zzk' ? ('k' | ('xyz' ? 'y'))
+LPAD('ab', SIZE('xyz' ? ('x' | 'y')) + 3, '*')
+"b" ? LEN(1)^ LEN(2)
+FENCE
+'(matched [things])' ?&STLIMIT | (']' ? *']')

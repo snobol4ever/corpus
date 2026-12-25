@@ -1,0 +1,14 @@
+
+
+
+macro spitbol version 4.0f
+x86-64  Sat Dec  5 11:16:31 2026
+
+
+
+                                                                                                                page 1
+
+3               'A' = 2
+
+NoEndLast__TEST_NoEndLast_an_error_found_at_the_end_of_the_last_card_is_not_reported__8.sno(3) : ERROR 212 -- syntax err
+or: value used where name is required

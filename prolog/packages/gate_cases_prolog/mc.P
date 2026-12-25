@@ -1,0 +1,3 @@
+:- import pa/2 from mp.
+s(x, 0, 3).
+t(X) :- pa(s(X), foo).

@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:mentioned/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:r/4 static 1
+predicate user:r0/3 static 1
+predicate user:s_path/3 static 2
+predicate user:word_path/2 static 2

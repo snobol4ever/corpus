@@ -1,0 +1,10 @@
+Termination dump:
+predicate user:best/6 static 2
+predicate user:lookahead/2 static 2
+predicate user:lookahead/4 static 1
+predicate user:lookahead_depth/1 dynamic 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:rta/1 static 2
+predicate user:rta/2 static 1
+predicate user:update_bestF/1 static 1
+predicate user:update_visited/2 static 1

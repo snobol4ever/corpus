@@ -1,0 +1,76 @@
+pty 80x24 step 1
+
+  ---- BLACK JACK ----
+  Play a game? y/n :
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+
+  ---- BLACK JACK ----
+
+
+
+USER       3S     JC
+Credits
+      3
+(13)
+              3S     JC
+
+
+
+
+
+scriphost  XX     6H
+Credits
+      3
+
+              XX     6H
+
+
+Hit ? y/n :
+
+pty 80x24 step 3
+
+  ---- BLACK JACK ----
+  Play a game? y/n :
+
+
+USER       3S     JC
+Credits
+      2
+(13)
+              3S     JC
+                                                          You stay with 13
+13 points for user.
+
+16 points for scriphost
+
+scriphost  TD     6H
+Credits
+      4
+(16)
+              TD     6H
+
+scriphost wins.
+Hit ? y/n : n
+
+pty 80x24 end

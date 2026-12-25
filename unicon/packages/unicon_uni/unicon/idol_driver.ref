@@ -1,0 +1,20 @@
+procedure reinitialize procedure reinitialize 0
+record db_entry record constructor db_entry 2
+class declaration procedure declaration 5
+procedure import_class procedure import_class 1
+class Package procedure Package 1
+record classident record constructor classident 2
+class Class procedure Class 15
+class Method procedure Method 11
+class Table procedure Table 1
+procedure methodstaque procedure methodstaque 3
+class taque procedure taque 2
+class idTaque procedure idTaque 3
+class argList procedure argList 4
+class classFields procedure classFields 5
+procedure fetchspec procedure fetchspec 1
+procedure readspec procedure readspec 1
+procedure get_invoker procedure get_invoker 0
+procedure readln procedure readln 2
+procedure htmltags procedure htmltags 0
+procedure dehtml procedure dehtml 1

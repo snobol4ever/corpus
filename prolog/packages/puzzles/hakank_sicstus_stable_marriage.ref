@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_stable_marriage.pl:39:28: Syntax error: Operator expected
+ERROR: hakank_sicstus_stable_marriage.pl:61:47: Syntax error: Operator expected
+ERROR: hakank_sicstus_stable_marriage.pl:136:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_stable_marriage.pl:258: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: all_solutions/1
+

@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_alpha.pl:64:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_alpha.pl:68: Initialization goal raised exception:
+ERROR: alpha/3: Unknown procedure: domain/3
+

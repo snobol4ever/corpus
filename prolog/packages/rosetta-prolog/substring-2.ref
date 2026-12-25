@@ -1,0 +1,6 @@
+ERROR: substring-2.pl:1:
+ERROR:    catch/3: Unknown procedure: substring_task/5
+Warning: substring-2.pl:1:
+Warning:    Goal (directive) failed: user:substring_task("abcdefghijk",2,4,"d","ef")
+ERROR: substring-2.pl:7:4: Syntax error: Unexpected end of file
+

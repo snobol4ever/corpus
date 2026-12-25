@@ -1,0 +1,14 @@
+ERROR: sundry_clpz_regression.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: sundry_clpz_regression.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: sundry_clpz_regression.pl:19:14: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:20:12: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:21:17: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:22:17: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:23:16: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:24:26: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:25:18: Syntax error: Operator expected
+ERROR: sundry_clpz_regression.pl:8: Initialization goal raised exception:
+ERROR: check/2: Unknown procedure: interval/0
+

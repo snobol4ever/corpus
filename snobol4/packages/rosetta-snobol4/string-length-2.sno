@@ -1,0 +1,3 @@
+-include "utf.sno"
+	OUTPUT = "Char length: " utfsize(TRIM(INPUT))
+END

@@ -1,0 +1,12 @@
+slices of one from one ... OK
+slices of one from two ... OK
+slices of two ... OK
+slices of two overlap ... OK
+slices can include duplicates ... OK
+slices of a long series ... OK
+slice length is too large ... OK
+slice length is way too large ... OK
+slice length cannot be zero ... OK
+slice length cannot be negative ... OK
+empty series is invalid ... OK
+11 tests. 11 passes, 0 failures.

@@ -1,0 +1,45 @@
+ERROR: abc-problem-3.pl:1:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:1:
+Warning:    Goal (directive) failed: user:can_build_word("A")
+ERROR: abc-problem-3.pl:2:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: abc-problem-3.pl:3:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:3:
+Warning:    Goal (directive) failed: user:can_build_word("BARK")
+ERROR: abc-problem-3.pl:4:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: abc-problem-3.pl:5:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:5:
+Warning:    Goal (directive) failed: user:can_build_word("BOOK")
+ERROR: abc-problem-3.pl:6:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: abc-problem-3.pl:7:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:7:
+Warning:    Goal (directive) failed: user:can_build_word("TREAT")
+ERROR: abc-problem-3.pl:8:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: abc-problem-3.pl:9:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:9:
+Warning:    Goal (directive) failed: user:can_build_word("COMMON")
+ERROR: abc-problem-3.pl:10:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: abc-problem-3.pl:11:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:11:
+Warning:    Goal (directive) failed: user:can_build_word("SQUAD")
+ERROR: abc-problem-3.pl:12:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: abc-problem-3.pl:13:
+ERROR:    catch/3: Unknown procedure: can_build_word/1
+Warning: abc-problem-3.pl:13:
+Warning:    Goal (directive) failed: user:can_build_word("CONFUSE")
+ERROR: abc-problem-3.pl:14:
+ERROR:    No permission to modify static procedure `true/0'
+

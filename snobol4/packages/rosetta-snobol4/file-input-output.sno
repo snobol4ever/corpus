@@ -1,0 +1,4 @@
+        INPUT(.input,5,,'input.txt')
+        OUTPUT(.output,6,,'output.txt')
+while   OUTPUT = INPUT                   :S(while)
+END

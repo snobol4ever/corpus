@@ -1,0 +1,3 @@
+# UNGRADED.tsv -- puzzles: shipped programs owed work before they can be graded -- a driver (NEEDS_DRIVER: a library that defines no
+# entry and prints nothing) or a graded run under the build timeout (TIMEOUT). name<TAB>CLASS<TAB>evidence, measured 2026-10-10. Each
+# stays in the published denominator as debt (CEO-1286) unless EXCLUDED.tsv names it under a ruled class.

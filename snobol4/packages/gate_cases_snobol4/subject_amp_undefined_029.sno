@@ -1,0 +1,5 @@
+        X = 'b'
+L1      X 'a' & 'b'                             :S(Y1)F(N1)
+Y1      OUTPUT = 'y1'                           :(END)
+N1      OUTPUT = 'n1'
+END

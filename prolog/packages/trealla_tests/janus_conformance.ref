@@ -1,0 +1,6 @@
+ERROR: janus_conformance.pl:26:
+ERROR:    source_sink `library(janus)' does not exist
+Warning: janus_conformance.pl:26:
+Warning:    Goal (directive) failed: user:use_module(library(janus))
+ERROR: janus_conformance.pl:78:46: Syntax error: Operator expected
+

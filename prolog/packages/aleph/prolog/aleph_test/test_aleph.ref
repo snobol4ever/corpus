@@ -1,0 +1,81 @@
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:11:
+ERROR:    source_sink `library(examples/abduce)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:11:
+Warning:    Goal (directive) failed: plunit_abduce:ensure_loaded(library(examples/abduce))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:23:
+ERROR:    source_sink `library(examples/animals)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:23:
+Warning:    Goal (directive) failed: plunit_animals:ensure_loaded(library(examples/animals))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:34:
+ERROR:    source_sink `library(examples/constraints)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:34:
+Warning:    Goal (directive) failed: plunit_constraints:ensure_loaded(library(examples/constraints))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:48:
+ERROR:    source_sink `library(examples/features)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:48:
+Warning:    Goal (directive) failed: plunit_features:ensure_loaded(library(examples/features))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:68:
+ERROR:    source_sink `library(examples/gcws)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:68:
+Warning:    Goal (directive) failed: plunit_gcws:ensure_loaded(library(examples/gcws))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:89:
+ERROR:    source_sink `library(examples/posonly)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:89:
+Warning:    Goal (directive) failed: plunit_posonly:ensure_loaded(library(examples/posonly))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:109:
+ERROR:    source_sink `library(examples/good)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:109:
+Warning:    Goal (directive) failed: plunit_good:ensure_loaded(library(examples/good))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:123:
+ERROR:    source_sink `library(examples/modes)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:123:
+Warning:    Goal (directive) failed: plunit_modes:ensure_loaded(library(examples/modes))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:128:260: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:138:
+ERROR:    source_sink `library(examples/recursion)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:138:
+Warning:    Goal (directive) failed: plunit_recursion:ensure_loaded(library(examples/recursion))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:149:
+ERROR:    source_sink `library(examples/refine)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:149:
+Warning:    Goal (directive) failed: plunit_refine:ensure_loaded(library(examples/refine))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:159:
+ERROR:    source_sink `library(examples/train)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:159:
+Warning:    Goal (directive) failed: plunit_train:ensure_loaded(library(examples/train))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:170:
+ERROR:    source_sink `library(examples/weather)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:170:
+Warning:    Goal (directive) failed: plunit_weather:ensure_loaded(library(examples/weather))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:181:
+ERROR:    source_sink `library(examples/wedge)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:181:
+Warning:    Goal (directive) failed: plunit_wedge:ensure_loaded(library(examples/wedge))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:193:
+ERROR:    source_sink `library(examples/interactive_mem)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:193:
+Warning:    Goal (directive) failed: plunit_interactive_mem:ensure_loaded(library(examples/interactive_mem))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:226:
+ERROR:    source_sink `library(examples/interactive_animals)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:226:
+Warning:    Goal (directive) failed: plunit_interactive_animals:ensure_loaded(library(examples/interactive_animals))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:245:
+ERROR:    source_sink `library(examples/numbers_guess)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:245:
+Warning:    Goal (directive) failed: plunit_numbers_guess:ensure_loaded(library(examples/numbers_guess))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:255:
+ERROR:    source_sink `library(examples/numbers_ineq)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:255:
+Warning:    Goal (directive) failed: plunit_numbers_ineq:ensure_loaded(library(examples/numbers_ineq))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:265:
+ERROR:    source_sink `library(examples/numbers_line)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:265:
+Warning:    Goal (directive) failed: plunit_numbers_line:ensure_loaded(library(examples/numbers_line))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:275:
+ERROR:    source_sink `library(examples/numbers_miline)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:275:
+Warning:    Goal (directive) failed: plunit_numbers_miline:ensure_loaded(library(examples/numbers_miline))
+ERROR: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:285:
+ERROR:    source_sink `library(examples/portray_train)' does not exist
+Warning: /tmp/s4e/designer_06/mine_0frbqxw8/f/test_aleph.pl:285:
+Warning:    Goal (directive) failed: plunit_portray_train:ensure_loaded(library(examples/portray_train))

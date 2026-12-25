@@ -1,0 +1,12 @@
+        DEFINE('rprime(n)str,pat1,pat2,m1') :(end_rprime)
+rprime  str = DUPL('1',n); rprime = n
+        pat1 = ('1' | '')
+        pat2 = ('11' ARBNO('1')) $ m1 (*m1 ARBNO(*m1))
+        str POS(0) (pat1 | pat2) RPOS(0) :S(FRETURN)F(RETURN)
+end_rprime
+
+*       # Test and display primes 0 .. 50
+loop    rprimes = rprimes rprime(n)  ' '
+        n = LT(n,50) n + 1 :S(loop)
+        OUTPUT = rprimes
+END

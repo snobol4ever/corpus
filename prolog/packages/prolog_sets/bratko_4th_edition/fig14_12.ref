@@ -1,0 +1,18 @@
+Termination dump:
+predicate user:allsolved/1 static 2
+predicate user:andor/2 static 1
+predicate user:backup/2 static 4
+predicate user:combine/5 static 7
+predicate user:continue/7 static 3
+predicate user:evaluate/2 static 2
+predicate user:expand/4 static 4
+predicate user:expandlist/4 static 1
+predicate user:expandnode/3 static 1
+predicate user:f/2 static 1
+predicate user:insert/3 static 5
+predicate user:min/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:selecttree/5 static 2
+predicate user:solved/1 static 2
+op(500,xfx,:)
+op(600,xfx,--->)

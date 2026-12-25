@@ -1,0 +1,3 @@
+     OUTPUT = TRIM(INPUT) + 1
+     OUTPUT = "123" + 1
+END

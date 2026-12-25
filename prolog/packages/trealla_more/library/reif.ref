@@ -1,0 +1,16 @@
+Termination dump:
+predicate reif:','/3 static 1
+predicate reif:;/3 static 1
+predicate reif:=/3 static 1
+predicate reif:cond_t/3 static 1
+predicate reif:dif/3 static 1
+predicate reif:i_memberd_t/3 static 2
+predicate reif:i_tpartition/4 static 2
+predicate reif:if_/3 static 1
+predicate reif:memberd_t/3 static 1
+predicate reif:non/2 static 2
+predicate reif:tfilter/3 static 2
+predicate reif:tmember/2 static 1
+predicate reif:tmember_t/3 static 2
+predicate reif:tpartition/4 static 1
+predicate user:trealla_more_drive/0 static 1

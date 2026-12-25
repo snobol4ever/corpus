@@ -1,0 +1,6 @@
+ERROR: /tmp/s4e/developer_01/mine_rqmkmhub/f/fig6_4.pl:4:
+ERROR:    No permission to modify static procedure `findall/3'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/bags.pl:89
+Termination dump:
+predicate user:collect/1 static 1
+predicate user:prolog_sets_drive/0 static 1

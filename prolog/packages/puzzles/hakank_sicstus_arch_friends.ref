@@ -1,0 +1,5 @@
+Warning: hakank_sicstus_arch_friends.pl:46:
+Warning:    Singleton variables: [EcruEspadrilles]
+ERROR: hakank_sicstus_arch_friends.pl:79: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

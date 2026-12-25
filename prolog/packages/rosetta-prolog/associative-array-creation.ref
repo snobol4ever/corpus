@@ -1,0 +1,4 @@
+Warning: associative-array-creation.pl:4:
+Warning:    Singleton variables: [V]
+ERROR: associative-array-creation.pl:5:14: Syntax error: Unexpected end of file
+

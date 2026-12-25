@@ -1,0 +1,8 @@
+'z' ? FENCE('a') | ARB
+'z' ? FENCE('a') | BREAKX('*/')
+'' ? FENCE('1') | REM
+'z' ? FENCE('a') | 'z'
+'z' ? (FENCE('a') | 'b') 'c'
+'abc' ? FENCE(ARB 'c')
+'abc' ? FENCE(LEN(1)) | TAB(2)
+'xy' ? FENCE('x') FENCE('y') | ARB

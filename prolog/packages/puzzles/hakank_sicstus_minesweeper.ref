@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_minesweeper.pl:103:46: Syntax error: Operator expected
+ERROR: hakank_sicstus_minesweeper.pl:158:25: Syntax error: Operator expected
+ERROR: hakank_sicstus_minesweeper.pl:177:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_minesweeper.pl:388: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: minesweeper/1
+

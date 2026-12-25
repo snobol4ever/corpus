@@ -1,0 +1,15 @@
+#  bevel_driver.icn -- the grading vehicle for gprocs/bevel.icn: each bevelled shape drawn on a window, a pixel read at its centre.
+link wopen
+link bevel
+procedure main()
+   WOpen("size=80,80") | stop("no window");
+   BevelReset(&window);
+   BevelSquare(&window, 20, 20, 15, 3);
+   write("square: ", Pixel(&window, 20, 20, 1, 1));
+   BevelCircle(&window, 60, 20, 10, 2);
+   write("circle: ", Pixel(&window, 60, 20, 1, 1));
+   BevelDiamond(&window, 20, 60, 10, 2);
+   write("diamond: ", Pixel(&window, 20, 60, 1, 1));
+   RidgeRectangle(&window, 40, 40, 30, 20, 2);
+   write("ridge: ", Pixel(&window, 55, 50, 1, 1));
+end

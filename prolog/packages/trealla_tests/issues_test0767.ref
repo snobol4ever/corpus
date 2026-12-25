@@ -1,0 +1,3 @@
+ERROR: issues_test0767.pl:1: Initialization goal raised exception:
+ERROR: number_chars/2: Syntax error: Illegal number
+

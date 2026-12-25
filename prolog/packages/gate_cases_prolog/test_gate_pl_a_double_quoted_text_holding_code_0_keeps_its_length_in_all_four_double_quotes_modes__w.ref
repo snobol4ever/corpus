@@ -1,0 +1,10 @@
+ERROR: test_gate_pl_a_double_quoted_text_holding_code_0_keeps_its_length_in_all_four_double_quotes_modes__w.pl:1:
+ERROR:    set_prolog_flag/2: Type error: `atom' expected, found `$w' (a compound)
+Warning: test_gate_pl_a_double_quoted_text_holding_code_0_keeps_its_length_in_all_four_double_quotes_modes__w.pl:1:
+Warning:    Goal (directive) failed: user:set_prolog_flag(double_quotes,$w)
+ERROR: test_gate_pl_a_double_quoted_text_holding_code_0_keeps_its_length_in_all_four_double_quotes_modes__w.pl:6:19: Syntax error: Operator expected
+ERROR: test_gate_pl_a_double_quoted_text_holding_code_0_keeps_its_length_in_all_four_double_quotes_modes__w.pl:5: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

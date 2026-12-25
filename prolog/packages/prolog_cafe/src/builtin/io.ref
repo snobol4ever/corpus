@@ -1,0 +1,13 @@
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:1:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:7:
+ERROR:    public/1: No permission to modify static procedure `open/3'
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:9:
+ERROR:    public/1: No permission to modify static procedure `close/1'
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:11:
+ERROR:    No permission to modify static procedure `open/3'
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:13:
+ERROR:    No permission to modify static procedure `close/1'
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:20:
+ERROR:    public/1: No permission to modify static procedure `nl/1'
+ERROR: /tmp/s4e/designer_06/mine_k__n_d52/f/io.pl:22:
+ERROR:    No permission to modify static procedure `nl/1'

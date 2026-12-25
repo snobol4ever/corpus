@@ -1,0 +1,20 @@
+             :       main()
+target.icn   :    3  | fib(1)
+target.icn   :    7  | fib returned 1
+target.icn   :    3  | fib(2)
+target.icn   :    8  | | fib(1)
+target.icn   :    7  | | fib returned 1
+target.icn   :    8  | | fib(0)
+target.icn   :    7  | | fib returned 0
+target.icn   :    8  | fib returned 1
+target.icn   :    3  | fib(3)
+target.icn   :    8  | | fib(2)
+target.icn   :    8  | | | fib(1)
+target.icn   :    7  | | | fib returned 1
+target.icn   :    8  | | | fib(0)
+target.icn   :    7  | | | fib returned 0
+target.icn   :    8  | | fib returned 1
+target.icn   :    8  | | fib(1)
+target.icn   :    7  | | fib returned 1
+target.icn   :    8  | fib returned 2
+target.icn   :    4  main failed

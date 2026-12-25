@@ -1,0 +1,61 @@
+Warning: binary-strings.pl:2:
+Warning:    Singleton variables: [X]
+Warning: binary-strings.pl:3:
+Warning:    Singleton variables: [X]
+ERROR: binary-strings.pl:3:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: binary-strings.pl:6:
+Warning:    Singleton variables: [Y]
+Warning: binary-strings.pl:7:
+Warning:    Singleton variables: [X]
+ERROR: binary-strings.pl:7:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: binary-strings.pl:11:
+Warning:    Singleton variables: [X]
+ERROR: binary-strings.pl:11:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: binary-strings.pl:13:
+Warning:    Goal (directive) failed: user:(_10604="a test string",_10678="a different string",_10604=_10678)
+ERROR: binary-strings.pl:14:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+Warning: binary-strings.pl:17:
+Warning:    Goal (directive) failed: user:(_12980="a test string",_13050="",_12980=_13050)
+ERROR: binary-strings.pl:18:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: binary-strings.pl:21:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+Warning: binary-strings.pl:24:
+Warning:    Singleton variables: [Y]
+Warning: binary-strings.pl:25:
+Warning:    Singleton variables: [X,Y]
+ERROR: binary-strings.pl:25:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: binary-strings.pl:29:
+Warning:    Singleton variables: [Y]
+Warning: binary-strings.pl:30:
+Warning:    Singleton variables: [X,Y]
+ERROR: binary-strings.pl:30:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: binary-strings.pl:33:
+Warning:    Singleton variables: [Before,Len,After]
+Warning: binary-strings.pl:34:
+Warning:    Singleton variables: [X,Before,Len,After]
+ERROR: binary-strings.pl:34:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+Warning: binary-strings.pl:41:
+Warning:    Singleton variables: [Y]
+Warning: binary-strings.pl:42:
+Warning:    Singleton variables: [X,Y]
+ERROR: binary-strings.pl:42:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+Warning: binary-strings.pl:46:
+Warning:    Singleton variables: [Z]
+Warning: binary-strings.pl:47:
+Warning:    Singleton variables: [X,Y,Z]
+ERROR: binary-strings.pl:47:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

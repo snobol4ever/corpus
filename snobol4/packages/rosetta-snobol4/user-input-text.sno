@@ -1,0 +1,6 @@
+     OUTPUT = "Enter a string:"
+     str = TRIM(INPUT)
+     OUTPUT = "Enter an integer:"
+     int = TRIM(INPUT)
+     OUTPUT = "String: " str " Integer: " int
+END

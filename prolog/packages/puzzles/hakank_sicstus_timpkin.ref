@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_timpkin.pl:42: Initialization goal raised exception:
+ERROR: timpkin/1: Unknown procedure: domain/3
+

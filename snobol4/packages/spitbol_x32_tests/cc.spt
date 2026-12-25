@@ -1,0 +1,9 @@
+* change /* ... */ comments to '// ...
+*	dave shields	29 jan 2013
+
+	&ANCHOR = 0
+	:(loop)
+COPY	OUTPUT	= LINE
+loop	LINE	= INPUT	:f(END)
+	LINE ARB . first '/*' ARB . text '*/' RPOS(0) = first '//' text		:(COPY)
+END

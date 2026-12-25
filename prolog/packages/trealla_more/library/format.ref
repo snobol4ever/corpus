@@ -1,0 +1,16 @@
+ERROR: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:24:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:24:
+Warning:    Goal (directive) failed: format:use_module(library(dcgs))
+ERROR: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:28:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:28:
+Warning:    Goal (directive) failed: format:use_module(library(between))
+ERROR: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:425:
+ERROR:    Type error: `list(char)' expected, found `"~~~dr"' (a string)
+ERROR: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:426:
+ERROR:    Type error: `list(char)' expected, found `"~~~dR"' (a string)
+ERROR: /tmp/s4e/developer_07/mine_5g49rug_/f/format.pl:659:
+ERROR:    Type error: `list(char)' expected, found `"~t~*|"' (a string)
+Termination dump:
+ERROR: forall/2: Unknown procedure: format:not_used/0

@@ -1,0 +1,80 @@
+*	test SPITBOL (-PLUSOPS) operators added in [PLB32]
+
+	&TRACE = 100
+	TRACE(.a, .value)
+	TRACE(.b, .value)
+	TRACE(.c, .value)
+
+	c = 'yes'
+
+-PLUSOPS 1
+
+****************
+*	embeded assign, tracing thereof
+	a = (b = c '!!')
+	OUTPUT = a
+	OUTPUT = b
+
+****************
+*	exponents on reals (not an operator)
+	OUTPUT = 4.2e1
+	OUTPUT = 50.e-3
+
+****************
+*	nested table/array access
+	tt = TABLE()
+	tt['blue'] = TABLE()
+	tt['blue']['green'] = 'cyan'
+	OUTPUT = tt['blue']['green']
+*
+****************
+*	'numeric' conversion
+	x = CONVERT('17', .numeric)
+	OUTPUT = DATATYPE(x) ': ' x
+
+	x = CONVERT('3.14159', .numeric)
+	OUTPUT = DATATYPE(x) ': ' x
+
+****************
+*	alternation
+
+	DEFINE("x()")
+	DEFINE("y()")
+	DEFINE("z()")					:(ez)
+x	OUTPUT = 'TOO BIG'				:(FRETURN)
+y	OUTPUT = 'too small'				:(FRETURN)
+z	OUTPUT = 'Just Right'				:(RETURN)
+ez
+
+	(x(), y(), z(), death())
+
+****************
+*	match operator
+	a = b = 'yes!!'
+
+	(a ? b . c)					:f(END)
+	(a ? b $ c)					:f(END)
+
+****************
+*	tracing of match assign, replace
+	a b . c
+	a b $ c
+	a ? b . c
+	a ? b $ c
+
+****************************************************************
+* not yet working;
+
+	p = 'yes'
+* either of next two cause "Variable not present where required" err
+	b p =
+*	b 'yes' =
+
+*	variable not present...
+	(a ? '!!' = '')
+
+****************
+*	the very end
+	OUTPUT = 'all done'
+
+END

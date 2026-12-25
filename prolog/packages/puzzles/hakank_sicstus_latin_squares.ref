@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_latin_squares.pl:43:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_latin_squares.pl:52:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_latin_squares.pl:70:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_latin_squares.pl:75: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: latin_square/2
+

@@ -1,0 +1,34 @@
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:35:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:35:
+Warning:    Goal (directive) failed: alzint:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:38:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:38:
+Warning:    Goal (directive) failed: alzint:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:39:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:39:
+Warning:    Goal (directive) failed: alzint:use_module(library(dcgs))
+Warning: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:40:
+Warning:    import/1: system:get_single_char/1 is not exported (still imported into alzint)
+Warning: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:40:
+Warning:    import/1: system:char_type/2 is not exported (still imported into alzint)
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:117:19: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:126:19: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:142:54: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:145:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:146:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:147:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:148:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:149:26: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:150:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:151:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:152:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:153:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:154:27: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:155:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:156:25: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:170:33: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:295:15: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_jod973cj/f/alzint.pl:300:9: Syntax error: Operator expected

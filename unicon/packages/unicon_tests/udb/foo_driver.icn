@@ -1,0 +1,7 @@
+# foo_driver.icn -- loads foo.icn by link and writes what it declares, in the generator's shape with the link form (the count rule reads a link line; util_icon_library_drivers.py writes import for a package file); not a file of the collection
+link foo
+procedure main()
+   write("class Foo ", image(foo__Foo), " ", image(args(foo__Foo)) | "no-args");
+   write("procedure f ", image(foo__f), " ", image(args(foo__f)) | "no-args");
+   write("procedure flist ", image(foo__flist), " ", image(args(foo__flist)) | "no-args");
+end

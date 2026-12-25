@@ -1,0 +1,24 @@
+          DEFINE('luhn(n)a,d,i,j,sum') :(luhn_end)
+luhn      n = REVERSE(n); a = ARRAY('0:9')
+ln1       a[i] = (2 * i / 10) + REMDR(2 * i,10)
+          i = LT(i,9) i + 1 :S(ln1)
+ln2       n LEN(1) . d = :F(ln3)
+          d = NE(REMDR(j,2),0) a[d]; j = j + 1
+          sum = sum + d :(ln2)
+ln3       luhn = 0; luhn = EQ(REMDR(sum,10),0) 1 :(RETURN)
+luhn_end
+
+          ok = ARRAY('0:1')
+          ok[0] = 'FAIL'
+          ok[1] = 'OK'
+
+*         Test and display
+          DEFINE('test(n)')  :(test_end)
+test      OUTPUT = n ': ' ok[luhn(n)] :(RETURN)
+test_end
+
+          test('49927398716')
+          test('49927398717')
+          test('1234567812345678')
+          test('1234567812345670')
+END

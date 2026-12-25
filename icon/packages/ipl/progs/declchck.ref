@@ -1,0 +1,2500 @@
+adlcheck
+   locals
+	main
+		potential local conflict: args
+   globals
+
+adlcount
+   locals
+	main
+   globals
+
+adlfiltr
+   locals
+	main
+		potential local conflict: args
+   globals
+
+adlfirst
+   locals
+	main
+   globals
+
+adllist
+   locals
+	main
+		potential local conflict: args
+   globals
+
+adlsort
+   locals
+	main
+		potential local conflict: args
+   globals
+
+animal
+   locals
+	main
+	Game
+	Confirm
+	Ask
+	Article
+	Save
+	Output
+	Get
+	Input
+	List
+	Show
+   globals
+
+applyfnc
+   locals
+	main
+		potential local conflict: args
+   globals
+
+banner
+   locals
+	main
+	banner
+   globals
+
+based
+   locals
+	main
+	quit
+	load
+	save
+	resave
+	basread
+	baswrite
+	merge
+	dir
+	del
+	new
+	search
+	compile
+	build
+	run
+	print
+	proc_list
+	renum
+	help
+	entry
+	shell
+	parse
+	last
+   globals
+		potential global conflict: name
+
+bfd
+   locals
+	main
+		potential local conflict: args
+	bestfit
+   globals
+
+bj
+   locals
+	main
+	first
+	second
+	display_score
+	value
+	display_user
+	display_host
+	display
+	xshuffle
+	parse
+	input
+	screen
+	at
+   globals
+
+blnk2tab
+   locals
+	main
+		potential local conflict: args
+   globals
+
+c2icn
+   locals
+	main
+	Out
+   globals
+
+calc
+   locals
+	main
+	command
+	operation
+	value
+   globals
+
+catlines
+   locals
+	main
+   globals
+
+chars
+   locals
+	main
+   globals
+
+chkhtml
+   locals
+	Usage
+	Init
+	main
+	CheckHTML
+	CheckHRefs
+	CheckStack
+	ProcessTag
+	ProcessATag
+	CheckTag
+	ScanAttrs
+	CheckContext
+	ProcessEscape
+	GiveAdvice
+	SetMsg
+	UnixMsg
+	MPWMsg
+	Error
+	Space
+	Up
+   globals
+
+choose
+   locals
+	main
+		potential local conflict: args
+	dofile
+   globals
+
+chop
+   locals
+	main
+		potential local conflict: args
+   globals
+
+colm
+   locals
+	main
+   globals
+
+comfiles
+   locals
+	main
+		potential local conflict: args
+   globals
+
+compare
+   locals
+	main
+		potential local conflict: args
+   globals
+
+comply83
+   locals
+	main
+   globals
+
+concord
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+	tabulate
+		potential local conflict: name
+	format
+	item
+   globals
+
+conman
+   locals
+	main
+		potential local conflict: args
+	windup
+	process
+	parse
+	conman
+	isare
+	stack
+	eval
+	init
+	prompt
+	load
+	save
+	zlist
+	first
+	second
+	butfirst
+	singular
+   globals
+
+countlst
+   locals
+	main
+		potential local conflict: args
+   globals
+
+cross
+   locals
+	main
+	kross
+	fit
+		potential local conflict: where
+	tstv
+	tsth
+	gen
+	putvert
+	puthoriz
+		potential local conflict: left
+		potential local conflict: right
+	Print
+   globals
+
+crypt
+   locals
+	main
+		potential local conflict: args
+   globals
+
+csgen
+   locals
+	main
+		potential local conflict: args
+	subst
+	xpairs
+   globals
+
+cstrings
+   locals
+	main
+   globals
+
+cwd
+   locals
+	main
+   globals
+
+datmerge
+   locals
+	main
+		potential local conflict: args
+	merge
+	minimum
+	maximum
+	mean
+	median
+	nsubset
+   globals
+
+daystil
+   locals
+	NumberOfDays
+	CaselessMatch
+	Usage
+	main
+   globals
+
+ddfdump
+   locals
+	main
+		potential local conflict: args
+	dofile
+	img
+   globals
+
+deal
+   locals
+	main
+		potential local conflict: args
+	disphand
+	show
+	arrange
+   globals
+
+declchck
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+		potential local conflict: proc
+   globals
+
+delamc
+   locals
+	main
+	delamrc
+	doutfyls
+	llu
+   globals
+
+delam
+   locals
+	main
+	delamr
+	doutfyls
+	fldecode
+	llu
+	str2lst
+   globals
+
+dellines
+   locals
+	main
+   globals
+
+delta
+   locals
+	main
+   globals
+
+diffn
+   locals
+	main
+	listrange
+	myread
+   globals
+
+diffsort
+   locals
+	main
+		potential local conflict: args
+	dofile
+   globals
+
+diffsum
+   locals
+	main
+		potential local conflict: args
+	report
+	only
+   globals
+
+diffu
+   locals
+	main
+	zot
+   globals
+
+diffword
+   locals
+	main
+   globals
+
+digcol
+   locals
+	main
+		potential local conflict: args
+   globals
+
+diskpack
+   locals
+	main
+   globals
+
+duplfile
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+	fix
+   globals
+
+duplproc
+   locals
+	main
+	getlibpaths
+	fixup_path
+	get_procedures
+	take_out_comments
+	get_icn_filenames
+	set_getdir_by_os
+	msdos_get_dir
+	get_dos_tempname
+	unix_get_dir
+   globals
+
+edscript
+   locals
+	main
+		potential local conflict: image
+		potential local conflict: char
+	insert
+	error
+	xform
+   globals
+
+empg
+   locals
+	main
+		potential local conflict: args
+	declare
+	evaluate
+	timeloop
+   globals
+
+envelope
+   locals
+	main
+	address
+	barcode
+	clean
+   globals
+
+evaluate
+   locals
+	main
+		potential local conflict: args
+   globals
+
+extweave
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+	decol
+   globals
+
+farb2
+   locals
+	main
+   globals
+
+farb
+   locals
+	main
+   globals
+
+filecnvt
+   locals
+	main
+		potential local conflict: args
+	eoln
+   globals
+
+filehtml
+   locals
+	main
+		potential local conflict: args
+   globals
+
+fileprep
+   locals
+	main
+   globals
+
+fileprnt
+   locals
+	main
+   globals
+
+filerepl
+   locals
+	main
+		potential local conflict: args
+   globals
+
+filesect
+   locals
+	main
+   globals
+
+filexref
+   locals
+	main
+   globals
+
+filtskel
+   locals
+	main
+   globals
+
+findstr
+   locals
+	main
+   globals
+
+findtext
+   locals
+	main
+		potential local conflict: args
+   globals
+
+fixhqx
+   locals
+	main
+   globals
+
+fixpath
+   locals
+	main
+		potential local conflict: args
+   globals
+
+fnctab
+   locals
+	main
+		potential local conflict: name
+   globals
+
+fnctmpl
+   locals
+	main
+		potential local conflict: name
+   globals
+
+format
+   locals
+	main
+	justify
+   globals
+
+former
+   locals
+	main
+		potential local conflict: args
+   globals
+
+fract
+   locals
+	main
+		potential local conflict: args
+   globals
+
+fset
+   locals
+	main
+		potential local conflict: args
+	Exp
+	Factor
+	Name
+	Non
+	Op
+	Term
+	bldfset
+	exec
+	exec2
+	mkfset
+	parse
+	sdiff
+	setops
+	sinter
+	str2set
+	sunion
+   globals
+
+fuzz
+   locals
+	main
+	rank
+	fuzz_value_1
+	fuzz_match_1
+	fuzz_value_2
+	fuzz_match_2
+	fuzz_value_3
+	fuzz_match_3
+	fuzz_self_3
+   globals
+
+gcomp
+   locals
+	main
+		potential local conflict: args
+   globals
+
+geddump
+   locals
+	main
+		potential local conflict: args
+	event
+	refto
+	sortkey
+   globals
+
+gediff
+   locals
+	Options
+	main
+   globals
+
+gener
+   locals
+	main
+		potential local conflict: args
+   globals
+
+genfile
+   locals
+	main
+		potential local conflict: args
+   globals
+
+genqueen
+   locals
+	main
+		potential local conflict: args
+	placequeen
+	solvequeen
+	writeboard
+   globals
+
+getcol
+   locals
+	main
+		potential local conflict: args
+   globals
+
+getlines
+   locals
+	main
+   globals
+
+gftrace
+   locals
+	main
+	header
+   globals
+
+graphdem
+   locals
+	main
+	countdemo
+	frequ_count
+	fibodemo
+	fibo
+	graph
+   globals
+
+grpsort
+   locals
+	main
+		potential local conflict: args
+	enter
+	eorec
+	getline
+	lmany
+	printord
+	printrecs
+   globals
+
+hcal4unx
+   locals
+	main
+	display_startup_screen
+	banner
+	get_paths
+	instructions
+	clear
+	initialize_list
+	initialize_variables
+	initialize
+	get_current_year
+	cleanup
+	Strip
+	checkstr
+	process
+	how_many_can_fit
+	cyr_augment
+	header
+	write_a_month
+	status_line
+	boldface
+	normal
+	make_a_line
+	mth_table
+	d_augment
+	augment
+	is_31
+	isleap
+	j_augment
+	always_29
+	jyr_augment
+	establish_jyr
+	isin1
+	isin2
+	isin3
+	isin4
+	isin5
+	isin6
+	no_lunar_yr
+	get_rh
+   globals
+
+headicon
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+hebcalen
+   locals
+	main
+	banner
+	instructions
+	clear
+	initialize_list
+	initialize_variables
+	initialize
+	cleanup
+	checkstr
+	process
+	cyr_augment
+	header
+	write_a_month
+	status_line
+	make_a_line
+	mth_table
+	d_augment
+	augment
+	is_31
+	isleap
+	j_augment
+	always_29
+	jyr_augment
+	establish_jyr
+	isin1
+	isin2
+	isin3
+	isin4
+	isin5
+	isin6
+	no_lunar_yr
+	get_rh
+   globals
+
+hebeng
+   locals
+	main
+   globals
+
+hotedit
+   locals
+	main
+   globals
+
+hr
+   locals
+	main
+	ready
+	get_players
+	get_horse
+	get_bet
+	pay
+	race
+	display
+	accident
+	draw_track
+	mktrack
+	done
+	pick1
+	pick2
+	pick3
+	pick4
+	pick5
+	pick6
+	banner
+	at
+	wait
+	input
+	parse
+   globals
+
+htget
+   locals
+	main
+		potential local conflict: args
+   globals
+
+htprep
+   locals
+	main
+		potential local conflict: args
+	braces
+	newtag
+	attrib
+	attval
+	aquote
+	docommand
+	in
+	divert
+	out
+	lwarn
+	warn
+   globals
+
+huffstuf
+   locals
+	main
+	count_chars_in_s
+	initialize_heap
+	reshuffle_heap
+	heap_2_tree
+	hash_codes
+	collect_bits
+	put_tree
+	get_tree
+	encode_string
+	decode_rest_of_file
+	quitprog
+   globals
+
+hufftab
+   locals
+	main
+	bit
+	out
+   globals
+
+ibar
+   locals
+	main
+   globals
+
+ibrow
+   locals
+	main
+	help
+   globals
+
+icalc
+   locals
+	main
+	getbs
+	checkbal
+	more
+	parse
+	Statement
+	Compound
+	Statement_list
+	If
+	While
+	Expr
+	R
+	X
+	T
+	F
+	E
+	L
+	Func
+	Arglist
+	Id
+	Const
+	digitseq
+	String
+	litmat
+	keymat
+		potential local conflict: key
+	ws
+	binary
+	samelop
+	save
+	restore
+	process
+   globals
+
+icalls
+   locals
+	main
+		potential local conflict: name
+		potential local conflict: args
+   globals
+
+icn2c
+   locals
+	main
+	Out
+   globals
+
+icontent
+   locals
+	main
+   globals
+
+icvt
+   locals
+	main
+		potential local conflict: args
+	standard
+	inquote
+   globals
+
+idepth
+   locals
+	main
+   globals
+
+idxtext
+   locals
+	main
+	write_index
+   globals
+
+ifilter
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ifncsgen
+   locals
+	main
+		potential local conflict: name
+		potential local conflict: args
+	arglist
+		potential local conflict: name
+   globals
+
+igrep
+   locals
+	Usage
+	main
+	Options
+	GetPattern
+	ScanFiles
+	istring
+	istring_radix
+   globals
+		potential global conflict: Pattern
+
+iheader
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ihelp
+   locals
+	main
+   globals
+
+iidecode
+   locals
+	main
+	decode
+	repack
+   globals
+
+iiencode
+   locals
+	main
+	Usage
+	encode
+	unpack
+   globals
+
+ilnkxref
+   locals
+	main
+	popproc
+   globals
+
+ilump
+   locals
+	main
+		potential local conflict: args
+	newfile
+	dofile
+   globals
+
+imagetyp
+   locals
+	main
+	imagetyp
+		potential local conflict: type
+   globals
+
+indxcomp
+   locals
+	main
+   globals
+
+ineeds
+   locals
+	main
+	PathDirs
+   globals
+
+inter
+   locals
+	main
+		potential local conflict: args
+   globals
+
+interpe
+   locals
+	main
+		potential local conflict: args
+   globals
+
+interpp
+   locals
+	main
+	execprog
+	seqprog
+	readprog
+	writeprog
+	delprog
+	listprog
+	helpprog
+	quitprog
+   globals
+
+ipatch
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ipldoc
+   locals
+	main
+		potential local conflict: args
+   globals
+
+iplindex
+   locals
+	main
+		potential local conflict: args
+	indexer
+	lcword
+		potential local conflict: name
+	filter
+   globals
+
+iplkwic
+   locals
+	main
+		potential local conflict: args
+	kwic
+	lcword
+		potential local conflict: name
+	position
+	filter
+   globals
+
+iplweb
+   locals
+	main
+	errorproc
+	Build_HTML_Files
+	Init_Dir_Index
+	Index_Dir
+	Close_Dir_Index
+	Init_File_Index
+	Index_File
+	Close_File_Index
+	ProcessFileInfo
+	strip_file
+   globals
+
+ipower
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: stop
+   globals
+
+ipp
+   locals
+	main
+	conditional
+	const_expr
+	decoded
+	def_opt
+		potential local conflict: name
+	define
+		potential local conflict: args
+		potential local conflict: name
+	dump
+	error
+	eval
+	false_cond
+	find_file
+	func
+	get_args
+	get_cmd
+	get_formals
+	get_line
+	get_name
+	get_opt_ws
+	get_text
+	if_cond
+	ifdef
+		potential local conflict: name
+	ifndef
+		potential local conflict: name
+	in_text
+		potential local conflict: name
+	include
+	init
+	lassoc
+	line
+	macro_call
+		potential local conflict: args
+	no_endif_error
+	parse
+	process_cmd
+	process_macro
+		potential local conflict: name
+		potential local conflict: args
+	process_options
+		potential local conflict: args
+	process_text
+	put_linedir
+	rassoc
+	skip_to
+	true_cond
+	unary
+	undefine
+		potential local conflict: name
+	warning
+   globals
+
+iprint
+   locals
+	main
+	expand
+	dumpgroup
+	endgroup
+	printhead
+	detab
+   globals
+
+iprofile
+   locals
+	main
+	display_stats
+	sort_table
+	write_list
+	setup_screen
+	goodbye
+	stop_profile
+   globals
+
+iprofl
+   locals
+	main
+		potential local conflict: args
+	parse
+	nofile
+	listfile
+	showline
+   globals
+
+ipsort
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ipsplit
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ipxref
+   locals
+	main
+		potential local conflict: args
+	addword
+		potential local conflict: proc
+	getword
+	format
+   globals
+
+irsort
+   locals
+	main
+		potential local conflict: args
+   globals
+
+irunerr
+   locals
+	main
+   globals
+
+iseq
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: stop
+   globals
+
+isize
+   locals
+	main
+		potential local conflict: args
+   globals
+
+isrcline
+   locals
+	main
+   globals
+
+istrip
+   locals
+	main
+   globals
+
+itab
+   locals
+	main
+	itab
+	readx
+   globals
+
+itags
+   locals
+	main
+	Tags
+	Index
+	VGrind
+   globals
+
+itrbksum
+   locals
+	main
+   globals
+
+itrcfltr
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+itrcsum
+   locals
+	main
+   globals
+
+iundecl
+   locals
+	main
+   globals
+
+iversion
+   locals
+	main
+		potential local conflict: name
+   globals
+
+iwriter
+   locals
+	main
+   globals
+
+knapsack
+   locals
+	main
+		potential local conflict: args
+	trynext
+   globals
+
+krieg
+   locals
+	automov
+	chksqrs
+	fr2s
+	gamend
+	init
+	kstop
+	logboard
+	main
+	movgen
+	movlegal
+	movmake
+	movtry
+	myany
+	myboard
+	myend
+	myhelp
+	mymessage
+	myremind
+	mytry
+	p2c
+	pc2p
+	s2f
+	s2r
+	s2sn
+	saycheck
+	sn2s
+	sqratks
+	sqrcap
+	tokens
+	yrany
+	yrend
+	yrmessage
+	yrtry
+   globals
+		potential global conflict: Bg
+
+kross
+   locals
+	main
+	kross
+	xprint
+   globals
+
+kwic
+   locals
+	main
+		potential local conflict: args
+	kwic
+	lcword
+	position
+   globals
+
+kwicprep
+   locals
+	main
+   globals
+
+labels
+   locals
+	main
+		potential local conflict: args
+	nextlbl
+	format
+	error
+		potential local conflict: name
+		potential local conflict: type
+	nonneg
+   globals
+
+la
+   locals
+	main
+   globals
+
+lam
+   locals
+	main
+	lamr
+		potential local conflict: args
+   globals
+
+latexidx
+   locals
+	main
+		potential local conflict: key
+	reform
+   globals
+
+lcfile
+   locals
+	main
+		potential local conflict: name
+   globals
+
+lc
+   locals
+	main
+   globals
+
+lcn
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+limitf
+   locals
+	main
+		potential local conflict: args
+   globals
+
+lindcode
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+lindsys
+   locals
+	main
+		potential local conflict: args
+   globals
+
+lineseq
+   locals
+	main
+		potential local conflict: args
+   globals
+
+link2url
+   locals
+	main
+   globals
+
+lisp
+   locals
+	main
+	EVAL
+	apply
+	evlis
+	initialize
+	CAR
+	CDR
+	CONS
+	SET
+	ATOM
+	NULL
+	EQ
+	PRINT
+	COND
+	TRACE
+	UNTRACE
+	glist
+	DEFINE
+	define_fn
+	lambda
+	getbs
+	checkbal
+	more
+	balstr
+	bstol
+	ltos
+	strip
+	Map
+	HELP
+   globals
+
+lister
+   locals
+	main
+	righe
+	dainome
+	lpag
+	margs
+	numriga
+	compresso
+	trasforma
+	sceglinumero
+	cambiadir
+	copiafile
+	stampa
+	dimmelo
+	cerca
+	faivedere
+   globals
+
+listhtml
+   locals
+	main
+   globals
+
+listviz
+   locals
+	main
+	righe
+	dainome
+	lpag
+	margs
+	numriga
+	compresso
+	trasforma
+	sceglinumero
+	cambiadir
+	copiafile
+	stampa
+	dimmelo
+	cerca
+	faivedere
+   globals
+
+literat
+   locals
+	newkey
+	locate
+	last
+		potential local conflict: string
+	remword
+		potential local conflict: string
+	stat_line
+	line
+	edit_field
+		potential local conflict: string
+	show_field
+		potential local conflict: string
+	edit_item
+	brightwrite
+		potential local conflict: string
+	findlist
+	menue
+	in_itemm
+	turn_over
+	del
+	alpha
+	m_adress
+	query
+	main
+   globals
+
+ll
+   locals
+	main
+   globals
+
+loadmap
+   locals
+	main
+		potential local conflict: args
+	show
+	area
+   globals
+
+longest
+   locals
+	main
+   globals
+
+lower
+   locals
+	main
+   globals
+
+lssum
+   locals
+	main
+   globals
+
+lsysmap
+   locals
+	main
+		potential local conflict: args
+   globals
+
+maccvt
+   locals
+	main
+   globals
+
+makepuzz
+   locals
+	main
+	sort_words
+	blind_luck_insert
+	brute_force_insert
+	insert_word
+   globals
+
+mapcolrs
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: map
+   globals
+
+midisig
+   locals
+	main
+	get_time
+   globals
+
+missile
+   locals
+	main
+	infrastructure
+	draw_base
+	enemy_launch
+	friendly_fire
+	animate
+	sense_status
+	banner
+	at
+	wait
+	parse
+	input
+   globals
+
+miu
+   locals
+	main
+	show
+	nextgen
+	apply
+   globals
+
+mkpasswd
+   locals
+	main
+	genpasswd
+   globals
+
+monkeys
+   locals
+	main
+		potential local conflict: args
+   globals
+
+morse
+   locals
+	main
+	morse
+	unmorse
+   globals
+
+mr
+   locals
+	main
+	readin
+	headers
+	quit
+	save
+		potential local conflict: where
+	pipeto
+	print
+	reply
+	send
+		potential local conflict: where
+	forward
+	newmail
+	showart
+	help
+	query
+	inc
+	more
+	clear_line
+   globals
+
+mszip
+   locals
+	main
+		potential local conflict: args
+	popen
+	census
+	msname
+	isoname
+	inspect
+	ftype
+	count
+	report
+	summary
+	r5
+   globals
+
+mtf3
+   locals
+	main
+	open_input_file
+	readin_old_map_report
+	make_table_of_filenames
+	output_mapped_headers_and_texts
+	trim_str
+	tab_nxt_hdr
+	fixpath
+	mappiece
+	readtarhdr
+	map_filenams
+	exbase10
+	get_checksum
+	write_report
+   globals
+
+newicon
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+newsrc
+   locals
+	main
+	process
+	ask
+   globals
+
+nim
+   locals
+	main
+		potential local conflict: args
+	theirturn
+		potential local conflict: args
+	myturn
+		potential local conflict: args
+	dispile
+	algorpick
+	thinkpick
+	learn
+	comp
+	quit
+		potential local conflict: args
+   globals
+
+nocr
+   locals
+	main
+	er_out
+	basename
+	pathname
+   globals
+
+noise
+   locals
+	main
+   globals
+
+normalize
+   locals
+	main
+   globals
+
+oldicon
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+pack
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+paginate
+   locals
+	main
+   globals
+
+papply
+   locals
+	main
+		potential local conflict: args
+   globals
+
+parens
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: string
+	Open
+	Close
+	probClose
+   globals
+
+pargen
+   locals
+	main
+		potential local conflict: args
+	transprod
+	transalts
+	transseq
+	transsym
+	error
+   globals
+
+parse
+   locals
+	main
+	get_tok
+	prog
+	stmt
+	expr
+	term
+	factor
+	err
+   globals
+
+parsex
+   locals
+	main
+	parse
+		potential local conflict: exp
+	expr
+		potential local conflict: exp
+	term
+	fact
+	part
+	const
+   globals
+
+patchu
+   locals
+	main
+	get_diff
+	get_edit
+	zot
+   globals
+
+pbkdump
+   locals
+	main
+		potential local conflict: args
+   globals
+
+pdecomp
+   locals
+	main
+   globals
+
+polydemo
+   locals
+	main
+	SetUpDisplay
+	ShowHelp
+	ShowInUse
+	is_lower
+	choice
+	PRead
+	PWrite
+	PCalc
+	PEval
+	PClear
+   globals
+
+post
+   locals
+	main
+	reply_headers
+	req_headers
+	tempname
+	pipe
+	lookup
+	query
+	validate
+		potential local conflict: where
+   globals
+
+press
+   locals
+	Usage
+	MoreHelp
+	main
+	Options
+	Archive
+	Extract
+	List
+	Delete
+	OpenReadArchive
+	FilesNotFound
+	Stats
+	FinalStats
+	WriteInteger
+	ReadInteger
+	WriteString
+	ReadString
+	CopyFile
+	Percent
+	R
+	W
+	Tail
+	Root
+	DefaultSuffix
+	Compress
+	Compress_output
+	Decompress
+	Decompress_read_code
+	whole_wild_match
+	not_wild_match
+   globals
+
+pretrim
+   locals
+	main
+		potential local conflict: args
+   globals
+
+procprep
+   locals
+	main
+   globals
+
+procwrap
+   locals
+	main
+   globals
+
+proto
+   locals
+	main
+	expr1
+	expr2
+	expr3
+	expr4
+	expr5
+   globals
+
+psrsplit
+   locals
+	main
+		potential local conflict: args
+   globals
+
+pt
+   locals
+	main
+	get_productions
+	get_firsts
+	fill_firsts
+	buildgraph
+	closure
+	addnode
+	closed_loop
+	finish_firsts
+	state0
+	item_num
+	prod_equal
+	state_closure
+	new_item
+	all_firsts
+	gotos
+	moved_item
+	exists_I_Set
+	set_equal
+	write_item
+	write_state
+	write_tbl_list
+	write_prods
+	write_NTs
+	write_Ts
+	write_firsts
+	write_needs
+	p_table
+	outline
+	border
+	outstate
+   globals
+
+puzz
+   locals
+	main
+	place
+	parse
+   globals
+
+qei
+   locals
+	main
+	WriteWR
+	Help
+	Edit
+	atos
+	replace
+	split
+	shut_down
+   globals
+
+qt
+   locals
+	main
+   globals
+
+queens
+   locals
+	main
+		potential local conflict: args
+	q
+	show
+   globals
+
+ranstars
+   locals
+	main
+		potential local conflict: args
+	clear
+	home
+	place
+   globals
+
+rcat
+   locals
+	main
+		potential local conflict: args
+   globals
+
+recgen
+   locals
+	main
+	transprod
+	transalts
+	transseq
+	transsym
+	error
+   globals
+
+repeats
+   locals
+	main
+		potential local conflict: args
+   globals
+
+reply
+   locals
+	main
+   globals
+
+repro
+   locals
+	main
+   globals
+
+revfile
+   locals
+	main
+   globals
+
+revsort
+   locals
+	main
+   globals
+
+roffcmds
+   locals
+	main
+   globals
+
+rsg
+   locals
+	main
+		potential local conflict: args
+	alts
+	comment
+	define
+	defnon
+		potential local conflict: name
+	error
+	gener
+	generate
+	getrhs
+	grammar
+		potential local conflict: name
+	listimage
+	prompter
+	pwrite
+		potential local conflict: name
+	source
+	symimage
+	syms
+   globals
+
+ruler
+   locals
+	main
+   globals
+
+sample
+   locals
+	main
+		potential local conflict: args
+   globals
+
+scale
+   locals
+	main
+		potential local conflict: args
+   globals
+
+scramble
+   locals
+	main
+	parse
+	input
+   globals
+
+setmerge
+   locals
+	main
+		potential local conflict: args
+   globals
+
+shar
+   locals
+	main
+   globals
+
+shortest
+   locals
+	main
+   globals
+
+shuffile
+   locals
+	main
+		potential local conflict: args
+   globals
+
+shuffle
+   locals
+	main
+		potential local conflict: args
+   globals
+
+sing
+   locals
+	sing
+	main
+   globals
+
+slice
+   locals
+	main
+		potential local conflict: args
+   globals
+
+snake
+   locals
+	main
+	findnext
+	different
+	Null
+	display
+	makenew
+	the_same
+	done_yet
+	Kludge
+   globals
+
+solit
+   locals
+	main
+		potential local conflict: args
+	movecard
+	deck2run
+	deck2ace
+	run2ace
+	run2run
+	chk2run
+	finish
+	autopilot
+	display
+	plural
+	thumb
+	shuffle
+	face
+	getvalue
+	getsuite
+	getcolor
+	cardsleft
+	movecursor
+	whoops
+	disphelp
+	disprules
+   globals
+
+sortname
+   locals
+	main
+   globals
+
+splitlit
+   locals
+	main
+		potential local conflict: args
+   globals
+
+spread
+   locals
+	main
+		potential local conflict: args
+   globals
+
+streamer
+   locals
+	main
+		potential local conflict: args
+   globals
+
+strimlen
+   locals
+	main
+   globals
+
+strpsgml
+   locals
+	main
+   globals
+
+tabexten
+   locals
+	main
+   globals
+
+tablc
+   locals
+	main
+		potential local conflict: args
+   globals
+
+tablw
+   locals
+	main
+		potential local conflict: args
+	words
+   globals
+
+tabulate
+   locals
+	main
+		potential local conflict: args
+   globals
+
+textcnt
+   locals
+	main
+		potential local conflict: name
+   globals
+
+textcvt
+   locals
+	Usage
+	Options
+	main
+	ConvertText
+   globals
+
+toktab
+   locals
+	main
+		potential local conflict: args
+	index
+   globals
+
+trim
+   locals
+	main
+		potential local conflict: args
+   globals
+
+ttt
+   locals
+	main
+	display
+	get_your_move
+	done_yet
+	input
+	at
+	graf
+	uhalf
+	lhalf
+	high
+	normal
+	dim
+	under
+	blink
+	cls
+	chop
+	beep
+	init
+   globals
+
+turing
+   locals
+	main
+		potential local conflict: args
+	dumptape
+	transit
+	rdmach
+	mkact
+	warn
+   globals
+
+unclog
+   locals
+	main
+		potential local conflict: args
+	same
+   globals
+
+unique
+   locals
+	main
+   globals
+
+unpack
+   locals
+	main
+   globals
+
+upper
+   locals
+	main
+   globals
+
+url2link
+   locals
+	main
+   globals
+
+utrim
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+	scan1
+		potential local conflict: name
+	dependencies
+	report
+		potential local conflict: name
+	filter1
+	filter2
+		potential local conflict: name
+		potential local conflict: args
+   globals
+
+verse
+   locals
+	main
+	aoran
+	clrvdu
+	gerund
+	title
+	form1
+	form2
+	form3
+	form4
+	form5
+	form6
+	form7
+	form8
+	form9
+	form10
+	form11
+	form12
+	form13
+	form14
+	form15
+	form16
+	form17
+	form18
+	form19
+	parse
+	loadrest
+   globals
+		potential global conflict: name
+
+versum
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: name
+   globals
+
+vnq
+   locals
+	main
+		potential local conflict: args
+	q
+	show
+	helpmesg
+	movexy
+	clearscreen
+	clearline
+   globals
+
+vrepl
+   locals
+	main
+		potential local conflict: args
+   globals
+
+weblinks
+   locals
+	main
+		potential local conflict: args
+	setroot
+	sethome
+	setprune
+	setbounds
+	setfrom
+	wheader
+	try
+	check
+	report
+	addref
+	register
+	pad
+   globals
+
+what
+   locals
+	main
+		potential local conflict: args
+		potential local conflict: key
+   globals
+
+when
+   locals
+	main
+	show_age
+	before
+	since
+	calc_today
+	directory
+	hhmm
+	parse
+   globals
+
+wshfdemo
+   locals
+	main
+	DisplayList
+   globals
+
+xtable
+   locals
+	main
+	help
+	init
+	ASCII
+	ASCIICtrl
+	EBCDIC
+	convert
+	octstring
+   globals
+
+yahtz
+   locals
+	main
+	paint
+	summarize
+	assign_players
+	play
+		potential local conflict: name
+	depict
+	tally
+		potential local conflict: name
+	obtain
+	score
+		potential local conflict: name
+	cls
+	chop
+	uhalf
+	lhalf
+	clip
+	high
+	inverse
+	under
+	blink
+	norm
+	graf
+	nograf
+	at
+	parse
+	input
+   globals
+
+yescr
+   locals
+	main
+	er_out
+	basename
+	pathname
+   globals
+
+zipsort
+   locals
+	main
+		potential local conflict: args
+   globals
+

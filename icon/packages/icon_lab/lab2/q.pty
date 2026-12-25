@@ -1,0 +1,1 @@
+the NAND-circuit simulator waits on the keyboard (kbhit) in a repeat loop and draws with terminal escape codes (crt.icn): the terminal road types its keys on a pseudo-terminal of 24 by 80

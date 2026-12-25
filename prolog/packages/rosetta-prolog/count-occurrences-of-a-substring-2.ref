@@ -1,0 +1,21 @@
+Warning: count-occurrences-of-a-substring-2.pl:1:
+Warning:    Singleton variables: [X]
+ERROR: count-occurrences-of-a-substring-2.pl:1:
+ERROR:    catch/3: Unknown procedure: count_substring/3
+Warning: count-occurrences-of-a-substring-2.pl:1:
+Warning:    Goal (directive) failed: user:count_substring("the three truths","th",_4084)
+Warning: count-occurrences-of-a-substring-2.pl:2:
+Warning:    Singleton variables: [X]
+ERROR: count-occurrences-of-a-substring-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+Warning: count-occurrences-of-a-substring-2.pl:4:
+Warning:    Singleton variables: [X]
+ERROR: count-occurrences-of-a-substring-2.pl:4:
+ERROR:    catch/3: Unknown procedure: count_substring/3
+Warning: count-occurrences-of-a-substring-2.pl:4:
+Warning:    Goal (directive) failed: user:count_substring("ababababab","abab",_8770)
+Warning: count-occurrences-of-a-substring-2.pl:5:
+Warning:    Singleton variables: [X]
+ERROR: count-occurrences-of-a-substring-2.pl:5:
+ERROR:    No permission to modify static procedure `(=)/2'
+

@@ -1,0 +1,7 @@
+ERROR: ports/rpi4/readings.pl:18:
+ERROR:    source_sink `library(tftp)' does not exist
+Warning: ports/rpi4/readings.pl:18:
+Warning:    Goal (directive) failed: user:use_module(library(tftp))
+TREALLA READINGS on port 69
+ERROR: ports/rpi4/readings.pl:19: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: tftp_serve/3

@@ -1,0 +1,12 @@
+Asserting:
+   eql(c,b1)
+   eql(g,h)
+   eql(aa,bbb)
+   eql(cc,bb)
+   eql(ff,hh)
+Results:
+   eql(hh,ff)
+   eql(bb,cc)
+   eql(bbb,aa)
+   eql(h,g)
+   eql(b1,c)

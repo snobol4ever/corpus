@@ -1,0 +1,11 @@
+ERROR: circular-primes.pl:1:
+ERROR:    source_sink `library(primality)' does not exist
+Warning: circular-primes.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(primality))
+ERROR: circular-primes.pl:40:
+ERROR:    circular_prime/3: Unknown procedure: prime/1
+Warning: circular-primes.pl:40:
+Warning:    Goal (directive) failed: user:main
+ERROR: circular-primes.pl:43: Initialization goal raised exception:
+ERROR: circular_prime/3: Unknown procedure: prime/1
+

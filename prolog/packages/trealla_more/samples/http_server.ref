@@ -1,0 +1,4 @@
+ERROR: samples/http_server.pl:1:
+ERROR:    file `library(http)' does not exist (is a directory)
+Warning: samples/http_server.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(http))

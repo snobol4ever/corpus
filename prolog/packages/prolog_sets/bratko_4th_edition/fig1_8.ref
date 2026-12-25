@@ -1,0 +1,9 @@
+Termination dump:
+predicate user:ancestor/2 static 2
+predicate user:female/1 static 4
+predicate user:grandparent/2 static 1
+predicate user:male/1 static 3
+predicate user:mother/2 static 1
+predicate user:parent/2 static 6
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sister/2 static 1

@@ -1,0 +1,21 @@
+    DEFINE('halve(num)')    :(halve_end)
+halve   EQ(num,1)   :S(FRETURN)
+    halve = num / 2 :(RETURN)
+halve_end
+
+    DEFINE('double(num)')   :(double_end)
+double  double = num * 2    :(RETURN)
+double_end
+
+    DEFINE('odd(num)')  :(odd_end)
+odd EQ(num,1)   :S(RETURN)
+    EQ(num,double(halve(num)))  :S(FRETURN)F(RETURN)
+
+odd_end l = TRIM(INPUT)
+    r = TRIM(INPUT)
+    s = 0
+next    s = odd(l) s + r
+    r = double(r)
+    l = halve(l)    :S(next)
+stop    OUTPUT = s
+END

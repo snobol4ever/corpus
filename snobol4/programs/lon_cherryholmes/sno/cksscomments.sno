@@ -1,0 +1,43 @@
+*-------------------------------------------------------------------------------------------------------------------------
+            nl             =   CHAR(10)
+            digits         =   '0123456789'
+            ssExe          =   '//baddog/maxm/win32/ss'
+            ntDirPat       =   (SPAN(digits) . ntBldDate '.' SPAN(digits) . ntBldVersion) . ntBldDir
+            riverPat       =   ('brazos' | 'colorado' | 'grande') . aRiver
+            windowsHostPat =   ('client' | 'ntsrv') . aWindowsHost
+            unixHostPat    =   ('SunOS' | 'OSF1' | 'hp1020_11' | 'AIX4' | 'DYNIX' | 'ATT' | 'SINIX') . aUnixHost
+            modePat        =   ('debug' | 'release') . aMode
+            ini_nt_match   =   '/' riverPat '/dev/' windowsHostPat '/' modePat '/' ntDirPat
+            ini_unix_match =   '/' SPAN(digits) . unix_date '/' unixHostPat
+*---------- --------------------------------------------------------------------- -----------------
+            ssDb           =   'maxm'
+            ssCurPrj       =   '$/bom'
+            ssCmd          =   './sshist ' ssDb ' "' ssCurPrj '"'
+            INPUT(.ssHistInput, 3, '!!' ssCmd)                                    :f(cmderr)
+main1       ssHistInfo     =    ssHistInput                                       :f(main9)
+            ssHistInfo     POS(0) LEN(16)
++                          epsilon $ ssFullPath $ ssVersion $ ssComment
++                          ' ' LEN(120) . ssFullPath
++                          ' ' LEN(3) . ssVersion
++                          ' ' LEN(19)
++                          ' ' rem . ssComment                                    :f(xerr)
+            ssVersion      POS(0) SPAN(' ') =
+            ssFullPath     =   TRIM(ssFullPath)
+            ssFullPath     '.bom' RPOS(0)                                         :f(main1)
+            ssComment      POS(0) '//'                                            :f(main1)
+            ssCmd          =    ssExe ' comment -v' ssVersion ' "' ssFullPath '"'
+            ssComment      ini_nt_match                                           :s(main2)
+            ssComment      ini_unix_match                                         :s(main3)
+            OUTPUT         =    ssVersion ' ' TRIM(ssFullPath) ' ' ssComment      :(main1)
+main2       ssCmd          =    ssCmd ' -c"' ntBldDir '"'                         :(main4)
+main3       ssCmd          =    ssCmd ' -c"' unix_date '"'                        :(main4)
+main4       OUTPUT         =    ssCmdk
+            INPUT(.ssCommentInput, 4, '!!' ssCmd)                                 :f(cmderr)
+main5       OUTPUT         =    ssCommentInput                                    :s(main5)
+            ENDFILE(4)                                                            :(main1)
+main9       ENDFILE(3)                                                            :(fini)
+*---------- --------------------------------------------------------------------- -----------------
+fini                                                                              :(END)
+cmderr      OUTPUT         =    '*** command error: ' ssCmd                       :(END)
+xerr        OUTPUT         =    '*** unexpected error: ' ssHistInfo               :(END)
+END

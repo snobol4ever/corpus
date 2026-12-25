@@ -1,0 +1,6 @@
+ERROR: test_gate_pl_backslash_c_layout_escape_agrees_with_the_oracle__bad.pl:2:15: Syntax error: Unknown character escape in quoted atom or string: `\q'
+ERROR: test_gate_pl_backslash_c_layout_escape_agrees_with_the_oracle__bad.pl:1: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

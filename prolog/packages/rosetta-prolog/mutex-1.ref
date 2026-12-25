@@ -1,0 +1,5 @@
+Warning: mutex-1.pl:1:
+Warning:    Singleton variables: [Mutex]
+ERROR: mutex-1.pl:1:
+ERROR:    No permission to modify static procedure `mutex_create/2'
+

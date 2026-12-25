@@ -1,0 +1,17 @@
+*        Roman to Arabic
+        DEFINE('arabic(n)s,ch,val,sum,x') :(arabic_end)
+arabic  s = 'M1000 D500 C100 L50 X10 V5 I1 '
+        n = REVERSE(n)
+arab1   n LEN(1) . ch = :F(arab2)
+        s ch BREAK(' ') . val
+        val = LT(val,x) (-1 * val)
+        sum = sum + val; x = val        :(arab1)
+arab2   arabic = sum                    :(RETURN)
+arabic_end
+
+*        Test and display
+        tstr = 'MMX MCMXCIX MCDXCII MLXVI CDLXXVI "
+tloop   tstr BREAK(' ') . r SPAN(' ') = :F(out)
+        astr = astr r '=' arabic(r) ' ' :(tloop)
+out     OUTPUT = astr
+END

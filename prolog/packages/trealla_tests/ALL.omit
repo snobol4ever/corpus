@@ -1,0 +1,7 @@
+issues_test1106: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+misc_quads: oracle timed out -- non-terminating or too slow for the grading timeout
+misc_sockets: oracle produced EMPTY output -- refusing to mint a vacuous ref
+misc_stream_timeout: oracle timed out -- non-terminating or too slow for the grading timeout
+sundry_engine_error: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth
+sundry_time_limit: oracle timed out -- non-terminating or too slow for the grading timeout
+sundry_update_mode_input: the oracle answers differently on two runs (time, randomness or addresses in its output) -- no one ground truth

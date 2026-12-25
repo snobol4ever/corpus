@@ -1,0 +1,6 @@
+ERROR: permutations-4.pl:1:
+ERROR:    '<meta-call>'/1: Unknown procedure: permut_Prolog/2
+Warning: permutations-4.pl:1:
+Warning:    Goal (directive) failed: user:(permut_Prolog(_4116,[ab,cd,ef]),writeln(_4116),fail)
+ERROR: permutations-4.pl:2:11: Syntax error: Operator expected
+

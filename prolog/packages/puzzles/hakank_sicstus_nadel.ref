@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_nadel.pl:58:45: Syntax error: Operator expected
+ERROR: hakank_sicstus_nadel.pl:123:32: Syntax error: Operator expected
+ERROR: hakank_sicstus_nadel.pl:193:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_nadel.pl:197: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

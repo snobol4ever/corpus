@@ -1,0 +1,5 @@
+ERROR: samples/clpz-sudoku-9x9.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: samples/clpz-sudoku-9x9.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: samples/clpz-sudoku-9x9.pl:30:5: Syntax error: Operator expected

@@ -1,0 +1,6 @@
+ol	outer = ?LT(outer,5) outer + 1	:F(END)
+	inner = outer; stars = ""
+il	stars = ?GT(inner,0) stars "*"	:F(disp)
+	inner = inner - 1	:(il)
+disp	OUTPUT = stars;	:(ol)
+END

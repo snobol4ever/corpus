@@ -1,0 +1,26 @@
+* find character frequencies in standard input and write out two sorted listings,
+* first by character code, then by the number of occurrences.
+*
+* copyright 2013 David Shields
+
+    freq = TABLE(1000)
+    DEFINE('write(title,array)i')       :(write.end)
+write
+    OUTPUT = 'sort by ' title
+    i = 0
+write.1    
+    key = ARRAY[i = i + 1,1]            :f(RETURN)
+    val = ARRAY[i,2]
+    OUTPUT = "  '" key "'  "  LPAD(val,6)
+                                        :(write.1)
+write.end
+
+loop
+    LINE = INPUT                        :f(finis)
+next
+    LINE LEN(1) . ch =                  :f(loop)
+    freq[ch] = freq[ch] + 1             :(next)
+finis
+    write('character code',SORT(freq,1))
+    write('frequency',RSORT(freq,2))
+END

@@ -1,0 +1,10 @@
+ERROR: guess-the-number-with-feedback-player--2.pl:1:
+ERROR:    catch/3: Unknown procedure: play/0
+Warning: guess-the-number-with-feedback-player--2.pl:1:
+Warning:    Goal (directive) failed: user:play
+ERROR: guess-the-number-with-feedback-player--2.pl:2:5: Syntax error: Operator expected
+ERROR: guess-the-number-with-feedback-player--2.pl:4:2: Syntax error: Operator expected
+ERROR: guess-the-number-with-feedback-player--2.pl:6:2: Syntax error: Operator expected
+ERROR: guess-the-number-with-feedback-player--2.pl:8:2: Syntax error: Operator expected
+ERROR: guess-the-number-with-feedback-player--2.pl:10:1: Syntax error: End of file in quoted atom
+

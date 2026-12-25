@@ -1,0 +1,6 @@
+ERROR: y-combinator.pl:1:
+ERROR:    source_sink `lambda' does not exist
+Warning: y-combinator.pl:1:
+Warning:    Goal (directive) failed: user:use_module(lambda)
+ERROR: y-combinator.pl:5:9: Syntax error: Operator expected
+

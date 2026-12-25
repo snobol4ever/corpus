@@ -1,0 +1,4 @@
+procedure webupdate procedure webupdate 2
+class dialogtable procedure dialogtable 0
+class ProgressBar procedure ProgressBar -1
+class UnicronProgressBar procedure UnicronProgressBar 50

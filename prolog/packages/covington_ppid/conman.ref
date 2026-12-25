@@ -1,0 +1,7 @@
+ERROR: conman.pl:29:
+ERROR:    clause/2: No permission to access private_procedure `writeln/1'
+Warning: conman.pl:29:
+Warning:    Goal (directive) failed: user:(clause(writeln(_4484),_4506);consult('writeln.pl'))
+ERROR: yes.pl:45:0: Syntax error: Unexpected end of file
+ERROR: findall.pl:43:0: Syntax error: Unexpected end of file
+ERROR: conman.pl:301:0: Syntax error: Unexpected end of file

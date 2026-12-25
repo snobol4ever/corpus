@@ -1,0 +1,51 @@
+* Read text/2
+
+	v = ARRAY(24)
+	f = ARRAY(24)
+	tos = CHAR(9) " " ;* break characters are both tab and space
+	pat1 = BREAK(tos) . dstamp
+	pat2 = SPAN(tos) BREAK(tos) . *v[i] SPAN(tos) (BREAK(tos) | (LEN(1) REM)) . *f[i]
+	rowcount = 0
+	hold_dstamp = ""
+	num_bad_rows = 0
+	num_invalid_rows = 0
+
+in0
+	row = INPUT :F(endinput)
+	rowcount = rowcount + 1
+	row ? pat1 = :F(invalid_row)
+
+* duplicated datestamp?
+* if dstamp = hold_dstamp then duplicated
+	hold_dstamp = DIFFER(hold_dstamp,dstamp) dstamp :S(nodup)
+	OUTPUT = dstamp ": datestamp at row " rowcount " duplicates datestamp at " rowcount - 1
+nodup
+
+	i = 1
+in1
+	row ? pat2 = :F(invalid_row)
+	i = LT(i,24) i + 1 :S(in1)
+
+* Is this a goodrow?
+* if any flag is < 1 then row has bad data
+	c = 0
+goodrow
+	c = LT(c,24) c + 1 :F(goodrow2)
+	num_bad_rows = LT(f[c],1) num_bad_rows + 1 :S(goodrow2)F(goodrow)
+goodrow2
+
+	:(in0)
+	
+invalid_row
+	num_invalid_rows = num_invalid_rows + 1
+	:(in0)
+	
+endinput
+	OUTPUT =
+	OUTPUT = "Total number of rows                    : " rowcount
+	OUTPUT = "Total number of rows with invalid format: " num_invalid_rows
+	OUTPUT = "Total number of rows with bad data      : " num_bad_rows
+	OUTPUT = "Total number of good rows               : " rowcount - num_invalid_rows - num_bad_rows
+
+END
+

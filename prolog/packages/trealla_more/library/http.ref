@@ -1,0 +1,15 @@
+Termination dump:
+predicate http:http_delete/3 static 1
+predicate http:http_get/3 static 1
+predicate http:http_open/3 static 2
+predicate http:http_patch/4 static 1
+predicate http:http_post/4 static 1
+predicate http:http_put/4 static 1
+predicate http:http_request/5 static 1
+predicate http:http_server/2 static 1
+predicate http:process/3 static 1
+predicate http:read_body/3 static 1
+predicate http:read_chunks/3 static 2
+predicate http:read_header/2 static 2
+predicate http:read_response/2 static 1
+predicate user:trealla_more_drive/0 static 1

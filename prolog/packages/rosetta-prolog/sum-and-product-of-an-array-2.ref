@@ -1,0 +1,16 @@
+Warning: sum-and-product-of-an-array-2.pl:8:
+Warning:    Singleton variables: [Act]
+Warning: sum-and-product-of-an-array-2.pl:20:
+Warning:    Singleton variables: [Sum,Prod]
+ERROR: sum-and-product-of-an-array-2.pl:20:
+ERROR:    fold/4: Unknown procedure: head/2
+ERROR:      However, there are definitions for:
+ERROR:            read/1
+ERROR:            read/2
+Warning: sum-and-product-of-an-array-2.pl:20:
+Warning:    Goal (directive) failed: user:sumproduct([1,2,3,4],_4916,_4918)
+Warning: sum-and-product-of-an-array-2.pl:21:
+Warning:    Singleton variables: [Sum,Prod]
+ERROR: sum-and-product-of-an-array-2.pl:21:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+

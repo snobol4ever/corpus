@@ -1,0 +1,20 @@
+Warning: last-list-item-2.pl:1:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-2.pl:1:
+ERROR:    catch/3: Unknown procedure: last_list_item/2
+Warning: last-list-item-2.pl:1:
+Warning:    Goal (directive) failed: user:last_list_item([6,81,243,14,25,49,123,69,11],_4238)
+Warning: last-list-item-2.pl:2:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-2.pl:2:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: last-list-item-2.pl:5:
+ERROR:    No permission to modify static procedure `true/0'
+Warning: last-list-item-2.pl:7:
+Warning:    Singleton variables: [LastItem]
+ERROR: last-list-item-2.pl:7:
+ERROR:    catch/3: Unknown procedure: last_list_item/2
+Warning: last-list-item-2.pl:7:
+Warning:    Goal (directive) failed: user:last_list_item([6,81,243,14,25,49,123,69,11],_11882)
+ERROR: last-list-item-2.pl:8:35: Syntax error: Operator expected
+

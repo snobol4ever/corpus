@@ -1,0 +1,10 @@
+basic ... OK
+lowercase words ... OK
+punctuation ... OK
+all caps word ... OK
+punctuation without whitespace ... OK
+very long abbreviation ... OK
+consecutive delimiters ... OK
+apostrophes ... OK
+underscore emphasis ... OK
+9 tests. 9 passes, 0 failures.

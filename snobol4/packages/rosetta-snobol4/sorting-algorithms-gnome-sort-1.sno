@@ -1,0 +1,64 @@
+*** GNOME SORT *****************************************************************
+* GNOME(V)    -- gnome sort of the numerical vector V.
+*** HELPER FUNCTIONS ***********************************************************
+* IDXMAX(V)   -- highest index of vector V.
+* IDXMIN(V)   -- lowest index of vector V.
+* NUMBER(V)   -- succeeds if V is some form of numerical data, fails otherwise.
+* NUMBERS(V)  -- succeeds iff all elements of vector V are numerical
+* SWAP(A,B)   -- swaps the values of two variables (named with .var).
+* VECTOR(V)   -- succeeds iff V is a vector.
+********************************************************************************
+  DEFINE('GNOME(V)I,J,K,L,H,T')
+*
+  DEFINE('IDXMAX(V)')
+  DEFINE('IDXMIN(V)')
+  DEFINE('NUMBER(V)')
+  DEFINE('NUMBERS(V)I,M')
+  DEFINE('SWAP(SWAP_PARAMETER_VAR_A,SWAP_PARAMETER_VAR_B)')
+  DEFINE('VECTOR(V)')
+  :(GNOME.END)
+
+****************************************
+* GNOME FUNCTION                       *
+****************************************
+GNOME         numbers(v)                                  :F(FRETURN)
+              gnome = COPY(v)
+              l = idxmin(v) ; h = idxmax(v) ; i = l + 1
+GNOME.LOOP    j = i - 1
+              LE(i, l)                                    :S(GNOME.FORWARD)
+              GT(i,h)                                     :S(RETURN)
+              LE(gnome[j], gnome[i])                      :S(GNOME.FORWARD)
+              swap(.gnome[j], .gnome[i])
+              i = i - 1                                   :(GNOME.LOOP)
+GNOME.FORWARD i = i + 1                                   :(GNOME.LOOP)
+
+****************************************
+* HELPER FUNCTIONS                     *
+****************************************
+IDXMAX        vector(v)                                   :F(FRETURN)
+              PROTOTYPE(v) ':' SPAN('-' &digits) . idxmax :S(RETURN)F(IDXMAX.NORM)
+IDXMAX.NORM   idxmax = PROTOTYPE(v)                       :(RETURN)
+****************************************
+IDXMIN        vector(v)                                   :F(FRETURN)
+              PROTOTYPE(v) SPAN('-' &digits) . idxmin ':' :S(RETURN)F(IDXMIN.NORM)
+IDXMIN.NORM   idxmin = 1                                  :(RETURN)
+****************************************
+NUMBER      IDENT(DATATYPE(v), 'INTEGER')                 :S(RETURN)
+            IDENT(DATATYPE(v), 'REAL')                    :S(RETURN)F(FRETURN)
+****************************************
+NUMBERS       vector(v)                                   :F(FRETURN)
+              i = idxmin(v) ; m = idxmax(v)
+NUMBERS.LOOP  LE(i,m)                                     :F(RETURN)
+              number(v[i])                                :F(FRETURN)
+              i = i + 1                                   :(NUMBERS.LOOP)
+****************************************
+SWAP        SWAP = $SWAP_PARAMETER_VAR_A
+            $SWAP_PARAMETER_VAR_A = $SWAP_PARAMETER_VAR_B
+            $SWAP_PARAMETER_VAR_B = SWAP
+            SWAP =                                        :(RETURN)
+****************************************
+VECTOR        IDENT(v)                                    :S(FRETURN)
+              PROTOTYPE(v) ','                            :S(FRETURN)F(RETURN)
+****************************************
+GNOME.END
+END

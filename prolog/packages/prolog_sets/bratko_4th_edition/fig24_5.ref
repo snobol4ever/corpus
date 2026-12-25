@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:alphabeta/5 static 1
+predicate user:betterof/6 static 2
+predicate user:boundedbest/5 static 1
+predicate user:goodenough/7 static 3
+predicate user:newbounds/6 static 3
+predicate user:prolog_sets_drive/0 static 1

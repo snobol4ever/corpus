@@ -1,0 +1,91 @@
+ERROR: issues_test1154.pl:6:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1154.pl:8:2: Syntax error: Operator expected
+ERROR: issues_test1154.pl:9:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:11:2: Syntax error: Operator expected
+Warning: issues_test1154.pl:12:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1154.pl:12:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:14:2: Syntax error: Operator expected
+Warning: issues_test1154.pl:15:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1154.pl:15:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:19:2: Syntax error: Operator expected
+Warning: issues_test1154.pl:20:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1154.pl:20:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:24:2: Syntax error: Operator expected
+ERROR: issues_test1154.pl:25:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: issues_test1154.pl:29:2: Syntax error: Operator expected
+ERROR: issues_test1154.pl:30:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:34:2: Syntax error: Operator expected
+ERROR: issues_test1154.pl:35:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:39:2: Syntax error: Operator expected
+Warning: issues_test1154.pl:40:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1154.pl:40:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:44:2: Syntax error: Operator expected
+ERROR: issues_test1154.pl:45:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:49:3: Syntax error: Operator expected
+Warning: issues_test1154.pl:50:
+Warning:    Singleton-marked variable appears more than once: _A
+Warning:    Singleton-marked variable appears more than once: _B
+Warning:    Singleton-marked variable appears more than once: _C
+Warning:    Singleton-marked variable appears more than once: _D
+ERROR: issues_test1154.pl:65:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:66:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:80:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:81:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:85:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:86:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1154.pl:88:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:89:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:93:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:94:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: issues_test1154.pl:96:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:97:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:101:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:102:
+ERROR:    No permission to modify static procedure `throw/1'
+ERROR: issues_test1154.pl:106:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:107:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1154.pl:112:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:113:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1154.pl:118:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:119:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: issues_test1154.pl:123:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:124:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1154.pl:134:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:135:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1154.pl:137:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:138:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1154.pl:142:3: Syntax error: Operator expected
+ERROR: issues_test1154.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

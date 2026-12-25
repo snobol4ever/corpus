@@ -1,0 +1,7 @@
+ERROR: sundry_dcg_quads.pl:28:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: sundry_dcg_quads.pl:28:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: sundry_dcg_quads.pl:27: Initialization goal raised exception:
+ERROR: open/3: source_sink `'tests/misc/phrase_quad.txt'' does not exist (No such file or directory)
+

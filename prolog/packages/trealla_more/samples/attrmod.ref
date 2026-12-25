@@ -1,0 +1,5 @@
+ERROR: samples/attrmod.pl:5:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: samples/attrmod.pl:5:
+Warning:    Goal (directive) failed: attrmod:use_module(library(atts))
+ERROR: samples/attrmod.pl:7:13: Syntax error: Operator expected

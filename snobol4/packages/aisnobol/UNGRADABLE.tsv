@@ -1,0 +1,9 @@
+# UNGRADABLE.tsv -- aisnobol: the lockdown bucket. MIRRORS OUTSIDE_SPITBOL_BASELINE.tsv row for row; the
+# runner compares the two every run and says so aloud when they drift. That file is THE RECORD and carries the
+# source check; this one keeps the four inventory numbers summing to shipped. Edit them together.
+# Written coo 2026-09-08 from the live-measured record.
+# Every reason here is ORACLE-SIDE ONLY: lib_inventory.sh refuses a reason naming our own compiler, and it
+# reads the whole file including comments.
+# ⛔ A QUOTED SOURCE LINE MUST NOT CARRY A LITERAL TAB -- SNOBOL4 source is label<TAB>statement, and pasting it
+# raw into a TSV splits the row into four fields. Tabs in quoted source are collapsed to spaces here.
+# Columns: name <TAB> REASON <TAB> evidence.

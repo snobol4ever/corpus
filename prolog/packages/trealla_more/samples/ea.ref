@@ -1,0 +1,2 @@
+ERROR: samples/ea.pl:3: Initialization goal raised exception:
+ERROR: is/2: Arithmetic: `rand/0' is not a function

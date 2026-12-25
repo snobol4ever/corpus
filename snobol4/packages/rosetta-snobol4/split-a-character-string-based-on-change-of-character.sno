@@ -1,0 +1,38 @@
+* Program: split_on_change_of_character.sbl
+* To run: sbl split_on_change_of_character.sbl
+* Description: Split a (character) string into comma (plus a blank)
+* delimited strings based on a change of character   (left to right).
+*
+* Blanks should be treated as any other character
+* (except they are problematic to display clearly).
+* The same applies to commas.
+*
+* For instance, the string:
+*
+* gHHH5YY++///\
+* should be split and show:
+*
+* g, HHH, 5, YY, ++, ///, \
+* Comment: Tested using the Spitbol for Linux version of SNOBOL4
+
+	lf = SUBSTR(&ALPHABET,11,1) ;* New line or line feed
+
+* Function split_cc will split a string on a change of character.
+	DEFINE('split_cc(s)tchar,target,post')
+	:(split_cc_end)
+split_cc
+	tchar = SUBSTR(s,1,1) :F(FRETURN)
+	split_cc_pat = SPAN(*tchar) . target (RPOS(0) | LEN(1) . tchar REM) . post
+split_cc2
+	s ? split_cc_pat = post :F(split_cc3)
+	split_cc = (IDENT(split_cc) target, split_cc ', ' target) :S(split_cc2)
+split_cc3
+	:(RETURN)
+split_cc_end
+
+	test_string = "gHHH5YY++///\"
+	OUTPUT = test_string lf
+	split_string = split_cc(test_string)
+	OUTPUT = split_string
+
+END

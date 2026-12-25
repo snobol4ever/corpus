@@ -1,0 +1,20 @@
+ERROR: draw-a-cuboid.pl:18:18: Syntax error: Operator expected
+ERROR: draw-a-cuboid.pl:40:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: draw-a-cuboid.pl:40:
+Warning:    Goal (directive) failed: user:pce_begin_class(hpara,path,"drawing of a horizontal parallelogram")
+ERROR: draw-a-cuboid.pl:42:41: Syntax error: Operator expected
+ERROR: draw-a-cuboid.pl:58:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: draw-a-cuboid.pl:58:
+Warning:    Goal (directive) failed: user:pce_end_class
+ERROR: draw-a-cuboid.pl:60:
+ERROR:    catch/3: Unknown procedure: pce_begin_class/3
+Warning: draw-a-cuboid.pl:60:
+Warning:    Goal (directive) failed: user:pce_begin_class(vpara,path,"drawing of a vertical parallelogram")
+ERROR: draw-a-cuboid.pl:62:41: Syntax error: Operator expected
+ERROR: draw-a-cuboid.pl:78:
+ERROR:    catch/3: Unknown procedure: pce_end_class/0
+Warning: draw-a-cuboid.pl:78:
+Warning:    Goal (directive) failed: user:pce_end_class
+

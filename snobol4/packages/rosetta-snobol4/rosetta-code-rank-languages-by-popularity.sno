@@ -1,0 +1,30 @@
+-include "url.sno"
+        http.recl = "K,32767"  ;* Read next 32767 characters
+                               ;*   of very long lines.
+
+        rclangs = "http://rosettacode.org/mw/api.php?"
++          "format=xml&action=query&generator=categorymembers&"
++          "gcmtitle=Category:Programming%20Languages&"
++          "gcmlimit=500&prop=categoryinfo"
+
+        languagepat = ARB "<page" ARB 'title="Category:'
++          BREAK('"') . lang ARB 'pages="' BREAK('"') . count
+
+        langtable = TABLE(500, 20)
+
+        url.open(.fin, rclangs, http.recl)          :S(read)
+        OUTPUT = "Cannot open rosettacode site."    :(END)
+
+read    line = line fin                             :F(done)
+get     line languagepat =                          :F(read)
+        langtable[syntaxhighlight lang="text"] = langtable[syntaxhighlight lang="text"] + count   :(get)
+
+done    langarray = RSORT(langtable,2)              :S(write)
+        OUTPUT = "No languages found."              :(END)
+
+write   n = n + 1
+        OUTPUT = LPAD(n ". ", 5) LPAD(langarray[n, 2], 4)
++          " - " langarray[n,1]                     :S(write)
+
+        url.close(.fin)
+END

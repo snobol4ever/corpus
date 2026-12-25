@@ -1,0 +1,6 @@
+        DEFINE('ifact(n)') :(ifact_end)
+ifact   ifact = 1
+if1     ifact = GT(n,0) n * ifact :F(RETURN)
+        n = n - 1 :(if1)
+ifact_end
+END

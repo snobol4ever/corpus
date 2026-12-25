@@ -1,0 +1,38 @@
+ERROR: /tmp/s4e/developer_10/mine_cgxt4jno/f/tabling.pl:18:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_10/mine_cgxt4jno/f/tabling.pl:18:
+Warning:    Goal (directive) failed: tabling:use_module(library(dcgs))
+Warning: /tmp/s4e/developer_10/mine_cgxt4jno/f/tabling.pl:356:
+Warning:    Clauses of tabling:wrappers/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/developer_10/mine_cgxt4jno/f/tabling.pl:249
+Warning:    Current predicate: tabling:table_spec_name_arity/3
+Warning:    Use :- discontiguous tabling:wrappers/3. to suppress this message
+Termination dump:
+predicate tabling:'$exported_op'/3 static 1
+predicate tabling:'$tabled'/1 dynamic 0
+predicate tabling:'$tbl_incremental_spec'/2 dynamic 0
+predicate tabling:'$tbl_shared_spec'/2 dynamic 0
+predicate tabling:'$tbl_subsumptive_spec'/4 dynamic 0
+predicate tabling:abolish_all_tables/0 static 1
+predicate tabling:abolish_table/1 static 1
+predicate tabling:abolish_table_/1 static 4
+predicate tabling:activate/3 static 1
+predicate tabling:agg_positions/3 static 2
+predicate tabling:apply_table_specs/2 static 1
+predicate tabling:comma_list_/2 static 2
+predicate tabling:completion/0 static 1
+predicate tabling:delim/3 static 1
+predicate tabling:incremental/1 static 1
+predicate tabling:incremental_/1 static 4
+predicate tabling:native_start_tabling/2 static 1
+predicate tabling:rename_head/2 static 1
+predicate tabling:run_scc/3 static 1
+predicate tabling:run_scc_/3 static 2
+predicate tabling:start_tabling/2 static 1
+predicate tabling:start_tabling_/4 static 3
+predicate tabling:table_option/3 static 3
+predicate tabling:table_options_list/2 static 1
+predicate tabling:table_spec_name_arity/3 static 4
+predicate tabling:wrappers/3 static 7
+predicate user:term_expansion/2 dynamic 5
+predicate user:trealla_more_drive/0 static 1

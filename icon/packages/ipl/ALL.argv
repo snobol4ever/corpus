@@ -1,0 +1,89 @@
+gprogs/cquilts	cquilts	-i	5000	-t	5000	-p	q
+gprogs/drawup	drawup	-n	twill
+gprogs/wif2isd	wif2isd	-n	small twill
+progs/adlcheck	adlcheck	-a
+progs/adlfiltr	adlfiltr	-s	ab
+progs/comfiles	comfiles	apple.txt banana.txt cherry.txt date.txt fig.txt	banana.txt date.txt elder.txt fig.txt grape.txt
+progs/crypt	crypt	Icon	plain.txt	/dev/stdout
+progs/duplproc	.
+progs/gcomp	beta.icn
+progs/headicon	headicon	hdr_demo	Ada Lovelace
+progs/idxtext	idxtext	idxt_base.txt
+progs/iheader	iheader	sample.icn
+progs/ineeds	ineeds	mainmod
+progs/ipatch	ipatch	ipatch_target	/opt/icon/bin/iconx
+progs/iplkwic	iplkwic	-c	25	-h	12
+progs/iplweb	iplweb	-ipl	lib
+progs/ipower	ipower	-e	10
+progs/ipsplit	ipsplit	-g	ips_globals.icn
+progs/iseq	iseq	-e	10
+progs/itags	itags	-x	itags.in
+progs/lcn	lcn	LCN_Mixed.TXT
+progs/loadmap	-t	-d	-b	-u	-a	-c	prog.o
+progs/nocr	nocr	nocr_dos.txt
+progs/parens	-v	-b	4	-l	begin 	-r	end 
+progs/shar	shar_note.txt
+progs/solit	solit	seed7
+progs/what	what	what_demo.txt
+progs/xtable	xtable	-a
+progs/yescr	yescr	yescr_unix.txt
+progs/applyfnc	reverse
+progs/bfd	20	bfd.in
+progs/choose	-20
+progs/chop	5
+progs/cstrings	cstrings.in
+progs/datmerge	-min	datmerge.in1	datmerge.in2
+progs/delam	1-3	-
+progs/delamc	-t:	-	-
+progs/dellines	2	4
+progs/diffn	diffn.in1	diffn.in2	diffn.in3
+progs/diffu	diffu.in1	diffu.in2
+progs/digcol	2
+progs/filerepl	3
+progs/filesect	2	4
+progs/findstr	findstr.in
+progs/fixpath	fixpath.in	/usr/local/bin/iconx	/opt/icon/bin/ix
+progs/getlines	1	3	5
+progs/icvt	-e
+progs/ifilter	reverse
+progs/iprint	-h	iprint.in
+progs/knapsack	10
+progs/lam	lam.in1	lam.in2
+progs/papply	reverse
+progs/patchu	patchu.src	patchu.dif
+progs/rcat	rcat.in
+gprogs/dd2wif	nofile.blp
+gprogs/painterc	nofile.txt
+progs/chkhtml	chkhtml.in
+progs/psrsplit	psrsplit.in
+progs/textcvt	-d	-f	textcvt.out	textcvt.in
+gprogs/autotile	-w	4	-h	4	-t	0.4	image.xbm
+gprogs/patfetch	pats.txt
+gprogs/pextract	-b	tiles.pat
+gprogs/pgmtoims	-g16	ramp.pgm
+gprogs/xbm2pat	tile.xbm
+progs/compare	x1.txt	x2.txt	b.txt
+progs/filecnvt	fixture.txt	-
+progs/fileprnt	small.txt
+progs/findtext	fruit	fruits.txt
+progs/fset	(fsx_*.txt++fsx_c*)--fsx_*.icn
+progs/gediff	fixture_a.txt	fixture_b.txt
+progs/ihelp	-f	ihelp.dat	functions	string
+progs/iiencode	fixture.txt
+progs/inter	a.txt	b.txt
+progs/mapcolrs	sampler.clr	palette.clr
+progs/mszip	-n	-v	-i	msroot
+progs/mtf3	test.tar	-e	.icn	-x	averyverylongfilenameXYZ
+progs/pack	first.txt	second.txt	third.txt
+progs/press	-p	test
+progs/setmerge	a.txt	+	b.txt
+progs/utrim	-v	tprog.u1
+progs/pbkdump	phone.pbk
+progs/ddfdump	ddfdump.ddf
+progs/genfile	genf_expr.txt
+progs/huffstuf	-o	fixture.txt
+progs/ranstars	-m	5	-t	8	-s	+
+progs/envelope	envelope	-l	cat	-p
+progs/banner	hello
+progs/iprofile	sed	-n	w/dev/stderr	iprofile.trace
+progs/mr	-f	mr_spool.mbox

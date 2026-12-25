@@ -1,0 +1,6 @@
+	DATA('point(x,y)')
+	p1 = point(10,20)
+	p2 = point(10,40)
+	OUTPUT = "Point 1 (" x(p1) "," y(p1) ")"
+	OUTPUT = "Point 2 (" x(p2) "," y(p2) ")"
+END

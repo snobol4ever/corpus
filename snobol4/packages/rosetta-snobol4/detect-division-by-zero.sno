@@ -1,0 +1,13 @@
+        DEFINE('zdiv(x,y)') :(zdiv_end)
+zdiv    &ERRLIMIT = 1; SETEXIT(.ztrap)
+        zdiv = x / y :(RETURN)
+ztrap   zdiv = ?(&ERRTYPE ? (14 | 262)) 'Division by zero' :S(CONTINUE)F(ABORT)
+zdiv_end
+
+*       # Test and display
+        OUTPUT = '1/1     = ' zdiv(1,1)      ;* Integers non-zero
+        OUTPUT = '1.0/1.0 = ' zdiv(1.0,1.0)  ;* Reals non-zero
+        OUTPUT = '1/0     = ' zdiv(1,0)      ;* Integers zero
+        OUTPUT = '1.0/0.0 = ' zdiv(1.0,0.0)  ;* Reals zero
+        OUTPUT = 'Zero checks complete'
+END

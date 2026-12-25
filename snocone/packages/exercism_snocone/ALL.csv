@@ -1,0 +1,12 @@
+rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args
+1,practice/acronym/test,practice/acronym/test.sc,exercism_snocone__practice/acronym/test,exercism_snocone,33,0,131072,4096,60,
+2,practice/armstrong-numbers/test,practice/armstrong-numbers/test.sc,exercism_snocone__practice/armstrong-numbers/test,exercism_snocone,33,0,131072,4096,60,
+3,practice/bob/test,practice/bob/test.sc,exercism_snocone__practice/bob/test,exercism_snocone,51,0,131072,4096,60,
+4,practice/circular-buffer/test,practice/circular-buffer/test.sc,exercism_snocone__practice/circular-buffer/test,exercism_snocone,38,0,131072,4096,60,
+5,practice/collatz-conjecture/test,practice/collatz-conjecture/test.sc,exercism_snocone__practice/collatz-conjecture/test,exercism_snocone,32,0,131072,4096,60,
+6,practice/hello-world/test,practice/hello-world/test.sc,exercism_snocone__practice/hello-world/test,exercism_snocone,25,0,131072,4096,60,
+7,practice/isogram/test,practice/isogram/test.sc,exercism_snocone__practice/isogram/test,exercism_snocone,38,0,131072,4096,60,
+8,practice/leap/test,practice/leap/test.sc,exercism_snocone__practice/leap/test,exercism_snocone,33,0,131072,4096,60,
+9,practice/pangram/test,practice/pangram/test.sc,exercism_snocone__practice/pangram/test,exercism_snocone,35,0,131072,4096,60,
+10,practice/raindrops/test,practice/raindrops/test.sc,exercism_snocone__practice/raindrops/test,exercism_snocone,42,0,131072,4096,60,
+11,practice/triangle/test,practice/triangle/test.sc,exercism_snocone__practice/triangle/test,exercism_snocone,45,0,131072,4096,60,

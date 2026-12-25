@@ -1,0 +1,26 @@
+format smallest non-exceptional ordinal numeral 4 ... OK
+format greatest single digit non-exceptional ordinal numeral 9 ... OK
+format non-exceptional ordinal numeral 5 ... OK
+format non-exceptional ordinal numeral 6 ... OK
+format non-exceptional ordinal numeral 7 ... OK
+format non-exceptional ordinal numeral 8 ... OK
+format exceptional ordinal numeral 1 ... OK
+format exceptional ordinal numeral 2 ... OK
+format exceptional ordinal numeral 3 ... OK
+format smallest two digit non-exceptional ordinal numeral 10 ... OK
+format non-exceptional ordinal numeral 11 ... OK
+format non-exceptional ordinal numeral 12 ... OK
+format non-exceptional ordinal numeral 13 ... OK
+format exceptional ordinal numeral 21 ... OK
+format exceptional ordinal numeral 22 ending in nd even though it is a multiple of 11 ... OK
+format exceptional ordinal numeral 33 ending in rd even though it is a multiple of 11 ... OK
+format exceptional ordinal numeral 52 ending in nd even though it is a multiple of 13 ... OK
+format exceptional ordinal numeral 62 ... OK
+format exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12 ... OK
+format exceptional ordinal numeral 91 ending in st even though it is a multiple of 13 ... OK
+format non-exceptional ordinal numeral 100 ... OK
+format exceptional ordinal numeral 101 ... OK
+format non-exceptional ordinal numeral 112 ... OK
+format exceptional ordinal numeral 123 ... OK
+format large number 972 ending in nd even though it is a multiple of 12 ... OK
+25 tests. 25 passes, 0 failures.

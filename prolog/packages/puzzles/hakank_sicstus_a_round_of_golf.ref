@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_a_round_of_golf.pl:144:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_a_round_of_golf.pl:172: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

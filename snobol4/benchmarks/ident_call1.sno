@@ -1,0 +1,9 @@
+* ident_call1 -- counts to 1000, testing IDENT(count) once per step (the 1-arg predicate).
+* bottleneck: one 1-arg IDENT() call per iteration.
+        count = 0
+        i = 1
+loop    count = count + 1
+        IDENT(count)
+        i = LT(i, 1000) i + 1                           :S(loop)
+        OUTPUT = 'ident_call1(1000) = ' count
+END

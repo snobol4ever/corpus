@@ -1,0 +1,3 @@
+ERROR: tokenize-a-string-2.pl:1:60: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: tokenize-a-string-2.pl:4:24: Syntax error: Unexpected end of file
+

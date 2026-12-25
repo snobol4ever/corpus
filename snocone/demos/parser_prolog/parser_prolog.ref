@@ -1,0 +1,6 @@
+(TT_CLAUSE
+  (TT_NUL)
+  (TT_FNC initialization
+    (TT_QLIT "halt")
+  )
+)

@@ -1,0 +1,8 @@
+ERROR: hakank_sicstus_assignment.pl:50:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_assignment.pl:59:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_assignment.pl:70:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_assignment.pl:91:25: Syntax error: Operator expected
+ERROR: hakank_sicstus_assignment.pl:154:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_assignment.pl:301: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: assignment/1
+

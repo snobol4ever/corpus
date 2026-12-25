@@ -1,0 +1,21 @@
+          DEFINE('multiply(a,b)')
+
+*
+* Assume lots more code goes here.
+*
+                                  :(test)
+
+*
+* MORE CODE!
+*
+
+multiply  multiply = a * b        :(RETURN)
+
+*
+* MORE CODE!
+*
+
+test
+          OUTPUT = multiply(10.1,12.2)
+          OUTPUT = multiply(10,12)
+END

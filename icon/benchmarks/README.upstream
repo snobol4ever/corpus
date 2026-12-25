@@ -1,0 +1,46 @@
+This directory contains programs and scripts for benchmarking
+Icon.  The whole thing can be done with
+
+	make benchmark
+
+Notes:
+
+In order for the benchmarks to be compared meaningfully to benchmarks
+from other computers, the Icon string and block region sizes must
+be consistent.  The output shows the values used.
+
+The benchmarks normally are run with normal program output turned off
+to prevent the results from being affected by i/o factors. Output can be
+turned on by setting the environment variable OUTPUT. Timings with output
+turned on generally cannot be compared meaningfully to benchmarks from
+other platforms.
+
+Benchmarking is contingent on Icon running properly. Output from benchmark-
+ing icont on a Sun 4/490 is contained in the files *.std, and can be used for
+comparison if there is any doubt.
+
+---
+
+jcon/bmark -- Jcon Benchmarks
+
+This directory contains the five standard Icon benchmark programs from the
+tests/bench directory of version 9.3 of Icon:
+	concord, deal, ipxref, queens, rsg
+The programs are unchanged, but the Makefile and scripts have been replaced.
+
+These programs are supplemented by two additional long-running applications:
+	tgrlink, benchmark
+
+The standard benchmarks use &time to report CPU usage, but &time can only
+report wall-clock time for jcont.  Consequently, we use times as reported
+by the a C wrapper.  These times include run-time initialization, which puts
+Jcon at a disadvantage compared to the previous method.  To partially
+compensate, some program arguments and data files have been changed to yield
+longer execution times.
+
+To run the benchmarks, just type "make".
+To redisplay the most recent timings, type "make report".
+To rerun the timings, type "make rerun".
+To clean up, type "make clean".
+
+[ To run the translator benchmark, run "make bmark" in the "tran" directory. ]

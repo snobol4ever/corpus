@@ -1,0 +1,26 @@
+        &TRIM   =  0
+        I       =  SPAN('0123456789')
+        V       =  ANY(&LCASE)
+        A       =  I | V | '(' *X ')'
+        F       =  '+' *F | '-' *F | A
+        T       =  F '*' *T | F '/' *T | F
+        X       =  T '+' *X | T '-' *X | T
+        C       =  POS(0) ARBNO(X CHAR(10)) RPOS(0)
+*------------------------------------------------------------------------------
+* CALCULATOR_1_MATCH(N) -- run the recognizer N times over the slurped source and report the
+* number of bytes it matched.  N=1 is what the standalone driver below asks for;
+* the timed twin built by the benchmark wrapper asks for many.
+*------------------------------------------------------------------------------
+        DEFINE('CALCULATOR_1_MATCH(N)')  :(CALCULATOR_1_MATCH_END)
+CALCULATOR_1_MATCH  ZI = 1
+ZBL     src ? C  :F(ZBAD)
+        ZI = LT(ZI, N) ZI + 1  :S(ZBL)
+        CALCULATOR_1_MATCH = 'matched bytes=' SIZE(src)  :(RETURN)
+ZBAD    CALCULATOR_1_MATCH = 'Pattern match failed'  :(RETURN)
+CALCULATOR_1_MATCH_END
+*------------------------------------------------------------------------------
+        INPUT(.INPUT, 9, '[-f0 -r4194304]')
+        src = INPUT
+*BENCH kernel=CALCULATOR_1_MATCH check=1 bud=1000 flr=20
+        OUTPUT = CALCULATOR_1_MATCH(1)
+END

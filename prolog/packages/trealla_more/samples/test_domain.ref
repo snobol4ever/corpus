@@ -1,0 +1,9 @@
+ERROR: samples/test_domain.pl:8:
+ERROR:    source_sink `library(format)' does not exist
+Warning: samples/test_domain.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: samples/domain.pl:3:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: samples/domain.pl:3:
+Warning:    Goal (directive) failed: domain:use_module(library(atts))
+ERROR: samples/domain.pl:10:13: Syntax error: Operator expected

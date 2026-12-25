@@ -1,0 +1,6 @@
+ERROR: pascals-triangle-4.pl:1:
+ERROR:    catch/3: Unknown procedure: pascal/1
+Warning: pascals-triangle-4.pl:1:
+Warning:    Goal (directive) failed: user:pascal(5)
+ERROR: pascals-triangle-4.pl:6:11: Syntax error: Unexpected end of file
+
