@@ -4,8 +4,8 @@
 % Every predicate is called in a mode GNU Prolog's manual documents; an error prints as its ISO formal term only.
 % NOT DRIVEN: halt/0 -- ends the process, so no later line could print
 % NOT DRIVEN: halt/1 -- ends the process with the given status, so no later line could print
-% NOT DRIVEN: abort/0 -- with no top level it halts the process (Pl_Halt_If_No_Top_Level_1(1))
-% NOT DRIVEN: stop/0 -- with no top level it halts the process (Pl_Halt_If_No_Top_Level_1(0))
+% NOT DRIVEN: abort/0 -- with no top level it is halt(1), as the manual says
+% NOT DRIVEN: stop/0 -- with no top level it is halt(0), as the manual says
 % repeat/0 is driven only under a cut that bounds it; the counter line retries it through ISO assertz/1 and retract/1.
 :- initialization(main).
 

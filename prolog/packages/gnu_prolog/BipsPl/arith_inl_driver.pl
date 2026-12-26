@@ -3,7 +3,7 @@
 % NAME_driver beside it). gprolog's answer is arith_inl.pl's own code; SCRIP is graded three-way against it (m3 = m4 = gprolog).
 % Every predicate is called in a mode GNU Prolog's manual documents; an error prints as its ISO formal term only.
 % NOT DRIVEN: current_evaluable/1 -- absent from the grading oracle gprolog 1.4.5 (every call raises
-%   existence_error(procedure,current_evaluable/1)); the vendored arith_inl.pl is GNU's 1999-2025 source, newer than the oracle
+%   existence_error(procedure,current_evaluable/1)); arith_inl.pl is of GNU Prolog 1.6.0, newer than that oracle
 % NOT DRIVEN: evaluable_property/2 -- absent from gprolog 1.4.5 the same way (existence_error(procedure,evaluable_property/2))
 :- initialization(main).
 

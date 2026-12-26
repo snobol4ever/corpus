@@ -2,8 +2,8 @@
 % Prolog source file of the GNU package is graded through a driver; CEO-700, CEO-1269: a library is graded by its driver,
 % NAME_driver beside it). gprolog's answer is catch.pl's own code; SCRIP is graded three-way against it (m3 = m4 = gprolog).
 % Every predicate is called in a mode GNU Prolog's manual documents; an error prints as its ISO formal term only.
-% catch.pl defines only $-internals ('$catch'/6, '$catch_internal'/4, '$catch_a_throw'/5 ...): catch/3 compiles to them,
-% so this driver drives catch/3. A caught built-in error is re-thrown as caught(Formal) so no context term prints.
+% This driver drives catch/3, the built-in of the manual that catch.pl serves.
+% A caught built-in error is re-thrown as caught(Formal) so no context term prints.
 % IMPLEMENTS: catch/3
 :- initialization(main).
 
