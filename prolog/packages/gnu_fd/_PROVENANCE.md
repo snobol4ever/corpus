@@ -1,5 +1,13 @@
 # prolog/packages/gnu_fd — GNU Prolog finite-domain constraint programs
 
+## The programs are read where they lie (2026-12-26)
+
+GNU Prolog stands under the LGPL, version 3, or the GPL, version 2. Since 2026-12-26 this folder holds no file of GNU Prolog: its 30
+programs, the container `ALL.pl` and the copy of the licence went out. `IN-PLACE.tsv` names the place of each under
+`$SCRIP_HOME/oracles/gprolog-O2/src-tree`; no SEAT opens a file of that tree. The answers that the running GNU Prolog 1.6.0 gave stay
+(`ALL.ref`), with our tables and this page. The suite has no program to run until its runner reads the programs in place; the one
+change of ours, told below, then has to be made in a scratch copy. What follows tells how the folder was built before that day.
+
 **Upstream:** the local GNU Prolog drop `/home/packages/prolog/gprolog-master/examples/ExamplesFD/`, vendored 2026-09-11 by ceo on Lon's order (*"Get the GNU programs in our corpus repo"*). Same distribution our `gprolog` oracle is built from.
 **License:** GPL-3 — `COPYING` vendored beside the programs (the gprolog distribution's own).
 

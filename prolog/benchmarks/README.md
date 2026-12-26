@@ -1,5 +1,9 @@
 # corpus / benchmarks / prolog
 
+**2026-12-26:** `src/gnu-examplespl/` holds `IN-PLACE.tsv` alone. Its files were GNU Prolog's own, under the LGPL or the GPL; each
+is read where it lies, under `$SCRIP_HOME/oracles/gprolog-O2/src-tree/examples/ExamplesPl`. Where this page names that folder, read the
+place in `IN-PLACE.tsv`.
+
 The community-standard Prolog **performance** benchmark suite — the
 *van Roy / Aquarius / Warren* set (UC Berkeley CS Report UCB/CSD 89/50,
 Ralph Haygood / Peter Van Roy, 1989) — adapted for the SCRIP three-mode

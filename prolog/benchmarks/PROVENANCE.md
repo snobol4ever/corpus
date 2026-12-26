@@ -1,5 +1,9 @@
 # PROVENANCE — corpus/prolog/benchmarks/
 
+**2026-12-26:** the files of `src/gnu-examplespl/` went out of this repository; `src/gnu-examplespl/IN-PLACE.tsv` names where each
+is read. Open for PRESIDENT: the programs of `bench/` that section 4 pairs with that folder, which carry the same clauses under a
+driver of ours.
+
 Closable checklist for `corpus-import-prolog-bench-remainder`. See `README.md` for the
 fuller narrative (the two upstream sets, the SCRIP-dialect `bench/` convention, how to add
 a benchmark). This file is the accounting: every `.pl` in the resident GNU Prolog drop's

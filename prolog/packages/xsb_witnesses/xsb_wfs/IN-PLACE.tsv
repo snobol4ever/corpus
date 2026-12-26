@@ -1,0 +1,3 @@
+# IN-PLACE.tsv -- xsb_witnesses/xsb_wfs: the witness that was made from a test of XSB and that this folder no longer holds, and the test it came from: a path below $SCRIP_HOME.
+# XSB stands under the LGPL, version 2. Its files are run where they lie and are not opened by us. name<TAB>place<TAB>differs (what stood here was changed by us). Its answer stays.
+xw21_bounded_rationality.P	oracles/xsb/xsbtests/table_tests/test_answer_sccs.P	differs

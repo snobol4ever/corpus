@@ -1,0 +1,34 @@
+# IN-PLACE.tsv -- packages/gnu_fd: the files of GNU Prolog that this folder no longer holds, and where each is read: a path below $SCRIP_HOME, /home when it is not set.
+# GNU Prolog stands under the LGPL, version 3, or the GPL, version 2. Its files are run where they lie and are not opened by us. name<TAB>place<TAB>same (byte for byte what stood here) or differs (what stood here was changed by us).
+ALL.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD	differs
+COPYING	oracles/gprolog-O2/src-tree/COPYING	same
+alpha.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/alpha.pl	differs
+array.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/array.pl	same
+bdiag.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bdiag.pl	differs
+bdonald.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bdonald.pl	differs
+bpigeon.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bpigeon.pl	differs
+bqueens.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bqueens.pl	differs
+bramsey.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bramsey.pl	differs
+bridge.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bridge.pl	differs
+bridge1.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bridge1.pl	differs
+bschur.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bschur.pl	differs
+bsend.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/bsend.pl	differs
+cars.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/cars.pl	differs
+crypta.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/crypta.pl	differs
+digit8.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/digit8.pl	differs
+donald.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/donald.pl	differs
+eq10.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/eq10.pl	differs
+eq20.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/eq20.pl	differs
+five.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/five.pl	differs
+gardner.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/gardner.pl	differs
+interval.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/interval.pl	differs
+langford.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/langford.pl	differs
+magic.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/magic.pl	differs
+magsq.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/magsq.pl	differs
+multipl.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/multipl.pl	differs
+partit.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/partit.pl	differs
+qg5.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/qg5.pl	differs
+queens.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/queens.pl	differs
+send.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/send.pl	differs
+square.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/square.pl	differs
+srq.pl	oracles/gprolog-O2/src-tree/examples/ExamplesFD/srq.pl	differs

@@ -1,0 +1,27 @@
+# IN-PLACE.tsv -- benchmarks/src/gnu-examplespl: the files of GNU Prolog that this folder no longer holds, and where each is read: a path below $SCRIP_HOME, /home when it is not set.
+# GNU Prolog stands under the LGPL, version 3, or the GPL, version 2. Its files are run where they lie and are not opened by us. name<TAB>place<TAB>same (byte for byte what stood here) or differs (what stood here was changed by us).
+COPYING	oracles/gprolog-O2/src-tree/COPYING	same
+_PROGS	oracles/gprolog-O2/src-tree/examples/ExamplesPl/PROGS	same
+_UPSTREAM_README	oracles/gprolog-O2/src-tree/examples/ExamplesPl/README	same
+boyer.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/boyer.pl	same
+browse.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/browse.pl	same
+cal.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/cal.pl	same
+chat_parser.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/chat_parser.pl	same
+common.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/common.pl	same
+crypt.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/crypt.pl	same
+ham.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/ham.pl	same
+hook.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/hook.pl	same
+meta_qsort.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/meta_qsort.pl	same
+nand.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/nand.pl	same
+nrev.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/nrev.pl	same
+poly_10.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/poly_10.pl	same
+qsort.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/qsort.pl	same
+queens.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/queens.pl	same
+queensn.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/queensn.pl	same
+query.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/query.pl	same
+reducer.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/reducer.pl	same
+sdda.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/sdda.pl	same
+sendmore.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/sendmore.pl	same
+tak.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/tak.pl	same
+tak_gvar.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/tak_gvar.pl	same
+zebra.pl	oracles/gprolog-O2/src-tree/examples/ExamplesPl/zebra.pl	same
