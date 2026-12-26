@@ -1,16 +1,16 @@
 XSB_calling_c/call_simple_foreign.P: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-c_calling_XSB/make.P: NEEDS-C-COMPILER: the source names xsb_configuration(compiler,
-c_calling_XSB/make_thread.P: NEEDS-C-COMPILER: the source names xsb_configuration(compiler,
-c_calling_XSB/make_thread2.P: NEEDS-C-COMPILER: the source names xsb_configuration(compiler,
-c_calling_XSB/makealt.P: NEEDS-C-COMPILER: the source names xsb_configuration(compiler,
-curl/curltest.P: NEEDS-NETWORK: the source names url('http://
+c_calling_XSB/make.P: NEEDS-C-COMPILER: the file needs a C compiler or a C library
+c_calling_XSB/make_thread.P: NEEDS-C-COMPILER: the file needs a C compiler or a C library
+c_calling_XSB/make_thread2.P: NEEDS-C-COMPILER: the file needs a C compiler or a C library
+c_calling_XSB/makealt.P: NEEDS-C-COMPILER: the file needs a C compiler or a C library
+curl/curltest.P: NEEDS-NETWORK: the file opens the network
 farmer.P: NEEDS-INPUT: its answer changes with what standard input holds
 ham.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 2730 and 2730 bytes
-libwww/testsuite.P: NEEDS-C-COMPILER: the source names import libwww_request/1 from libwww.
+libwww/testsuite.P: NEEDS-C-COMPILER: the file needs a C compiler or a C library
 lips_mega.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 37 and 37 bytes
 map.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 5432 and 5432 bytes
 nrev.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 137 and 88 bytes
 pcretest.P: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: /home/oracles/xsb/XSB/packages/pcre/cc/pcre4pl.c:38:10: fatal error: pcre.h: No such file or directory
 queens.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 5426 and 5426 bytes
-sgml/sgmltest.P: NEEDS-NETWORK: the source names url('http://
-xpath/xpathtest.P: NEEDS-NETWORK: the source names url('http://
+sgml/sgmltest.P: NEEDS-NETWORK: the file opens the network
+xpath/xpathtest.P: NEEDS-NETWORK: the file opens the network
