@@ -46,11 +46,11 @@ gui/editspin.icn: a library graded through its driver editspin_driver, which is 
 gui/filedialog.icn: a library graded through its driver filedialog_driver, which is the entry gui/filedialog_driver
 gui/font_dlg.icn: a library graded through its driver font_dlg_driver, which is the entry gui/font_dlg_driver
 gui/gui_utils.icn: a library graded through its driver gui_utils_driver, which is the entry gui/gui_utils_driver
-gui/guidemos/empty.icn: NEEDS-DISPLAY: the source names import gui
-gui/guidemos/filedialogtest.icn: NEEDS-DISPLAY: the source names import gui
-gui/guidemos/multi.icn: NEEDS-DISPLAY: the source names import gui
+gui/guidemos/empty.icn: NEEDS-DISPLAY: the file uses a screen or a window
+gui/guidemos/filedialogtest.icn: NEEDS-DISPLAY: the file uses a screen or a window
+gui/guidemos/multi.icn: NEEDS-DISPLAY: the file uses a screen or a window
 gui/guidemos/redundant.icn: LIBRARY: no procedure main
-gui/guidemos/tickdemo.icn: NEEDS-DISPLAY: the source names import gui
+gui/guidemos/tickdemo.icn: NEEDS-DISPLAY: the file uses a screen or a window
 gui/guih.icn: a library graded through its driver guih_driver, which is the entry gui/guih_driver
 gui/guiprocs.icn: a library graded through its driver guiprocs_driver, which is the entry gui/guiprocs_driver
 gui/icon.icn: a library graded through its driver icon_driver, which is the entry gui/icon_driver
@@ -257,7 +257,7 @@ ide/qu_replace.icn: a library graded through its driver qu_replace_driver, which
 ide/shelletl.icn: a library graded through its driver shelletl_driver, which is the entry ide/shelletl_driver
 ide/templates.icn: a library graded through its driver templates_driver, which is the entry ide/templates_driver
 ide/uproject.icn: a library graded through its driver uproject_driver, which is the entry ide/uproject_driver
-ide/utags.icn: a library graded through its driver utags_driver, which is the entry ide/utags_driver (the builder's own run of the file alone read: NEEDS-DISPLAY: the source names import gui)
+ide/utags.icn: a library graded through its driver utags_driver, which is the entry ide/utags_driver (the builder's own run of the file alone read: NEEDS-DISPLAY: the file uses a screen or a window)
 ide/verifymake.icn: a library graded through its driver verifymake_driver, which is the entry ide/verifymake_driver
 lib/FxPt.icn: LIBRARY: no procedure main; graded through its driver lib/FxPt_driver.icn
 lib/_button.icn: LIBRARY: no procedure main; graded through its driver lib/_button_driver.icn
@@ -341,7 +341,7 @@ lib/fastprime.icn: LIBRARY: no procedure main; graded through its driver lib/fas
 lib/fcn_util.icn: LIBRARY: no procedure main; graded through its driver lib/fcn_util_driver.icn
 lib/file_dlg.icn: LIBRARY: no procedure main; graded through its driver lib/file_dlg_driver.icn
 lib/format.icn: LIBRARY: no procedure main; graded through its driver lib/format_driver.icn
-lib/genserve.icn: NEEDS-NETWORK: the source names open(":" || p, "nl"; graded through its driver lib/genserve_driver.icn
+lib/genserve.icn: NEEDS-NETWORK: the file opens the network
 lib/group.icn: LIBRARY: no procedure main; graded through its driver lib/group_driver.icn
 lib/gui.icn: LIBRARY: no procedure main; graded through its driver lib/gui_driver.icn
 lib/guiconst.icn: LIBRARY: no procedure main; graded through its driver lib/guiconst_driver.icn
@@ -438,10 +438,10 @@ progs/bored.icn: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 538 and 538 bytes
 progs/deen.icn: NEEDS-NETWORK: a graded run starts with no de-en.txt, so its first act is open(URL, "m"), an HTTP GET of a 7.8 MB dictionary from ftp.tu-chemnitz.de
 progs/env.icn: READS-THE-ENVIRONMENT: its answer holds TMPDIR of the process that runs it
 progs/mapStrings.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Usage: mapStrings [oldString=newString]... <infile >outfile
-progs/uigmp.icn: NEEDS-NETWORK: the source names import net
-progs/uping.icn: NEEDS-NETWORK: the source names import net
+progs/uigmp.icn: NEEDS-NETWORK: the file opens the network
+progs/uping.icn: NEEDS-NETWORK: the file opens the network
 progs/uprof.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: Usage: uprof [-l] [-o outfile] prog args
-progs/ussh.icn: NEEDS-NETWORK: the source names import net
+progs/ussh.icn: NEEDS-NETWORK: the file opens the network
 shell/dist/Stream.icn: LIBRARY: no procedure main
 udb/adapter.icn: a library graded through its driver adapter_driver, which is the entry udb/adapter_driver
 udb/agent.icn: a library graded through its driver agent_driver, which is the entry udb/agent_driver
@@ -483,7 +483,7 @@ udb/stepping.icn: a library graded through its driver stepping_driver, which is 
 udb/symtab.icn: a library graded through its driver symtab_driver, which is the entry udb/symtab_driver
 udb/system.icn: a library graded through its driver system_driver, which is the entry udb/system_driver
 udb/trace.icn: a library graded through its driver trace_driver, which is the entry udb/trace_driver
-udb/udb.icn: NEEDS-NETWORK: the source names open(port, "n"
+udb/udb.icn: NEEDS-NETWORK: the file opens the network
 udb/watchpoint.icn: a library graded through its driver watchpoint_driver, which is the entry udb/watchpoint_driver
 uflex/automata.icn: a library graded through its driver automata_driver, which is the entry uflex/automata_driver
 uflex/automatadfa.icn: a library graded through its driver automatadfa_driver, which is the entry uflex/automatadfa_driver
@@ -593,7 +593,7 @@ xml/notationdecl.icn: a library graded through its driver notationdecl_driver, w
 xml/parser.icn: a library graded through its driver parser_driver, which is the entry xml/parser_driver
 xml/processinginstruction.icn: a library graded through its driver processinginstruction_driver, which is the entry xml/processinginstruction_driver
 xml/resolver.icn: a library graded through its driver resolver_driver, which is the entry xml/resolver_driver
-xml/testhtml.icn: NEEDS-NETWORK: the source names open(e, "m"
+xml/testhtml.icn: NEEDS-NETWORK: the file opens the network
 xml/testinvalid.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testcase source [output]
 xml/testnotwf.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testnotwf source
 xml/testvalid.icn: NO-OUTPUT: nothing on standard output, exit 1; a dead engine would earn the same; stderr: usage: testcase source [output]
