@@ -1,122 +1,122 @@
-adam2u.pas: LIBRARY: the source names unit adam2u;
-adam2v.pas: LIBRARY: the source names unit adam2v;
-aregextest.pas: CLOCK-SEEDED: the source names Randomize
-aturbo3test.pas: NEEDS-DISPLAY: the source names uses CRT
-avo2u.pas: LIBRARY: the source names unit avo2u;
-babyuni2.pas: LIBRARY: the source names unit babyuni2;
-babyunit.pas: LIBRARY: the source names unit babyunit;
+adam2u.pas: LIBRARY: the file is a unit or a library, no program
+adam2v.pas: LIBRARY: the file is a unit or a library, no program
+aregextest.pas: CLOCK-SEEDED: the file seeds its random numbers from the clock
+aturbo3test.pas: NEEDS-DISPLAY: the file uses a screen or a window
+avo2u.pas: LIBRARY: the file is a unit or a library, no program
+babyuni2.pas: LIBRARY: the file is a unit or a library, no program
+babyunit.pas: LIBRARY: the file is a unit or a library, no program
 basic.pas: NEEDS-INPUT: its answer changes with what standard input holds
 berend1m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 berend1n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-bernh5u.pas: LIBRARY: the source names Unit Bug02_U;
-bernh6u.pas: LIBRARY: the source names Unit Bernh6u;
+bernh5u.pas: LIBRARY: the file is a unit or a library, no program
+bernh6u.pas: LIBRARY: the file is a unit or a library, no program
 bernh7.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: bernh7.pas:4: error: module/unit `bernhard7u.pas' could not be compiled
-bernh7u.pas: LIBRARY: the source names Unit Global;
-bill2_u.pas: LIBRARY: the source names unit TrunkUti;
-bill4u.pas: LIBRARY: the source names Unit Bill4u;
-bill4v.pas: LIBRARY: the source names Unit Bill4v;
-bill4w.pas: LIBRARY: the source names Unit Bill4w;
-bill5u.pas: LIBRARY: the source names Unit Timer;
-bill6u.pas: LIBRARY: the source names unit bill6ubar;
-bill_u.pas: LIBRARY: the source names unit bill_Foo;
+bernh7u.pas: LIBRARY: the file is a unit or a library, no program
+bill2_u.pas: LIBRARY: the file is a unit or a library, no program
+bill4u.pas: LIBRARY: the file is a unit or a library, no program
+bill4v.pas: LIBRARY: the file is a unit or a library, no program
+bill4w.pas: LIBRARY: the file is a unit or a library, no program
+bill5u.pas: LIBRARY: the file is a unit or a library, no program
+bill6u.pas: LIBRARY: the file is a unit or a library, no program
+bill_u.pas: LIBRARY: the file is a unit or a library, no program
 bitfields.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010B9
-bo4-10u.pas: LIBRARY: the source names Unit BO4_10u;
-bo4-12u.pas: LIBRARY: the source names Unit BO4_12u;
-bo4-12v.pas: LIBRARY: the source names Unit BO4_12v;
-bo4-8u.pas: LIBRARY: the source names Unit BO4_8u;
-bo4-8v.pas: LIBRARY: the source names Unit BO4_8v;
-bo4-9u.pas: LIBRARY: the source names Unit BO4_9u;
-bo4_14u.pas: LIBRARY: the source names Unit BO4_14u;
-bo4_14v.pas: LIBRARY: the source names Unit BO4_14v;
-bo4_14w.pas: LIBRARY: the source names Unit BO4_14w;
-bo4_15u.pas: LIBRARY: the source names Unit BO4_15u;
-bo4_15v.pas: LIBRARY: the source names Unit BO4_15v;
-bo4_19a.pas: LIBRARY: the source names unit BO4_19a;
-bo4_19b.pas: LIBRARY: the source names unit BO4_19b;
+bo4-10u.pas: LIBRARY: the file is a unit or a library, no program
+bo4-12u.pas: LIBRARY: the file is a unit or a library, no program
+bo4-12v.pas: LIBRARY: the file is a unit or a library, no program
+bo4-8u.pas: LIBRARY: the file is a unit or a library, no program
+bo4-8v.pas: LIBRARY: the file is a unit or a library, no program
+bo4-9u.pas: LIBRARY: the file is a unit or a library, no program
+bo4_14u.pas: LIBRARY: the file is a unit or a library, no program
+bo4_14v.pas: LIBRARY: the file is a unit or a library, no program
+bo4_14w.pas: LIBRARY: the file is a unit or a library, no program
+bo4_15u.pas: LIBRARY: the file is a unit or a library, no program
+bo4_15v.pas: LIBRARY: the file is a unit or a library, no program
+bo4_19a.pas: LIBRARY: the file is a unit or a library, no program
+bo4_19b.pas: LIBRARY: the file is a unit or a library, no program
 bo4_20m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-bo4_21u.pas: LIBRARY: the source names unit BO4_21u;
-bo5-10u.pas: LIBRARY: the source names Unit BO5_10u;
-bo5-11u.pas: LIBRARY: the source names Unit BO5_11u;
-bo5-22u.pas: LIBRARY: the source names Unit BO5_22u;
-bo5-3u.pas: LIBRARY: the source names Unit BO5_3u;
-bo5-5u.pas: LIBRARY: the source names Unit BO5_5u;
-bo5-6u.pas: LIBRARY: the source names Unit BO5_6u;
-bo5-7u.pas: LIBRARY: the source names Unit BO5_7u;
-bo5-9u.pas: LIBRARY: the source names Unit BO5_9u;
-bo5-9v.pas: LIBRARY: the source names Unit BO5_9v;
-bprealtest.pas: CLOCK-SEEDED: the source names Randomize
-ca9test0.pas: LIBRARY: the source names Unit CA9Test0;
-ca9test1.pas: LIBRARY: the source names Unit CA9Test1;
-caglio1u.pas: LIBRARY: the source names unit Cagliostro1u;
-chief14u.pas: LIBRARY: the source names Unit Chief14u;
-chief16u.pas: LIBRARY: the source names Unit Chief16u;
-chief16v.pas: LIBRARY: the source names Unit Chief16v;
-chief18u.pas: LIBRARY: the source names unit one;
-chief18v.pas: LIBRARY: the source names unit two;
-chief2.pas: LIBRARY: the source names Unit Chief2;
-chief24u.pas: LIBRARY: the source names UNIT chief24u;
-chief4.pas: LIBRARY: the source names Unit Chief4;
-chief43u.pas: LIBRARY: the source names unit chief43u;
-chief43v.pas: LIBRARY: the source names Unit chief43v;
-chief43w.pas: LIBRARY: the source names unit chief43w;
-chief43x.pas: LIBRARY: the source names Unit chief43x;
-chief43y.pas: LIBRARY: the source names unit chief43y;
-chief43z.pas: LIBRARY: the source names unit chief43z;
-chief44u.pas: LIBRARY: the source names unit Chief44u;
-chief45u.pas: LIBRARY: the source names unit chief45u;
-chief45v.pas: LIBRARY: the source names unit chief45v;
-chief45x.pas: LIBRARY: the source names unit chief45x;
-chief45y.pas: LIBRARY: the source names unit chief45y;
-chief46u.pas: LIBRARY: the source names unit chief46u;
-chief46v.pas: LIBRARY: the source names unit chief46v;
+bo4_21u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-10u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-11u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-22u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-3u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-5u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-6u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-7u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-9u.pas: LIBRARY: the file is a unit or a library, no program
+bo5-9v.pas: LIBRARY: the file is a unit or a library, no program
+bprealtest.pas: CLOCK-SEEDED: the file seeds its random numbers from the clock
+ca9test0.pas: LIBRARY: the file is a unit or a library, no program
+ca9test1.pas: LIBRARY: the file is a unit or a library, no program
+caglio1u.pas: LIBRARY: the file is a unit or a library, no program
+chief14u.pas: LIBRARY: the file is a unit or a library, no program
+chief16u.pas: LIBRARY: the file is a unit or a library, no program
+chief16v.pas: LIBRARY: the file is a unit or a library, no program
+chief18u.pas: LIBRARY: the file is a unit or a library, no program
+chief18v.pas: LIBRARY: the file is a unit or a library, no program
+chief2.pas: LIBRARY: the file is a unit or a library, no program
+chief24u.pas: LIBRARY: the file is a unit or a library, no program
+chief4.pas: LIBRARY: the file is a unit or a library, no program
+chief43u.pas: LIBRARY: the file is a unit or a library, no program
+chief43v.pas: LIBRARY: the file is a unit or a library, no program
+chief43w.pas: LIBRARY: the file is a unit or a library, no program
+chief43x.pas: LIBRARY: the file is a unit or a library, no program
+chief43y.pas: LIBRARY: the file is a unit or a library, no program
+chief43z.pas: LIBRARY: the file is a unit or a library, no program
+chief44u.pas: LIBRARY: the file is a unit or a library, no program
+chief45u.pas: LIBRARY: the file is a unit or a library, no program
+chief45v.pas: LIBRARY: the file is a unit or a library, no program
+chief45x.pas: LIBRARY: the file is a unit or a library, no program
+chief45y.pas: LIBRARY: the file is a unit or a library, no program
+chief46u.pas: LIBRARY: the file is a unit or a library, no program
+chief46v.pas: LIBRARY: the file is a unit or a library, no program
 chief48.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 chief49.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 chief50.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-chief6.pas: LIBRARY: the source names Unit MyObj;
-chief7.pas: NEEDS-DISPLAY: the source names Uses {$ifdef Windows}wincrt
+chief6.pas: LIBRARY: the file is a unit or a library, no program
+chief7.pas: NEEDS-DISPLAY: the file uses a screen or a window
 chuck5.pas: NEEDS-INPUT: its answer changes with what standard input holds
 ciriaco1.pas: NO-OUTPUT: nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.q7AD4MHwBT/ciriaco1: `SeekRead' failed on file `' (Illegal seek) (error #427 at 403994)
 cntchars.pas: NEEDS-INPUT: its answer changes with what standard input holds
 comments.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-couper14.pas: LIBRARY: the source names Unit couper14;
-cpt.pas: LIBRARY: the source names Unit CPt;
-crttest.pas: NEEDS-DISPLAY: the source names uses CRT
+couper14.pas: LIBRARY: the file is a unit or a library, no program
+cpt.pas: LIBRARY: the file is a unit or a library, no program
+crttest.pas: NEEDS-DISPLAY: the file uses a screen or a window
 dajmod2.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 dajmod3.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 dave2m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 david1m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-david2u.pas: LIBRARY: the source names UNIT David2u;
-dblimp1u.pas: LIBRARY: the source names Unit DblImp1u;
-dblimp2v.pas: LIBRARY: the source names Unit DblImp2v;
-delphi6u.pas: LIBRARY: the source names unit delphi6u;
-dialec3.pas: NEEDS-DISPLAY: the source names uses GPC, {$ifdef HAVE_CRT} CRT, Turbo3, { uses CRT
-dialec5.pas: NEEDS-DISPLAY: the source names uses CRT
-dialec5u.pas: LIBRARY: the source names unit Dialec5u;
-dialec6.pas: NEEDS-DISPLAY: the source names uses GPC, {$ifdef HAVE_CRT} CRT, Turbo3, { uses CRT
-dialec7.pas: NEEDS-DISPLAY: the source names uses WinCRT
-eike6u.pas: LIBRARY: the source names unit Eike6u;
+david2u.pas: LIBRARY: the file is a unit or a library, no program
+dblimp1u.pas: LIBRARY: the file is a unit or a library, no program
+dblimp2v.pas: LIBRARY: the file is a unit or a library, no program
+delphi6u.pas: LIBRARY: the file is a unit or a library, no program
+dialec3.pas: NEEDS-DISPLAY: the file uses a screen or a window
+dialec5.pas: NEEDS-DISPLAY: the file uses a screen or a window
+dialec5u.pas: LIBRARY: the file is a unit or a library, no program
+dialec6.pas: NEEDS-DISPLAY: the file uses a screen or a window
+dialec7.pas: NEEDS-DISPLAY: the file uses a screen or a window
+eike6u.pas: LIBRARY: the file is a unit or a library, no program
 emil15.pas: NO-OUTPUT: nothing on standard output, exit 2; a dead engine would earn the same; stderr: Runtime error 2 at $00000000004010BE
 emil20.pas: NEEDS-INPUT: its answer changes with what standard input holds
 emil23m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 emil25.pas: NEEDS-INPUT: its answer changes with what standard input holds
-esven1u.pas: LIBRARY: the source names unit esven1u;
-esven2u.pas: LIBRARY: the source names unit esven2u;
-exitpr2.pas: LIBRARY: the source names Unit ExitPr2;
-files.pas: LIBRARY: the source names unit Files;
+esven1u.pas: LIBRARY: the file is a unit or a library, no program
+esven2u.pas: LIBRARY: the file is a unit or a library, no program
+exitpr2.pas: LIBRARY: the file is a unit or a library, no program
+files.pas: LIBRARY: the file is a unit or a library, no program
 files2b.pas: NO-OUTPUT: nothing on standard output, exit 103; a dead engine would earn the same; stderr: Runtime error 103 at $000000000040128D
 files3.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fixcr.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf1000.pas: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 36848 and 36718 bytes
 fjf1018s.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf1018u.pas: LIBRARY: the source names unit fjf1018u;
-fjf1018w.pas: LIBRARY: the source names unit fjf1018w;
+fjf1018u.pas: LIBRARY: the file is a unit or a library, no program
+fjf1018w.pas: LIBRARY: the file is a unit or a library, no program
 fjf1018x.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1018y.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf101au.pas: LIBRARY: the source names Unit fjf101au;
-fjf101av.pas: LIBRARY: the source names Unit fjf101av;
-fjf101bu.pas: LIBRARY: the source names Unit Foo101bu;
-fjf101u.pas: LIBRARY: the source names Unit fjf101u;
-fjf1021u.pas: LIBRARY: the source names unit fjf1021u;
+fjf101au.pas: LIBRARY: the file is a unit or a library, no program
+fjf101av.pas: LIBRARY: the file is a unit or a library, no program
+fjf101bu.pas: LIBRARY: the file is a unit or a library, no program
+fjf101u.pas: LIBRARY: the file is a unit or a library, no program
+fjf1021u.pas: LIBRARY: the file is a unit or a library, no program
 fjf1027.pas: NO-OUTPUT: nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.XVTyfTZa3x/fjf1027: `SeekRead' failed on file `' (Illegal seek) (error #427 at 403a59)
 fjf1040m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1040n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
@@ -129,155 +129,155 @@ fjf1040v.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; t
 fjf1040w.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1040x.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1040y.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf1058u.pas: LIBRARY: the source names unit fjf1058u;
-fjf105u.pas: LIBRARY: the source names unit fjf105u;
+fjf1058u.pas: LIBRARY: the file is a unit or a library, no program
+fjf105u.pas: LIBRARY: the file is a unit or a library, no program
 fjf105x.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf105y.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf1064a.pas: LIBRARY: the source names unit fjf1064a;
-fjf1064b.pas: LIBRARY: the source names unit fjf1064b;
-fjf1064c.pas: LIBRARY: the source names unit fjf1064c;
-fjf1064d.pas: LIBRARY: the source names unit fjf1064d;
-fjf1064e.pas: LIBRARY: the source names unit fjf1064e;
-fjf1064f.pas: LIBRARY: the source names unit fjf1064f;
-fjf1064g.pas: LIBRARY: the source names unit fjf1064g;
-fjf1064h.pas: LIBRARY: the source names unit fjf1064h;
+fjf1064a.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064b.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064c.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064d.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064e.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064f.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064g.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064h.pas: LIBRARY: the file is a unit or a library, no program
 fjf1064i.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1064p.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1064q.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1064r.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf1064u.pas: LIBRARY: the source names unit fjf1064u;
-fjf1064v.pas: LIBRARY: the source names unit fjf1064v;
-fjf1064w.pas: LIBRARY: the source names unit fjf1064w;
-fjf1064x.pas: LIBRARY: the source names unit fjf1064x;
-fjf1064y.pas: LIBRARY: the source names unit fjf1064y;
-fjf1064z.pas: LIBRARY: the source names unit fjf1064z;
-fjf1066a.pas: LIBRARY: the source names unit fjf1066a;
-fjf1066b.pas: LIBRARY: the source names unit fjf1066b;
+fjf1064u.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064v.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064w.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064x.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064y.pas: LIBRARY: the file is a unit or a library, no program
+fjf1064z.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066a.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066b.pas: LIBRARY: the file is a unit or a library, no program
 fjf1066c.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1066d.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1066e.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1066m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf1066o.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf1066p.pas: LIBRARY: the source names unit fjf1066p;
-fjf1066q.pas: LIBRARY: the source names unit fjf1066q;
-fjf1066s.pas: LIBRARY: the source names unit fjf1066s;
-fjf1066t.pas: LIBRARY: the source names unit fjf1066t;
-fjf1066u.pas: LIBRARY: the source names unit fjf1066u;
-fjf1066v.pas: LIBRARY: the source names unit fjf1066v;
-fjf1066w.pas: LIBRARY: the source names unit fjf1066w;
-fjf1066x.pas: LIBRARY: the source names unit fjf1066x;
-fjf1066y.pas: LIBRARY: the source names unit fjf1066y;
-fjf1066z.pas: LIBRARY: the source names unit fjf1066z;
-fjf1068u.pas: LIBRARY: the source names unit fjf1068u;
-fjf10a.pas: LIBRARY: the source names Unit fjf10a;
+fjf1066p.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066q.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066s.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066t.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066u.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066v.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066w.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066x.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066y.pas: LIBRARY: the file is a unit or a library, no program
+fjf1066z.pas: LIBRARY: the file is a unit or a library, no program
+fjf1068u.pas: LIBRARY: the file is a unit or a library, no program
+fjf10a.pas: LIBRARY: the file is a unit or a library, no program
 fjf112.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 fjf119.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf120.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf126.pas: NEEDS-INPUT: its answer changes with what standard input holds
-fjf140u.pas: LIBRARY: the source names unit u;
-fjf140v.pas: LIBRARY: the source names unit u;
+fjf140u.pas: LIBRARY: the file is a unit or a library, no program
+fjf140v.pas: LIBRARY: the file is a unit or a library, no program
 fjf145.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BE
 fjf157.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $0000000000401162
 fjf158.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $000000000040113A
 fjf159.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $0000000000401191
 fjf160a.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $00000000004011B9
 fjf160b.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $00000000004011B9
-fjf164a.pas: LIBRARY: the source names unit fjf164a;
-fjf164b.pas: LIBRARY: the source names unit fjf164b;
-fjf177u.pas: LIBRARY: the source names unit fjf177u;
-fjf178a.pas: LIBRARY: the source names unit fjf178a;
-fjf178b.pas: LIBRARY: the source names unit fjf178b;
-fjf17u.pas: LIBRARY: the source names unit fjf17u;
-fjf185a.pas: LIBRARY: the source names unit fjf185a;
-fjf185b.pas: LIBRARY: the source names unit fjf185b;
+fjf164a.pas: LIBRARY: the file is a unit or a library, no program
+fjf164b.pas: LIBRARY: the file is a unit or a library, no program
+fjf177u.pas: LIBRARY: the file is a unit or a library, no program
+fjf178a.pas: LIBRARY: the file is a unit or a library, no program
+fjf178b.pas: LIBRARY: the file is a unit or a library, no program
+fjf17u.pas: LIBRARY: the file is a unit or a library, no program
+fjf185a.pas: LIBRARY: the file is a unit or a library, no program
+fjf185b.pas: LIBRARY: the file is a unit or a library, no program
 fjf193.pas: NO-OUTPUT: nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.T0ghyrTgWA/fjf193: value out of range (error #300 at 4039ee)
-fjf195u.pas: LIBRARY: the source names unit fjf195u;
+fjf195u.pas: LIBRARY: the file is a unit or a library, no program
 fjf198.pas: NO-OUTPUT: nothing on standard output, exit 42; a dead engine would earn the same; stderr: /tmp/s4e/grader/tmp.hcNScm0FcY/fjf198: attempt to read past end of file `' (error #454 at 403a51)
-fjf198a.pas: LIBRARY: the source names unit fjf198a;
-fjf19u.pas: LIBRARY: the source names unit fjf19u;
-fjf200a.pas: LIBRARY: the source names unit fjf200a;
-fjf200b.pas: LIBRARY: the source names unit fjf200b;
+fjf198a.pas: LIBRARY: the file is a unit or a library, no program
+fjf19u.pas: LIBRARY: the file is a unit or a library, no program
+fjf200a.pas: LIBRARY: the file is a unit or a library, no program
+fjf200b.pas: LIBRARY: the file is a unit or a library, no program
 fjf207.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BE
-fjf211au.pas: LIBRARY: the source names unit fjf211au;
-fjf211du.pas: LIBRARY: the source names unit fjf211du;
-fjf211eu.pas: LIBRARY: the source names unit fjf211eu;
-fjf211fu.pas: LIBRARY: the source names unit fjf211fu;
-fjf211gu.pas: LIBRARY: the source names unit fjf211gu;
-fjf211hu.pas: LIBRARY: the source names unit fjf211hu;
-fjf211iu.pas: LIBRARY: the source names unit fjf211iu;
-fjf211ju.pas: LIBRARY: the source names unit fjf211ju;
-fjf211ku.pas: LIBRARY: the source names unit fjf211ku;
-fjf211lu.pas: LIBRARY: the source names unit fjf211lu;
-fjf211mu.pas: LIBRARY: the source names unit fjf211mu;
-fjf211nu.pas: LIBRARY: the source names unit fjf211nu;
-fjf211ou.pas: LIBRARY: the source names unit fjf211ou;
-fjf211pu.pas: LIBRARY: the source names unit fjf211pu;
-fjf211qu.pas: LIBRARY: the source names unit fjf211qu;
+fjf211au.pas: LIBRARY: the file is a unit or a library, no program
+fjf211du.pas: LIBRARY: the file is a unit or a library, no program
+fjf211eu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211fu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211gu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211hu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211iu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211ju.pas: LIBRARY: the file is a unit or a library, no program
+fjf211ku.pas: LIBRARY: the file is a unit or a library, no program
+fjf211lu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211mu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211nu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211ou.pas: LIBRARY: the file is a unit or a library, no program
+fjf211pu.pas: LIBRARY: the file is a unit or a library, no program
+fjf211qu.pas: LIBRARY: the file is a unit or a library, no program
 fjf211z.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf216u.pas: LIBRARY: the source names unit fjf216u;
-fjf217u.pas: LIBRARY: the source names unit fjf217u;
-fjf217v.pas: LIBRARY: the source names unit fjf217v;
-fjf217w.pas: LIBRARY: the source names unit fjf217w;
-fjf217x.pas: LIBRARY: the source names unit fjf217x;
-fjf218u.pas: LIBRARY: the source names unit fjf218u;
-fjf218v.pas: LIBRARY: the source names unit fjf218v;
-fjf227u.pas: LIBRARY: the source names unit fjf227u;
-fjf239u.pas: LIBRARY: the source names unit fjf239u;
-fjf239v.pas: LIBRARY: the source names unit fjf239v;
-fjf240u.pas: LIBRARY: the source names unit fjf240u;
-fjf256u.pas: LIBRARY: the source names unit fjf256u;
-fjf260u.pas: LIBRARY: the source names unit fjf260u;
-fjf260v.pas: LIBRARY: the source names unit fjf260v;
-fjf260w.pas: LIBRARY: the source names unit fjf260w;
-fjf264u.pas: LIBRARY: the source names unit fjf264u;
-fjf273u.pas: LIBRARY: the source names unit fjf273u;
-fjf276u.pas: LIBRARY: the source names unit fjf276u;
-fjf278u.pas: LIBRARY: the source names unit fjf278u;
-fjf294u.pas: LIBRARY: the source names unit fjf294u;
-fjf294v.pas: LIBRARY: the source names unit fjf294v;
-fjf302u.pas: LIBRARY: the source names unit fjf302u;
-fjf312u.pas: LIBRARY: the source names unit fjf312u;
-fjf312v.pas: LIBRARY: the source names unit fjf312v;
+fjf216u.pas: LIBRARY: the file is a unit or a library, no program
+fjf217u.pas: LIBRARY: the file is a unit or a library, no program
+fjf217v.pas: LIBRARY: the file is a unit or a library, no program
+fjf217w.pas: LIBRARY: the file is a unit or a library, no program
+fjf217x.pas: LIBRARY: the file is a unit or a library, no program
+fjf218u.pas: LIBRARY: the file is a unit or a library, no program
+fjf218v.pas: LIBRARY: the file is a unit or a library, no program
+fjf227u.pas: LIBRARY: the file is a unit or a library, no program
+fjf239u.pas: LIBRARY: the file is a unit or a library, no program
+fjf239v.pas: LIBRARY: the file is a unit or a library, no program
+fjf240u.pas: LIBRARY: the file is a unit or a library, no program
+fjf256u.pas: LIBRARY: the file is a unit or a library, no program
+fjf260u.pas: LIBRARY: the file is a unit or a library, no program
+fjf260v.pas: LIBRARY: the file is a unit or a library, no program
+fjf260w.pas: LIBRARY: the file is a unit or a library, no program
+fjf264u.pas: LIBRARY: the file is a unit or a library, no program
+fjf273u.pas: LIBRARY: the file is a unit or a library, no program
+fjf276u.pas: LIBRARY: the file is a unit or a library, no program
+fjf278u.pas: LIBRARY: the file is a unit or a library, no program
+fjf294u.pas: LIBRARY: the file is a unit or a library, no program
+fjf294v.pas: LIBRARY: the file is a unit or a library, no program
+fjf302u.pas: LIBRARY: the file is a unit or a library, no program
+fjf312u.pas: LIBRARY: the file is a unit or a library, no program
+fjf312v.pas: LIBRARY: the file is a unit or a library, no program
 fjf318a.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf318b.pas: NEEDS-INPUT: its answer changes with what standard input holds
-fjf322u.pas: LIBRARY: the source names unit fjf322u;
-fjf32u.pas: LIBRARY: the source names unit fjf32foobar;
-fjf330u.pas: LIBRARY: the source names unit fjf330u;
+fjf322u.pas: LIBRARY: the file is a unit or a library, no program
+fjf32u.pas: LIBRARY: the file is a unit or a library, no program
+fjf330u.pas: LIBRARY: the file is a unit or a library, no program
 fjf334.pas: NEEDS-INPUT: its answer changes with what standard input holds
-fjf366a.pas: LIBRARY: the source names unit fjf366a;
-fjf366b.pas: LIBRARY: the source names unit fjf366b;
-fjf372u.pas: LIBRARY: the source names unit fjf372u;
-fjf377a.pas: LIBRARY: the source names unit fjf377a;
-fjf377b.pas: LIBRARY: the source names unit fjf377b;
+fjf366a.pas: LIBRARY: the file is a unit or a library, no program
+fjf366b.pas: LIBRARY: the file is a unit or a library, no program
+fjf372u.pas: LIBRARY: the file is a unit or a library, no program
+fjf377a.pas: LIBRARY: the file is a unit or a library, no program
+fjf377b.pas: LIBRARY: the file is a unit or a library, no program
 fjf380a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf380u.pas:8: warning: capitalisation of identifier `FOO' doesn't match
 fjf380b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf380c.c: In function `foo':
-fjf380u.pas: LIBRARY: the source names unit fjf380u;
-fjf405a.pas: LIBRARY: the source names unit fjf405a;
-fjf405b.pas: LIBRARY: the source names unit fjf405b;
-fjf406a.pas: LIBRARY: the source names unit fjf406a;
-fjf406b.pas: LIBRARY: the source names unit fjf406b;
-fjf407a.pas: LIBRARY: the source names unit fjf407a;
-fjf407b.pas: LIBRARY: the source names unit fjf407b;
-fjf407c.pas: LIBRARY: the source names unit fjf407c;
-fjf42u.pas: LIBRARY: the source names Unit fjf42u;
+fjf380u.pas: LIBRARY: the file is a unit or a library, no program
+fjf405a.pas: LIBRARY: the file is a unit or a library, no program
+fjf405b.pas: LIBRARY: the file is a unit or a library, no program
+fjf406a.pas: LIBRARY: the file is a unit or a library, no program
+fjf406b.pas: LIBRARY: the file is a unit or a library, no program
+fjf407a.pas: LIBRARY: the file is a unit or a library, no program
+fjf407b.pas: LIBRARY: the file is a unit or a library, no program
+fjf407c.pas: LIBRARY: the file is a unit or a library, no program
+fjf42u.pas: LIBRARY: the file is a unit or a library, no program
 fjf430s.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-fjf431u.pas: LIBRARY: the source names unit fjf431u;
-fjf458u.pas: LIBRARY: the source names unit fjf458u;
-fjf462u.pas: LIBRARY: the source names unit fjf462u;
-fjf464u.pas: LIBRARY: the source names unit fjf464u;
-fjf464v.pas: LIBRARY: the source names unit fjf464v;
-fjf464w.pas: LIBRARY: the source names unit fjf464w;
-fjf465u.pas: LIBRARY: the source names unit fjf465u;
-fjf474a.pas: LIBRARY: the source names unit fjf474a;
-fjf474b.pas: LIBRARY: the source names unit fjf474b;
+fjf431u.pas: LIBRARY: the file is a unit or a library, no program
+fjf458u.pas: LIBRARY: the file is a unit or a library, no program
+fjf462u.pas: LIBRARY: the file is a unit or a library, no program
+fjf464u.pas: LIBRARY: the file is a unit or a library, no program
+fjf464v.pas: LIBRARY: the file is a unit or a library, no program
+fjf464w.pas: LIBRARY: the file is a unit or a library, no program
+fjf465u.pas: LIBRARY: the file is a unit or a library, no program
+fjf474a.pas: LIBRARY: the file is a unit or a library, no program
+fjf474b.pas: LIBRARY: the file is a unit or a library, no program
 fjf479.pas: DOES-NOT-END: no answer inside 60 s
-fjf47u.pas: LIBRARY: the source names unit fjf47u;
-fjf482u.pas: LIBRARY: the source names unit fjf482u;
-fjf482v.pas: LIBRARY: the source names unit fjf482v;
+fjf47u.pas: LIBRARY: the file is a unit or a library, no program
+fjf482u.pas: LIBRARY: the file is a unit or a library, no program
+fjf482v.pas: LIBRARY: the file is a unit or a library, no program
 fjf484b.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 fjf484c.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-fjf501u.pas: LIBRARY: the source names unit fjf501u;
-fjf517u.pas: LIBRARY: the source names unit fjf517u;
+fjf501u.pas: LIBRARY: the file is a unit or a library, no program
+fjf517u.pas: LIBRARY: the file is a unit or a library, no program
 fjf519a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf519a.pas:1: error: empty input file
 fjf519b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf519b.pas:1: error: empty input file
 fjf519c.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf519c.pas:1: error: empty input file
@@ -288,50 +288,50 @@ fjf519g.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; th
 fjf526c.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BE
 fjf526d.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BE
 fjf526e.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BE
-fjf52a.pas: LIBRARY: the source names unit fjf52a;
+fjf52a.pas: LIBRARY: the file is a unit or a library, no program
 fjf538u.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf539u.pas: LIBRARY: the source names unit fred;
+fjf539u.pas: LIBRARY: the file is a unit or a library, no program
 fjf53a.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 fjf53b.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 fjf53c.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 fjf543a.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010BC
-fjf545u.pas: LIBRARY: the source names unit fjf545u;
+fjf545u.pas: LIBRARY: the file is a unit or a library, no program
 fjf560b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf560b.pas:3: #error That's allowed!
 fjf560f.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf560f.pas:3: #error That's allowed!
 fjf561m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf561u.pas: LIBRARY: the source names unit fjf561u;
-fjf562ju.pas: LIBRARY: the source names unit fjf562ju;
-fjf562ku.pas: LIBRARY: the source names unit fjf562ku;
-fjf571u.pas: LIBRARY: the source names unit fjf571u;
-fjf571v.pas: LIBRARY: the source names unit fjf571v;
-fjf571w.pas: LIBRARY: the source names unit fjf571w;
-fjf593a.pas: LIBRARY: the source names unit fjf593a;
-fjf599u.pas: LIBRARY: the source names unit fjf599u;
-fjf599v.pas: LIBRARY: the source names unit fjf599v;
-fjf5b.pas: LIBRARY: the source names unit fjf5b;
-fjf5u.pas: LIBRARY: the source names unit fjf5u;
-fjf605u.pas: LIBRARY: the source names unit fjf605u;
-fjf605v.pas: LIBRARY: the source names unit fjf605v;
-fjf607u.pas: LIBRARY: the source names unit fjf607u;
-fjf607v.pas: LIBRARY: the source names unit fjf607v;
-fjf608u.pas: LIBRARY: the source names unit fjf608u;
-fjf608v.pas: LIBRARY: the source names unit fjf608v;
-fjf609u.pas: LIBRARY: the source names unit fjf609u;
+fjf561u.pas: LIBRARY: the file is a unit or a library, no program
+fjf562ju.pas: LIBRARY: the file is a unit or a library, no program
+fjf562ku.pas: LIBRARY: the file is a unit or a library, no program
+fjf571u.pas: LIBRARY: the file is a unit or a library, no program
+fjf571v.pas: LIBRARY: the file is a unit or a library, no program
+fjf571w.pas: LIBRARY: the file is a unit or a library, no program
+fjf593a.pas: LIBRARY: the file is a unit or a library, no program
+fjf599u.pas: LIBRARY: the file is a unit or a library, no program
+fjf599v.pas: LIBRARY: the file is a unit or a library, no program
+fjf5b.pas: LIBRARY: the file is a unit or a library, no program
+fjf5u.pas: LIBRARY: the file is a unit or a library, no program
+fjf605u.pas: LIBRARY: the file is a unit or a library, no program
+fjf605v.pas: LIBRARY: the file is a unit or a library, no program
+fjf607u.pas: LIBRARY: the file is a unit or a library, no program
+fjf607v.pas: LIBRARY: the file is a unit or a library, no program
+fjf608u.pas: LIBRARY: the file is a unit or a library, no program
+fjf608v.pas: LIBRARY: the file is a unit or a library, no program
+fjf609u.pas: LIBRARY: the file is a unit or a library, no program
 fjf623m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf623n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf625a.pas: LIBRARY: the source names unit fjf625a;
-fjf625b.pas: LIBRARY: the source names unit fjf625b;
-fjf628a.pas: LIBRARY: the source names unit fjf628a;
-fjf628b.pas: LIBRARY: the source names unit fjf628b;
-fjf633u.pas: LIBRARY: the source names unit fjf633u;
-fjf633v.pas: LIBRARY: the source names unit fjf633v;
+fjf625a.pas: LIBRARY: the file is a unit or a library, no program
+fjf625b.pas: LIBRARY: the file is a unit or a library, no program
+fjf628a.pas: LIBRARY: the file is a unit or a library, no program
+fjf628b.pas: LIBRARY: the file is a unit or a library, no program
+fjf633u.pas: LIBRARY: the file is a unit or a library, no program
+fjf633v.pas: LIBRARY: the file is a unit or a library, no program
 fjf656m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf656n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf656n.pas:7: error: syntax error before `attribute'
-fjf656u.pas: LIBRARY: the source names unit fjf656u;
+fjf656u.pas: LIBRARY: the file is a unit or a library, no program
 fjf667m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf684u.pas: LIBRARY: the source names unit fjf684u;
+fjf684u.pas: LIBRARY: the file is a unit or a library, no program
 fjf702.pas: NO-OUTPUT: nothing on standard output, exit 216; a dead engine would earn the same; stderr: Runtime error 216 at $00000000004010EB
-fjf731u.pas: LIBRARY: the source names unit fjf731u;
+fjf731u.pas: LIBRARY: the file is a unit or a library, no program
 fjf735h.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf735o.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf736m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf736m.pas:8: error: invalid exported range `b .. d'
@@ -343,41 +343,41 @@ fjf736r.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; th
 fjf736s.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf736t.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf736t.pas:8: error: wrong order in exported range
 fjf736u.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf736u.pas:12: error: wrong order in exported range
-fjf751v.pas: LIBRARY: the source names unit fjf751v;
-fjf751w.pas: LIBRARY: the source names unit fjf751w;
+fjf751v.pas: LIBRARY: the file is a unit or a library, no program
+fjf751w.pas: LIBRARY: the file is a unit or a library, no program
 fjf757p.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf758v.pas: LIBRARY: the source names unit fjf758v;
-fjf758w.pas: LIBRARY: the source names unit fjf758w;
-fjf760u.pas: LIBRARY: the source names unit fjf760u;
+fjf758v.pas: LIBRARY: the file is a unit or a library, no program
+fjf758w.pas: LIBRARY: the file is a unit or a library, no program
+fjf760u.pas: LIBRARY: the file is a unit or a library, no program
 fjf77.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf77.pas:10: test.dat: No such file or directory
-fjf770u.pas: LIBRARY: the source names unit fjf770u;
-fjf774u.pas: LIBRARY: the source names unit fjf774u;
+fjf770u.pas: LIBRARY: the file is a unit or a library, no program
+fjf774u.pas: LIBRARY: the file is a unit or a library, no program
 fjf77c.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-fjf78u.pas: LIBRARY: the source names unit fjf78u;
-fjf79u.pas: LIBRARY: the source names unit fjf79u;
-fjf803u.pas: LIBRARY: the source names Unit fjf803u;
-fjf808u.pas: LIBRARY: the source names unit fjf808u;
+fjf78u.pas: LIBRARY: the file is a unit or a library, no program
+fjf79u.pas: LIBRARY: the file is a unit or a library, no program
+fjf803u.pas: LIBRARY: the file is a unit or a library, no program
+fjf808u.pas: LIBRARY: the file is a unit or a library, no program
 fjf809m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf811m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf811n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf814u.pas: LIBRARY: the source names unit fjf814u;
-fjf815u.pas: LIBRARY: the source names unit fjf815u;
-fjf815v.pas: LIBRARY: the source names unit fjf815v;
-fjf817u.pas: LIBRARY: the source names unit fjf817u;
-fjf817v.pas: LIBRARY: the source names unit fjf817v;
+fjf814u.pas: LIBRARY: the file is a unit or a library, no program
+fjf815u.pas: LIBRARY: the file is a unit or a library, no program
+fjf815v.pas: LIBRARY: the file is a unit or a library, no program
+fjf817u.pas: LIBRARY: the file is a unit or a library, no program
+fjf817v.pas: LIBRARY: the file is a unit or a library, no program
 fjf818m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf843m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf854m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: fjf854m.pas:9: error: duplicate exported identifier `b' due to renaming
 fjf855m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf864m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf866a.pas: LIBRARY: the source names unit fjf866a;
+fjf866a.pas: LIBRARY: the file is a unit or a library, no program
 fjf871.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf881m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf881n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf882v.pas: LIBRARY: the source names unit fjf882v;
+fjf882v.pas: LIBRARY: the file is a unit or a library, no program
 fjf884c3.pas: NO-OUTPUT: nothing on standard output, exit 216; a dead engine would earn the same; stderr: Runtime error 216 at $0000000000401190
-fjf8u.pas: LIBRARY: the source names unit fjf8u;
-fjf919u.pas: LIBRARY: the source names unit fjf919u;
+fjf8u.pas: LIBRARY: the file is a unit or a library, no program
+fjf919u.pas: LIBRARY: the file is a unit or a library, no program
 fjf921n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf921o.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf921p.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
@@ -391,76 +391,76 @@ fjf921u.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; th
 fjf921v.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf921x.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf929.pas: NO-OUTPUT: nothing on standard output, exit 102; a dead engine would earn the same; stderr: Runtime error 102 at $00000000004010D1
-fjf932u.pas: LIBRARY: the source names unit fjf932u;
+fjf932u.pas: LIBRARY: the file is a unit or a library, no program
 fjf937m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf94.pas: NEEDS-INPUT: its answer changes with what standard input holds
 fjf967m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 fjf967n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-fjf984u.pas: LIBRARY: the source names unit fjf984u;
-fjf987u.pas: LIBRARY: the source names unit fjf987u;
-fjf987v.pas: LIBRARY: the source names unit fjf987v;
-fjf987w.pas: LIBRARY: the source names unit fjf987w;
-fjf987x.pas: LIBRARY: the source names unit fjf987x;
+fjf984u.pas: LIBRARY: the file is a unit or a library, no program
+fjf987u.pas: LIBRARY: the file is a unit or a library, no program
+fjf987v.pas: LIBRARY: the file is a unit or a library, no program
+fjf987w.pas: LIBRARY: the file is a unit or a library, no program
+fjf987x.pas: LIBRARY: the file is a unit or a library, no program
 formattimetest.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: formattimetest.pas:7: rts-config.inc: No such file or directory
 gale12e.pas: NO-OUTPUT: nothing on standard output, exit 201; a dead engine would earn the same; stderr: Runtime error 201 at $00000000004010C8
 gale12f.pas: NO-OUTPUT: nothing on standard output, exit 201; a dead engine would earn the same; stderr: Runtime error 201 at $00000000004010C8
-goto7u.pas: LIBRARY: the source names Unit Goto7U;
-gpc_c_u.pas: LIBRARY: the source names unit GPC_C_U;
-gpcu_c_u.pas: LIBRARY: the source names unit GPCU_C_Unit;
+goto7u.pas: LIBRARY: the file is a unit or a library, no program
+gpc_c_u.pas: LIBRARY: the file is a unit or a library, no program
+gpcu_c_u.pas: LIBRARY: the file is a unit or a library, no program
 gpcu_dum.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /tmp/s4e/grader/cc8v022l.o: in function `main':
 grp1a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 grp1b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-grx1u.pas: LIBRARY: the source names Unit GRX1u;
-grx2u.pas: LIBRARY: the source names Unit GRX2u;
+grx1u.pas: LIBRARY: the file is a unit or a library, no program
+grx2u.pas: LIBRARY: the file is a unit or a library, no program
 hanoi.pas: NEEDS-INPUT: its answer changes with what standard input holds
-heapmontest.pas: CLOCK-SEEDED: the source names Randomize
+heapmontest.pas: CLOCK-SEEDED: the file seeds its random numbers from the clock
 hugereal.pas: NEEDS-INPUT: its answer changes with what standard input holds
 ian3m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 ian5m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-ian5u.pas: LIBRARY: the source names unit ian5u;
+ian5u.pas: LIBRARY: the file is a unit or a library, no program
 index.pas: NEEDS-INPUT: its answer changes with what standard input holds
 insan.pas: NEEDS-INPUT: its answer changes with what standard input holds
-jesper1u.pas: LIBRARY: the source names Unit Jesper1u;
-jesper1v.pas: LIBRARY: the source names Unit Jesper1v;
-jesper2u.pas: LIBRARY: the source names unit u1;
-jesper2v.pas: LIBRARY: the source names unit u2;
-jesper4u.pas: LIBRARY: the source names unit u4;
-jesper5u.pas: LIBRARY: the source names Unit Jesper5u;
-jesper5v.pas: LIBRARY: the source names Unit Jesper5v;
+jesper1u.pas: LIBRARY: the file is a unit or a library, no program
+jesper1v.pas: LIBRARY: the file is a unit or a library, no program
+jesper2u.pas: LIBRARY: the file is a unit or a library, no program
+jesper2v.pas: LIBRARY: the file is a unit or a library, no program
+jesper4u.pas: LIBRARY: the file is a unit or a library, no program
+jesper5u.pas: LIBRARY: the file is a unit or a library, no program
+jesper5v.pas: LIBRARY: the file is a unit or a library, no program
 jim1foo.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 jim2xyz.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-jj5u.pas: LIBRARY: the source names Unit JJ5u;
-ken1u.pas: LIBRARY: the source names Unit Ken1u;
+jj5u.pas: LIBRARY: the file is a unit or a library, no program
+ken1u.pas: LIBRARY: the file is a unit or a library, no program
 kevin13f.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 kevin15.pas: NEEDS-INPUT: its answer changes with what standard input holds
 kevin5f.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-kurzw1u.pas: LIBRARY: the source names unit kurzw1u;
-larry2.pas: LIBRARY: the source names unit Unit1;
-link1u.pas: LIBRARY: the source names Unit Link1u;
-link2.pas: LIBRARY: the source names Unit Link2;
-link5u.pas: LIBRARY: the source names unit link5u;
-link7u.pas: LIBRARY: the source names Unit Link7u;
-marius2u.pas: LIBRARY: the source names unit First;
-marius2v.pas: LIBRARY: the source names unit Second;
-marku10u.pas: LIBRARY: the source names Unit Marku10u;
-markus1a.pas: LIBRARY: the source names Unit Markus1A;
-markus1b.pas: LIBRARY: the source names Unit Markus1B;
-markus3u.pas: LIBRARY: the source names Unit markus3u;
-markus6u.pas: LIBRARY: the source names Unit markus6u;
-markus7u.pas: LIBRARY: the source names Unit markus7u;
+kurzw1u.pas: LIBRARY: the file is a unit or a library, no program
+larry2.pas: LIBRARY: the file is a unit or a library, no program
+link1u.pas: LIBRARY: the file is a unit or a library, no program
+link2.pas: LIBRARY: the file is a unit or a library, no program
+link5u.pas: LIBRARY: the file is a unit or a library, no program
+link7u.pas: LIBRARY: the file is a unit or a library, no program
+marius2u.pas: LIBRARY: the file is a unit or a library, no program
+marius2v.pas: LIBRARY: the file is a unit or a library, no program
+marku10u.pas: LIBRARY: the file is a unit or a library, no program
+markus1a.pas: LIBRARY: the file is a unit or a library, no program
+markus1b.pas: LIBRARY: the file is a unit or a library, no program
+markus3u.pas: LIBRARY: the file is a unit or a library, no program
+markus6u.pas: LIBRARY: the file is a unit or a library, no program
+markus7u.pas: LIBRARY: the file is a unit or a library, no program
 markus9.pas: NO-OUTPUT: nothing on standard output, exit 216; a dead engine would earn the same; stderr: Runtime error 216 at $000000000040118E
-martin2u.pas: LIBRARY: the source names Unit martin2u;
-martin2v.pas: LIBRARY: the source names unit martin2v;
-martin3u.pas: LIBRARY: the source names Unit martin3u;
-martin3v.pas: LIBRARY: the source names Unit martin3v;
-martin6u.pas: LIBRARY: the source names unit martin6u;
-maur11u.pas: LIBRARY: the source names unit maur11u;
-maur1u.pas: LIBRARY: the source names Unit Maurice1u;
-maur6u.pas: LIBRARY: the source names unit maur6u;
-maur6uu.pas: LIBRARY: the source names unit maur6uu;
+martin2u.pas: LIBRARY: the file is a unit or a library, no program
+martin2v.pas: LIBRARY: the file is a unit or a library, no program
+martin3u.pas: LIBRARY: the file is a unit or a library, no program
+martin3v.pas: LIBRARY: the file is a unit or a library, no program
+martin6u.pas: LIBRARY: the file is a unit or a library, no program
+maur11u.pas: LIBRARY: the file is a unit or a library, no program
+maur1u.pas: LIBRARY: the file is a unit or a library, no program
+maur6u.pas: LIBRARY: the file is a unit or a library, no program
+maur6uu.pas: LIBRARY: the file is a unit or a library, no program
 md5test.pas: NEEDS-INPUT: its answer changes with what standard input holds
-miguel2u.pas: LIBRARY: the source names unit miguel2u;
-miguel2v.pas: LIBRARY: the source names unit miguel2v;
+miguel2u.pas: LIBRARY: the file is a unit or a library, no program
+miguel2v.pas: LIBRARY: the file is a unit or a library, no program
 mod10a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 mod10b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 mod11m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
@@ -492,20 +492,20 @@ mod9a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the 
 mod9b.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 modt7.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 modt7d.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-myunit.pas: LIBRARY: the source names Unit MyUnit;
-myunit2.pas: LIBRARY: the source names Unit MyUnit2;
+myunit.pas: LIBRARY: the file is a unit or a library, no program
+myunit2.pas: LIBRARY: the file is a unit or a library, no program
 nest22.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 nest23.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
 nick1m1.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 nick1m2.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 nick2m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 nmaze.pas: NEEDS-INPUT: its answer changes with what standard input holds
-objunit.pas: LIBRARY: the source names Unit ObjUnit;
+objunit.pas: LIBRARY: the file is a unit or a library, no program
 operator.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-orland1a.pas: LIBRARY: the source names UNIT Orland1a;
-orland1b.pas: LIBRARY: the source names UNIT orland1b;
-orland2u.pas: LIBRARY: the source names unit orland2u;
-pat2.pas: LIBRARY: the source names unit Pat2;
+orland1a.pas: LIBRARY: the file is a unit or a library, no program
+orland1b.pas: LIBRARY: the file is a unit or a library, no program
+orland2u.pas: LIBRARY: the file is a unit or a library, no program
+pat2.pas: LIBRARY: the file is a unit or a library, no program
 pcerrorh.pas: NO-OUTPUT: nothing on standard output, exit 100; a dead engine would earn the same; stderr: Runtime error 100 at $00000000004010DB
 pcerrorn.pas: NO-OUTPUT: nothing on standard output, exit 104; a dead engine would earn the same; stderr: Runtime error 104 at $00000000004010DD
 pcerroro.pas: NO-OUTPUT: nothing on standard output, exit 105; a dead engine would earn the same; stderr: Runtime error 105 at $00000000004010E0
@@ -514,39 +514,39 @@ pretty.pas: NEEDS-INPUT: its answer changes with what standard input holds
 procs.pas: NEEDS-INPUT: its answer changes with what standard input holds
 readb16.pas: C_INTERFACE: calls libc strcmp (read1.inc:50, read2.inc:124), measured on gpc
 readg16.pas: C_INTERFACE: calls libc strcmp (read1.inc:50, read2.inc:124), measured on gpc
-redefu.pas: LIBRARY: the source names Unit ReDefU;
-rphil1.pas: LIBRARY: the source names UNIT TestUnit1;
-rphil6u.pas: LIBRARY: the source names UNIT RPhil6Test1;
-russ2a.pas: LIBRARY: the source names Unit russ2a;
-russ2b.pas: LIBRARY: the source names unit russ2b;
-russ3u.pas: LIBRARY: the source names unit russ3u;
-russ3v.pas: LIBRARY: the source names unit russ3v;
-sam12_e.pas: LIBRARY: the source names unit sam12_e;
-sam12_u.pas: LIBRARY: the source names unit sam12_u;
+redefu.pas: LIBRARY: the file is a unit or a library, no program
+rphil1.pas: LIBRARY: the file is a unit or a library, no program
+rphil6u.pas: LIBRARY: the file is a unit or a library, no program
+russ2a.pas: LIBRARY: the file is a unit or a library, no program
+russ2b.pas: LIBRARY: the file is a unit or a library, no program
+russ3u.pas: LIBRARY: the file is a unit or a library, no program
+russ3v.pas: LIBRARY: the file is a unit or a library, no program
+sam12_e.pas: LIBRARY: the file is a unit or a library, no program
+sam12_u.pas: LIBRARY: the file is a unit or a library, no program
 sam3m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 sam4m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 sam5m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 sberend.pas: NEEDS-INPUT: its answer changes with what standard input holds
 setest.pas: NEEDS-INPUT: its answer changes with what standard input holds
 sets18.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-sietse1u.pas: LIBRARY: the source names unit Sietse1u;
+sietse1u.pas: LIBRARY: the file is a unit or a library, no program
 sietse2m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 sietse2n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 sietse3m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 size.pas: NEEDS-INPUT: its answer changes with what standard input holds
 stef1m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 stef1n.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-sven11u.pas: LIBRARY: the source names unit RealDef;
-sven14au.pas: LIBRARY: the source names Unit Sven14au;
-sven14bu.pas: LIBRARY: the source names Unit Sven14bu;
+sven11u.pas: LIBRARY: the file is a unit or a library, no program
+sven14au.pas: LIBRARY: the file is a unit or a library, no program
+sven14bu.pas: LIBRARY: the file is a unit or a library, no program
 sven14cu.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-sven14u.pas: LIBRARY: the source names Unit Sven14u;
-sven18u.pas: LIBRARY: the source names unit sven18foo;
-sven18v.pas: LIBRARY: the source names unit Sven18v;
-sven2.pas: LIBRARY: the source names Unit Sven2;
+sven14u.pas: LIBRARY: the file is a unit or a library, no program
+sven18u.pas: LIBRARY: the file is a unit or a library, no program
+sven18v.pas: LIBRARY: the file is a unit or a library, no program
+sven2.pas: LIBRARY: the file is a unit or a library, no program
 t16.pas: NEEDS-INPUT: its answer changes with what standard input holds
-thamm1u.pas: LIBRARY: the source names UNIT PktDefs;
-thamm1v.pas: LIBRARY: the source names Unit XFrames;
+thamm1u.pas: LIBRARY: the file is a unit or a library, no program
+thamm1v.pas: LIBRARY: the file is a unit or a library, no program
 todo/constovfl.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: constovfl.pas:1: error: syntax error before `BUG'
 todo/delphi2a.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: delphi2a.pas:1: error: syntax error before `Delphi'
 todo/delphi2b.pas: NO-OUTPUT: nothing on standard output, exit 217; a dead engine would earn the same; stderr: An unhandled exception occurred at $00000000004010B1:
@@ -572,12 +572,12 @@ tom1m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the 
 tom2m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 tom3m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 tom4m.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
-unitinfu.pas: LIBRARY: the source names Unit MyUnit3;
-unum1.pas: LIBRARY: the source names Unit Unum1;
-unum2.pas: LIBRARY: the source names Unit Unum2;
+unitinfu.pas: LIBRARY: the file is a unit or a library, no program
+unum1.pas: LIBRARY: the file is a unit or a library, no program
+unum2.pas: LIBRARY: the file is a unit or a library, no program
 uses.pas: ORACLE-REFUSES: fpc and gpc compile it in no mode of the ladder; the last says: /usr/bin/ld: /usr/lib/x86_64-linux-gnu/crt1.o: in function `_start':
 waldek1.pas: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same
-waldek3u.pas: LIBRARY: the source names unit waldek3u;
+waldek3u.pas: LIBRARY: the file is a unit or a library, no program
 agettext2test.pas: NOT-ITS-OWN-ANSWER: gpc 20070904 does not give the test's own answer (OK): its first line is "SKIPPED: could not set locale `de_DE'"; measured by gpc_own_check.py (the grader 2026-11-20)
 bo5-24.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Miso does not give the test's own answer (OK): its first line is 'failed:           0'; measured by gpc_own_check.py (the grader 2026-11-20)
 bpbpreal.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Miso does not give the test's own answer (OK): its first line is "Could not open `bpreal.dat'."; measured by gpc_own_check.py (the grader 2026-11-20)
@@ -720,5 +720,5 @@ todo/fjf139.pas: NOT-ITS-OWN-ANSWER: gpc 20070904 does not give the test's own a
 todo/fjf221.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Mfpc does not give the test's own answer (OK): its first line is 'Failed: 1, 2147483648'; measured by gpc_own_check.py (the grader 2026-11-20)
 todo/fjf403a.pas: NOT-ITS-OWN-ANSWER: gpc 20070904 does not give the test's own answer (OK): its first line is 'failed '; measured by gpc_own_check.py (the grader 2026-11-20)
 todo/kevin2.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Miso does not give the test's own answer (OK): its first line is 'failed:           1'; measured by gpc_own_check.py (the grader 2026-11-20)
-asmtest.pas: INLINE_ASSEMBLER: GCC extended asm at line 25
-fjf73.pas: INLINE_ASSEMBLER: GCC extended asm at line 6
+asmtest.pas: INLINE_ASSEMBLER: GCC extended asm stands in it
+fjf73.pas: INLINE_ASSEMBLER: GCC extended asm stands in it
