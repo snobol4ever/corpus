@@ -1,0 +1,20 @@
+# WITNESS.tsv -- rust_benchgame: the output that the tree brings for each entry, beside the ORACLE's answer: entry<TAB>same|different|none<TAB>file under the root.
+# The answer is always the ORACLE's; this file is a witness alone.
+fannkuchredux_2	same	io/fannkuchredux-output.txt
+fasta_1	same	io/fasta-output.txt
+fasta_3	same	io/fasta-output.txt
+fasta_4	same	io/fasta-output.txt
+fasta_6	same	io/fasta-output.txt
+knucleotide_1	same	io/knucleotide-output.txt
+mandelbrot_1	same	io/mandelbrot-output.txt
+nbody_1	same	io/nbody-output.txt
+nbody_2	same	io/nbody-output.txt
+nbody_3	same	io/nbody-output.txt
+nbody_4	same	io/nbody-output.txt
+nbody_5	same	io/nbody-output.txt
+nbody_6	same	io/nbody-output.txt
+nbody_7	same	io/nbody-output.txt
+nbody_9	same	io/nbody-output.txt
+spectralnorm_1	same	io/spectralnorm-output.txt
+spectralnorm_2	same	io/spectralnorm-output.txt
+spectralnorm_3	same	io/spectralnorm-output.txt

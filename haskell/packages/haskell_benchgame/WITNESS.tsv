@@ -1,0 +1,22 @@
+# WITNESS.tsv -- haskell_benchgame: the output that the tree brings for each entry, beside the ORACLE's answer: entry<TAB>same|different|none<TAB>file under the root.
+# The answer is always the ORACLE's; this file is a witness alone.
+binarytrees_1	same	io/binarytrees-output.txt
+binarytrees_2	same	io/binarytrees-output.txt
+fannkuchredux_1	same	io/fannkuchredux-output.txt
+fannkuchredux_3	same	io/fannkuchredux-output.txt
+fasta_1	same	io/fasta-output.txt
+fasta_2	same	io/fasta-output.txt
+fasta_3	same	io/fasta-output.txt
+mandelbrot_2	different	io/mandelbrot-output.txt
+mandelbrot_3	same	io/mandelbrot-output.txt
+nbody_1	same	io/nbody-output.txt
+nbody_2	same	io/nbody-output.txt
+pidigits_1	same	io/pidigits-output.txt
+pidigits_2	same	io/pidigits-output.txt
+pidigits_3	same	io/pidigits-output.txt
+pidigits_4	same	io/pidigits-output.txt
+pidigits_6	same	io/pidigits-output.txt
+revcomp_2	same	io/revcomp-output.txt
+revcomp_4	same	io/revcomp-output.txt
+spectralnorm_2	same	io/spectralnorm-output.txt
+spectralnorm_4	same	io/spectralnorm-output.txt

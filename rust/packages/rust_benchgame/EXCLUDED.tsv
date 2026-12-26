@@ -1,0 +1,44 @@
+# EXCLUDED.tsv -- rust_benchgame: the programs of the tree that are no entry, one a line: path<TAB>class<TAB>reason.
+binarytrees/binarytrees.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate typed_arena is not installed
+binarytrees/binarytrees.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates rayon, typed_arena are not installed
+binarytrees/binarytrees.rust-3.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates rayon, toolshed are not installed
+binarytrees/binarytrees.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates rayon, toolshed are not installed
+binarytrees/binarytrees.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates bumpalo, rayon are not installed
+fannkuchredux/fannkuchredux.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+fannkuchredux/fannkuchredux.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+fannkuchredux/fannkuchredux.rust-6.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+fasta/fasta.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate num_cpus is not installed
+fasta/fasta.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate num_cpus is not installed
+fasta/fasta.rust-7.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates num_cpus, spin are not installed
+fasta/fasta.rust-9.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate num_cpus is not installed
+knucleotide/knucleotide.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate fnv is not installed
+knucleotide/knucleotide.rust-3.rs	BUILD_FAILS	rustc 1.101.0 builds it under no edition of 2021, 2018 and 2015: under the last E0277 E0599 E0658
+knucleotide/knucleotide.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates futures, futures_cpupool, indexmap are not installed
+knucleotide/knucleotide.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates futures, futures_cpupool are not installed
+knucleotide/knucleotide.rust-6.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates fxhash, num_cpus, num_traits, scoped_threadpool are not installed
+knucleotide/knucleotide.rust-7.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates futures, itertools, num, tokio_threadpool are not installed
+knucleotide/knucleotide.rust-9.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates futures, indexmap, itertools, num, tokio_threadpool are not installed
+mandelbrot/mandelbrot.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates generic_array, num_traits, numeric_array, rayon are not installed
+mandelbrot/mandelbrot.rust-3.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates futures, futures_cpupool are not installed
+mandelbrot/mandelbrot.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+mandelbrot/mandelbrot.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates generic_array, num_traits, numeric_array, rayon are not installed
+mandelbrot/mandelbrot.rust-6.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+mandelbrot/mandelbrot.rust-7.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates generic_array, num_traits, numeric_array, rayon are not installed
+pidigits/pidigits.rs	C_INTERFACE_RULED_OUT_BY_LON	its line 172 begins its declarations of functions of the C library gmp, and the digits it prints are computed by them
+pidigits/pidigits.rust-2.rs	C_INTERFACE_RULED_OUT_BY_LON	its line 161 begins its declarations of functions of the C library gmp, and the digits it prints are computed by them
+pidigits/pidigits.rust-3.rs	C_INTERFACE_RULED_OUT_BY_LON	its line 188 begins its declarations of functions of the C library gmp, and the digits it prints are computed by them
+pidigits/pidigits.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rug is not installed
+regexredux/regexredux.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate regex is not installed
+regexredux/regexredux.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate regex is not installed
+regexredux/regexredux.rust-3.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates rayon, regex are not installed
+regexredux/regexredux.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate regex is not installed
+regexredux/regexredux.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates crossbeam_utils, regex are not installed
+regexredux/regexredux.rust-6.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates rayon, regex are not installed
+regexredux/regexredux.rust-7.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates pcre2_sys, rayon are not installed
+revcomp/revcomp.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+revcomp/revcomp.rust-2.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+revcomp/revcomp.rust-3.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+spectralnorm/spectralnorm.rust-4.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+spectralnorm/spectralnorm.rust-5.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+spectralnorm/spectralnorm.rust-6.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crate rayon is not installed
+spectralnorm/spectralnorm.rust-7.rs	NEEDS_PACKAGE	rustc 1.101.0 alone can not build it: the crates generic_array, numeric_array, rayon are not installed

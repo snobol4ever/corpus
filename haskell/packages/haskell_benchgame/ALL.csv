@@ -1,0 +1,21 @@
+rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args,dialect
+1,binarytrees_1,binarytrees/binarytrees.hs,haskell_benchgame__binarytrees_1,haskell_benchgame,67,0,131072,4096,300,,ghc
+2,binarytrees_2,binarytrees/binarytrees.ghc-2.hs,haskell_benchgame__binarytrees_2,haskell_benchgame,52,0,131072,4096,300,,ghc
+3,fannkuchredux_1,fannkuchredux/fannkuchredux.hs,haskell_benchgame__fannkuchredux_1,haskell_benchgame,43,0,131072,4096,300,,ghc
+4,fannkuchredux_3,fannkuchredux/fannkuchredux.ghc-3.hs,haskell_benchgame__fannkuchredux_3,haskell_benchgame,104,0,131072,4096,300,,ghc
+5,fasta_1,fasta/fasta.hs,haskell_benchgame__fasta_1,haskell_benchgame,88,0,131072,4096,300,--ghc=-XOverloadedStrings,ghc
+6,fasta_2,fasta/fasta.ghc-2.hs,haskell_benchgame__fasta_2,haskell_benchgame,94,0,131072,4096,300,,ghc
+7,fasta_3,fasta/fasta.ghc-3.hs,haskell_benchgame__fasta_3,haskell_benchgame,91,0,131072,4096,300,--ghc=-XOverloadedStrings,ghc
+8,mandelbrot_2,mandelbrot/mandelbrot.ghc-2.hs,haskell_benchgame__mandelbrot_2,haskell_benchgame,105,0,131072,4096,300,,ghc
+9,mandelbrot_3,mandelbrot/mandelbrot.ghc-3.hs,haskell_benchgame__mandelbrot_3,haskell_benchgame,253,0,131072,4096,300,--ghc=-XMagicHash --ghc=-XUnboxedTuples,ghc
+10,nbody_1,nbody/nbody.hs,haskell_benchgame__nbody_1,haskell_benchgame,189,0,131072,4096,300,,ghc
+11,nbody_2,nbody/nbody.ghc-2.hs,haskell_benchgame__nbody_2,haskell_benchgame,193,0,131072,4096,300,,ghc
+12,pidigits_1,pidigits/pidigits.hs,haskell_benchgame__pidigits_1,haskell_benchgame,30,0,131072,4096,300,,ghc
+13,pidigits_2,pidigits/pidigits.ghc-2.hs,haskell_benchgame__pidigits_2,haskell_benchgame,47,0,131072,4096,300,,ghc
+14,pidigits_3,pidigits/pidigits.ghc-3.hs,haskell_benchgame__pidigits_3,haskell_benchgame,22,0,131072,4096,300,,ghc
+15,pidigits_4,pidigits/pidigits.ghc-4.hs,haskell_benchgame__pidigits_4,haskell_benchgame,25,0,131072,4096,300,,ghc
+16,pidigits_6,pidigits/pidigits.ghc-6.hs,haskell_benchgame__pidigits_6,haskell_benchgame,27,0,131072,4096,300,,ghc
+17,revcomp_2,revcomp/revcomp.ghc-2.hs,haskell_benchgame__revcomp_2,haskell_benchgame,81,0,131072,4096,300,--ghc=-XMagicHash --ghc=-XUnboxedTuples,ghc
+18,revcomp_4,revcomp/revcomp.ghc-4.hs,haskell_benchgame__revcomp_4,haskell_benchgame,91,0,131072,4096,300,,ghc
+19,spectralnorm_2,spectralnorm/spectralnorm.ghc-2.hs,haskell_benchgame__spectralnorm_2,haskell_benchgame,32,0,131072,4096,300,,ghc
+20,spectralnorm_4,spectralnorm/spectralnorm.ghc-4.hs,haskell_benchgame__spectralnorm_4,haskell_benchgame,111,0,131072,4096,300,--ghc=-XMagicHash,ghc

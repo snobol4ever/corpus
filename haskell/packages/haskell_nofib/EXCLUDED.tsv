@@ -1,0 +1,38 @@
+# EXCLUDED.tsv -- haskell_nofib: the programs of the tree that are no entry, one a line: path<TAB>class<TAB>reason.
+gc/gc_bench/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module System.Time is of a package that is not installed
+parallel/OLD/NESL/fft.lhs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/NESL/integrate.lhs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/NESL/matrix-inverse.lhs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/NESL/quick_hull.lhs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/NESL/sieve.lhs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/bom/bom.hs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/bom/dateNaiveAhead.hs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/bom/dateNaiveChunk.hs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-58481
+parallel/OLD/par001/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel is of a package that is not installed
+parallel/OLD/parfact/parfact.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel is of a package that is not installed
+parallel/OLD/soda/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel is of a package that is not installed
+parallel/OLD/soda7/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies, System.Random are of a package that is not installed
+parallel/cfd/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Parallel is of a package that is not installed
+parallel/coins/coins.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/dcbm/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Parallel is of a package that is not installed
+parallel/gray/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/linsolv/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+parallel/mandel/Main.lhs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/matmult/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+parallel/minimax/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/parfib/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel is of a package that is not installed
+parallel/partak/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel is of a package that is not installed
+parallel/partree/partree.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/prsa/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/queens/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/ray/Main.lhs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/sumeuler/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/transclos/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies are of a package that is not installed
+parallel/warshall/warshall.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+real/ben-raytrace/Main.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module System.Random.Stateful is of a package that is not installed
+real/smallpt/smallpt.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Data.STRef.Unboxed is of a package that is not installed
+smp/callback001/Main.hs	C_INTERFACE_RULED_OUT_BY_LON	it calls a C function of its own through the foreign interface: the link of its Haskell alone finds no such function
+smp/callback002/Main.hs	C_INTERFACE_RULED_OUT_BY_LON	it calls a C function of its own through the foreign interface: the link of its Haskell alone finds no such function
+smp/sieve/sieve.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module System.Time is of a package that is not installed
+smp/threads004/Main.hs	BUILD_FAILS	ghc 9.14.2 without -XHaskell2010 does not build it: GHC-61689
+spectral/secretary/Main.lhs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module System.Random is of a package that is not installed
