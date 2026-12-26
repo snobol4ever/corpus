@@ -1,9 +1,8 @@
-:-(compiler_options([dynamic([canonical(yes),ordering(a)])])).
-:-(export(/(p,2))).
-
-:-(p(X,Y), q(X,Y)).
-p(5,6).
-p(7,8).
-
-q(a,d).
-q(b,e).
+% ma_file.P -- a module file of our own for the witnesses xbi18 and xbi19: it asks for a dynamic load with ordering(a), so each clause is added in front.
+:- compiler_options([dynamic([ordering(a)])]).
+:- export p/2.
+p(north, 1).
+p(east, 2).
+p(S, N) :- q(S, N).
+q(south, 3).
+q(west, 4).

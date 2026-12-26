@@ -1,4 +1,4 @@
-ma_file : [p(7,8),p(5,6),p(b,e),p(a,d)]
-mb >> ma_file : [p(7,8),p(5,6),p(b,e),p(a,d)]
-mc >> mz_file : [p(a,b),p(b,c),p(1,2),p(2,3)]
-mz_file : [p(a,b),p(b,c),p(1,2),p(2,3)]
+ma_file : [p(west,4),p(south,3),p(east,2),p(north,1)]
+mb >> ma_file : [p(west,4),p(south,3),p(east,2),p(north,1)]
+mc >> mz_file : [p(north,1),p(east,2),p(south,3),p(west,4)]
+mz_file : [p(north,1),p(east,2),p(south,3),p(west,4)]

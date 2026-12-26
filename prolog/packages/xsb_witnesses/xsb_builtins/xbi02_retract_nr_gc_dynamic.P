@@ -1,4 +1,4 @@
-% xbi02_retract_nr_gc_dynamic -- XSB 5.0.0's retract_nr/1 (assert.P: retract/1 without reclaiming the clause, an obsolete-predicate warning on stderr) and gc_dynamic/1 (standard.P: check_var,
+% xbi02_retract_nr_gc_dynamic -- XSB 5.0.0's retract_nr/1 (retract/1 without reclaiming the clause, an obsolete-predicate warning on stderr) and gc_dynamic/1 (check_var,
 % then the count the delayed reclamation freed: an integer, whose value is XSB's storage timing and is never printed here; a bound argument is type_error(variable, N)).
 % Imports are the plain-XSB way (:- import ... from ...), as the retract_tests programs name them.
 :- import gc_dynamic/1 from standard.

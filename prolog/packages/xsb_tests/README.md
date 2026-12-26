@@ -1,5 +1,16 @@
 # XSB's own test programs (XSBTests)
 
+## The programs are read where they lie (2026-12-26)
+
+XSB stands under the GNU Library General Public License, version 2. Since 2026-12-26 this folder holds no file of XSB: its 907 test
+programs, the three witnesses that were changed copies of such programs, the container `ALL.pl`, the seven headers `*.h`, the 52 data
+files of `upstream/` and the copy of XSB's licence went out. They are read where they lie, in `$SCRIP_HOME/oracles/xsb/xsbtests`
+(`CONTRACT.tsv`, key `upstream`); `SOURCES.tsv` names the place of each program, a row a program. The headers lie in
+`$SCRIP_HOME/oracles/xsb/XSB/prolog_includes` and `$SCRIP_HOME/oracles/xsb/XSB/emu`. No SEAT opens a file of that tree.
+What stays is ours: the answers that the running XSB 5.0.0 gave (`*.ref`, `ALL.ref`), our tables and this page. The suite has no
+program to run until its runner reads the programs in place and appends each driver of `DRIVERS.tsv` in a scratch copy; the
+paragraphs below tell how the folder was built before that day.
+
 XSB's regression test programs, vendored on Lon's word (2026-10-10, in-chat to the ceo, verbatim: "Let's begin making entries for
 demos and test suites."; row prolog-suite-the-xsb-test-programs-vendored-as-a-package-with-swipl-refs-and-graded-as-a-suite-row,
 CEO-1595). One FLAT package, one container (ALL.pl / ALL.ref / ALL.csv, built by the project's package builder

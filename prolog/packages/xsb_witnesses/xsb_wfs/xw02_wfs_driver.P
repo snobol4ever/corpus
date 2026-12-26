@@ -1,12 +1,8 @@
-% DESIGN-PLAN xsb-tabling-wfs step 2: the wfs_tests driver as XSB runs it -- the driver is the program, the example is consulted at run time (wfs_test.P, trimmed)
-:- import memberchk/2 from basics.
-:- import numbervars/1 from num_vars.
-test(P) :- consult(P), tell(temp), query(P,Q,SGs,Tr,Un), call_top_query(P,Q), test_tv(SGs,Tr,Un), told.
-call_top_query(P,Q) :- ( numbervars(Q), write('Evaluating '), writeln(P:Q), fail ; true ), ( call(Q), fail ; true ).
-test_tv([],_,_).
-test_tv([SG|SGs], Trues, Undefs) :- find_tv(SG, T), real_tv(SG, Trues, Undefs, R), check_tv(SG, T, R), test_tv(SGs, Trues, Undefs).
-find_tv(SG, _) :- SG, fail.
-find_tv(SG, T) :- SG, !, ( tnot(SG) -> T = undefined ; T = true ).
-find_tv(_, false).
-real_tv(SG, Trues, Undefs, R) :- ( memberchk(SG, Trues) -> R = true ; memberchk(SG, Undefs) -> R = undefined ; R = false ).
-check_tv(SG, T, R) :- write(SG), write(' is: '), write(T), ( T == R -> writeln(' (OK)') ; write(' should be: '), write(R), writeln(' (WRONG)') ).
+% xw02_wfs_driver -- plan xsb-tabling-wfs step 2, a driver of our own: the driver is the program, and the example is consulted at run time. The example gives one fact,
+% query(Name, Goal, Atoms, True, Undefined). The driver calls Goal, then tells of each atom what XSB holds it to be, true, undefined or false, and whether the example wants that.
+:- import member/2 from basics.
+test :- consult(xw02_p33), query(Name, Goal, Atoms, True, Undefined), write('Evaluating '), write(Name), write(' : '), write(Goal), nl, ( call(Goal), fail ; true ), tell_each(Atoms, True, Undefined).
+tell_each([], _, _).
+tell_each([Atom|Atoms], True, Undefined) :- held(Atom, Held), wanted(Atom, True, Undefined, Wanted), write(Atom), write(' is: '), write(Held), ( Held == Wanted -> write(' (OK)') ; write(' (WRONG)') ), nl, tell_each(Atoms, True, Undefined).
+held(Atom, Held) :- ( call_tv(Atom, Value) -> Held = Value ; Held = false ).
+wanted(Atom, True, Undefined, Wanted) :- ( member(Atom, True) -> Wanted = true ; member(Atom, Undefined) -> Wanted = undefined ; Wanted = false ).

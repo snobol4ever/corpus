@@ -1,4 +1,4 @@
-% xbi05_storage_concat_atom -- XSB 5.0.0's concat_atom/2,3 (syslib/string.P: atomic elements join, a number included, a compound element fails), gc_heap/0 (succeeds) and lib/storage.P's named fact
+% xbi05_storage_concat_atom -- XSB 5.0.0's concat_atom/2,3 (atomic elements join, a number included, a compound element fails), gc_heap/0 (succeeds) and XSB's named fact
 % storage (storage_insert_fact/3 answers 1 for a new fact and 0 for one already there, a variant counting as already there; storage_find_fact/2 enumerates; storage_delete_all/1 empties one name)
 % as prolog_tests gctest uses them. Order of enumeration is a trie's, so the witness sorts what it reads.
 :- import concat_atom/2, concat_atom/3 from string.

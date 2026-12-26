@@ -1,4 +1,4 @@
-% xbi07_storage_abolish_cond -- XSB 5.0.0's storage tables (lib/storage.P: keypairs and facts, the _bt forms undo on backtracking), abolish/1 of a head template (a spec that is not P/A is read as the head, abolish(p) is abolish(p/0)),
+% xbi07_storage_abolish_cond -- XSB 5.0.0's storage tables (keypairs and facts, the _bt forms undo on backtracking), abolish/1 of a head template (a spec that is not P/A is read as the head, abolish(p) is abolish(p/0)),
 % reclaim_space/1, asserti/2, assertai/2, assertzi/2 (the index argument is a hint), and the read-time condition :- if(file_exists(F)).
 :- import storage_insert_keypair/4, storage_insert_keypair_bt/4, storage_find_keypair/3, storage_delete_keypair/3, storage_delete_keypair_bt/3, storage_insert_fact_bt/3, storage_find_fact/2, storage_delete_fact/3, storage_delete_fact_bt/3, storage_insert_fact/3, storage_reclaim_space/1 from storage.
 :- import asserti/2, assertai/2, assertzi/2, reclaim_space/1 from assert.

@@ -1,4 +1,4 @@
-% xbi12_unifiable_as_constraintlib -- XSB's unifiable/3 (lib/constraintLib.P) walks the two terms and lists the equations, the variable on the left, in argument order;
+% xbi12_unifiable_as_constraintlib -- XSB's unifiable/3 walks the two terms and lists the equations, the variable on the left, in argument order;
 % it never unifies, so a repeated variable is not checked (constraint_tests test_constraintLib). SWI's unifiable/3 answers the other direction and the reverse order.
 :- import unifiable/3 from constraintLib.
 :- import numbervars/1 from num_vars.

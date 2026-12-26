@@ -1,9 +1,8 @@
+% mz_file.P -- a module file of our own for the witnesses xbi18 and xbi19: its dynamic list is empty, so its clauses keep the order of the file.
 :- compiler_options([dynamic([])]).
 :- export p/2.
-
-p(X,Y) :- q(X,Y).
-p(1,2).
-p(2,3).
-
-q(a,b).
-q(b,c).
+p(north, 1).
+p(east, 2).
+p(S, N) :- q(S, N).
+q(south, 3).
+q(west, 4).

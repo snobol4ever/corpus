@@ -1,4 +1,4 @@
-% xbi21_shell -- shell/1 and shell/2 as XSB 5.0.0 (lib/shell.P): the command is an atom or a list of atoms joined with nothing between them; shell/1 succeeds whatever the command's status;
+% xbi21_shell -- shell/1 and shell/2 as XSB 5.0.0: the command is an atom or a list of atoms joined with nothing between them; shell/1 succeeds whatever the command's status;
 % shell/2 answers the raw wait status (256 times the exit code); a list member that is not an atom is an error. The commands write nothing: their effect is read from a file.
 :- import shell/1, shell/2 from shell.
 there(F) :- ( file_exists(F) -> writeln(exists(F)) ; writeln(absent(F)) ).
