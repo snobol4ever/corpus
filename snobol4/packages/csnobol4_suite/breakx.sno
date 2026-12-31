@@ -1,0 +1,5 @@
+	&ANCHOR = 1
+	subj = "this is a test ."
+	subj BREAKX(' ') $ OUTPUT '.'
+	subj (BREAK(' ') ARBNO(LEN(1) BREAK(' '))) $ OUTPUT '.'
+END

@@ -1,0 +1,12 @@
+file: "ledger.txt" occurs in the following directories
+	"."
+	"./north"
+
+file: "notes.txt" occurs in the following directories
+	"./north"
+	"./south"
+
+file: "report.dat" occurs in the following directories
+	"./north/inner"
+	"./south"
+

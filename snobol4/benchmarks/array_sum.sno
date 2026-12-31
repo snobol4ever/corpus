@@ -1,0 +1,22 @@
+* array_sum -- a round fills an array of 500 and adds it up, ten times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   pass = 1
+build   vec = ARRAY(500)
+        i = 1
+fill    vec[i] = i * 2
+        i = LT(i, 500) i + 1                             :S(fill)
+        sum = 0
+        i = 1
+add     sum = sum + vec[i]
+        i = LT(i, 500) i + 1                             :S(add)
+        pass = LT(pass, 10) pass + 1                     :S(build)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'array_sum ' sum
+END

@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_twin_letters.pl:59:25: Syntax error: Operator expected
+ERROR: hakank_sicstus_twin_letters.pl:84:19: Syntax error: Operator expected
+ERROR: hakank_sicstus_twin_letters.pl:110: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

@@ -1,0 +1,14 @@
+empty string ... OK
+single characters only are encoded without count ... OK
+string with no single characters ... OK
+single characters mixed with repeated characters ... OK
+multiple whitespace mixed in string ... OK
+lowercase characters ... OK
+empty string ... OK
+single characters only ... OK
+string with no single characters ... OK
+single characters with repeated characters ... OK
+multiple whitespace mixed in string ... OK
+lowercase string ... OK
+encode followed by decode gives original string ... OK
+13 tests. 13 passes, 0 failures.

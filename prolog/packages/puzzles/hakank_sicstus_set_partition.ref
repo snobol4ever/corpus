@@ -1,0 +1,10 @@
+ERROR: hakank_sicstus_set_partition.pl:43:40: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:122:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:173:56: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:196:21: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:213:47: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:244:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:253:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_set_partition.pl:260: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

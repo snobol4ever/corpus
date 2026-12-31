@@ -1,0 +1,8 @@
+ERROR: readstr.pl:60:0: Syntax error: Unexpected end of file
+ERROR: readnum.pl:96:0: Syntax error: Unexpected end of file
+ERROR: xshell.pl:40:
+ERROR:    clause/2: No permission to access private_procedure `writeln/1'
+Warning: xshell.pl:40:
+Warning:    Goal (directive) failed: user:(clause(writeln(_10604),_10626);consult('writeln.pl'))
+ERROR: yes.pl:45:0: Syntax error: Unexpected end of file
+ERROR: xshell.pl:232:0: Syntax error: Unexpected end of file

@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_babysitting.pl:92:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_babysitting.pl:101:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_babysitting.pl:111:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_babysitting.pl:119: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

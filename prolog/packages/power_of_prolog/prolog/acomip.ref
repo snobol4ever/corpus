@@ -1,0 +1,11 @@
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:16:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:16:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:17:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:17:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:67:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:173:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/acomip.pl:329:10: Syntax error: Operator expected

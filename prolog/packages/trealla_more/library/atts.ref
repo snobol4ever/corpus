@@ -1,0 +1,8 @@
+Termination dump:
+predicate atts:'$exported_op'/3 static 1
+predicate atts:del_attr/2 static 1
+predicate atts:get_attr/3 static 1
+predicate atts:put_attr/3 static 1
+predicate user:goal_expansion/2 dynamic 2
+predicate user:trealla_more_drive/0 static 1
+op(1199,fx,attribute)

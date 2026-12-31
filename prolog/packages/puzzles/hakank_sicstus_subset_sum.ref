@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_subset_sum.pl:30:
+ERROR:    catch/3: Unknown procedure: lib/1
+Warning: hakank_sicstus_subset_sum.pl:30:
+Warning:    Goal (directive) failed: user:lib(ic)
+ERROR: hakank_sicstus_subset_sum.pl:69: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

@@ -1,0 +1,13 @@
+	OUTPUT = &FILE ':' &LINE
+-INCLUDE "line2.sno"
+	OUTPUT = &FILE ':' &LINE
+-LINE 1234 "foo"
+	OUTPUT = &FILE ':' &LINE
+-LINE 2000 "foo"
+	OUTPUT = &FILE ':' &LINE
+-INCLUDE "line2.sno "
+	OUTPUT = &FILE ':' &LINE
+* test multiple includes 02/22/02
+-INCLUDE "line2.sno"
+	OUTPUT = &FILE ':' &LINE
+END

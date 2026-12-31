@@ -1,0 +1,4 @@
+pred(test_gate_pl_source_path_switch__p.pl)
+source(test_gate_pl_source_path_switch__p.pl)
+lib_has_file
+

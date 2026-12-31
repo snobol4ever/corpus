@@ -1,0 +1,80 @@
+{
+  "name": "scrip-highlight",
+  "version": "0.2.0",
+  "description": "Syntax colouring in JupyterLab and Notebook for the languages of the SCRIP kernel: SNOBOL4, Snocone, Icon, Prolog; a launcher card and an icon for a SNOBOL4, Snocone, Icon, Prolog and Pascal file",
+  "license": "MIT",
+  "main": "src/index.js",
+  "files": [
+    "src/*.js",
+    "grammars/*.json"
+  ],
+  "scripts": {
+    "build": "jupyter labextension build .",
+    "test": "node test/tokens.mjs"
+  },
+  "dependencies": {
+    "@codemirror/language": "^6.0.0",
+    "@jupyterlab/codemirror": "^4.0.0",
+    "@jupyterlab/fileeditor": "^4.0.0",
+    "@jupyterlab/launcher": "^4.0.0",
+    "@jupyterlab/notebook": "^4.0.0",
+    "@jupyterlab/ui-components": "^4.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@jupyterlab/lsp": "^4.6.6",
+    "@jupyterlab/toc": "^6.6.6",
+    "@jupyterlab/rendermime": "^4.6.6"
+  },
+  "devDependencies": {
+    "@jupyterlab/builder": "4.5.11"
+  },
+  "jupyterlab": {
+    "extension": true,
+    "outputDir": "labextension",
+    "sharedPackages": {
+      "@jupyterlab/codemirror": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/fileeditor": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/launcher": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/notebook": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/ui-components": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@codemirror/language": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@codemirror/view": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/lsp": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/toc": {
+        "bundled": false,
+        "singleton": true
+      },
+      "@jupyterlab/rendermime": {
+        "bundled": false,
+        "singleton": true
+      }
+    },
+    "_build": {
+      "load": "static/remoteEntry.cfb37e616c58d2b136e7.js",
+      "extension": "./extension"
+    }
+  }
+}

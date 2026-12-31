@@ -1,0 +1,53 @@
+* json-match -- a round matches the data 100 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+                &TRIM          =  0
+                $' '           =  SPAN(' ' CHAR(9) CHAR(10) CHAR(13)) | ''
+                jescape        =  '\'
++                                 ( ANY('"/bfnrt\')
++                                 | 'u'
++                                   ANY('0123456789abcdefABCDEF')
++                                   ANY('0123456789abcdefABCDEF')
++                                   ANY('0123456789abcdefABCDEF')
++                                   ANY('0123456789abcdefABCDEF')
++                                 )
+                jchunk         =  BREAK('"\' CHAR(10) CHAR(13))
+                jstring        =  '"' jchunk ARBNO(jescape jchunk) '"'
+                jnumber        =  ('-' | '')
++                                 ('0' | ANY('123456789') (SPAN('0123456789') | ''))
++                                 ('.' SPAN('0123456789') | '')
++                                 ( ANY('eE') (ANY('+-') | '') SPAN('0123456789')
++                                 | ''
++                                 )
+                jmember        =  $' ' jstring $' ' ':' *jelement
+                jobject        =  '{' ( jmember ARBNO($' ' ',' jmember) | $' ' ) '}'
+                jarray         =  '[' ( *jelement ARBNO($' ' ',' *jelement) | $' ' ) ']'
+                jvalue         =  ( jstring
++                                 | jnumber
++                                 | jobject
++                                 | jarray
++                                 | 'true'
++                                 | 'false'
++                                 | 'null'
++                                 )
+                jelement       =  $' ' *jvalue $' '
+                json           =  POS(0) jelement RPOS(0)
+        rounds = +INPUT
+        limit = +INPUT
+        src =
+        nl = CHAR(10)
+load    line = INPUT                                     :F(loaded)
+        src = src line nl                                :(load)
+loaded
+        start = TIME()
+round   hits = 0
+        k = 1
+again   src json                                         :F(report)
+        hits = hits + 1
+        k = LT(k, 100) k + 1                              :S(again)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'json-match ' hits ' ' SIZE(src)
+END

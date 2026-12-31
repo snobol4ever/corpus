@@ -1,0 +1,10 @@
+#  interact_driver.icn -- the grading vehicle for gprocs/interact.icn: list_win() of a list of strings, the window's label and its size read back.
+link wopen
+link interact
+procedure main()
+   local win;
+   win := list_win(["alpha", "beta", "gamma"], "pick") | stop("no window");
+   write("label: ", WAttrib(win, "label"));
+   write("lines: ", WAttrib(win, "lines"));
+   write("columns: ", WAttrib(win, "columns"));
+end

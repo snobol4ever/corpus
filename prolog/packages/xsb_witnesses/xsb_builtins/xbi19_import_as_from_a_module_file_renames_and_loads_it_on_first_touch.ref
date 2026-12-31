@@ -1,0 +1,3 @@
+ma_file : [pa(west,4),pa(south,3),pa(east,2),pa(north,1)]
+mz_file : [pz(north,1),pz(east,2),pz(south,3),pz(west,4)]
+ma_file_again : [pb(west,4),pb(south,3),pb(east,2),pb(north,1)]

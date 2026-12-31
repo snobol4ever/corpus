@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_averbach_1.3.pl:57:26: Syntax error: Operator expected
+ERROR: hakank_sicstus_averbach_1.3.pl:106: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

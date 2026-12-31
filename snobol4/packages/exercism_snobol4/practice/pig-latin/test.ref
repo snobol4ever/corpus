@@ -1,0 +1,24 @@
+word beginning with a ... OK
+word beginning with e ... OK
+word beginning with i ... OK
+word beginning with o ... OK
+word beginning with u ... OK
+word beginning with a vowel and followed by a qu ... OK
+word beginning with p ... OK
+word beginning with k ... OK
+word beginning with x ... OK
+word beginning with q without a following u ... OK
+word beginning with consonant and vowel containing qu ... OK
+word beginning with ch ... OK
+word beginning with qu ... OK
+word beginning with qu and a preceding consonant ... OK
+word beginning with th ... OK
+word beginning with thr ... OK
+word beginning with sch ... OK
+word beginning with yt ... OK
+word beginning with xr ... OK
+y is treated like a consonant at the beginning of a word ... OK
+y is treated like a vowel at the end of a consonant cluster ... OK
+y as second letter in two letter word ... OK
+a whole phrase ... OK
+23 tests. 23 passes, 0 failures.

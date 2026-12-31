@@ -1,0 +1,89 @@
+*==================================================================================================
+* $Workfile: codecnt.sno $
+* $Date: 12/14/00 8:51a $
+* $Author: Skarney $
+* $Revision: 7 $
+* Purpose:  To open all files in a directory and all subdirectories, count the total number of
+*           lines, the lines of code, the blank lines, and the number of comments.
+* Arguments: Full path to the top level directory to count.
+*==================================================================================================
+           DEFINE('xError(n)')                                            :(xErrorEnd)
+xError     xError         =   .end
+           OUTPUT         =   'Unexpected Error ' n '.'                   :(NRETURN)
+xErrorEnd
+*==================================================================================================
+* create a table to hold the data.
+*==================================================================================================
+        DATA('src(src_total_lines,src_code_lines,src_comment_lines,src_blank_lines)')
+        mksnt     =   'd:/Program Files/MKS/mksnt'
+        argPos    =     HOST(3)
+        dirName   =     HOST(2, argPos)                                   :f(Usage)
+        findCmd   =   mksnt '/find ' dirName ' -type f ( -name "*.java" -o -name "*.h" -o -name "*.cpp" ) -print'
+        tbl       =   TABLE()
+        INPUT(.findInput, 3, '!!' findCmd)                                :f(xError(20))
+main1   findFile  =   findInput                                           :f(main5)
+        tbl[findFile] = src()                                             :(main1)
+main5   ENDFILE(3)
+*==================================================================================================
+        tab       =   CHAR(9)
+        blanks    =   SPAN(' ' tab)
+        optSpace  =   (blanks | epsilon)
+        arr       =   SORT(tbl, 1)
+        i         =   0
+main10  i         =   i + 1
+        file      =   arr[i, 1]                                           :f(main75)
+        src       =   arr[i, 2]
+        INPUT(.srcInput, 3, file)                                         :f(xError(33))
+main15  srcLine   =   srcInput                                            :f(main65)
+        srcLine   POS(0) RPOS(0)                                          :s(main25)
+        srcLine   POS(0) blanks RPOS(0)                                   :s(main25);* Blank line
+        srcLine   POS(0) optSpace '//' rem                                :s(main35);* Single  C++ Comment
+        srcLine   POS(0) optSpace '/*' BREAKX('*') '*/' optSpace RPOS(0)  :s(main35);* Single C Comment
+        srcLine   '"' arb '//' arb '"'                                    :s(main55);* C++ Comment inside Source Code
+        srcLine   arb  optSpace '//'                                      :s(main40);* C++ Comment and Source Code
+        srcLine   '/*' BREAKX('*') '*/'                                   :s(main40);* C Comment and Source Code
+        srcLine   POS(0) optSapce '/*'                                    :f(main55);* Open C comment
+        src_total_lines(src)   = src_total_lines(src) + 1
+endC    srcLine   =   srcInput                                            :f(main65);* Search for end of C comment
+        srcLine   BREAKX('*') '*/' optSpace RPOS(0)                       :s(main35)
+        src_total_lines(src)   = src_total_lines(src) + 1                 :(endC)
+*==================================================================================================
+* increment counters
+*==================================================================================================
+main25  src_blank_lines(src)   = src_blank_lines(src) + 1                 :(main60)
+main35  src_comment_lines(src) = src_comment_lines(src) + 1               :(main60)
+main40  src_code_lines(src)    = src_code_lines(src) + 1
+        src_comment_lines(src) = src_comment_lines(src) + 1               :(main60)
+main55  src_code_lines(src)    = src_code_lines(src) + 1                  :(main60)
+main60  src_total_lines(src)   = src_total_lines(src) + 1                 :(main15)
+main65  ENDFILE(3)                                                        :(main10)
+*==================================================================================================
+* output the findings
+*==================================================================================================
+main75  i         =   0
+main85  i         =   i + 1
+        file      =   arr[i, 1]                                           :f(fini)
+        src       =   arr[i, 2]
+        OUTPUT    =   lpad(+src_code_lines(src) ' :Src Code  ', 20)
++                     lpad(+src_comment_lines(src) ' :Comments  ', 20)
++                     lpad(+src_blank_lines(src) ' :blanks  ', 20)
++                     lpad(+src_total_lines(src) ' :Total  ', 20)
++                     '  File Name: ' file                                :(main85)
+
+Usage   OUTPUT    =   ''
+        OUTPUT    =   ' This program will find all files in a directory tree and count:'
+        OUTPUT    =   '     Blank Lines'
+        OUTPUT    =   '     Comment Lines'
+        OUTPUT    =   '     Code Lines'
+        OUTPUT    =   '     Total Lines'
+        OUTPUT    =   ' For the following file type extensions:'
+        OUTPUT    =   '     .java'
+        OUTPUT    =   '     .cpp'
+        OUTPUT    =   '     .h'
+        OUTPUT    =   ' Usage: codecnt  <Full path to directory>'
+        OUTPUT    =   ''
+*==================================================================================================
+*-include 'debug.sno'
+*==================================================================================================
+fini                                                                      :(END)
+END

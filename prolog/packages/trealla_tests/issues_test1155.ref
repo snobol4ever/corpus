@@ -1,0 +1,25 @@
+ERROR: issues_test1155.pl:6:13: Syntax error: Operator expected
+ERROR: issues_test1155.pl:7:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: issues_test1155.pl:9:9: Syntax error: Operator expected
+ERROR: issues_test1155.pl:10:
+ERROR:    No permission to modify static procedure `false/0'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:557
+ERROR: issues_test1155.pl:12:9: Syntax error: Operator expected
+ERROR: issues_test1155.pl:15:12: Syntax error: Operator expected
+ERROR: issues_test1155.pl:18:8: Syntax error: Operator expected
+ERROR: issues_test1155.pl:21:14: Syntax error: Operator expected
+Warning: issues_test1155.pl:22:
+Warning:    Clauses of type_error/2 are not together in the source-file
+Warning:    Earlier definition at issues_test1155.pl:16
+Warning:    Current predicate: instantiation_error/0
+Warning:    Use :- discontiguous type_error/2. to suppress this message
+ERROR: issues_test1155.pl:24:7: Syntax error: Operator expected
+Warning: issues_test1155.pl:25:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1155.pl:25:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: issues_test1155.pl:4: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

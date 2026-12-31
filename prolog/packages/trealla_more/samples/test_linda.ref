@@ -1,0 +1,8 @@
+ERROR: samples/test_linda.pl:2:
+ERROR:    source_sink `linda' does not exist
+Warning: samples/test_linda.pl:2:
+Warning:    Goal (directive) failed: user:use_module(linda)
+ERROR: samples/test_linda.pl:1: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: now/1
+ERROR:   However, there are definitions for:
+ERROR:         not/1

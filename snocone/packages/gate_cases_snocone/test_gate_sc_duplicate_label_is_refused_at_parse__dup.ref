@@ -1,0 +1,1 @@
+test_gate_sc_duplicate_label_is_refused_at_parse__dup.sc(2) : ERROR 217 -- syntax error: duplicate label

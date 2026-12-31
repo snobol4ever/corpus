@@ -1,0 +1,6 @@
+# ISO_EXPECTED_REFUSALS.tsv -- pascal_euler: entries whose dialect is ISO that ISO 7185 refuses, each graded as an EXPECTED REFUSAL (CEO-1228;
+# PLAN.md section PASCAL, order 3: a seat names the clause and its sentence, the grader writes the row): PASS when SCRIP refuses with a first
+# diagnostic naming ISO 7185; an acceptance, or a refusal in other words, is red. name<TAB>what fpc does<TAB>the clause<TAB>who read it.
+bvbesouw_Euler_FreePascal/problem_64	runs under fpc 3.2.2 -Miso	ISO 7185 6.2.1 violation: a block's parts out of order (label, const, type, var, procedure-and-function, statement; standard line 1657): main var 27 after function 4	read from the source by the president 2026-12-07, TRUE
+bvbesouw_Euler_FreePascal/problem_92	runs under fpc 3.2.2 -Miso	ISO 7185 6.2.1 violation: a block's parts out of order (label, const, type, var, procedure-and-function, statement; standard line 1657): main var 39 after functions 7, 29	read from the source by the president 2026-12-07, TRUE
+kimtg_euler-pascal/euler4	runs under fpc 3.2.2 -Miso	ISO 7185 6.2.1 violation: a block's parts out of order (label, const, type, var, procedure-and-function, statement; standard line 1657): main var 15 after function 1	read from the source by the president 2026-12-07, TRUE

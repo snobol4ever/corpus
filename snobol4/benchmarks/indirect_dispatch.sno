@@ -1,0 +1,20 @@
+* indirect_dispatch -- a round calls a function through APPLY 10000 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        DEFINE('add1(v)')                                :(add1_end)
+add1    add1 = v + 1                                     :(RETURN)
+add1_end
+        fname = 'add1'
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   sum = 0
+        i = 1
+loop    sum = sum + APPLY(fname, i)
+        i = LT(i, 10000) i + 1                           :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'indirect_dispatch ' sum
+END

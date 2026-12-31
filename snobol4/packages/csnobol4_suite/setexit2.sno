@@ -1,0 +1,12 @@
+* test SETEXIT trap on END
+
+	:(begin)
+
+xxx	OUTPUT = &LASTFILE ':' &LASTLINE ' stmt ' &LASTNO
+	OUTPUT = &ERRTYPE ' "' &ERRTEXT '"'
+	:(CONTINUE)
+
+begin
+	&ERRLIMIT = 10
+	SETEXIT(.xxx)
+END

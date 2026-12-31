@@ -1,0 +1,9 @@
+ERROR: /tmp/s4e/designer_06/mine_097yp4it/f/cafeteria.pl:9:11: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_097yp4it/f/cafeteria.pl:356:
+ERROR:    No permission to modify static procedure `write/1'
+ERROR: /tmp/s4e/designer_06/mine_097yp4it/f/cafeteria.pl:357:
+ERROR:    No permission to modify static procedure `writeq/1'
+ERROR: /tmp/s4e/designer_06/mine_097yp4it/f/cafeteria.pl:359:
+ERROR:    No permission to modify static procedure `nl/0'
+ERROR: /tmp/s4e/designer_06/mine_097yp4it/f/cafeteria.pl:360:
+ERROR:    No permission to modify static procedure `flush_output/0'

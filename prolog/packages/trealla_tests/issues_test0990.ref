@@ -1,0 +1,7 @@
+ERROR: issues_test0990.pl:1:
+ERROR:    source_sink `library(freeze)' does not exist
+Warning: issues_test0990.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(freeze))
+ERROR: issues_test0990.pl:2: Initialization goal raised exception:
+ERROR: write_term/2: Domain error: `variable_name' expected, found `x'
+

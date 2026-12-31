@@ -1,0 +1,19 @@
+# EXCLUDED.tsv -- haskell_benchgame: the programs of the tree that are no entry, one a line: path<TAB>class<TAB>reason.
+binarytrees/binarytrees.ghc-3.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+binarytrees/binarytrees.ghc-4.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+binarytrees/binarytrees.ghc-5.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+binarytrees/binarytrees.ghc-6.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+binarytrees/binarytrees.ghc-7.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Control.Parallel.Strategies is of a package that is not installed
+fannkuchredux/fannkuchredux.ghc-2.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel, Control.Parallel.Strategies, Data.Vector.Generic.Mutable, Data.Vector.Unboxed, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fannkuchredux/fannkuchredux.ghc-4.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Data.Vector.Generic.Mutable, Data.Vector.Unboxed, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fannkuchredux/fannkuchredux.ghc-5.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel.Strategies, Data.Vector.Generic.Mutable, Data.Vector.Unboxed, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fannkuchredux/fannkuchredux.ghc-6.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Concurrent.Async, Data.Vector.Generic.Mutable, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fasta/fasta.ghc-4.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Data.Vector.Storable.Mutable, Data.Vector.Unboxed, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fasta/fasta.ghc-5.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Data.Vector.Storable.Mutable, Data.Vector.Unboxed, Data.Vector.Unboxed.Mutable are of a package that is not installed
+fasta/fasta.ghc-6.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Data.Massiv.Array, Data.Massiv.Array.Mutable, Data.Massiv.Array.Unsafe are of a package that is not installed
+knucleotide/knucleotide.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Data.HashTable.IO is of a package that is not installed
+knucleotide/knucleotide.ghc-2.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Parallel.Strategies, Data.HashTable.Class, Data.HashTable.ST.Basic, Data.Hashable are of a package that is not installed
+knucleotide/knucleotide.ghc-3.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Control.Concurrent.ParallelIO.Global, Data.HashMap.Internal, Data.HashMap.Strict, Data.Hashable, Data.Primitive.PVar, Data.Vector, Data.Vector.Algorithms.Intro, Data.Vector.Fusion.Stream.Monadic, Data.Vector.Storable, Text.Builder are of a package that is not installed
+mandelbrot/mandelbrot.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the module Data.Vector.Unboxed is of a package that is not installed
+pidigits/pidigits.ghc-5.hs	C_INTERFACE_RULED_OUT_BY_LON	its line 49 begins its declarations of functions of the C library gmp, and the digits it prints are computed by them
+regexredux/regexredux.ghc-3.hs	NEEDS_PACKAGE	ghc 9.14.2 alone can not build it: the modules Data.Vector.Storable, Data.Vector.Storable.Mutable are of a package that is not installed

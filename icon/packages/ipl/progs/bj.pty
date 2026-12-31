@@ -1,0 +1,1 @@
+bj draws a blackjack table with termcap and answers on whole lines: it needs a terminal, run on a 24 by 80 vt100 pseudo-terminal

@@ -1,0 +1,21 @@
+ERROR: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:2:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:155:42: Deprecated ... \<newline><white>*.  Use \c
+ERROR: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:160:
+ERROR:    catch/3: Unknown procedure: phrase_to_stream/2
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:160:
+Warning:    Goal (directive) failed: user:phrase_to_stream(video(tour),user_output)
+ERROR: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:162:
+ERROR:    catch/3: Unknown procedure: phrase_to_stream/2
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:162:
+Warning:    Goal (directive) failed: user:phrase_to_stream((table applications),user_output)
+ERROR: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:164:
+ERROR:    catch/3: Unknown procedure: phrase_to_stream/2
+Warning: /tmp/s4e/designer_06/mine_m3cgi1cu/f/videos.pl:164:
+Warning:    Goal (directive) failed: user:phrase_to_stream(page,user_output)

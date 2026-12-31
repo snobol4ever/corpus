@@ -1,0 +1,118 @@
+ERROR: samples/chess-alt.pl:40:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: samples/chess-alt.pl:40:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+Warning: samples/chess-alt.pl:154:
+Warning:    Singleton variables: [ComputerFrom,ComputerTo]
+Warning: samples/chess-alt.pl:158:
+Warning:    Singleton variables: [ComputerFrom,ComputerTo]
+Warning: samples/chess-alt.pl:172:
+Warning:    Singleton variables: [Color,Alpha,Beta,BestMove]
+Warning: samples/chess-alt.pl:193:
+Warning:    Singleton variables: [Board,Color,Depth,Alpha,Beta]
+Warning: samples/chess-alt.pl:194:
+Warning:    Singleton variables: [Board,Moves,Depth,Beta]
+Warning: samples/chess-alt.pl:200:
+Warning:    Singleton variables: [Board,Moves,Depth,Alpha]
+Warning: samples/chess-alt.pl:220:
+Warning:    Singleton variables: [Move1]
+Warning: samples/chess-alt.pl:223:
+Warning:    Singleton variables: [Move1]
+Warning: samples/chess-alt.pl:247:
+Warning:    Singleton variables: [Piece]
+Warning: samples/chess-alt.pl:259:
+Warning:    Singleton variables: [Piece]
+Warning: samples/chess-alt.pl:267:
+Warning:    Singleton variables: [From]
+Warning: samples/chess-alt.pl:268:
+Warning:    Singleton variables: [From]
+Warning: samples/chess-alt.pl:269:
+Warning:    Singleton variables: [From]
+Warning: samples/chess-alt.pl:277:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:279:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:312:
+Warning:    Singleton variables: [From]
+Warning: samples/chess-alt.pl:314:
+Warning:    Singleton variables: [Rank]
+Warning: samples/chess-alt.pl:316:
+Warning:    Singleton variables: [Rank]
+Warning: samples/chess-alt.pl:373:
+Warning:    Singleton variables: [Board,File,Rank]
+Warning: samples/chess-alt.pl:400:
+Warning:    Singleton variables: [WhiteKing,WhiteKingRook,WhiteQueenRook,BlackKing,BlackKingRook,BlackQueenRook]
+Warning: samples/chess-alt.pl:459:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:461:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:463:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:465:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:467:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:469:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:471:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:473:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:476:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:478:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:480:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:482:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:485:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:487:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:489:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:491:
+Warning:    Singleton variables: [Color]
+Warning: samples/chess-alt.pl:499:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:501:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:503:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:505:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:507:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:510:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:513:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:516:
+Warning:    Singleton variables: [Board,Color]
+Warning: samples/chess-alt.pl:530:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:538:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:544:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:552:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:558:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:564:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:572:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:574:
+Warning:    Singleton variables: [I_Rank]
+Warning: samples/chess-alt.pl:574:
+Warning:    Singleton variable in \+: I_Rank
+Warning: samples/chess-alt.pl:578:
+Warning:    Singleton variables: [Board]
+Warning: samples/chess-alt.pl:630:
+Warning:    Singleton variables: [WhiteKing,WhiteKingRook,WhiteQueenRook,BlackKing,BlackKingRook,BlackQueenRook]
+Warning: samples/chess-alt.pl:648:
+Warning:    Singleton variables: [WhiteKing,WhiteKingRook,WhiteQueenRook,BlackKing,BlackKingRook,BlackQueenRook]
+Warning: samples/chess-alt.pl:666:
+Warning:    Singleton variables: [WhiteKing,WhiteKingRook,WhiteQueenRook,BlackKing,BlackKingRook,BlackQueenRook]

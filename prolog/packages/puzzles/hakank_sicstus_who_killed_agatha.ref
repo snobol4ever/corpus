@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_who_killed_agatha.pl:75:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_who_killed_agatha.pl:115:23: Syntax error: Operator expected
+ERROR: hakank_sicstus_who_killed_agatha.pl:175: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: who_killed_agatha/2
+

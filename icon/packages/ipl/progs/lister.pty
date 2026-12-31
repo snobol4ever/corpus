@@ -1,0 +1,1 @@
+lister is a menu program driven by single-key getch() reads (A to X), and the terminal road types its keys on a pseudo-terminal of 24 by 80

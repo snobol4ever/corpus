@@ -1,0 +1,3 @@
+*  bb_driver -- loads bb.sno, a file with no END statement, and ends, so the state it leaves at load time is graded by the termination dump (dump=1).
+-INCLUDE "bb.sno"
+END

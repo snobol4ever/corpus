@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_all_interval.pl:65:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_all_interval.pl:90: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: all_interval/1
+

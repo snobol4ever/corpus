@@ -1,0 +1,31 @@
+* treebank-match-fence -- a round matches the data 100 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        &TRIM       =   0
+        delim       =   SPAN(' ' CHAR(10))
+        word        =   NOTANY('( )' CHAR(10))
++                       BREAK('( )' CHAR(10))
+        group       =   '('
++                       word
++                       ARBNO(delim FENCE(*group | word))
++                       ')'
+        treebank    =   POS(0) ARBNO(ARBNO(*group FENCE) delim FENCE) RPOS(0)
+        rounds = +INPUT
+        limit = +INPUT
+        src =
+        nl = CHAR(10)
+load    line = INPUT                                     :F(loaded)
+        src = src line nl                                :(load)
+loaded
+        start = TIME()
+round   hits = 0
+        k = 1
+again   src treebank                                     :F(report)
+        hits = hits + 1
+        k = LT(k, 100) k + 1                              :S(again)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'treebank-match-fence ' hits ' ' SIZE(src)
+END

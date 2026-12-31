@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_discrete_tomography.pl:81:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_discrete_tomography.pl:103:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_discrete_tomography.pl:109:30: Syntax error: Operator expected
+ERROR: hakank_sicstus_discrete_tomography.pl:147: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: discrete_tomography/1
+

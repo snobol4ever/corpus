@@ -1,0 +1,158 @@
+############################################################################
+#
+#	Name:	deal.icn
+#
+#	Title:	Deal bridge hands
+#
+#	Author:	Ralph E. Griswold
+#
+#	Date:	June 10, 1988
+#
+############################################################################
+#  
+#     This program shuffles, deals, and displays hands in the game
+#  of bridge.  An example of the output of deal is
+#       ---------------------------------
+#  
+#                 S: KQ987
+#                 H: 52
+#                 D: T94
+#                 C: T82
+#  
+#       S: 3                S: JT4
+#       H: T7               H: J9863
+#       D: AKQ762           D: J85
+#       C: QJ94             C: K7
+#  
+#                 S: A652
+#                 H: AKQ4
+#                 D: 3
+#                 C: A653
+#  
+#       ---------------------------------
+#  
+#  Options: The following options are available:
+#  
+#       -h n Produce n hands. The default is 1.
+#  
+#       -s n Set the seed for random generation to n.  Different
+#            seeds give different hands.  The default seed is 0.
+#  
+############################################################################
+#
+#  Links: options, post, shuffle
+#
+############################################################################
+
+
+global deck, deckimage, handsize, suitsize, denom, rank, blanker
+
+procedure main(args)
+   local hands, opts;
+
+   deck := deckimage := string(&letters); # initialize global variables
+   handsize := suitsize := *deck / 4;
+   rank := "AKQJT98765432";
+   blanker := repl(" ",suitsize);
+   denom := &lcase[1+:suitsize];
+
+   opts := options(args,"h+s+");
+   hands := \opts["h"] | 1;
+   &random := \opts["s"];
+
+   every 1 to hands do
+      display();
+
+
+end
+
+#  Display the hands
+#
+procedure display()
+   local layout, i;
+   static bar, offset;
+
+   initial {
+      bar := "\n" || repl("-",33);
+      offset := repl(" ",10)
+      };
+
+   deck := shuffle(deck);
+   layout := [];
+   every push(layout,show(deck[(0 to 3) * handsize + 1 +: handsize]));
+
+   write();
+   every write(offset,!layout[1]);
+   write();
+   every i := 1 to 4 do
+      write(left(layout[4][i],20),layout[2][i]);
+   write();
+   every write(offset,!layout[3]);
+   write(bar);
+end
+
+#  Put the hands in a form to display
+#
+procedure show(hand)
+   static clubmap, diamondmap, heartmap, spademap;
+   initial {
+      clubmap := denom || repl(blanker,3);
+      diamondmap := blanker || denom || repl(blanker,2);
+      heartmap := repl(blanker,2) || denom || blanker;
+      spademap := repl(blanker,3) || denom
+      };
+   return [
+      "S: " || arrange(hand,spademap),
+      "H: " || arrange(hand,heartmap),
+      "D: " || arrange(hand,diamondmap),
+      "C: " || arrange(hand,clubmap)
+      ];
+end
+
+#  Arrange hands for presentation
+#
+procedure arrange(hand,suit)
+   return map(map(hand,deckimage,suit) -- ' ',denom,rank);
+end
+
+# ---- options: inlined from the 1993 Icon benchmark suite's options.icn (was `link options`), so this program is
+# ---- one self-contained file that Arizona Icon and SCRIP read byte-identically (CEO-567 / CEO-1221).
+procedure options(arg,optstring)
+   local x,i,c,otab,flist,o,p;
+   /optstring := string(&letters);
+   otab := table();
+   flist := [];
+   while x := get(arg) do
+      x ? {
+         if ="-" & not pos(0) then {
+            if ="-" & pos(0) then break;
+            while c := move(1) do
+               if i := find(c,optstring) + 1 then
+                  otab[c] :=
+                     if any(':+.',o := optstring[i]) then {
+                        p := "" ~== tab(0) | get(arg) |
+                              stop("No parameter following -",c);
+                        case o of {
+                           ":": p;
+                           "+": integer(p) |
+                                 stop("-",c," needs numeric parameter");
+                           ".": real(p) |
+                                 stop("-",c," needs numeric parameter")
+                           }
+                        }
+                     else 1
+               else stop("Unrecognized option: -",c)
+         }
+         else put(flist,x)
+      };
+   while push(arg,pull(flist));
+   return otab;
+end
+
+# ---- shuffle: inlined from the 1993 Icon benchmark suite's shuffle.icn (was `link shuffle`), so this program is
+# ---- one self-contained file that Arizona Icon and SCRIP read byte-identically (CEO-567 / CEO-1221).
+procedure shuffle(x)
+   x := string(x);
+   every !x :=: ?x;
+   return x;
+end

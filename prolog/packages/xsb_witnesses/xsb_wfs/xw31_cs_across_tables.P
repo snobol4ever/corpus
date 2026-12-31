@@ -1,0 +1,31 @@
+% xw31_cs_across_tables (officer_04 2026-12-02; compl_semantics step 3): the loop runs across tables. A WFS table in a loop with a
+% compl_semantics one is evaluated by the completion semantics (tables.tex, "(W)CS and WFS can be mixed"); a loop of WFS tables alone
+% stays false; a delayed answer is simplified across the SCC (the manual's m_1 example: one answer, undefined, delay [m_1_2(a)]); a loop
+% every derivation of which fails stays failed (test_wcs_simpl's cf_1). Ref cut from XSB 5.0.0, twice, the same.
+:- import numbervars/1 from num_vars.
+:- import member/2 from basics.
+:- table p_cs/1, m_1_1/1, m_1_2/1, m_1_3/1, m_1_4/1, cf_1/0, cf_2/0, cf_3/0, cf_4/0 as compl_semantics.
+:- table p_wfs/1, a_wfs/1, b_wfs/1.
+p_cs(X) :- p_wfs(X).
+p_wfs(X) :- p_cs(X).
+a_wfs(X) :- b_wfs(X).
+b_wfs(X) :- a_wfs(X).
+m_1_1(X) :- m_1_2(X).
+m_1_1(a) :- m_1_2(a).
+m_1_2(X) :- m_1_3(X).
+m_1_2(a) :- m_1_3(a).
+m_1_3(X) :- m_1_4(X), fail.
+m_1_3(a) :- m_1_4(a).
+m_1_4(X) :- m_1_1(X).
+m_1_4(a) :- m_1_1(a).
+cf_1 :- cf_2.
+cf_2 :- cf_3.
+cf_3 :- cf_4, fail.
+cf_4 :- cf_1.
+show(N,G) :- findall(A, (G, get_residual(G,R), copy_term(ans(N,G,R),A), numbervars(A)), L), sort(L,S), member(X,S), writeln(X), fail.
+show(N,_) :- writeln(done(N)).
+test :- show(p_cs,p_cs(_)), fail.
+test :- show(a_wfs,a_wfs(_)), fail.
+test :- show(m_1_1,m_1_1(_)), fail.
+test :- show(cf_1,cf_1), fail.
+test.

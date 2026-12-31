@@ -1,0 +1,4 @@
+:- export pa/2.
+:- import append/3 from basics.
+:- meta_predicate pa(2, +).
+pa(M:Nt, _S) :- Nt =.. Tl, append(Tl, [0,3], Ntl), C =.. Ntl, call(M:C).

@@ -1,0 +1,2 @@
+test3.sno: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 58 and 58 bytes
+timing.sno: DIFFERS-BETWEEN-RUNS: exit 1 and 1, 778 and 778 bytes

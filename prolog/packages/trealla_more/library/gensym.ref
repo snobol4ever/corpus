@@ -1,0 +1,14 @@
+ERROR: /tmp/s4e/developer_07/mine_jo24av4c/f/gensym.pl:6:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: /tmp/s4e/developer_07/mine_jo24av4c/f/gensym.pl:6:
+Warning:    Goal (directive) failed: gensym:use_module(library(iso_ext))
+ERROR: /tmp/s4e/developer_07/mine_jo24av4c/f/gensym.pl:7:
+ERROR:    source_sink `library(si)' does not exist
+Warning: /tmp/s4e/developer_07/mine_jo24av4c/f/gensym.pl:7:
+Warning:    Goal (directive) failed: gensym:use_module(library(si))
+Termination dump:
+predicate gensym:append_id/3 static 1
+predicate gensym:gensym/2 static 1
+predicate gensym:gensym_key/2 static 1
+predicate gensym:reset_gensym/1 static 1
+predicate user:trealla_more_drive/0 static 1

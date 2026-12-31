@@ -1,0 +1,6 @@
+Termination dump:
+predicate user:max_to_move/1 static 5
+predicate user:min_to_move/1 static 2
+predicate user:moves/2 static 7
+predicate user:prolog_sets_drive/0 static 1
+predicate user:staticval/2 static 8

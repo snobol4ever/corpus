@@ -1,0 +1,16 @@
+* arith_loop -- a round counts to 10000 by increment and reports the total.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   total = 0
+        step = 1
+loop    total = total + 1
+        step = LT(step, 10000) step + 1                  :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'arith_loop ' total
+END

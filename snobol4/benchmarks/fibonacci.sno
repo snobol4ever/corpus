@@ -1,0 +1,20 @@
+* fibonacci -- a round computes fib(0) to fib(18) by a doubly recursive function and adds them.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        DEFINE('fib(n)')                                 :(fib_end)
+fib     fib = LT(n, 2) n                                 :S(RETURN)
+        fib = fib(n - 1) + fib(n - 2)                    :(RETURN)
+fib_end
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   sum = 0
+        k = 0
+row     sum = sum + fib(k)
+        k = LT(k, 18) k + 1                              :S(row)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'fibonacci ' sum
+END

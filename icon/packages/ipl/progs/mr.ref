@@ -1,0 +1,50 @@
+pty 80x24 step 1
+mr_spool.mbox
+1  N    [ 10:Alice Example <al]  First test message
+2  N    [  7:Bob Example <bob@]  Second test message
+
+[1/2]:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 end
+mr_spool.mbox
+1  N    [ 10:Alice Example <al]  First test message
+2  N    [  7:Bob Example <bob@]  Second test message
+
+[1/2]: q
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

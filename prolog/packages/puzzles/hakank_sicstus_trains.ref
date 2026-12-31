@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_trains.pl:45:36: Syntax error: Operator expected
+ERROR: hakank_sicstus_trains.pl:50: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: threepath/4
+

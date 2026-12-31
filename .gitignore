@@ -1,0 +1,7 @@
+# What the programs write when they run
+/snobol4/packages/gimpel/asmtemp
+/snobol4/packages/spitbol_x64_tests/*.spx
+/snobol4/packages/spitbol_x64_tests/module.out
+# What GNU Pascal and Rakudo write beside a source
+*.gpi
+.precomp/

@@ -1,0 +1,42 @@
+ERROR: frequent.pl:31:
+ERROR:    No permission to modify static procedure `once/1'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:537
+Warning: frequent.pl:66:
+Warning:    Singleton variables: [First]
+ERROR: frequent.pl:87:
+ERROR:    No permission to modify static procedure `length/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:4180
+ERROR: frequent.pl:114:
+ERROR:    No permission to modify static procedure `copy_term/2'
+ERROR: fig24_10.pl:13:10: Syntax error: Operator expected
+ERROR: fig24_10.pl:14:5: Syntax error: Operator expected
+ERROR: fig24_10.pl:15:5: Syntax error: Operator expected
+ERROR: fig24_10.pl:16:5: Syntax error: Operator expected
+ERROR: fig24_10.pl:17:8: Syntax error: Operator expected
+ERROR: fig24_10.pl:20:13: Syntax error: Operator expected
+Warning: fig24_10.pl:58:
+Warning:    Singleton variables: [Move,Pos1]
+Warning: fig24_10.pl:62:
+Warning:    Singleton variables: [Move,Pos1]
+ERROR: fig24_10.pl:65:22: Syntax error: Operator expected
+ERROR: fig24_10.pl:71:17: Syntax error: Operator expected
+ERROR: fig24_10.pl:84:14: Syntax error: Operator expected
+ERROR: fig24_10.pl:88:14: Syntax error: Operator expected
+ERROR: fig24_10.pl:96:8: Syntax error: Operator expected
+Warning: fig24_10.pl:102:
+Warning:    Singleton variables: [S]
+Warning: fig24_10.pl:120:
+Warning:    Singleton variables: [Pos]
+ERROR: fig24_10.pl:122:13: Syntax error: Operator expected
+ERROR: fig24_10.pl:139:17: Syntax error: Operator expected
+ERROR: fig24_10.pl:156:14: Syntax error: Operator expected
+ERROR: fig24_10.pl:160:8: Syntax error: Operator expected
+ERROR: fig24_10.pl:164:11: Syntax error: Operator expected
+ERROR: fig24_10.pl:173:16: Syntax error: Operator expected
+ERROR: fig24_10.pl:176:18: Syntax error: Operator expected
+ERROR: fig24_10.pl:184:11: Syntax error: Operator expected
+ERROR: fig24_10.pl:186:11: Syntax error: Operator expected
+Warning: fig24_10.pl:200:
+Warning:    Redefined static procedure max/3
+Warning:    Previously defined at frequent.pl:98
+ERROR: fig24_10.pl:217:5: Syntax error: Operator expected

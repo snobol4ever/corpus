@@ -1,0 +1,31 @@
+ERROR: issues_test1156.pl:6:
+ERROR:    No permission to modify static procedure `true/0'
+ERROR: issues_test1156.pl:10:2: Syntax error: Operator expected
+Warning: issues_test1156.pl:11:
+Warning:    Singleton-marked variable appears more than once: _A
+Warning:    Singleton-marked variable appears more than once: _B
+ERROR: issues_test1156.pl:24:2: Syntax error: Operator expected
+ERROR: issues_test1156.pl:25:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1156.pl:31:2: Syntax error: Operator expected
+Warning: issues_test1156.pl:32:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1156.pl:32:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1156.pl:36:2: Syntax error: Operator expected
+Warning: issues_test1156.pl:37:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1156.pl:37:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1156.pl:41:2: Syntax error: Operator expected
+ERROR: issues_test1156.pl:42:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1156.pl:46:2: Syntax error: Operator expected
+Warning: issues_test1156.pl:47:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1156.pl:47:
+ERROR:    Full stop in clause-body?  Cannot redefine ,/2
+ERROR: issues_test1156.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

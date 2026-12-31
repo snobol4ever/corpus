@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_map_coloring.pl:55:8: Syntax error: Operator expected
+ERROR: hakank_sicstus_map_coloring.pl:84: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

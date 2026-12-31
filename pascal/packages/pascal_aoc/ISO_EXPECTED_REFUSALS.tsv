@@ -1,0 +1,4 @@
+# ISO_EXPECTED_REFUSALS.tsv -- pascal_aoc: entries whose dialect is ISO that ISO 7185 refuses, each graded as an EXPECTED REFUSAL (CEO-1228;
+# PLAN.md section PASCAL, order 3: a seat names the clause and its sentence, the grader writes the row): PASS when SCRIP refuses with a first
+# diagnostic naming ISO 7185; an acceptance, or a refusal in other words, is red. name<TAB>what fpc does<TAB>the clause<TAB>who read it.
+Dhole_aoc-2015/day18/day18	runs under fpc 3.2.2 -Miso	ISO 7185 6.2.1 violation: a block's parts out of order (label, const, type, var, procedure-and-function, statement; standard line 1657): const 6-8 after type 3-4; var 85-89 after the procedures 10-83	read from the source by DEVELOPER-04 2026-12-07, TRUE

@@ -1,0 +1,137 @@
+# WITNESS.tsv -- haskell_nofib: the output that the tree brings for each entry, beside the ORACLE's answer: entry<TAB>same|different|none<TAB>file under the root.
+# The answer is always the ORACLE's; this file is a witness alone.
+gc_circsim	none	
+gc_constraints	same	gc/constraints/constraints.faststdout
+gc_fibheaps	same	gc/fibheaps/fibheaps.stdout
+gc_fulsom	same	gc/fulsom/fulsom.faststdout
+gc_happy	none	
+gc_hash	same	gc/hash/hash.stdout
+gc_lcss	same	gc/lcss/lcss.faststdout
+gc_linear	same	gc/linear/linear.stdout
+gc_mutstore1	none	
+gc_mutstore2	none	
+gc_power	same	gc/power/power.faststdout
+gc_spellcheck	same	gc/spellcheck/spellcheck.stdout
+gc_treejoin	same	gc/treejoin/treejoin.stdout
+imaginary_bernouilli	same	imaginary/bernouilli/bernouilli.faststdout
+imaginary_digits-of-e1	same	imaginary/digits-of-e1/digits-of-e1.faststdout
+imaginary_digits-of-e2	same	imaginary/digits-of-e2/digits-of-e2.faststdout
+imaginary_exp3_8	same	imaginary/exp3_8/exp3_8.faststdout
+imaginary_gen_regexps	same	imaginary/gen_regexps/gen_regexps.faststdout
+imaginary_integrate	same	imaginary/integrate/integrate.stdout
+imaginary_kahan	none	
+imaginary_paraffins	same	imaginary/paraffins/paraffins.faststdout
+imaginary_primes	same	imaginary/primes/primes.faststdout
+imaginary_queens	same	imaginary/queens/queens.faststdout
+imaginary_rfib	same	imaginary/rfib/rfib.faststdout
+imaginary_tak	same	imaginary/tak/tak.faststdout
+imaginary_wheel-sieve1	same	imaginary/wheel-sieve1/wheel-sieve1.faststdout
+imaginary_wheel-sieve2	same	imaginary/wheel-sieve2/wheel-sieve2.faststdout
+imaginary_x2n1	same	imaginary/x2n1/x2n1.faststdout
+real_anna	same	real/anna/anna.stdout
+real_bspt	same	real/bspt/bspt.faststdout
+real_compress	same	real/compress/compress.stdout
+real_compress2	same	real/compress2/compress2.stdout
+real_eff_CS	same	real/eff/CS/CS.stdout
+real_eff_CSD	same	real/eff/CSD/CSD.stdout
+real_eff_FS	same	real/eff/FS/FS.stdout
+real_eff_S	same	real/eff/S/S.stdout
+real_eff_VS	same	real/eff/VS/VS.stdout
+real_eff_VSD	same	real/eff/VSD/VSD.stdout
+real_eff_VSM	same	real/eff/VSM/VSM.stdout
+real_fem	none	
+real_fluid	none	
+real_fulsom	same	real/fulsom/fulsom.faststdout
+real_gamteb	same	real/gamteb/gamteb.faststdout
+real_gg	same	real/gg/gg.faststdout
+real_grep	same	real/grep/grep.faststdout
+real_hidden	none	
+real_hpg	same	real/hpg/hpg.faststdout
+real_infer	same	real/infer/infer.stdout
+real_lift	same	real/lift/lift.faststdout
+real_linear	same	real/linear/linear.faststdout
+real_maillist	same	real/maillist/maillist.faststdout
+real_mkhprog	none	
+real_parser	same	real/parser/parser.stdout
+real_pic	none	
+real_prolog	same	real/prolog/prolog.stdout
+real_reptile	same	real/reptile/reptile.stdout
+real_rsa	same	real/rsa/rsa.faststdout
+real_scs	same	real/scs/scs.stdout
+real_symalg	same	real/symalg/symalg.stdout
+real_veritas	same	real/veritas/veritas.faststdout
+shootout_binary-trees	same	shootout/binary-trees/binary-trees.faststdout
+shootout_fannkuch-redux	same	shootout/fannkuch-redux/fannkuch-redux.faststdout
+shootout_fasta	none	
+shootout_k-nucleotide	different	shootout/k-nucleotide/k-nucleotide.faststdout
+shootout_n-body	same	shootout/n-body/n-body.faststdout
+shootout_pidigits	same	shootout/pidigits/pidigits.faststdout
+shootout_reverse-complement	none	
+shootout_spectral-norm	same	shootout/spectral-norm/spectral-norm.faststdout
+smp_chan	none	
+smp_stm001	none	
+smp_tchan	none	
+smp_threads001	same	smp/threads001/threads001.stdout
+smp_threads002	none	
+smp_threads003	none	
+smp_threads006	none	
+smp_threads007	none	
+spectral_ansi	same	spectral/ansi/ansi.faststdout
+spectral_atom	same	spectral/atom/atom.faststdout
+spectral_awards	same	spectral/awards/awards.out_template
+spectral_banner	same	spectral/banner/banner.stdout.template
+spectral_boyer	same	spectral/boyer/boyer.faststdout
+spectral_boyer2	same	spectral/boyer2/boyer2.faststdout
+spectral_calendar	same	spectral/calendar/calendar.faststdout
+spectral_cichelli	same	spectral/cichelli/cichelli.faststdout
+spectral_circsim	same	spectral/circsim/circsim.faststdout
+spectral_clausify	same	spectral/clausify/clausify.faststdout
+spectral_constraints	same	spectral/constraints/constraints.faststdout
+spectral_cryptarithm1	same	spectral/cryptarithm1/cryptarithm1.faststdout
+spectral_cryptarithm2	same	spectral/cryptarithm2/cryptarithm2.faststdout
+spectral_cse	same	spectral/cse/cse.faststdout
+spectral_dom-lt	same	spectral/dom-lt/dom-lt.faststdout
+spectral_eliza	same	spectral/eliza/eliza.faststdout
+spectral_exact-reals	same	spectral/exact-reals/exact-reals.stdout
+spectral_expert	same	spectral/expert/expert.faststdout
+spectral_fft2	same	spectral/fft2/fft2.stdout
+spectral_fibheaps	none	
+spectral_fish	none	
+spectral_gcd	same	spectral/gcd/gcd.faststdout
+spectral_hartel_comp_lab_zift	same	spectral/hartel/comp_lab_zift/comp_lab_zift.faststdout
+spectral_hartel_event	same	spectral/hartel/event/event.faststdout
+spectral_hartel_fft	same	spectral/hartel/fft/fft.faststdout
+spectral_hartel_genfft	same	spectral/hartel/genfft/genfft.faststdout
+spectral_hartel_ida	same	spectral/hartel/ida/ida.faststdout
+spectral_hartel_listcompr	same	spectral/hartel/listcompr/listcompr.faststdout
+spectral_hartel_listcopy	same	spectral/hartel/listcopy/listcopy.faststdout
+spectral_hartel_nucleic2	none	
+spectral_hartel_parstof	same	spectral/hartel/parstof/parstof.faststdout
+spectral_hartel_sched	same	spectral/hartel/sched/sched.faststdout
+spectral_hartel_solid	same	spectral/hartel/solid/solid.faststdout
+spectral_hartel_transform	same	spectral/hartel/transform/transform.faststdout
+spectral_hartel_typecheck	same	spectral/hartel/typecheck/typecheck.faststdout
+spectral_hartel_wang	same	spectral/hartel/wang/wang.faststdout
+spectral_hartel_wave4main	same	spectral/hartel/wave4main/wave4main.faststdout
+spectral_integer	none	
+spectral_knights	same	spectral/knights/knights.faststdout
+spectral_lambda	same	spectral/lambda/lambda.faststdout
+spectral_last-piece	same	spectral/last-piece/last-piece.stdout
+spectral_lcss	same	spectral/lcss/lcss.faststdout
+spectral_life	same	spectral/life/life.faststdout
+spectral_mandel	none	
+spectral_mandel2	none	
+spectral_mate	same	spectral/mate/mate.faststdout
+spectral_minimax	none	
+spectral_multiplier	same	spectral/multiplier/multiplier.faststdout
+spectral_para	none	
+spectral_power	none	
+spectral_pretty	same	spectral/pretty/pretty.stdout
+spectral_primetest	same	spectral/primetest/primetest.stdout
+spectral_puzzle	none	
+spectral_rewrite	same	spectral/rewrite/rewrite.stdout
+spectral_scc	same	spectral/scc/scc.stdout
+spectral_simple	none	
+spectral_sorting	same	spectral/sorting/sorting.faststdout
+spectral_sphere	same	spectral/sphere/sphere.faststdout
+spectral_treejoin	same	spectral/treejoin/treejoin.stdout

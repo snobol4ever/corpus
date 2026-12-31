@@ -1,0 +1,7 @@
+ERROR: sundry_task_actors.pl:20:
+ERROR:    source_sink `library(actors/tasks)' does not exist
+Warning: sundry_task_actors.pl:20:
+Warning:    Goal (directive) failed: user:use_module(library(actors/tasks))
+ERROR: sundry_task_actors.pl:19: Initialization goal raised exception:
+ERROR: spawn_send_recv/0: Unknown procedure: task_actor_self/1
+

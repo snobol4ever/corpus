@@ -1,0 +1,7 @@
+ERROR: issues_test0157.pl:3:
+ERROR:    Type error: `callable' expected, found `"X"' (a string)
+ERROR: issues_test0157.pl:1: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

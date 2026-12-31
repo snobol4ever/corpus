@@ -1,0 +1,1 @@
+lister	PART:((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), [A-Za-z]+ [0-9]{1,2}, [0-9]{4} +[0-9]{1,2}:[0-9]{2} [ap]m)	the running machine clock: &dateline is the day and the minute of the run, a value no program computes (measured: the dateline moves between two runs a minute apart)

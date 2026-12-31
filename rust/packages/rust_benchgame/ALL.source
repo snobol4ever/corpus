@@ -1,0 +1,7 @@
+# Each answer (NAME.ref) is the ORACLE's own, asked twice and alike: rustc 1.101.0 (4fe83d837 2026-12-22), /home/oracles/rust/bin/rustc.
+# Its command: rustc --edition=2021 -C opt-level=3, another edition where compile_args names one.
+# Asked again: SCRIP=/home/harness/oracle JOBS=4 /home/harness/t rust_benchgame
+root	/home/resources/rust-programs-2026-12-25/benchmarks/benchmarksgame
+origin	the Rust programs of the Computer Language Benchmarks Game, https://salsa.debian.org/benchmarksgame-team/benchmarksgame, archive of master, sha256 86119166196ca483cbf60fac709d101144ca106a59032b359ab01e7c937595e7; the extension .rust renamed to .rs
+licence	BSD 3-clause (LICENSE.md in the root); read in place
+oracle	rustc 1.101.0 (4fe83d837 2026-12-22), /home/oracles/rust/bin/rustc

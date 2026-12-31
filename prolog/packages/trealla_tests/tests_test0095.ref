@@ -1,0 +1,9 @@
+ERROR: tests_test0095.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: tests_test0095.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: tests_test0095.pl:5:10: Syntax error: Operator expected
+ERROR: tests_test0095.pl:13:10: Syntax error: Operator expected
+ERROR: tests_test0095.pl:20: Initialization goal raised exception:
+ERROR: run/0: Unknown procedure: n_queens/2
+

@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_crew.pl:93:44: Syntax error: Operator expected
+ERROR: hakank_sicstus_crew.pl:185:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_crew.pl:197:20: Syntax error: Operator expected
+ERROR: hakank_sicstus_crew.pl:213:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_crew.pl:217: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

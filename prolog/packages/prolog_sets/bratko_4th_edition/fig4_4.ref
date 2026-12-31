@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:action/3 static 4
+predicate user:plan/3 static 2
+predicate user:prolog_sets_drive/0 static 1

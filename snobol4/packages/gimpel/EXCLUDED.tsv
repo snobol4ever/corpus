@@ -1,0 +1,6 @@
+# EXCLUDED.tsv -- gimpel: the programs of this package NOT IN THE SPITBOL DIALECT, out of the published denominator (CEO-1286): none.
+# Re-derived 2026-09-27 (coo) when the package became Catspaw's (Mark Emmer's) SPITBOL form (Lon 2026-09-27, CEO-1319): BAL and the SNOBOL4+
+# INFINIP left the package, and TRIG, FTRACE, VISIT and PHYSICAL ARE the SPITBOL form, so "a CSNOBOL4 feature SPITBOL does not support"
+# cannot be why sbl -bf refuses them -- a Catspaw-SPITBOL against x64-SPITBOL difference fails the two-fold test and stays in the
+# denominator as debt (OUTSIDE_SPITBOL_BASELINE.tsv, UNGRADABLE.tsv). The six rows before are in this file's git history.
+# name<TAB>NOT_SPITBOL_DIALECT<TAB>the feature, its dialect, and sbl -bf's measured refusal

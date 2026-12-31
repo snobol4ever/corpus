@@ -1,0 +1,6 @@
+ERROR: test_gate_pl_gnu_fd_spelling_answers_as_gprolog__ops.pl:3:16: Syntax error: Operator expected
+ERROR: test_gate_pl_gnu_fd_spelling_answers_as_gprolog__ops.pl:1: Initialization goal raised exception:
+ERROR: catch/3: Unknown procedure: main/1
+ERROR:   However, there are definitions for:
+ERROR:         main/0
+

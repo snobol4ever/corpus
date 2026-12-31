@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_seseman.pl:67:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_seseman.pl:102: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go2_tmp/3
+

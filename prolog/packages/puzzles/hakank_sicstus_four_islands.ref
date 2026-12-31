@@ -1,0 +1,6 @@
+Warning: hakank_sicstus_four_islands.pl:65:
+Warning:    Singleton variables: [Range]
+ERROR: hakank_sicstus_four_islands.pl:169:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_four_islands.pl:176: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

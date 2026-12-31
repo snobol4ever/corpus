@@ -1,0 +1,9 @@
+Termination dump:
+predicate user:adds/2 static 1
+predicate user:can/2 static 1
+predicate user:deletes/2 static 1
+predicate user:is_block/1 static 3
+predicate user:object/1 static 1
+predicate user:place/1 static 4
+predicate user:prolog_sets_drive/0 static 1
+predicate user:state1/1 static 1

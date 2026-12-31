@@ -1,0 +1,4 @@
+ERROR: samples/test_plplot.pl:7:
+ERROR:    source_sink `library(plplot)' does not exist
+Warning: samples/test_plplot.pl:7:
+Warning:    Goal (directive) failed: user:use_module(library(plplot))

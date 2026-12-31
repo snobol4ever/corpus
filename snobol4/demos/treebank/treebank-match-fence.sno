@@ -1,0 +1,15 @@
+        &TRIM       =   0
+        delim       =   SPAN(' ' CHAR(10))
+        word        =   NOTANY('( )' CHAR(10))
++                       BREAK('( )' CHAR(10))
+        group       =   '('
++                       word
++                       ARBNO(delim FENCE(*group | word))
++                       ')'
+        treebank    =   POS(0) ARBNO(ARBNO(*group FENCE) delim FENCE) RPOS(0)
+        INPUT(.INPUT, 9, '[-f0 -r4194304]')
+        src         =   INPUT  :F(error)
+        src         ?   treebank  :F(error)
+        OUTPUT      =   'matched bytes=' SIZE(src)  :(END)
+error   OUTPUT      =   'Pattern match failed'
+END

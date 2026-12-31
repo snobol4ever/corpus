@@ -1,0 +1,11 @@
+#  select_driver.icn -- the grading vehicle for gprocs/select.icn: select() of a window the user drags a rubber band over, the selection written.
+link wopen
+link select
+procedure main()
+   local s;
+   WOpen("size=100,100") | stop("no window");
+   Fg("blue");
+   FillRectangle(&window, 20, 20, 30, 30);
+   s := select(&window);
+   write("selected: ", image(s) | "none");
+end

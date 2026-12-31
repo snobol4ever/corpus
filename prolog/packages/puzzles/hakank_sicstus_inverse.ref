@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_inverse.pl:63:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_inverse.pl:77: Initialization goal raised exception:
+ERROR: test/1: Unknown procedure: domain/3
+

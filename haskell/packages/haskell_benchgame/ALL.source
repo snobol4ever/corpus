@@ -1,0 +1,7 @@
+# Each answer (NAME.ref) is the ORACLE's own, asked twice and alike: ghc 9.14.2, /home/oracles/bin/ghc.
+# Its command: LC_ALL=C.UTF-8 ghc -O2 --make, GHC's own language without -XHaskell2010, the switches of compile_args added.
+# Asked again: SCRIP=/home/harness/oracle JOBS=4 /home/harness/t haskell_benchgame
+root	/home/resources/haskell-collection/benchmarks/benchmarksgame
+origin	the Haskell programs of the Computer Language Benchmarks Game, https://salsa.debian.org/benchmarksgame-team/benchmarksgame, archive of master, sha256 86119166196ca483cbf60fac709d101144ca106a59032b359ab01e7c937595e7; the extension .ghc renamed to .hs
+licence	BSD 3-clause (LICENSE.md in the root); read in place
+oracle	ghc 9.14.2, /home/oracles/bin/ghc

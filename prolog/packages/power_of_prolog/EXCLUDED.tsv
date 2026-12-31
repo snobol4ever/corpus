@@ -1,0 +1,2 @@
+# EXCLUDED.tsv -- power_of_prolog: the programs this package ships and does not grade, one row a program: name<TAB>CLASS<TAB>evidence,
+# the CLASS a word lib_excluded.sh accepts and the evidence the measurement that put the program out (the cfo 2026-11-14, row power_of_prolog-red-prolog-showcases-gallery).

@@ -1,0 +1,34 @@
+# UNGRADABLE.tsv -- jcon_tests: shipped programs that CANNOT be graded as standalone programs, each named with
+# the reason MEASURED against the oracle. THE PACKAGE LOCKDOWN (Lon 2026-09-06).
+# Columns: path <TAB> REASON <TAB> evidence (the oracle's own words + how it was measured).
+#
+# ORACLE: icont/iconx 9.5.25a, /home/packages/icon/icon-master/bin. CONTRACT: upstream tests/general/Test-icon --
+#   icont -s NAME.icn ; ./NAME < NAME.dat-if-present-else-/dev/null > out 2>&1 ; diff NAME.std out
+# Determinism is two runs ONE SECOND APART, never back-to-back (a back-to-back pair cannot detect clock dependence).
+#
+# ⛔ These stay IN the denominator (POPULATION LAW 2026-09-04): shipped, never graded, never counted as passed.
+# ⛔⭐ SUPERSEDES corpus a1623cf8f, which landed this same file concurrently with all TEN rows as
+#    NO-ORACLE-SHIPPED -- "upstream ships no link1.std, so ... ungradable against its own oracle, not work
+#    owed". Nine of those ten are right in substance. link1.icn is NOT: it is GRADABLE, measured against the
+#    live oracle (two-file compile + args `a b c` -> "{{ a }}/{{ b }}/{{ c }}", deterministic), and it has
+#    moved to UNGRADED.tsv. ⭐ "We hold no ref" is the SYMPTOM; the lockdown asks for the oracle's own
+#    REASON, and the two are only the same when the oracle has actually been asked. Declaring the symptom
+#    "not work owed" retires a live debt with a receipt saying it was checked -- the same class seat03 found
+#    in csnobol4 the same day (preload1/preload2 assumed ungradable, in fact gradable: a wiring gap).
+# ⛔ This file replaces the generic "(no .std shipped upstream)" string the runner used to print: that named the
+#    SYMPTOM (we hold no ref) where the lockdown requires the ORACLE'S OWN REASON. link1.icn was in that same
+#    undifferentiated gap and is in fact GRADABLE -- it is in UNGRADED.tsv, not here.
+#
+# ⭐ MIRRORED FROM OUTSIDE_ARIZONA_BASELINE.tsv 2026-09-09 (hq_P, ceo CEO-470), which is what makes the
+# inventory sum once test_icon_jcon_suite.sh takes these out of the graded denominator: the outside list
+# decides the DENOMINATOR, these rows are the same facts in the bucket the inventory reads.
+# ⛔⭐ kwds.icn's ROW IS REMOVED AND THE PROGRAM IS GRADED AND GREEN (hq_V 2026-09-10, ceo CEO-532).  I wrote
+# that row on 09-10 as the mirror of an OUTSIDE_ARIZONA_BASELINE.tsv row, and BOTH carried the same false
+# evidence sentence -- "THE SHIPPED kwds.std WAS CUT BY JCON ... &version: Jcon Version 2.2 and &features:
+# Java".  True of the file before corpus 5951c0703; false of the file on disk a day later, when kwds was in
+# that commit's OWN re-cut list and the seventeenth was recent.  ⛔ MIRRORING A ROW IS NOT MEASURING IT: the
+# gap split the mirror was written to satisfy (77+3+10=90 against shipped 91) is arithmetic about a NAME, and
+# it balanced just as well with the name in the wrong bucket -- an inventory that only has to SUM cannot tell
+# a correct ruling from a stale one, so the sum came out right and the program stayed excluded for a day.
+# The full reversal, the cure and hq_T's ruling on the class are recorded in OUTSIDE_ARIZONA_BASELINE.tsv,
+# which is where this row's twin lived; ONE PROGRAM CARRIES ONE RULING, and kwds now carries none.

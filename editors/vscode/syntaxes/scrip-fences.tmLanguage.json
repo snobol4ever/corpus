@@ -1,0 +1,239 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/markdown.mjs; change the source, not this file.",
+ "scopeName": "scrip.fences.injection",
+ "injectionSelector": "L:text.html.markdown, L:text.scriptix",
+ "patterns": [
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(snobol4|snobol|spitbol)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.snobol4",
+     "patterns": [
+      {
+       "include": "source.sno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(snocone|scrip)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.snocone",
+     "patterns": [
+      {
+       "include": "source.sc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(rebus)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.rebus",
+     "patterns": [
+      {
+       "include": "source.reb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(icon|unicon)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.icon",
+     "patterns": [
+      {
+       "include": "source.icn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(prolog)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.prolog",
+     "patterns": [
+      {
+       "include": "source.pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(pascal)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.pascal",
+     "patterns": [
+      {
+       "include": "source.pascal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "begin": "(^|\\G)(\\s*)(`{3,}|~{3,})\\s*(?i:(raku)((?:[ \\t{])[^`]*)?$)",
+   "end": "(^|\\G)(\\2|\\s{0,3})(\\3)\\s*$",
+   "name": "markup.fenced_code.block.markdown",
+   "beginCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    },
+    "4": {
+     "name": "fenced_code.block.language.markdown"
+    },
+    "5": {
+     "name": "fenced_code.block.language.attributes.markdown"
+    }
+   },
+   "endCaptures": {
+    "3": {
+     "name": "punctuation.definition.markdown"
+    }
+   },
+   "patterns": [
+    {
+     "begin": "(^|\\G)(\\s*)(.*)",
+     "while": "(^|\\G)(?!\\s*([`~]{3,})\\s*$)",
+     "contentName": "meta.embedded.block.raku",
+     "patterns": [
+      {
+       "include": "source.raku"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

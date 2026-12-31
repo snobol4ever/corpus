@@ -1,0 +1,10 @@
+Termination dump:
+predicate user:bestf/2 static 2
+predicate user:bestfirst/2 static 1
+predicate user:continue/7 static 3
+predicate user:expand/6 static 5
+predicate user:f/2 static 2
+predicate user:insert/3 static 2
+predicate user:min/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:succlist/3 static 2

@@ -1,0 +1,133 @@
+corpus
+Copyright (c) 2026 Lon Jones Cherryholmes
+
+What Lon Jones Cherryholmes and the SCRIP project wrote in this repository is given to
+the public domain under CC0 1.0 Universal: see LICENSE.
+
+The rest is the work of others. It may be given out again as long as its attribution goes
+with it. Each part keeps the terms of its owner; the CC0 above does not cover it. This file
+names every such part, its owner, its terms, and the file that holds its notice word for
+word. Who gives a part out again gives that file with it.
+
+Nothing under the GNU General Public License, the GNU Lesser General Public License or the
+GNU Free Documentation License is in this repository, and no program or data of others that
+comes with no terms at all.
+
+
+PUBLIC DOMAIN, BY THE WORD OF THE OWNER
+
+  The Icon programming language, its program library and its tests
+  Ralph and Madge Griswold, Gregg Townsend and many others, The University of Arizona
+  https://github.com/gtownsend/icon
+    icon/packages/arizona_tests  icon_v8_tests  ipl  ipl_gpacks  ipl_gprocs  ipl_gprogs
+    ipl_mprogs  ipl_v88  icon_packs  pack_ibpag2  pack_idol  pack_loadfuncpp  pack_skeem
+    pack_tcll1;  icon/benchmarks (but shootout/);  reference/icon/icont-bench;
+    reference/ebnf/icon-grammar.h
+  The README of the distribution: "This material is in the public domain. You may use and
+  copy this material freely. This privilege extends to modifications, although any modified
+  version of this system given to a third party should clearly identify your modifications
+  as well as the original source."
+  OUR CHANGE: the programs were given the semicolons that SCRIP's Icon asks for; the
+  README or CONVERSION-PROOF.tsv of each folder says so, file by file.
+  Three places carry a notice of their own, which stays in them:
+    icon/packages/ipl/gprocs/cardbits.icn     Sun Microsystems, Network Computing Devices,
+                                              Donald R. Woods, David Lemke, Heather Rose
+    icon/packages/ipl_gpacks/htetris/         Henrik Sandin, 1999
+    icon/packages/ipl/progs/hcal4unx.icn      Alan D. Corre, 1990
+
+  The program library of Unicon, the files that say "This file is in the public domain"
+  https://github.com/uniconproject/unicon
+    unicon/packages/unicon_ipl  uni_ipl
+
+
+FREE WITH THE NOTICE
+
+  JCON, a Java implementation of Icon. Gregg Townsend and Todd Proebsting.
+  Copyright 1998-1999 Arizona Board of Regents; all rights reserved.
+    icon/packages/jcon-compiler  jcon-ref  jcon_tests;  icon/demos/jcon;
+    reference/ebnf/icon-references;  two programs in jupyter/notebooks/Icon_in_SCRIP.ipynb
+  Notice: COPYRIGHT in each folder, jcon-COPYRIGHT, jupyter/notebooks/COPYRIGHT.jcon.
+  OUR CHANGE: semicolons, as above.
+
+  Goaldi. Copyright 2015 Arizona Board of Regents; all rights reserved.
+    reference/icon/goaldi                         Notice: LICENSE.adoc
+
+  James F. Gimpel, "Algorithms in SNOBOL4". (c) Copyright 1976 Bell Telephone
+  Laboratories, Inc.; (c) Copyright 1986, 1998 Catspaw, Inc.
+    snobol4/packages/gimpel;  146 files of snobol4/include;  the Gimpel includes of
+    snobol4/packages/snoflake_suite;  SPELL.INC of snobol4/packages/gate_cases_snobol4;
+    code.sno of snobol4/packages/dotnet
+  Notice: at the head of each include file; snobol4/packages/gimpel/COPYRIGHT.
+  OUR CHANGE: reserved words in upper case, and what Linux asks for; EDITS.tsv names each
+  line.
+
+  Michael G. Shafto, "Artificial Intelligence Programming in SNOBOL4", the diskette of
+  Catspaw, Inc., 1987: "The material on this diskette may be distributed freely and without
+  restrictions of any kind."
+    snobol4/packages/aisnobol                     Notice: upstream/README.DOC
+
+  Pascal-P5 and its ISO 7185 tests. Copyright (c) 2020, Scott A. Franco; BSD-style.
+  https://github.com/samiam95124/Pascal-P5
+    pascal/packages/p5  pat  pascal_p5_samples;  pascal/demos/p5  basics  startrek;
+    jupyter/demos/startrek                        Notice: LICENSE.pascal-p5 in each
+  fbench.pas of pascal/benchmarks is John Walker's, free with its origin named: its head.
+
+  TeX. Donald E. Knuth. A changed copy may not be called TeX.
+    pascal/demos/tex                              Notice: in tex.web; README.md
+
+  The Computer Language Benchmarks Game, revised BSD
+    icon/benchmarks/shootout                      Notice: LICENSE
+
+  CSNOBOL4. Copyright (c) 1993-2021, Philip L. Budne; BSD 2-clause
+    snobol4/packages/csnobol4_suite;  snobol4/include/bq.sno      Notice: COPYRIGHT
+
+  Snoflake. Copyright (c) 2012-2026, Ori Livneh; BSD
+    snobol4/packages/snoflake_suite               Notice: LICENSE, LICENSE-CSNOBOL4
+
+  SPITBOL-88. (c) Copyright 1985, 1994 Catspaw, Incorporated; BSD 2-clause
+    snobol4/packages/spitbol_88/DEMOS/KWIC1.in    Notice: LICENSE
+
+  SWI-Prolog's tests and CHR programs; BSD 2-clause
+    prolog/packages/swi_tests  prolog_chr_swi     Notice: in each file; COPYING, LICENSE.chr
+
+  MIT licence
+    icon/packages/gdemos  icon_lane_tools  pcl  pl_icon_examples    Peter Lane
+    icon/packages/icon_lab  icon_rwl                                Radomir Krawczykiewicz
+    icon/packages/icon_numeronym                                    Reid Netterville III
+    prolog/packages/eliza_prolog;  prolog/demos/eliza;  jupyter/demos/eliza   Martin Mares
+    prolog/packages/exercism_prolog;  snocone/packages/exercism_snocone;
+      jupyter/demos/Exercism-SNOBOL4                                Exercism
+    prolog/packages/plc_library                                     Wouter Beek
+    prolog/packages/press;  prolog/demos/press                      University of Edinburgh
+    prolog/packages/puzzles                    Hakan Kjellerstrand; James Constable (P-99)
+    prolog/packages/trealla_tests                                   Andrew Davison
+    prolog/demos/chat80                        David H. D. Warren, Fernando C. N. Pereira
+    pascal/packages/grammar                                         Christophe Staiesse
+    snobol4/packages/dotnet                                         Jeffrey A. Cooper
+    editors/vscode/node_modules                each package has its own licence file, MIT or ISC
+  Notice: LICENSE, LICENCE, LICENSE.txt, LICENSE.name or UPSTREAM-README.md in each folder;
+  overview.adoc in pcl.
+  OUR CHANGE in snocone/packages/exercism_snocone: the SNOBOL4 solutions rewritten in Snocone.
+
+  Apache License 2.0
+    prolog/packages/logtalk_iso;  prolog/demos/logtalk       Paulo Moura, Logtalk
+    prolog/packages/prolog_projog                            Projog, github.com/s-webber/projog
+  Notice: LICENSE.txt and NOTICE.txt; LICENSE.projog.
+
+  Artistic License 2.0
+    raku/packages/roast  nqp                   The Perl Foundation, the Raku community
+    raku/benchmarks                            raku-bench, Copyright 2012-2014 Geoffrey Broadwell
+  Notice: LICENSE in each.
+  OUR CHANGE in raku/benchmarks: the kernels were made to stand alone; README.md names
+  each change.
+
+  Perl 5. Copyright (C) 1987-2023 by Larry Wall and others. Given out here under the
+  Artistic License, which Perl offers beside the GNU General Public License.
+    raku/packages/perl5                        Notice: COPYRIGHT
+
+
+FOLDERS THAT HOLD NO PROGRAM OF OTHERS
+
+A package with a file ALL.source holds our tables and what a reference compiler printed for
+programs that are not stored here. ALL.source names where those programs are and whose
+they are.

@@ -1,0 +1,6 @@
+.vscode/**
+.gitignore
+*.vsix
+grammar-src/**
+tools/**
+package-lock.json

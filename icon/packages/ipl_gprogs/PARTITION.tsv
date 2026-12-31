@@ -1,0 +1,153 @@
+# PARTITION.tsv -- built by util_suite_partition.py (R-1676; ARCH-SUITE-PARTITIONS.md); regenerate, never edit by hand; `util_suite_partition.py check <ALL.csv>` is the gate.
+# params: core_k=3 ubiquitous=0.5 chunk_entries=100 secs=none
+# shape: entries=149 features=3 ubiquitous=1(package) distinctive=2 core=6 clusters=119 chunks=2 sizes=100,43
+entry	part	cluster	shells
+bme	chunk:01	family:bme	
+breakout	chunk:01	family:breakout	
+browser	chunk:01	family:browser	
+calib	chunk:01	family:calib	
+cameleon	chunk:01	family:cameleon	
+chernoff	core	core	want_rc
+coloralc	chunk:01	family:coloralc	
+colormap	chunk:01	family:colormap	
+colrbook	chunk:01	family:colrbook	
+colrname	core	core	fixtures
+colrpick	chunk:01	family:colrpick	
+concen	chunk:01	family:concen	
+cw	chunk:01	family:cw	
+design1	chunk:01	family:design	
+design2	chunk:01	family:design	
+design3	chunk:01	family:design	
+etch	chunk:01	family:etch	
+facebend	chunk:01	family:facebend	
+fetti	chunk:01	family:fetti	
+findtile	chunk:01	family:findtile	
+flake	chunk:01	family:flake	
+fontpick	chunk:01	family:fontpick	
+fractlin	chunk:01	family:fractlin	
+gamma	chunk:01	family:gamma	
+giftoims	core	core	fixtures
+gpxtest	chunk:01	family:gpxtest	
+gridedit	chunk:01	family:gridedit	
+img	chunk:01	family:img	
+imgcolrs	core	core	fixtures
+julia1	chunk:01	family:julia	
+kaleido	chunk:01	family:kaleido	
+keypunch	chunk:01	family:keypunch	
+koch	chunk:01	family:koch	
+lorenz	chunk:01	family:lorenz	
+lsys	chunk:01	family:lsys	
+mandala	chunk:01	family:mandala	
+mandel1	chunk:01	family:mandel	
+mandel2	chunk:01	family:mandel	
+moire	chunk:01	family:moire	
+offtiler	chunk:01	family:offtiler	
+orbit	chunk:01	family:orbit	
+othello	chunk:01	family:othello	
+palcheck	chunk:01	family:palcheck	
+palette	chunk:01	family:palette	
+penelope	chunk:01	family:penelope	
+plotter	chunk:01	feat:fixtures	fixtures
+pme	chunk:01	family:pme	
+procater	chunk:01	family:procater	
+profile	chunk:02	family:profile	
+profiler	chunk:02	family:profiler	
+prompt	chunk:02	family:prompt	
+rings	chunk:02	family:rings	
+rolypoly	chunk:02	family:rolypoly	
+selectle	chunk:02	family:selectle	
+sensdemo	chunk:02	family:sensdemo	
+showtile	chunk:02	family:showtile	
+sier	chunk:01	family:sier	
+sier1	chunk:01	family:sier	
+sier2	chunk:01	family:sier	
+snapper	chunk:02	family:snapper	
+spiral	chunk:02	family:spiral	
+spiro	chunk:02	family:spiro	
+spokes	chunk:02	family:spokes	
+sym4mm	chunk:02	family:symmm	
+symdraw	chunk:02	family:symdraw	
+testpatt	chunk:02	family:testpatt	
+textures	chunk:02	family:textures	
+tilescan	chunk:02	family:tilescan	
+travels	chunk:02	family:travels	
+viewpane	chunk:02	family:viewpane	
+wevents	chunk:02	family:wevents	
+xgamma	chunk:02	family:xgamma	
+iview	chunk:01	family:iview	
+imgtolst	chunk:01	family:imgtolst	
+rstarlab	chunk:02	family:rstarlab	
+imstogif	chunk:01	family:imstogif	
+zoomtile	chunk:02	family:zoomtile	
+striper	chunk:02	family:striper	
+isd2gif	chunk:01	family:isdgif	
+isd2xgrid	chunk:01	family:isdxgrid	
+linden	chunk:01	family:linden	
+drip	chunk:01	family:drip	
+hsvpick	chunk:01	family:hsvpick	
+splat	chunk:02	family:splat	
+vqueens	chunk:02	family:vqueens	
+rects	chunk:02	family:rects	
+randweav	chunk:02	family:randweav	
+binpack	chunk:01	family:binpack	
+bpack	chunk:01	family:bpack	
+gallery	chunk:01	family:gallery	
+gif2wif	chunk:01	family:gifwif	
+gxplor	chunk:01	family:gxplor	
+flohisto	chunk:01	family:flohisto	
+tgdemo	chunk:02	family:tgdemo	
+gif2rows	chunk:01	feat:fixtures	fixtures
+giftopat	chunk:01	feat:fixtures	fixtures
+poller	chunk:01	feat:fixtures	fixtures
+rectile	chunk:01	feat:fixtures	fixtures
+seamcut	chunk:01	feat:fixtures	fixtures
+ims2pat	chunk:01	family:imspat	
+xpmtoims	chunk:02	family:xpmtoims	
+trycolor	chunk:02	family:trycolor	
+imgpaper	chunk:01	feat:fixtures	fixtures
+fstarlab	chunk:01	family:fstarlab	
+xformpat	chunk:02	family:xformpat	
+pat2gif	chunk:01	family:patgif	
+gif2blp	chunk:01	family:gifblp	
+fileimag	chunk:01	family:fileimag	
+ca21	chunk:01	family:ca	
+img2grid	chunk:01	family:imggrid	
+spectra	chunk:02	family:spectra	
+repeater	chunk:02	family:repeater	
+picktile	chunk:01	family:picktile	
+scroll	core	core	want_rc
+mandel3	chunk:01	family:mandel	
+ipicker	chunk:01	family:ipicker	
+hb	chunk:01	family:hb	
+subdemo	chunk:02	family:subdemo	
+kaleid	core	core	want_rc
+colorwif	chunk:01	family:colorwif	
+bitdemo	chunk:01	family:bitdemo	
+wheel	chunk:02	family:wheel	
+mercator	chunk:01	family:mercator	
+randweb	chunk:02	family:randweb	
+trkvu	chunk:02	family:trkvu	
+dlgvu	chunk:01	family:dlgvu	
+isd2ill	chunk:01	family:isdill	
+showcolr	chunk:02	family:showcolr	
+tryfont	chunk:02	family:tryfont	
+isd2grid	chunk:01	family:isdgrid	
+colorup	chunk:01	family:colorup	
+fev	chunk:01	feat:want_rc	want_rc
+hvc	chunk:01	family:hvc	
+gif2isd	chunk:01	feat:fixtures	fixtures
+isd2disd	chunk:01	feat:fixtures	fixtures
+isd2wif	chunk:01	feat:fixtures	fixtures
+plat	chunk:01	feat:fixtures	fixtures
+histo	chunk:01	feat:fixtures	fixtures
+imltogif	chunk:01	feat:fixtures	fixtures
+blp2grid	chunk:01	feat:fixtures	fixtures
+findrpt	chunk:01	feat:fixtures	fixtures
+sympmm	chunk:01	feat:fixtures	fixtures
+scroller	chunk:01	feat:fixtures	fixtures
+recticle	chunk:02	family:recticle	
+mirroror	chunk:01	feat:fixtures	fixtures
+spider	chunk:02	family:spider	
+tron	chunk:02	family:tron	
+mover	chunk:01	family:mover	
+tess	chunk:01	feat:want_rc	want_rc

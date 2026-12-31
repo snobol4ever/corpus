@@ -1,0 +1,3 @@
+procedure icon_lexer procedure icon_lexer 2
+record lexer_token record constructor lexer_token 4
+procedure uppercase procedure uppercase 1

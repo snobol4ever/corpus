@@ -1,0 +1,22 @@
+QuitEvents: "q" "Q"
+QuitCheck("x") returns &null
+QuitCheck("Z") returns &null
+QuitCheck(65) returns &null
+QuitCheck("qq") returns &null
+QuitCheck(&null) returns &null
+QuitCheck("") returns &null
+q is a quit event: yes
+a is a quit event: no
+WOpen(): fails
+WOpen("size=100,100", "label=test"): fails
+WRead(/dev/null): fails at end of file
+WClose(/dev/null) returns a file
+
+Run-time error 140
+File wopen.icn; Line 104
+window expected
+offending value: &null
+Traceback:
+main()
+WWrite(list_5 = [&output,"  written by WWr...",42," ",3.5]) from line 27 in wopen_driver.icn
+runerr(140,&null) from line 104 in wopen.icn

@@ -1,0 +1,8 @@
+% xw02_wfs_driver -- plan xsb-tabling-wfs step 2, a driver of our own: the driver is the program, and the example is consulted at run time. The example gives one fact,
+% query(Name, Goal, Atoms, True, Undefined). The driver calls Goal, then tells of each atom what XSB holds it to be, true, undefined or false, and whether the example wants that.
+:- import member/2 from basics.
+test :- consult(xw02_p33), query(Name, Goal, Atoms, True, Undefined), write('Evaluating '), write(Name), write(' : '), write(Goal), nl, ( call(Goal), fail ; true ), tell_each(Atoms, True, Undefined).
+tell_each([], _, _).
+tell_each([Atom|Atoms], True, Undefined) :- held(Atom, Held), wanted(Atom, True, Undefined, Wanted), write(Atom), write(' is: '), write(Held), ( Held == Wanted -> write(' (OK)') ; write(' (WRONG)') ), nl, tell_each(Atoms, True, Undefined).
+held(Atom, Held) :- ( call_tv(Atom, Value) -> Held = Value ; Held = false ).
+wanted(Atom, True, Undefined, Wanted) :- ( member(Atom, True) -> Wanted = true ; member(Atom, Undefined) -> Wanted = undefined ; Wanted = false ).

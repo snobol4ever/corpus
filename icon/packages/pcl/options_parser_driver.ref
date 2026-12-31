@@ -1,0 +1,11 @@
+record option record constructor option 4
+record options record constructor options 5
+procedure options_parser_new procedure options_parser_new 0
+procedure options_add procedure options_add 4
+procedure options_title procedure options_title 2
+procedure options_parse procedure options_parse 2
+procedure options_find procedure options_find 2
+procedure options_has procedure options_has 2
+procedure options_value procedure options_value 2
+procedure options_write_help procedure options_write_help 1
+procedure options_arguments procedure options_arguments 1

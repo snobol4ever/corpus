@@ -1,0 +1,21 @@
+# UNGRADED.tsv -- arizona_tests: shipped programs NOT YET GRADED, each named with WHAT IT NEEDS.
+# ⛔⭐ RE-BUCKETED 2026-09-13 (ceo CEO-699/700/705, on Lon: "I think there is no such thing as UN-GRADEABLE"
+# and "Poppycock! We did it for the beauty test suite"). 33 rows moved here out of UNGRADABLE.tsv, which had
+# NEEDS_PTY, NEEDS_PREPROC_CONTRACT -- IS A SCHEDULE, NOT AN IMPOSSIBILITY, and may never sit in an
+# exclusion file. Each row says what it needs and what proves it gradable.
+# Columns: path <TAB> NEEDS <TAB> evidence.
+# UNGRADED.tsv -- arizona_tests: shipped, GRADABLE, not graded yet -- WORK OWED, and this file must reach zero
+# rows. THE PACKAGE LOCKDOWN (Lon 2026-09-06). Columns: path<TAB>CLASS<TAB>what is owed (lib_inventory.sh's own
+# documented and gate-tested shape).
+# ⛔ "ref not cut yet" WAS THIS HEADER'S WHOLE DESCRIPTION AND IT IS TOO NARROW (hq_T 2026-09-11, ceo CEO-578):
+# the two rows below SHIP a ref the oracle cut, and what is missing is a LIBRARY the ref's answers come out of.
+# ⭐ BOTH ARE NOW GRADED (hq_icon 2026-09-27/28): general/cfuncs and general/extlvals load the vendored clib/cfunc through their .clib sidecars, so their rows left this file and OUTSIDE_ARIZONA_BASELINE.tsv, which was deleted when its last row went.
+# The file's question is "what is owed", not "which refs are uncut" -- the second is one answer to the first.
+# ⛔ BOTH ROWS ARE ALSO NAMED IN OUTSIDE_ARIZONA_BASELINE.tsv, WITH THE SAME CLASS WORD, and that file carries
+# the measurement and its control arms. They are out of the graded denominator AND owed: those are not in
+# tension, they are the two halves hq_V's practice asks for -- an excluded name cannot be red, so it must stay
+# visible as work. ⛔ THE DAY libcfunc.so IS BUILT AGAINST OUR RUNTIME, BOTH FILES LOSE BOTH ROWS TOGETHER.
+# ⛔ CLASSES ARE THE CLOSED UNGRADED VOCABULARY (hq_T 2026-09-06), not new words: REF_NOT_CUT is the
+# link targets -- its own legacy spelling was literally GRADABLE -- and NEEDS_RUNNER_WIRING carries the
+# preprocessor contract and the pty. A coarse class is the bucket a lane picks work up by; the EVIDENCE
+# column carries what each one actually needs.

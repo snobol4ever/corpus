@@ -1,0 +1,16 @@
+finds the largest product if span equals length ... OK
+can find the largest product of 2 with numbers in order ... OK
+can find the largest product of 2 ... OK
+can find the largest product of 3 with numbers in order ... OK
+can find the largest product of 3 ... OK
+can find the largest product of 5 with numbers in order ... OK
+can get the largest product of a big number ... OK
+reports zero if the only digits are zero ... OK
+reports zero if all spans include zero ... OK
+rejects span longer than string length ... OK
+reports 1 for empty string and empty product (0 span) ... OK
+reports 1 for nonempty string and empty product (0 span) ... OK
+rejects empty string and nonzero span ... OK
+rejects invalid character in digits ... OK
+rejects negative span ... OK
+15 tests. 15 passes, 0 failures.

@@ -1,0 +1,10 @@
+ERROR: issues_test1069.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: issues_test1069.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: issues_test1069.pl:10:3: Syntax error: Operator expected
+ERROR: issues_test1069.pl:19:7: Syntax error: Operator expected
+ERROR: issues_test1069.pl:26:3: Syntax error: Operator expected
+ERROR: issues_test1069.pl:2: Initialization goal raised exception:
+ERROR: report/2: Unknown procedure: with_extra/0
+

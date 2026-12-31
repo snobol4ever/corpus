@@ -1,0 +1,5 @@
+library/plplot.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: plplot.pl:159:
+library/raylib.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: raylib.pl:874:
+library/sqlite3.pl: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: ERROR: sqlite3.pl:6:
+samples/test_sockets.pl: NEEDS-NETWORK: the source names library(sockets), Trealla's socket library; under swipl the load is refused and four of its mains print to no peer
+samples/test_timeout.pl: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 204 and 204 bytes

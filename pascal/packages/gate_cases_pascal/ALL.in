@@ -1,0 +1,32 @@
+{- 23 test_gate_pas_a_char_array_component_is_stored_read_and_copied_as_fpc_does__rd}
+hello
+world!
+{- 193 test_gate_pas_a_text_parameter_is_the_file_its_actual_names__tread}
+ab12 x
+second
+{- 404 test_gate_pas_the_input_buffer_variable_is_the_next_character__peek}
+ab
+
+cd
+{- 405 test_gate_pas_the_input_buffer_variable_is_the_next_character__walk}
+ab
+
+cd
+{- 314 test_gate_pas_eoln_needs_a_defined_file_not_at_its_end__ei}
+line one
+{- 26 test_gate_pas_a_char_array_field_and_a_heading_file_pass_by_var_as_fpc_does__hdrfile}
+ab cd
+efg
+{- 176 test_gate_pas_a_subrange_variable_is_given_only_values_of_its_subrange__ok}
+ 4
+{- 312 test_gate_pas_eoln_needs_a_defined_file_not_at_its_end__ctl}
+ab
+
+cd e
+{- 124 test_gate_pas_a_number_read_from_a_textfile_is_an_iso_signed_number__rr}
+10e+ 
+\ No newline at end of file
+{- 177 test_gate_pas_a_subrange_variable_is_given_only_values_of_its_subrange__rdg}
+ 10
+{- 279 test_gate_pas_an_unassigned_header_file_binds_to_stdio_only_under_iso_mode__hdrargs}
+stdin text

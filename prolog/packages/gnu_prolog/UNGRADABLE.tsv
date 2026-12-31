@@ -1,0 +1,16 @@
+# UNGRADABLE.tsv -- gnu_prolog: the shipped source files the ONE oracle (gprolog, lib_oracle_flags.sh gprolog_bin) gives no answer
+# for, so no driver's ref can be cut from it. name<TAB>CLASS<TAB>the oracle's reason, measured 2026-10-10 by the coo (row prolog-gnu-
+# every-prolog-source-file-...-ceo-1312). Each stays in the shipped denominator as debt (CEO-749, CEO-1286, CEO-1588 (a)); none is
+# EXCLUDED. A reason states what gprolog did, never what any other system did (lib_inventory.sh ARM 6).
+# 2026-10-10 (coo): re-measured under gprolog 1.6.0, the oracle since CEO-1598 -- it makes redefining a built-in a fatal compile error, so
+# four files of Pl2Wam (compat, sicslib, swilib, yaplib) join; their 1.4.5 drivers are removed.
+BipsPl/foreign.pl	ORACLE_REFUSES	gprolog 1.6.0 (gprolog_bin since CEO-1598) refuses to compile it: fatal error, redefining built-in predicate '$force_foreign_link'/0, compilation failed (1.4.5 refused it too: '$call_c'/1 not allowed in this mode)
+BipsPl/no_le_interf.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate '$use_le_interf'/0, compilation failed
+BipsPl/no_sockets.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate '$use_sockets'/0, compilation failed
+BipsPl/top_level.pl	NEEDS_INTERACTIVE_TTY	the interactive top level (top_level/0 and break/0 of the manual) reads its queries from the terminal; measured 2026-10-10 on gprolog 1.4.5 and again on 1.6.0, break/0 with its standard input at end of file opens a new break level without end ({Break Level 1} to {Break Level 1253} in 10 s on 1.4.5, then killed), so no fixed standard input gives the oracle an answer to cut
+Pl2Wam/ciaolib.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, invalid module name (library(prolog_sys)) should be an atom, compilation failed (1.4.5 the same)
+Pl2Wam/compat.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate prolog_file_name/2, compilation failed
+Pl2Wam/sicslib.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate g_assign/2, compilation failed
+Pl2Wam/swilib.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate callable/1, compilation failed
+Pl2Wam/whole.pl	ORACLE_REFUSES	gprolog refuses to compile it, 1.6.0 as 1.4.5: fatal error, cannot open file bip_list.pl - does not exist, compilation failed
+Pl2Wam/yaplib.pl	ORACLE_REFUSES	gprolog 1.6.0 refuses to compile it: fatal error, redefining built-in predicate g_assign/2, compilation failed

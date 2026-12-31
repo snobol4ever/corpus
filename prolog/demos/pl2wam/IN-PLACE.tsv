@@ -1,0 +1,3 @@
+# IN-PLACE.tsv -- demos/pl2wam: the files of GNU Prolog that this folder no longer holds, and where each is read: a path below $SCRIP_HOME, /home when it is not set.
+# GNU Prolog stands under the LGPL, version 3, or the GPL, version 2. Its files are run where they lie and are not opened by us. name<TAB>place<TAB>same (byte for byte what stood here) or differs (what stood here was changed by us).
+pl2wam.pl	oracles/gprolog-O2/src-tree/src/Pl2Wam/all.pl	differs

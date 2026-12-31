@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_torn_numbers.pl:50: Initialization goal raised exception:
+ERROR: torn/2: Unknown procedure: domain/3
+

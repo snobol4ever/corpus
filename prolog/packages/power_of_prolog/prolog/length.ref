@@ -1,0 +1,5 @@
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/length.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/length.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/length.pl:5:9: Syntax error: Operator expected

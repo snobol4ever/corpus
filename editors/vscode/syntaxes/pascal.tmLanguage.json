@@ -1,0 +1,302 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/pascal.mjs; change the source, not this file.",
+ "name": "Pascal",
+ "scopeName": "source.pascal",
+ "patterns": [
+  {
+   "include": "#code"
+  }
+ ],
+ "repository": {
+  "comments": {
+   "patterns": [
+    {
+     "begin": "\\{\\$",
+     "end": "\\}",
+     "name": "meta.preprocessor.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.directive.begin.pascal"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.directive.end.pascal"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\\G[A-Za-z]+",
+       "name": "keyword.control.directive.pascal"
+      },
+      {
+       "match": "[^}\\s]+",
+       "name": "constant.other.directive.pascal"
+      }
+     ]
+    },
+    {
+     "begin": "\\(\\*\\$",
+     "end": "\\*\\)",
+     "name": "meta.preprocessor.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.directive.begin.pascal"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.directive.end.pascal"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\\G[A-Za-z]+",
+       "name": "keyword.control.directive.pascal"
+      },
+      {
+       "match": "(?:[^*\\s]|\\*(?!\\)))+",
+       "name": "constant.other.directive.pascal"
+      }
+     ]
+    },
+    {
+     "begin": "\\{",
+     "end": "\\}",
+     "name": "comment.block.curly.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.begin.pascal"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.end.pascal"
+      }
+     }
+    },
+    {
+     "begin": "\\(\\*",
+     "end": "\\*\\)",
+     "name": "comment.block.paren-star.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.begin.pascal"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.end.pascal"
+      }
+     }
+    },
+    {
+     "begin": "//",
+     "end": "$",
+     "name": "comment.line.double-slash.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.pascal"
+      }
+     }
+    }
+   ]
+  },
+  "code": {
+   "patterns": [
+    {
+     "include": "#comments"
+    },
+    {
+     "begin": "'",
+     "end": "'(?!')|$",
+     "name": "string.quoted.single.pascal",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.pascal"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.pascal"
+      }
+     },
+     "patterns": [
+      {
+       "match": "''",
+       "name": "constant.character.escape.pascal"
+      }
+     ]
+    },
+    {
+     "match": "#(?:\\$\\h+|\\d+|%[01]+|&[0-7]+)",
+     "name": "constant.character.pascal"
+    },
+    {
+     "match": "\\$\\h+",
+     "name": "constant.numeric.integer.hexadecimal.pascal"
+    },
+    {
+     "match": "&[0-7]+",
+     "name": "constant.numeric.integer.octal.pascal"
+    },
+    {
+     "match": "%[01]+",
+     "name": "constant.numeric.integer.binary.pascal"
+    },
+    {
+     "match": "\\b\\d+(?:\\.\\d+(?:[eE][+-]?\\d+)?|[eE][+-]?\\d+)",
+     "name": "constant.numeric.float.pascal"
+    },
+    {
+     "match": "\\b\\d+\\b",
+     "name": "constant.numeric.integer.pascal"
+    },
+    {
+     "match": "(?i:\\b(program|unit|library)\\b)\\s+([A-Za-z_][A-Za-z0-9_]*(?:\\.[A-Za-z_][A-Za-z0-9_]*)*)",
+     "captures": {
+      "1": {
+       "name": "storage.type.module.pascal"
+      },
+      "2": {
+       "name": "entity.name.section.pascal"
+      }
+     }
+    },
+    {
+     "match": "(?i:\\b(procedure|function|constructor|destructor)\\b)\\s+((?:[A-Za-z_][A-Za-z0-9_]*\\.)*)([A-Za-z_][A-Za-z0-9_]*)",
+     "captures": {
+      "1": {
+       "name": "storage.type.function.pascal"
+      },
+      "2": {
+       "name": "entity.name.type.pascal"
+      },
+      "3": {
+       "name": "entity.name.function.pascal"
+      }
+     }
+    },
+    {
+     "match": "(?i:\\b(label|goto)\\b)\\s+([A-Za-z_][A-Za-z0-9_]*|\\d+)",
+     "captures": {
+      "1": {
+       "name": "keyword.control.pascal"
+      },
+      "2": {
+       "name": "entity.name.label.pascal"
+      }
+     }
+    },
+    {
+     "match": "^\\s*([A-Za-z_][A-Za-z0-9_]*)\\s*(=)\\s*(?=(?i:packed\\s+|bitpacked\\s+)?(?i:record|class|object|interface|array|set|file|\\^|\\()\\b|\\^)",
+     "captures": {
+      "1": {
+       "name": "entity.name.type.pascal"
+      },
+      "2": {
+       "name": "keyword.operator.comparison.pascal"
+      }
+     }
+    },
+    {
+     "match": "(?i:\\b(?:true|false|nil|maxint)\\b)",
+     "name": "constant.language.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:and_then|or_else|and|div|mod|not|shl|shr|xor|as|in|is|or)\\b)",
+     "name": "keyword.operator.word.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:inherited|otherwise|continue|finally|downto|except|repeat|begin|break|raise|until|while|case|else|exit|goto|then|with|asm|end|for|try|do|if|of|on|to)\\b)",
+     "name": "keyword.control.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:procedure|function|constructor|destructor|operator)\\b)",
+     "name": "storage.type.function.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:implementation|initialization|resourcestring|finalization|constructor|destructor|specialize|bitpacked|interface|procedure|threadvar|function|operator|property|exports|generic|library|program|object|packed|record|array|class|const|label|file|type|unit|uses|out|set|var)\\b)",
+     "name": "storage.type.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:tthreadsetthreaddebugnamehandlera|tthreadsetthreaddebugnamehandleru|tcriticalsectionhandlertryenter|twaitforthreadterminatehandler|tgetprocaddressordinalhandler|tallocatethreadvarshandler|tgetcurrentthreadidhandler|tbasiceventwaitforhandler|treleasethreadvarshandler|trelocatethreadvarhandler|tthreadgetpriorityhandler|tthreadsetpriorityhandler|prttirecordopoffsettable|tbasiceventcreatehandler|trttirecordopoffsetentry|trttirecordopoffsettable|tsemaphoredestroyhandler|tcriticalsectionhandler|tgetloaderrorstrhandler|trtleventhandlertimeout|tgetprocaddresshandler|trtlcreateeventhandler|presourcestringrecord|tinitthreadvarhandler|tresourcestringrecord|tsemaphoreposthandler|tsemaphorewaithandler|tsempahoreinithandler|tstandardcodepageenum|tunicodestringmanager|tunloadlibraryhandler|pthread_rwlockattr_t|sigrestorerhandler_t|tloadlibraryahandler|tloadlibraryuhandler|tthreadswitchhandler|pltvinittablestable|prtlcriticalsection|pstringmessagetable|pthread_mutexattr_t|pvararrayboundarray|tbeginthreadhandler|tdiy_fp_power_of_10|tentryinformationos|tfloatformatprofile|tinterfaceentrytype|tltvinittablestable|tmemchunk_fixed_hdr|trtlcriticalsection|tstringmessagetable|ttextlinebreakstyle|tvararrayboundarray|ppdynarraytypeinfo|pthread_condattr_t|pvararraycoorarray|sigactionhandler_t|tabstracterrorproc|tbasiceventhandler|tfpresourcehglobal|tfpresourcehmodule|tsafecallerrorproc|tvararraycoorarray|pdynarraytypedata|pdynarraytypeinfo|pmarshaledastring|taggregatedobject|tbacktracestrfunc|tctrlbreakhandler|tdynarraytypedata|tdynarraytypeinfo|tendthreadhandler|tentryinformation|tfpresourcehandle|tfpuexceptionmask|tfpuprecisionmode|tinterfacedobject|tmemchunk_var_hdr|marshaledastring|pfiletextrecchar|pmarshaledstring|pmethodnametable|ppmemchunk_fixed|prttirecordopvmt|pthread_rwlock_t|tasserterrorproc|tcontainedobject|tfiletextrecchar|tfpuroundingmode|tinterfacedclass|tinterfacegetter|tmethodnametable|tresourcemanager|trtleventhandler|trttirecordopvmt|enumreslangproc|enumresnameproc|enumrestypeproc|makeintresource|marshaledstring|mbstate_value_t|pinitfinaltable|pinterfaceentry|pinterfacetable|pmemchunk_fixed|precordinfofull|precordinfoinit|pthread_mutex_t|pvariantmanager|signalhandler_t|tcompareoptions|tdynlibsmanager|tfixedfreelists|tinitfinaltable|tinterfaceentry|tinterfacetable|tmemchunk_fixed|tmessagehandler|trecordinfofull|trecordinfoinit|tresourcehandle|tsystemcodepage|tvariantmanager|pdynarrayindex|pfpcheapstatus|pmemorymanager|ppltvinitentry|ppmemchunk_var|prawbytestring|precordelement|pthread_attr_t|pthread_cond_t|pucs4chararray|punicodestring|pvararraybound|tcompareoption|tdynarrayindex|textended80rec|tfpcheapstatus|tmemorymanager|tmethodnamerec|trecordelement|trttireccopyop|trttirecoptype|tthreadhandler|tthreadmanager|tucs4chararray|tvararraybound|nearcspointer|neardspointer|nearespointer|nearfspointer|neargspointer|nearsspointer|opaquepointer|pexceptobject|pexitprocinfo|pintegerarray|pltvinitentry|pmemchunk_var|ppcodepointer|ppointerarray|psigactionrec|rawbytestring|texceptobject|texitprocinfo|tfloatspecial|tfpuexception|tinitfinalrec|tmemchunk_var|tordinalentry|trttirecvarop|truntimeerror|unicodestring|integerarray|ltvinitentry|pclongdouble|pcodepointer|pmsgstrtable|pointerarray|pshortstring|punicodechar|sigactionrec|tclassgetter|tmsgstrtable|codepointer|codeptruint|ienumerable|ienumerator|nearpointer|pansistring|pcslonglong|pculonglong|peventstate|pexceptaddr|pnativeuint|polevariant|popaquedata|ppchararray|pppansichar|pppwidechar|psigcontext|punicoderec|putf8string|pwidestring|sched_param|shortstring|tboundarray|texceptaddr|texceptproc|theapstatus|tlineendstr|topaquedata|tpchararray|tsigcontext|tthreadfunc|tunicoderec|unicodechar|ansistring|codeptrint|farpointer|iinterface|iinvokable|nativeuint|olevariant|openstring|parrayinfo|pboolean16|pboolean32|pboolean64|pclonglong|pcunsigned|pfreelists|pinterface|pmbstate_t|pnativeint|pobjectvmt|ppansichar|ppdispatch|ppwidechar|pqwordbool|tarrayinfo|tdoublerec|terrorproc|tfreelists|tlibhandle|tobjectvmt|tprocedure|treal_type|trtlmethod|tsinglerec|ucs4string|utf8string|widestring|boolean16|boolean32|boolean64|cextended|idispatch|mbstate_t|nativeint|pansichar|pboolean8|pbytebool|pcalldesc|pcardinal|pcurrency|pdatetime|pdispatch|pdispdesc|pdynarray|pextended|plongbool|plongword|pplongint|pppointer|ppunknown|prtlevent|pshortint|psizeuint|psmallint|ptimespec|ptimezone|ptypekind|pucs2char|pucs4char|putf8char|pvararray|pwidechar|pwordbool|qwordbool|tansichar|tcalldesc|tdatetime|tdispdesc|tdynarray|tmmapargs|tqwordrec|trttiproc|tthreadid|ttypekind|tvararray|typedfile|ansichar|boolean8|bytebool|cardinal|currency|extended|filefunc|iunknown|longbool|longword|pansirec|pblksize|pboolean|pcdouble|pcsigned|pcsshort|pcuint16|pcuint32|pcuint64|pcushort|pfpstate|pinteger|pjmp_buf|plongint|poschunk|ppdouble|ppointer|pptruint|psiginfo|psizeint|psocklen|ptimeval|puintptr|punknown|putimbuf|putsname|pvardata|pvariant|pwchar_t|shortint|sigset_t|sizeuint|smallint|tansirec|textfile|tfpstate|timespec|timezone|toschunk|tsiginfo|ttextbuf|tvardata|tvartype|ucs2char|ucs4char|utf8char|widechar|wordbool|alusint|aluuint|boolean|filerec|float64|hglobal|hmodule|hresult|integer|jmp_buf|longint|pblkcnt|pcfloat|pcint16|pcint32|pcint64|pcschar|pcshort|pcslong|pcuchar|pcuint8|pculong|pdirent|pdouble|pintptr|pmethod|pointer|ppollfd|pppchar|pptrint|prlimit|psigset|psingle|pstatfs|pstring|ptime_t|ptruint|puint16|puint32|puint64|pvarrec|sizeint|tdiy_fp|textbuf|textrec|thandle|timeval|tmethod|tobject|trlimit|tstatfs|tvarrec|uintptr|utimbuf|utsname|valreal|valsint|valuint|variant|dirent|double|intptr|pcbool|pcchar|pcint8|pclass|pclock|pclong|pcsint|pcuint|pdword|perror|pfdset|pino64|pint16|pint32|pint64|piovec|pnlink|poff64|pollfd|ppbyte|ppchar|pqword|pssize|ptrint|puint8|real48|single|string|tclass|terror|tfdset|tvarop|uint16|uint32|uint64|dword|flock|int16|int32|int64|iovec|pbyte|pchar|pcint|pcomp|pdate|pguid|pint8|pkdev|pmode|ppvmt|preal|psize|pstat|ptext|ptime|pword|qword|sem_t|tda02|tdate|tguid|ttime|uint8|wchar|byte|char|comp|int8|pdev|pdir|pgid|pino|poff|ppid|ptms|puid|pvmt|real|stat|text|tvmt|word|dir|tms)\\b)(?!\\s*\\()",
+     "name": "support.type.pascal"
+    },
+    {
+     "match": "(?<!\\.)(?i:\\b(?:stringofchar|blockwrite|fileexists|floattostr|paramcount|strtofloat|blockread|lowercase|randomize|setlength|uppercase|assigned|filesize|fillchar|inttostr|ioresult|paramstr|runerror|strtoint|writestr|destroy|dispose|exclude|filepos|freemem|include|readstr|release|rewrite|writeln|append|arctan|assert|assign|concat|create|delete|format|getdir|getmem|insert|length|random|readln|rename|sizeof|unpack|upcase|chdir|close|erase|flush|mkdir|power|reset|rmdir|round|trunc|write|addr|copy|eoln|frac|free|halt|high|mark|move|pack|page|pred|read|seek|sqrt|succ|swap|trim|abs|chr|cos|dec|eof|exp|get|inc|int|low|max|min|new|now|odd|ord|pos|put|sin|sqr|str|val|hi|ln|lo|pi)\\b)",
+     "name": "support.function.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:reintroduce|deprecated|assembler|interrupt|nodefault|protected|published|absolute|abstract|external|overload|override|platform|register|safecall|default|forward|private|stdcall|varargs|virtual|export|inline|pascal|public|static|stored|strict|cdecl|write|near|read|far)\\b)(?=\\s*;)",
+     "name": "storage.modifier.pascal"
+    },
+    {
+     "match": "(?i:\\b(?:private|protected|public|published|strict)\\b)",
+     "name": "storage.modifier.pascal"
+    },
+    {
+     "match": "[A-Za-z_][A-Za-z0-9_]*(?=\\s*\\()",
+     "name": "entity.name.function.call.pascal"
+    },
+    {
+     "match": "[A-Za-z_][A-Za-z0-9_]*",
+     "name": "variable.other.pascal"
+    },
+    {
+     "match": ":=|\\+=|-=|\\*=|/=",
+     "name": "keyword.operator.assignment.pascal"
+    },
+    {
+     "match": "<>|<=|>=|<|>|=|><",
+     "name": "keyword.operator.comparison.pascal"
+    },
+    {
+     "match": "\\.\\.",
+     "name": "keyword.operator.range.pascal"
+    },
+    {
+     "match": "\\*\\*|[-+*/]",
+     "name": "keyword.operator.arithmetic.pascal"
+    },
+    {
+     "match": "[@^]",
+     "name": "keyword.operator.pointer.pascal"
+    },
+    {
+     "match": ";",
+     "name": "punctuation.terminator.statement.pascal"
+    },
+    {
+     "match": ",",
+     "name": "punctuation.separator.comma.pascal"
+    },
+    {
+     "match": ":",
+     "name": "punctuation.separator.colon.pascal"
+    },
+    {
+     "match": "\\.",
+     "name": "punctuation.accessor.pascal"
+    },
+    {
+     "match": "\\(\\.|\\[",
+     "name": "punctuation.section.brackets.begin.pascal"
+    },
+    {
+     "match": "\\.\\)|\\]",
+     "name": "punctuation.section.brackets.end.pascal"
+    },
+    {
+     "match": "\\(",
+     "name": "punctuation.section.parens.begin.pascal"
+    },
+    {
+     "match": "\\)",
+     "name": "punctuation.section.parens.end.pascal"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_talisman_square.pl:43:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_talisman_square.pl:89:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_talisman_square.pl:94:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_talisman_square.pl:113: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: talisman_square/3
+

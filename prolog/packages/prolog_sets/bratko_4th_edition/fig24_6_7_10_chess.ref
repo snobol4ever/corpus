@@ -1,0 +1,80 @@
+Termination dump:
+predicate user:::/2 static 2
+predicate user:absdiff/3 static 1
+predicate user:advice/2 static 6
+predicate user:bettergoal/2 static 1
+predicate user:bk/2 static 1
+predicate user:check/1 static 1
+predicate user:coord/1 static 8
+predicate user:cs/2 static 1
+predicate user:depth/2 static 1
+predicate user:diagngb/2 static 1
+predicate user:dist/3 static 1
+predicate user:end_of_game/1 static 1
+predicate user:holdinggoal/2 static 1
+predicate user:holds/3 static 4
+predicate user:horngb/2 static 1
+predicate user:in/1 static 1
+predicate user:inway/3 static 3
+predicate user:kings_close/1 static 1
+predicate user:legalmove/3 static 1
+predicate user:lpatt/1 static 1
+predicate user:manhdist/3 static 1
+predicate user:mate/1 static 1
+predicate user:max/3 static 1
+predicate user:member/2 static 2
+predicate user:move/4 static 9
+predicate user:n/2 static 1
+predicate user:newroomsmaller/2 static 1
+predicate user:ngb/2 static 1
+predicate user:okapproachedcsquare/2 static 1
+predicate user:okcsquaremdist/2 static 1
+predicate user:okorndle/2 static 1
+predicate user:ordered/3 static 1
+predicate user:our_king_edge/1 static 1
+predicate user:play/1 static 1
+predicate user:playgame/1 static 1
+predicate user:playgame/2 static 1
+predicate user:playmove/4 static 3
+predicate user:pos1/1 static 1
+predicate user:pos2/1 static 1
+predicate user:pos3/1 static 1
+predicate user:pos4/1 static 1
+predicate user:pos5/1 static 1
+predicate user:pos6/1 static 1
+predicate user:pos7/1 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:resetdepth/2 static 1
+predicate user:rookdivides/1 static 1
+predicate user:rookexposed/1 static 1
+predicate user:rooklost/1 static 2
+predicate user:room/2 static 1
+predicate user:roomgt2/1 static 1
+predicate user:sat/4 static 1
+predicate user:sat1/4 static 3
+predicate user:satall/4 static 2
+predicate user:satisfiable/3 static 1
+predicate user:show/1 static 2
+predicate user:showmove/1 static 1
+predicate user:side/2 static 1
+predicate user:stalemate/1 static 1
+predicate user:strategy/2 static 1
+predicate user:subtree/3 static 2
+predicate user:their_king_edge/1 static 1
+predicate user:themmoveconstr/2 static 1
+predicate user:themtomove/1 static 1
+predicate user:true/1 static 1
+predicate user:usmoveconstr/2 static 1
+predicate user:verngb/2 static 1
+predicate user:wk/2 static 1
+predicate user:wr/2 static 1
+predicate user:writepiece/2 static 1
+flag unknown fail
+op(140,fx,not)
+op(160,xfy,and)
+op(180,xfy,or)
+op(185,fx,if)
+op(190,xfx,then)
+op(200,xfy,:)
+op(200,xfy,::)
+op(220,xfy,..)

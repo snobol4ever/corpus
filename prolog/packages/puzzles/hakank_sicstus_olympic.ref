@@ -1,0 +1,5 @@
+Warning: hakank_sicstus_olympic.pl:52:
+Warning:    Singleton variables: [R]
+ERROR: hakank_sicstus_olympic.pl:83: Initialization goal raised exception:
+ERROR: olympic/1: Unknown procedure: domain/3
+

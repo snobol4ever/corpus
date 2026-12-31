@@ -1,0 +1,33 @@
+* claws5-match -- a round matches the data 30 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        &TRIM   =   0
+        claws   =   POS(0)
++                   ARBNO(
++                     ( (SPAN('0123456789')) '_CRD :_PUN'
++                     | (NOTANY('_') BREAK('_'))
++                       '_'
++                       (ANY(&UCASE) SPAN('0123456789' &UCASE))
++                     )
++                     SPAN(' ' CHAR(10))
++                   )
++                   RPOS(0)
+        rounds = +INPUT
+        limit = +INPUT
+        src =
+        nl = CHAR(10)
+load    line = INPUT                                     :F(loaded)
+        src = src line nl                                :(load)
+loaded
+        start = TIME()
+round   hits = 0
+        k = 1
+again   src claws                                        :F(report)
+        hits = hits + 1
+        k = LT(k, 30) k + 1                              :S(again)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'claws5-match ' hits ' ' SIZE(src)
+END

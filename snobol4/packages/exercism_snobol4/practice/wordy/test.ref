@@ -1,0 +1,28 @@
+just a number ... OK
+just a zero ... OK
+just a negative number ... OK
+addition ... OK
+addition with a left hand zero ... OK
+addition with a right hand zero ... OK
+more addition ... OK
+addition with negative numbers ... OK
+large addition ... OK
+subtraction ... OK
+multiplication ... OK
+division ... OK
+multiple additions ... OK
+addition and subtraction ... OK
+multiple subtraction ... OK
+subtraction then addition ... OK
+multiple multiplication ... OK
+addition and multiplication ... OK
+multiple division ... OK
+unknown operation ... OK
+Non math question ... OK
+reject problem missing an operand ... OK
+reject problem with no operands or operators ... OK
+reject two operations in a row ... OK
+reject two numbers in a row ... OK
+reject postfix notation ... OK
+reject prefix notation ... OK
+27 tests. 27 passes, 0 failures.

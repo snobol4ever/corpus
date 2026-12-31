@@ -1,0 +1,6 @@
+ERROR: janus_phase5.pl:8:
+ERROR:    source_sink `library(janus)' does not exist
+Warning: janus_phase5.pl:8:
+Warning:    Goal (directive) failed: user:use_module(library(janus))
+ERROR: janus_phase5.pl:61:46: Syntax error: Operator expected
+

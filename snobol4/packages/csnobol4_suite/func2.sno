@@ -1,0 +1,8 @@
+* BUG: alt entry label was not folded!!!!
+
+	DEFINE("Foo(X)", "y")	:(efoo)
+y	foo = "Hello " x	:(RETURN)
+efoo
+
+	OUTPUT = fOo("World")
+END

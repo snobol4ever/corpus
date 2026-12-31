@@ -1,0 +1,272 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/prolog.mjs; change the source, not this file.",
+ "name": "Prolog",
+ "scopeName": "source.pl",
+ "patterns": [
+  {
+   "match": "\\A#!.*$",
+   "name": "comment.line.shebang.pl"
+  },
+  {
+   "include": "#code"
+  }
+ ],
+ "repository": {
+  "code": {
+   "patterns": [
+    {
+     "begin": "%",
+     "end": "$",
+     "name": "comment.line.percentage.pl",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.pl"
+      }
+     }
+    },
+    {
+     "begin": "/\\*",
+     "end": "\\*/",
+     "name": "comment.block.pl",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.begin.pl"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.end.pl"
+      }
+     }
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])0'(?:\\\\(?:x\\h+\\\\?|[0-7]+\\\\?|.)|''|[^\\\\])",
+     "name": "constant.character.pl"
+    },
+    {
+     "begin": "\"",
+     "end": "\"(?!\")|(?<!\\\\|\\\\\\n)$",
+     "name": "string.quoted.double.pl",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.pl"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.pl"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\\\\(?:x\\h+\\\\?|[0-7]+\\\\?|u\\h{4}|U\\h{8}|.)|\\\\$",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "\"\"",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "~(?:\\d+|\\*)?[acdDeEfgGinpqrRsStw|+~]",
+       "name": "constant.other.placeholder.pl"
+      }
+     ]
+    },
+    {
+     "begin": "`",
+     "end": "`(?!`)|(?<!\\\\|\\\\\\n)$",
+     "name": "string.quoted.other.backtick.pl",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.pl"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.pl"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\\\\(?:x\\h+\\\\?|[0-7]+\\\\?|u\\h{4}|U\\h{8}|.)|\\\\$",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "``",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "~(?:\\d+|\\*)?[acdDeEfgGinpqrRsStw|+~]",
+       "name": "constant.other.placeholder.pl"
+      }
+     ]
+    },
+    {
+     "match": "^(:-)\\s*(create_prolog_flag|module_transparent|format_predicate|set_prolog_flag|initialization|meta_predicate|discontiguous|ensure_loaded|thread_local|style_check|set_stream|use_module|multifile|encoding|reexport|volatile|consult|dynamic|include|license|module|public|endif|table|elif|else|if|op)(?![\\p{L}\\p{N}_])",
+     "captures": {
+      "1": {
+       "name": "keyword.control.directive.pl"
+      },
+      "2": {
+       "name": "keyword.control.directive.pl"
+      }
+     }
+    },
+    {
+     "match": "^(?:[a-z][\\p{L}\\p{N}_]*|'(?:[^'\\\\]|\\\\.|'')*')(?=\\(|\\s*(?::-|-->)|\\s*\\.\\s*(?:%.*)?$)",
+     "name": "entity.name.function.pl"
+    },
+    {
+     "begin": "'",
+     "end": "'(?!')|(?<!\\\\|\\\\\\n)$",
+     "name": "string.quoted.single.atom.pl",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.pl"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.pl"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\\\\(?:x\\h+\\\\?|[0-7]+\\\\?|u\\h{4}|U\\h{8}|.)|\\\\$",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "''",
+       "name": "constant.character.escape.pl"
+      },
+      {
+       "match": "~(?:\\d+|\\*)?[acdDeEfgGinpqrRsStw|+~]",
+       "name": "constant.other.placeholder.pl"
+      }
+     ]
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:0x\\h+|0o[0-7]+|0b[01]+|\\d+'[0-9A-Za-z]+)(?![\\p{L}\\p{N}_])",
+     "name": "constant.numeric.integer.radix.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])\\d+(?:_\\d+)*(?:\\.\\d+(?:[eE][+-]?\\d+)?(?:Inf|NaN)?|[eE][+-]?\\d+)(?![\\p{L}\\p{N}_])",
+     "name": "constant.numeric.float.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])\\d+(?:_\\d+)*[rR]\\d+(?:_\\d+)*(?![\\p{L}\\p{N}_])",
+     "name": "constant.numeric.rational.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])\\d+(?:_\\d+)*(?![\\p{L}\\p{N}_])",
+     "name": "constant.numeric.integer.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])_(?![\\p{L}\\p{N}_])",
+     "name": "variable.language.anonymous.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])[\\p{Lu}_][\\p{L}\\p{N}_]*",
+     "name": "variable.other.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:is|mod|rem|div|rdiv|xor|divmod|as)(?![\\p{L}\\p{N}_]|\\()",
+     "name": "keyword.operator.word.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:true|false|fail|otherwise)(?![\\p{L}\\p{N}_]|\\()",
+     "name": "constant.language.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:dynamic|discontiguous|multifile|table|initialization|meta_predicate|module_transparent|thread_local|public|volatile)(?![\\p{L}\\p{N}_]|\\()",
+     "name": "storage.modifier.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:nth_integer_root_and_remainder|current_arithmetic_function|compound_name_arguments|unify_with_occurs_check|is_most_general_term|compound_name_arity|current_prolog_flag|read_term_from_atom|atomic_list_concat|current_predicate|pairs_keys_values|garbage_collect|random_property|set_prolog_flag|term_singletons|write_canonical|bounded_number|current_output|duplicate_term|initialization|string_to_atom|term_variables|with_output_to|aggregate_all|current_input|discontiguous|downcase_atom|ensure_loaded|number_string|print_message|string_concat|string_length|acyclic_term|atom_to_term|flush_output|intersection|number_chars|number_codes|pairs_values|split_string|string_chars|string_codes|succ_or_fail|term_to_atom|atom_concat|atom_length|atom_number|atom_string|cyclic_term|float_class|float_parts|list_to_set|number_vars|string_code|term_string|upcase_atom|atom_chars|atom_codes|current_op|nb_current|nb_linkarg|numbervars|pairs_keys|retractall|set_random|sub_string|use_module|var_number|write_term|assertion|char_code|char_type|code_type|copy_term|memberchk|multifile|nb_getval|nb_setarg|nb_setval|nonground|partition|peek_char|read_term|same_term|term_hash|b_getval|b_setval|callable|compound|get_char|get_code|max_list|min_list|predsort|put_char|sub_atom|subtract|sum_list|abolish|asserta|assertz|between|compare|consult|dynamic|exclude|findall|functor|include|integer|is_dict|is_list|keysort|maplist|must_be|numlist|retract|reverse|sformat|sumlist|tabling|writeln|append|assert|atomic|clause|delete|divmod|forall|format|ground|ignore|length|member|module|nonvar|number|repeat|select|setarg|string|writeq|bagof|catch|close|false|float|foldl|msort|print|setof|table|throw|union|write|atom|blob|call|fail|halt|last|nth0|nth1|once|open|plus|read|sort|succ|true|arg|not|tab|var|is|nl|op)(?=\\()",
+     "name": "support.function.pl"
+    },
+    {
+     "match": "(?<![\\p{L}\\p{N}_])(?:nl|halt|repeat|listing|told|seen|garbage_collect|trace|notrace|abort|break)(?![\\p{L}\\p{N}_]|\\()",
+     "name": "support.function.pl"
+    },
+    {
+     "match": "[\\p{Ll}][\\p{L}\\p{N}_]*(?=\\()",
+     "name": "entity.name.function.call.pl"
+    },
+    {
+     "match": "[\\p{Ll}\\p{Lo}][\\p{L}\\p{N}_]*",
+     "name": "constant.other.atom.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])\\.(?=\\s|%|$)",
+     "name": "punctuation.terminator.clause.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])(?::-|-->|\\?-)(?![-+*/\\\\^<>=~:.?@#&$])",
+     "name": "keyword.control.neck.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])(?:->|\\*->)(?![-+*/\\\\^<>=~:.?@#&$])",
+     "name": "keyword.control.conditional.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])(?:\\\\\\+)(?![-+*/\\\\^<>=~:.?@#&$])",
+     "name": "keyword.operator.logical.negation.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])(?:=\\.\\.|=@=|\\\\=@=|==|\\\\==|=|\\\\=|@<|@=<|@>|@>=|=:=|=\\\\=|<|>|=<|>=)(?![-+*/\\\\^<>=~:.?@#&$])",
+     "name": "keyword.operator.comparison.pl"
+    },
+    {
+     "match": "(?<![-+*/\\\\^<>=~:.?@#&$])(?:\\+|-|\\*|/|//|\\*\\*|\\^|<<|>>|/\\\\|\\\\/|\\\\)(?![-+*/\\\\^<>=~:.?@#&$])",
+     "name": "keyword.operator.arithmetic.pl"
+    },
+    {
+     "match": "[-+*/\\\\^<>=~:.?@#&$]+",
+     "name": "keyword.operator.pl"
+    },
+    {
+     "match": "!",
+     "name": "keyword.control.cut.pl"
+    },
+    {
+     "match": ";",
+     "name": "keyword.control.disjunction.pl"
+    },
+    {
+     "match": ",",
+     "name": "punctuation.separator.comma.pl"
+    },
+    {
+     "match": "\\|\\|?",
+     "name": "punctuation.separator.list-tail.pl"
+    },
+    {
+     "match": "\\(",
+     "name": "punctuation.section.parens.begin.pl"
+    },
+    {
+     "match": "\\)",
+     "name": "punctuation.section.parens.end.pl"
+    },
+    {
+     "match": "\\[",
+     "name": "punctuation.section.brackets.begin.pl"
+    },
+    {
+     "match": "\\]",
+     "name": "punctuation.section.brackets.end.pl"
+    },
+    {
+     "match": "\\{",
+     "name": "punctuation.section.braces.begin.pl"
+    },
+    {
+     "match": "\\}",
+     "name": "punctuation.section.braces.end.pl"
+    }
+   ]
+  }
+ }
+}

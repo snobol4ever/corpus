@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_coins_grid.pl:62:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins_grid.pl:106:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins_grid.pl:116:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_coins_grid.pl:119: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

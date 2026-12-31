@@ -1,0 +1,42 @@
+* claws5 -- a round counts the words and tags of the data into nested tables, 30 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        DEFINE('token()')  :(token_end)
+token   num = +num
+        mem = IDENT(mem) TABLE()
+        mem[num] = IDENT(mem[num]) TABLE()
+        mem[num][wrd] = IDENT(mem[num][wrd]) TABLE()
+        mem[num][wrd][tag] = IDENT(mem[num][wrd][tag]) 0
+        mem[num][wrd][tag] = mem[num][wrd][tag] + 1
+        token = .dummy  :(NRETURN)
+token_end
+        &TRIM   =   0
+        claws   =   POS(0)
++                   ARBNO(
++                     FENCE(
++                       (SPAN('0123456789') . num) '_CRD :_PUN'
++                     | (NOTANY('_') BREAK('_')) . wrd
++                       '_'
++                       (ANY(&UCASE) SPAN('0123456789' &UCASE)) . tag . *token()
++                     )
++                     SPAN(' ' CHAR(10))
++                   )
++                   RPOS(0)
+        rounds = +INPUT
+        limit = +INPUT
+        src =
+        nl = CHAR(10)
+load    line = INPUT                                     :F(loaded)
+        src = src line nl                                :(load)
+loaded
+        start = TIME()
+round   k = 1
+again   mem =
+        src claws                                        :F(report)
+        k = LT(k, 30) k + 1                              :S(again)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'claws5 ' SIZE(src) ' ' PROTOTYPE(CONVERT(mem, 'ARRAY'))
+END

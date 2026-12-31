@@ -1,0 +1,24 @@
+* var_access -- a round reads and writes five variables 10000 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   a = 1
+        b = 2
+        c = 0
+        d = 0
+        e = 0
+        i = 1
+loop    a = a + 1
+        b = b + 2
+        c = a + b
+        d = c + a
+        e = d + b
+        i = LT(i, 10000) i + 1                           :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'var_access ' e
+END

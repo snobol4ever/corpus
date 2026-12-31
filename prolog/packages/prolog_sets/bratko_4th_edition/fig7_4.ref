@@ -1,0 +1,9 @@
+Termination dump:
+predicate user:block/2 static 4
+predicate user:block_rectangle/2 static 1
+predicate user:box/2 static 3
+predicate user:fit/5 static 1
+predicate user:inside/2 static 1
+predicate user:no_overlap/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:rotate/2 static 2

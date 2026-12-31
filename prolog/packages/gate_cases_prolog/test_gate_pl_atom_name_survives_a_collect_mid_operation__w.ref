@@ -1,0 +1,3 @@
+ERROR: test_gate_pl_atom_name_survives_a_collect_mid_operation__w.pl:19: Initialization goal raised exception:
+ERROR: number_codes/2: Type error: `number' expected, found `$_3868' (a compound)
+

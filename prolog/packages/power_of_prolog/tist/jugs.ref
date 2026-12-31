@@ -1,0 +1,9 @@
+ERROR: /tmp/s4e/designer_06/mine_76c26px6/f/jugs.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_76c26px6/f/jugs.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_76c26px6/f/jugs.pl:2:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_76c26px6/f/jugs.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_76c26px6/f/jugs.pl:14:19: Syntax error: Operator expected

@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:is_true/1 static 4
+predicate user:prolog_sets_drive/0 static 1
+op(200,xfy,and)
+op(300,xfy,or)
+op(700,xfx,then)
+op(800,fx,if)

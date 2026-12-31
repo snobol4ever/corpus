@@ -1,0 +1,22 @@
+ERROR: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:2:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(reif))
+ERROR: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:4:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:4:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+Warning: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:234:
+Warning:    Clauses of animal/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:96
+Warning:    Current predicate: tree/1
+Warning:    Use :- discontiguous animal/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:245:
+Warning:    Clauses of is_true/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_xkwtpq44/f/animals.pl:15
+Warning:    Current predicate: tree_animal/2
+Warning:    Use :- discontiguous is_true/1. to suppress this message

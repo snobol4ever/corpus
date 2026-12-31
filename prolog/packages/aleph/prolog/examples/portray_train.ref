@@ -1,0 +1,119 @@
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:11:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:11:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:15:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:15:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:19:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:19:
+Warning:    Goal (directive) failed: user:aleph_set(i,2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:20:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:20:
+Warning:    Goal (directive) failed: user:aleph_set(clauselength,4)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:22:
+ERROR:    catch/3: Unknown procedure: modeh/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:22:
+Warning:    Goal (directive) failed: user:modeh(1,eastbound(+train))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:23:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:23:
+Warning:    Goal (directive) failed: user:modeb(1,short(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:24:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:24:
+Warning:    Goal (directive) failed: user:modeb(1,closed(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:25:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:25:
+Warning:    Goal (directive) failed: user:modeb(1,long(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:26:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:26:
+Warning:    Goal (directive) failed: user:modeb(1,open_car(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:27:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:27:
+Warning:    Goal (directive) failed: user:modeb(1,double(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:28:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:28:
+Warning:    Goal (directive) failed: user:modeb(1,jagged(+car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:29:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:30:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:31:24: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:32:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:32:
+Warning:    Goal (directive) failed: user:modeb(*,has_car(+train,-car))
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:34:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:34:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,short/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:35:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:35:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,closed/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:36:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:36:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,long/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:37:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:37:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,open_car/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:38:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:38:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,double/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:39:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:39:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,jagged/1)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:40:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:40:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,shape/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:41:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:41:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,wheels/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:42:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:42:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,has_car/2)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:43:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:43:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,load/3)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:62:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:62:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:296:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:296:
+Warning:    Goal (directive) failed: user:aleph_set(portray_literals,true)
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:345:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:345:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:346:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:346:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:353:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:353:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:354:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:354:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:362:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_97ckrb_4/f/portray_train.pl:362:
+Warning:    Goal (directive) failed: user:end_in_neg

@@ -1,0 +1,31 @@
+* mixed_workload -- a round parses a record into a table, adds it up and recurses, 200 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        DEFINE('rsum(n)')                                :(rsum_end)
+rsum    rsum = EQ(n, 0) 0                                :S(RETURN)
+        rsum = n + rsum(n - 1)                           :(RETURN)
+rsum_end
+        field = BREAK(',') . word ','
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   grand = 0
+        pass = 1
+record  tab = TABLE(16)
+        data = '10,20,30,40,50,60,70,80,90,100,'
+        count = 0
+parse   data field =                                     :F(calc)
+        count = count + 1
+        tab[count] = word + 0                            :(parse)
+calc    total = 0
+        j = 0
+add     j = LT(j, count) j + 1                           :F(next)
+        total = total + tab[j]                           :(add)
+next    grand = grand + total + rsum(10)
+        pass = LT(pass, 200) pass + 1                    :S(record)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'mixed_workload ' grand
+END

@@ -1,0 +1,7 @@
+# Each answer (NAME.ref) is the ORACLE's own, asked twice and alike: ghc 9.14.2, /home/oracles/bin/ghc.
+# Its command: LC_ALL=C.UTF-8 ghc -O2 --make, GHC's own language without -XHaskell2010, the switches of compile_args added.
+# Asked again: SCRIP=/home/harness/oracle JOBS=4 /home/harness/t haskell_nofib
+root	/home/resources/haskell-collection/benchmarks/nofib
+origin	nofib, GHC's benchmark suite, https://gitlab.haskell.org/ghc/nofib.git, commit 3e47a1807847b6f2d0a084d6effb69ed1ab7c0ea of 2026-11-01, without its four GPL programs
+licence	no licence file of its own (nofib-common.cabal: license NONE); its programs carry their own notices; read in place, nothing of it copied here
+oracle	ghc 9.14.2, /home/oracles/bin/ghc

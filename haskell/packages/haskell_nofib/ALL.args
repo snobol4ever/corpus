@@ -1,0 +1,111 @@
+gc_circsim	8	4
+gc_constraints	6
+gc_fibheaps	300000
+gc_fulsom	7
+gc_happy	TestInput.y
+gc_hash	1000000
+gc_lcss	1	2	2000	1000	1001	2000
+gc_linear	14
+gc_mutstore1	100000
+gc_mutstore2	100000
+gc_power	50
+gc_spellcheck	words	words
+gc_treejoin	27000.1	27000.2
+imaginary_bernouilli	60
+imaginary_digits-of-e1	50
+imaginary_digits-of-e2	90
+imaginary_exp3_8	8
+imaginary_gen_regexps	[a-j][a-j][a-j][0-9]
+imaginary_integrate	False	100000
+imaginary_kahan	150000
+imaginary_paraffins	11
+imaginary_primes	400
+imaginary_queens	12
+imaginary_rfib	35
+imaginary_tak	31	16	8
+imaginary_wheel-sieve1	3000
+imaginary_wheel-sieve2	700
+imaginary_x2n1	1000000
+real_bspt	2500
+real_fem	20
+real_fluid	35
+real_fulsom	4
+real_gamteb	100
+real_gg	150
+real_grep	100	.*:..*
+real_hidden	runtime_files/houses.plate
+real_hpg	-nt	8	-dt	4	-nv	10	-dv	6	-de	6
+real_lift	400
+real_linear	2
+real_maillist	runtime_files/fast
+real_mkhprog	350
+real_pic	200	18
+real_rsa	100
+real_scs	runtime_files/inverter	345	10n	2u	1
+real_veritas	400
+shootout_binary-trees	15	11
+shootout_fannkuch-redux	10
+shootout_fasta	1000
+shootout_n-body	500000
+shootout_pidigits	3500
+shootout_spectral-norm	1500
+smp_chan	100000
+smp_tchan	100000
+smp_threads001	1000000
+smp_threads002	100000
+smp_threads003	5000
+smp_threads006	10000
+spectral_ansi	150
+spectral_atom	1000
+spectral_awards	2000
+spectral_boyer	2
+spectral_boyer2	60
+spectral_calendar	1993	1000
+spectral_cichelli	6
+spectral_circsim	8	4
+spectral_clausify	1
+spectral_constraints	6
+spectral_cryptarithm1	1
+spectral_cryptarithm2	30
+spectral_cse	30000
+spectral_dom-lt	ghc-examples.in	50
+spectral_eliza	1300
+spectral_exact-reals	60
+spectral_expert	1000
+spectral_fft2	70
+spectral_fibheaps	500
+spectral_fish	30
+spectral_gcd	400
+spectral_hartel_comp_lab_zift	2
+spectral_hartel_event	10000
+spectral_hartel_fft	1
+spectral_hartel_genfft	3
+spectral_hartel_ida	1500	2
+spectral_hartel_listcompr	2000
+spectral_hartel_listcopy	2000
+spectral_hartel_nucleic2	3
+spectral_hartel_parstof	1
+spectral_hartel_sched	200	10
+spectral_hartel_solid	5
+spectral_hartel_transform	300
+spectral_hartel_typecheck	500
+spectral_hartel_wang	25
+spectral_hartel_wave4main	8
+spectral_integer	-2100000000	14000001	2100000000
+spectral_knights	8	1
+spectral_lambda	80
+spectral_lcss	1	2	60	30	31	90
+spectral_life	15
+spectral_mandel	-2.0	-2.0	2.0	2.0	25	25	75
+spectral_mandel2	2
+spectral_mate	runtime_files/heathcote3.prob
+spectral_minimax	180000
+spectral_multiplier	32
+spectral_para	1	runtime_files/input-data
+spectral_power	14
+spectral_puzzle	2
+spectral_rewrite	20000
+spectral_simple	1
+spectral_sorting	600	Main.hs
+spectral_sphere	30
+spectral_treejoin	runtime_files/1500.1	runtime_files/1500.2

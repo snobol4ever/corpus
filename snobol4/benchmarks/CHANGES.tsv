@@ -1,0 +1,39 @@
+program	what differs from the text before 2026-12-30
+arith_loop	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+array_sum	one round is 10 rebuilds, was 2150; rounds and limit read from input; result printed once behind the rounds
+fib_recur	one round is fib(18), was fib(30) once; rounds and limit read from input; result printed once behind the rounds
+func_call	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+ident_call1	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+indirect_dispatch	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+name_indirection	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+op_dispatch	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+var_access	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+string_manip	one round is 10000 steps of the same loop; rounds and limit read from input; result printed once behind the rounds
+demo/claws5-match	one round is 30 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/claws5-match-fence	one round is 30 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/json-match	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data stands on lines of at most 80 characters, what Snoflake reads; rounds and limit read from input
+demo/json-match-fence	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data stands on lines of at most 80 characters, what Snoflake reads; rounds and limit read from input
+demo/treebank-match	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/treebank-match-fence	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/calculator-1-match	one round is 10 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/calculator-1-match-fence	one round is 10 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/calculator-2-match	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/calculator-2-match-fence	one round is 100 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is cut to what the pattern stack of Snoflake holds; rounds and limit read from input
+demo/claws5	one round is 30 matches; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the data is the first 4 lines; the result is the size of the table; rounds and limit read from input
+demo/calculator-1	the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the values are added up and none is printed; one round is 20 matches; the data is cut with the match variants; rounds and limit read from input; the match is written without ?; no assignment inside a subscript: the pointer is set in a statement of its own; the value stack holds 1024, was 65536, more than Snoflake stores
+demo/calculator-2	the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the values are added up and none is printed; one round is 100 matches; the data is cut with the match variants; rounds and limit read from input; no assignment inside a subscript: the pointer is set in a statement of its own; the value stack holds 1024, was 65536, more than Snoflake stores
+demo/json	one round is 100 parses; the data is read line by line before the clock, the form of INPUT of SPITBOL alone is gone; the counts are printed once; rounds and limit read from input
+demo/porter	one round stems each word once; the sizes of the stems are added up and no word is printed; rounds and limit read from input
+arith_loop_twin	one round sums to 10000, was 300000; rounds and limit read from input; result printed once behind the rounds
+eval_fixed	one round is 10000 EVALs; rounds and limit read from input; result printed once behind the rounds
+fibonacci	k runs to 18, was 30; the values are added, no line is printed per k; rounds and limit read from input; result printed once behind the rounds
+ident_call2	one round is 10000 steps; rounds and limit read from input; result printed once behind the rounds
+mixed_workload	one round is 200 records, was 32000; the match is written without ?; rounds and limit read from input; result printed once behind the rounds
+pattern_bt	one round is 1000 matches; the match is written without ?; rounds and limit read from input; result printed once behind the rounds
+roman	the match is written without ?; results printed once; rounds and limit read from input; result printed once behind the rounds
+string_concat	one round grows to 10000 from an empty string, was 400000 once; rounds and limit read from input; result printed once behind the rounds
+string_concat_twin	one round grows to 10000 from an empty string; rounds and limit read from input; result printed once behind the rounds
+string_pattern	one round is 10000 matches; the match is written without ?; rounds and limit read from input; result printed once behind the rounds
+table_access	one round is 10 rebuilds, was 1545; rounds and limit read from input; result printed once behind the rounds
+table_variety	the label round is named again; results printed on one line; rounds and limit read from input; result printed once behind the rounds
+test_icon	no line is printed inside a round: the values and the successes are added up; one round is 200 runs; rounds and limit read from input; result printed once behind the rounds

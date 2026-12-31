@@ -1,0 +1,62 @@
+	OUTPUT(.bout, 10, "B,U", "test.bin")
+*	recl will be stringified
+	INPUT(.bin, 10, 5)
+
+	bout = "hello"
+	bout = "world"
+	bout = "test1"
+	bout = "test2"
+
+*	dump initial
+	REWIND(10)
+	OUTPUT = bin
+	OUTPUT = bin
+	OUTPUT = bin
+	OUTPUT = bin
+	OUTPUT = '-----'
+
+** useful constants;
+	SEEK_SET = 0
+	SEEK_CUR = 1
+	SEEK_END = 2
+
+*	skip first
+	SET(10, 5, SEEK_SET)
+	OUTPUT = bin
+
+*	last
+	SET(10, -5, SEEK_END)
+	OUTPUT = bin
+
+*	last again
+	SET(10, -5, SEEK_CUR)
+	OUTPUT = bin
+
+* modify 2nd to last, look at last
+	SET(10, 10, SEEK_SET)
+	bout = "XXXXX"
+	OUTPUT = bin
+
+* change first, output second
+	REWIND(10)
+	bout = "Hello"
+	OUTPUT = bin
+
+* change last
+	SET(10, -5, SEEK_END)
+	bout = "YYYYY"
+
+* change second, output third
+	SET(10, 5, SEEK_SET)
+	bout = "World"
+	OUTPUT = bin
+
+* dump them all
+	OUTPUT = "-----"
+	REWIND(10)
+	OUTPUT = bin
+	OUTPUT = bin
+	OUTPUT = bin
+	OUTPUT = bin
+
+END

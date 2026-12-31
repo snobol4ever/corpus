@@ -1,0 +1,19 @@
+* func_call -- a round drives a counter through 10000 calls of a defined function.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        DEFINE('inc(n)')                                 :(inc_end)
+inc     inc = n + 1                                      :(RETURN)
+inc_end
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   count = 0
+        i = 1
+loop    count = inc(count)
+        i = LT(i, 10000) i + 1                           :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'func_call ' count
+END

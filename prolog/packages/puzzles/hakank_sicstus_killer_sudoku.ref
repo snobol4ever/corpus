@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_killer_sudoku.pl:67:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_killer_sudoku.pl:84:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_killer_sudoku.pl:150:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_killer_sudoku.pl:190: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

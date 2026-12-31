@@ -1,0 +1,14 @@
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:11:
+Warning:    Singleton variables: [Condition]
+Warning: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:23:
+Warning:    Singleton variables: [State]
+ERROR: /home/packages/prolog/prolog_sets/bratko_4th_edition/fig17_6.pl:32:5: Syntax error: Operator expected
+Termination dump:
+predicate user:achieves/2 static 1
+predicate user:addnew/3 static 4
+predicate user:delete_all/3 static 3
+predicate user:plan/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:regress/3 static 1
+predicate user:satisfied/2 static 1
+predicate user:select/3 static 1

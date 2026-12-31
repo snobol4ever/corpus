@@ -1,0 +1,78 @@
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:64:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:64:
+Warning:    Goal (directive) failed: tty:help(tty_clear,[iso(false),desc('Clear the display.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:81:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:81:
+Warning:    Goal (directive) failed: tty:help(tty_flash,[iso(false),desc('Flash the screen, or beep if it cannot.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:88:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:88:
+Warning:    Goal (directive) failed: tty:help(ttyflush,[iso(false),desc('Flush pending terminal output.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:117:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:117:
+Warning:    Goal (directive) failed: tty:help(tty_size(-integer,-integer),[iso(false),desc('Rows and columns of the terminal, falling back on 24x80.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:131:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:131:
+Warning:    Goal (directive) failed: tty:help(tty_goto(+integer,+integer),[iso(false),desc('Move the cursor to column X, row Y, both counted from 0.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:177:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:177:
+Warning:    Goal (directive) failed: tty:help(tty_action(+term),[iso(false),desc('Perform a screen action, or a list of them.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:191:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:191:
+Warning:    Goal (directive) failed: tty:help(tty_nl(+integer),[iso(false),desc('N newlines, each clearing the rest of its line first.')])
+ERROR: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:242:
+ERROR:    catch/3: Unknown procedure: tty:help/2
+ERROR:      However, there are definitions for:
+ERROR:            tty:help/0
+Warning: /tmp/s4e/developer_10/mine_1s9sdyv0/f/tty.pl:242:
+Warning:    Goal (directive) failed: tty:help(menu(+term,+list,-term),[iso(false),desc('Show a menu of Name:Label options and return the chosen Name.')])
+Termination dump:
+predicate tty:build_menu/1 static 1
+predicate tty:build_menu/2 static 2
+predicate tty:common_prefix/2 static 1
+predicate tty:common_prefix/3 static 2
+predicate tty:common_prefix_chars/3 static 2
+predicate tty:env_num/3 static 2
+predicate tty:esc/2 static 5
+predicate tty:feedback/1 static 2
+predicate tty:get_answer/2 static 1
+predicate tty:get_answer/3 static 1
+predicate tty:lower/2 static 1
+predicate tty:matching/3 static 3
+predicate tty:menu/3 static 1
+predicate tty:menu_indent/1 dynamic 0
+predicate tty:menu_indent/2 static 1
+predicate tty:prefix_of/2 static 1
+predicate tty:process_answer/6 static 4
+predicate tty:rubout/1 static 2
+predicate tty:show_title/1 static 1
+predicate tty:text_chars/2 static 1
+predicate tty:to_text/2 static 2
+predicate tty:tty_action/1 static 9
+predicate tty:tty_clear/0 static 1
+predicate tty:tty_flash/0 static 1
+predicate tty:tty_goto/2 static 1
+predicate tty:tty_nl/1 static 2
+predicate tty:tty_size/2 static 1
+predicate tty:ttyflush/0 static 1
+predicate user:trealla_more_drive/0 static 1

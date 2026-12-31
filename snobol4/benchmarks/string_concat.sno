@@ -1,0 +1,16 @@
+* string_concat -- a round grows a string one character at a time to 10000.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   s = ''
+        i = 1
+loop    s = s 'x'
+        i = LT(i, 10000) i + 1                           :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'string_concat ' SIZE(s)
+END

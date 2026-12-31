@@ -1,0 +1,5 @@
+* popen input test
+
+	INPUT(.i, 99,, "|echo hello")
+	OUTPUT = i
+END

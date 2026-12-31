@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_all_equal.pl:57:56: Syntax error: Operator expected
+ERROR: hakank_sicstus_all_equal.pl:61: Initialization goal raised exception:
+ERROR: all_equal_test/4: Unknown procedure: domain/3
+

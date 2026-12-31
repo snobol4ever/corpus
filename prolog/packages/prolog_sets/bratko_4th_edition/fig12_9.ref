@@ -1,0 +1,13 @@
+Termination dump:
+predicate user:before/2 static 2
+predicate user:del/3 static 2
+predicate user:goal/1 static 1
+predicate user:h/2 static 1
+predicate user:insert/5 static 3
+predicate user:insertidle/3 static 2
+predicate user:prec/2 static 7
+predicate user:prolog_sets_drive/0 static 1
+predicate user:s/3 static 2
+predicate user:start/1 static 1
+predicate user:sumnum/3 static 2
+predicate user:totaltime/2 static 2

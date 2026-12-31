@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_einav_puzzle.pl:68:29: Syntax error: Operator expected
+ERROR: hakank_sicstus_einav_puzzle.pl:148:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_einav_puzzle.pl:182: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

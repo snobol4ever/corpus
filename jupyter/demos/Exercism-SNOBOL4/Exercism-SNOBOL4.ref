@@ -1,0 +1,388 @@
+basic ... OK
+lowercase words ... OK
+punctuation ... OK
+all caps word ... OK
+punctuation without whitespace ... OK
+very long abbreviation ... OK
+consecutive delimiters ... OK
+apostrophes ... OK
+underscore emphasis ... OK
+9 tests. 9 passes, 0 failures.
+encode yes ... OK
+encode no ... OK
+encode OMG ... OK
+encode O M G ... OK
+encode mindblowingly ... OK
+encode numbers ... OK
+encode deep thought ... OK
+encode all the letters ... OK
+encode with a not coprime to m ... OK
+decode exercism ... OK
+decode a sentence ... OK
+decode numbers ... OK
+decode all the letters ... OK
+decode with no spaces in input ... OK
+decode with too many spaces ... OK
+decode with a not coprime to m ... OK
+16 tests. 16 passes, 0 failures.
+Zero is an Armstrong number ... OK
+Single-digit numbers are Armstrong numbers ... OK
+There are no two-digit Armstrong numbers ... OK
+Three-digit number that is an Armstrong number ... OK
+Three-digit number that is not an Armstrong number ... OK
+Four-digit number that is an Armstrong number ... OK
+Four-digit number that is not an Armstrong number ... OK
+Seven-digit number that is an Armstrong number ... OK
+Seven-digit number that is not an Armstrong number ... OK
+9 tests. 9 passes, 0 failures.
+asking a question ... OK
+shouting ... OK
+forceful question ... OK
+silence ... OK
+stating something ... OK
+asking a numeric question ... OK
+asking gibberish ... OK
+question with no letters ... OK
+non-letters with question ... OK
+prattling on ... OK
+ending with whitespace ... OK
+multiple line question ... OK
+multiple line question ... OK
+shouting gibberish ... OK
+shouting a statement containing a question mark ... OK
+shouting numbers ... OK
+shouting with special characters ... OK
+shouting with no exclamation mark ... OK
+prolonged silence ... OK
+alternate silence ... OK
+other whitespace ... OK
+talking forcefully ... OK
+using acronyms in regular speech ... OK
+no letters ... OK
+statement containing question mark ... OK
+starting with whitespace ... OK
+non-question ending with whitespace ... OK
+27 tests. 27 passes, 0 failures.
+reading empty buffer should fail ... OK
+can read an item just written ... OK
+each item may only be read once ... OK
+items are read in the order they are written ... OK
+full buffer can't be written to ... OK
+a read frees up capacity for another write ... OK
+read position is maintained even across multiple writes ... OK
+items cleared out of buffer can't be read ... OK
+clear frees up capacity for another write ... OK
+clear does nothing on empty buffer ... OK
+overwrite acts like write on non-full buffer ... OK
+overwrite replaces the oldest item on full buffer ... OK
+overwrite replaces the oldest item remaining in buffer following a read ... OK
+initial clear does not affect wrapping around ... OK
+14 tests. 14 passes, 0 failures.
+zero steps for one ... OK
+divide if even ... OK
+even and odd steps ... OK
+large number of even and odd steps ... OK
+zero is an error ... OK
+zero is an error ... OK
+negative value is an error ... OK
+negative value is an error ... OK
+8 tests. 8 passes, 0 failures.
+Say Hi! ... OK
+1 tests. 1 passes, 0 failures.
+empty string ... OK
+isogram with only lower case characters ... OK
+word with one duplicated character ... OK
+word with one duplicated character from the end of the alphabet ... OK
+longest reported english isogram ... OK
+word with duplicated character in mixed case ... OK
+word with duplicated character in mixed case, lowercase first ... OK
+hypothetical isogrammic word with hyphen ... OK
+hypothetical word with duplicated character following hyphen ... OK
+isogram with duplicated hyphen ... OK
+made-up name that is an isogram ... OK
+duplicated character in the middle ... OK
+same first and last characters ... OK
+word with duplicated character and with two hyphens ... OK
+14 tests. 14 passes, 0 failures.
+garden with single student ... OK
+different garden with single student ... OK
+garden with two students ... OK
+second student's garden ... OK
+third student's garden ... OK
+for Alice, first student's garden ... OK
+for Bob, second student's garden ... OK
+for Charlie ... OK
+for David ... OK
+for Eve ... OK
+for Fred ... OK
+for Ginny ... OK
+for Harriet ... OK
+for Ileana ... OK
+for Joseph ... OK
+for Kincaid, second to last student's garden ... OK
+for Larry, last student's garden ... OK
+17 tests. 17 passes, 0 failures.
+finds the largest product if span equals length ... OK
+can find the largest product of 2 with numbers in order ... OK
+can find the largest product of 2 ... OK
+can find the largest product of 3 with numbers in order ... OK
+can find the largest product of 3 ... OK
+can find the largest product of 5 with numbers in order ... OK
+can get the largest product of a big number ... OK
+reports zero if the only digits are zero ... OK
+reports zero if all spans include zero ... OK
+rejects span longer than string length ... OK
+reports 1 for empty string and empty product (0 span) ... OK
+reports 1 for nonempty string and empty product (0 span) ... OK
+rejects empty string and nonzero span ... OK
+rejects invalid character in digits ... OK
+rejects negative span ... OK
+15 tests. 15 passes, 0 failures.
+year not divisible by 4 in common year ... OK
+year divisible by 2, not divisible by 4 in common year ... OK
+year divisible by 4, not divisible by 100 in leap year ... OK
+year divisible by 4 and 5 is still a leap year ... OK
+year divisible by 100, not divisible by 400 in common year ... OK
+year divisible by 100 but not by 3 is still not a leap year ... OK
+year divisible by 400 is leap year ... OK
+year divisible by 400 but not by 125 is still a leap year ... OK
+year divisible by 200, not divisible by 400 in common year ... OK
+9 tests. 9 passes, 0 failures.
+format smallest non-exceptional ordinal numeral 4 ... OK
+format greatest single digit non-exceptional ordinal numeral 9 ... OK
+format non-exceptional ordinal numeral 5 ... OK
+format non-exceptional ordinal numeral 6 ... OK
+format non-exceptional ordinal numeral 7 ... OK
+format non-exceptional ordinal numeral 8 ... OK
+format exceptional ordinal numeral 1 ... OK
+format exceptional ordinal numeral 2 ... OK
+format exceptional ordinal numeral 3 ... OK
+format smallest two digit non-exceptional ordinal numeral 10 ... OK
+format non-exceptional ordinal numeral 11 ... OK
+format non-exceptional ordinal numeral 12 ... OK
+format non-exceptional ordinal numeral 13 ... OK
+format exceptional ordinal numeral 21 ... OK
+format exceptional ordinal numeral 22 ending in nd even though it is a multiple of 11 ... OK
+format exceptional ordinal numeral 33 ending in rd even though it is a multiple of 11 ... OK
+format exceptional ordinal numeral 52 ending in nd even though it is a multiple of 13 ... OK
+format exceptional ordinal numeral 62 ... OK
+format exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12 ... OK
+format exceptional ordinal numeral 91 ending in st even though it is a multiple of 13 ... OK
+format non-exceptional ordinal numeral 100 ... OK
+format exceptional ordinal numeral 101 ... OK
+format non-exceptional ordinal numeral 112 ... OK
+format exceptional ordinal numeral 123 ... OK
+format large number 972 ending in nd even though it is a multiple of 12 ... OK
+25 tests. 25 passes, 0 failures.
+paired square brackets ... OK
+empty string ... OK
+unpaired brackets ... OK
+wrong ordered brackets ... OK
+wrong closing bracket ... OK
+paired with whitespace ... OK
+partially paired brackets ... OK
+simple nested brackets ... OK
+several paired brackets ... OK
+paired and nested brackets ... OK
+unopened closing brackets ... OK
+unpaired and nested brackets ... OK
+paired and wrong nested brackets ... OK
+paired and wrong nested brackets but innermost are correct ... OK
+paired and incomplete brackets ... OK
+too many closing brackets ... OK
+early unexpected brackets ... OK
+early mismatched brackets ... OK
+math expression ... OK
+complex latex expression ... OK
+20 tests. 20 passes, 0 failures.
+English language short ... OK
+English language long ... OK
+German language short (broth) ... OK
+German language long (bear carpet → beards) ... OK
+Bulgarian language short (good) ... OK
+Greek language short (health) ... OK
+Maths short ... OK
+Maths long ... OK
+English and emoji short ... OK
+Emoji short ... OK
+Emoji long ... OK
+Royal Flush? ... OK
+12 tests. 12 passes, 0 failures.
+empty sentence ... OK
+perfect lower case ... OK
+only lower case ... OK
+missing the letter "x" ... OK
+missing the letter "h" ... OK
+with underscores ... OK
+with numbers ... OK
+missing letters replaced by numbers ... OK
+mixed case and punctuation ... OK
+case insensitive ... OK
+a-m and A-M are 26 different characters but not a pangram ... OK
+11 tests. 11 passes, 0 failures.
+word beginning with a ... OK
+word beginning with e ... OK
+word beginning with i ... OK
+word beginning with o ... OK
+word beginning with u ... OK
+word beginning with a vowel and followed by a qu ... OK
+word beginning with p ... OK
+word beginning with k ... OK
+word beginning with x ... OK
+word beginning with q without a following u ... OK
+word beginning with consonant and vowel containing qu ... OK
+word beginning with ch ... OK
+word beginning with qu ... OK
+word beginning with qu and a preceding consonant ... OK
+word beginning with th ... OK
+word beginning with thr ... OK
+word beginning with sch ... OK
+word beginning with yt ... OK
+word beginning with xr ... OK
+y is treated like a consonant at the beginning of a word ... OK
+y is treated like a vowel at the end of a consonant cluster ... OK
+y as second letter in two letter word ... OK
+a whole phrase ... OK
+23 tests. 23 passes, 0 failures.
+the sound for 1 is 1 ... OK
+the sound for 3 is Pling ... OK
+the sound for 5 is Plang ... OK
+the sound for 7 is Plong ... OK
+the sound for 6 is Pling as it has a factor 3 ... OK
+2 to the power 3 does not make a raindrop sound as 3 is the exponent not the base ... OK
+the sound for 9 is Pling as it has a factor 3 ... OK
+the sound for 10 is Plang as it has a factor 5 ... OK
+the sound for 14 is Plong as it has a factor of 7 ... OK
+the sound for 15 is PlingPlang as it has factors 3 and 5 ... OK
+the sound for 21 is PlingPlong as it has factors 3 and 7 ... OK
+the sound for 25 is Plang as it has a factor 5 ... OK
+the sound for 27 is Pling as it has a factor 3 ... OK
+the sound for 35 is PlangPlong as it has factors 5 and 7 ... OK
+the sound for 49 is Plong as it has a factor 7 ... OK
+the sound for 52 is 52 ... OK
+the sound for 105 is PlingPlangPlong as it has factors 3, 5 and 7 ... OK
+the sound for 3125 is Plang as it has a factor 5 ... OK
+18 tests. 18 passes, 0 failures.
+empty string ... OK
+single characters only are encoded without count ... OK
+string with no single characters ... OK
+single characters mixed with repeated characters ... OK
+multiple whitespace mixed in string ... OK
+lowercase characters ... OK
+empty string ... OK
+single characters only ... OK
+string with no single characters ... OK
+single characters with repeated characters ... OK
+multiple whitespace mixed in string ... OK
+lowercase string ... OK
+encode followed by decode gives original string ... OK
+13 tests. 13 passes, 0 failures.
+slices of one from one ... OK
+slices of one from two ... OK
+slices of two ... OK
+slices of two overlap ... OK
+slices can include duplicates ... OK
+slices of a long series ... OK
+slice length is too large ... OK
+slice length is way too large ... OK
+slice length cannot be zero ... OK
+slice length cannot be negative ... OK
+empty series is invalid ... OK
+11 tests. 11 passes, 0 failures.
+empty input ... OK
+tree with no nodes ... OK
+node without tree ... OK
+node without properties ... OK
+single node tree ... OK
+multiple properties ... OK
+properties without delimiter ... OK
+all lowercase property ... OK
+upper and lowercase property ... OK
+two nodes ... OK
+two child trees ... OK
+multiple property values ... OK
+within property values, whitespace characters such as tab are converted to spaces ... OK
+within property values, newlines remain as newlines ... OK
+escaped closing bracket within property value becomes just a closing bracket ... OK
+escaped backslash in property value becomes just a backslash ... OK
+opening bracket within property value doesn't need to be escaped ... OK
+semicolon in property value doesn't need to be escaped ... OK
+parentheses in property value don't need to be escaped ... OK
+escaped tab in property value is converted to space ... OK
+escaped newline in property value is converted to nothing at all ... OK
+escaped t and n in property value are just letters, not whitespace ... OK
+mixing various kinds of whitespace and escaped characters in property value ... OK
+23 tests. 23 passes, 0 failures.
+empty lists ... OK
+empty list within non empty list ... OK
+non empty list contains empty list ... OK
+list equals itself ... OK
+different lists ... OK
+false start ... OK
+consecutive ... OK
+sublist at start ... OK
+sublist in middle ... OK
+sublist at end ... OK
+at start of superlist ... OK
+in middle of superlist ... OK
+at end of superlist ... OK
+first list missing element from second list ... OK
+second list missing element from first list ... OK
+first list missing additional digits from second list ... OK
+order matters to a list ... OK
+same digits but different numbers ... OK
+18 tests. 18 passes, 0 failures.
+all sides are equal ... OK
+any side is unequal ... OK
+no sides are equal ... OK
+all zero sides is not a triangle ... OK
+sides may be floats ... OK
+last two sides are equal ... OK
+first two sides are equal ... OK
+first and last sides are equal ... OK
+equilateral triangles are also isosceles ... OK
+no sides are equal ... OK
+first triangle inequality violation ... OK
+second triangle inequality violation ... OK
+third triangle inequality violation ... OK
+sides may be floats ... OK
+no sides are equal ... OK
+all sides are equal ... OK
+first and second sides are equal ... OK
+first and third sides are equal ... OK
+second and third sides are equal ... OK
+may not violate triangle inequality ... OK
+sides may be floats ... OK
+21 tests. 21 passes, 0 failures.
+no name given ... OK
+a name given ... OK
+another name given ... OK
+3 tests. 3 passes, 0 failures.
+just a number ... OK
+just a zero ... OK
+just a negative number ... OK
+addition ... OK
+addition with a left hand zero ... OK
+addition with a right hand zero ... OK
+more addition ... OK
+addition with negative numbers ... OK
+large addition ... OK
+subtraction ... OK
+multiplication ... OK
+division ... OK
+multiple additions ... OK
+addition and subtraction ... OK
+multiple subtraction ... OK
+subtraction then addition ... OK
+multiple multiplication ... OK
+addition and multiplication ... OK
+multiple division ... OK
+unknown operation ... OK
+Non math question ... OK
+reject problem missing an operand ... OK
+reject problem with no operands or operators ... OK
+reject two operations in a row ... OK
+reject two numbers in a row ... OK
+reject postfix notation ... OK
+reject prefix notation ... OK
+27 tests. 27 passes, 0 failures.

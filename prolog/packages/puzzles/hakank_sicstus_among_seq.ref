@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_among_seq.pl:91:36: Syntax error: Operator expected
+ERROR: hakank_sicstus_among_seq.pl:111:18: Syntax error: Operator expected
+ERROR: hakank_sicstus_among_seq.pl:126:13: Syntax error: Operator expected
+ERROR: hakank_sicstus_among_seq.pl:131: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

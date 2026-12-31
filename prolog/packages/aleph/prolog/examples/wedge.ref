@@ -1,0 +1,74 @@
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:35:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:35:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:39:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:39:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:44:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:44:
+Warning:    Goal (directive) failed: user:aleph_set(tree_type,model)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:45:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:45:
+Warning:    Goal (directive) failed: user:aleph_set(evalfn,mse)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:46:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:46:
+Warning:    Goal (directive) failed: user:aleph_set(minpos,2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:47:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:47:
+Warning:    Goal (directive) failed: user:aleph_set(mingain,0.01)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:48:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:48:
+Warning:    Goal (directive) failed: user:aleph_set(dependent,2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:49:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:49:
+Warning:    Goal (directive) failed: user:aleph_set(verbosity,10)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:53:
+ERROR:    catch/3: Unknown procedure: model/1
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:53:
+Warning:    Goal (directive) failed: user:model(predict/3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:58:
+ERROR:    catch/3: Unknown procedure: modeh/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:58:
+Warning:    Goal (directive) failed: user:modeh(1,f(+x,-y))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:59:20: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:60:26: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:62:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:62:
+Warning:    Goal (directive) failed: user:determination(f/2,lteq/2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:63:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:63:
+Warning:    Goal (directive) failed: user:determination(f/2,predict/3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:65:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:65:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:133:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:133:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:134:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:134:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:143:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:143:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:144:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:144:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:145:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/wedge.pl:145:
+Warning:    Goal (directive) failed: user:end_in_neg

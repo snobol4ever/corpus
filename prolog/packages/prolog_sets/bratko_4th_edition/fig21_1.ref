@@ -1,0 +1,10 @@
+Termination dump:
+predicate user:backliteral/2 static 3
+predicate user:ex/1 static 3
+predicate user:female/1 static 5
+predicate user:male/1 static 3
+predicate user:nex/1 static 2
+predicate user:parent/2 static 7
+predicate user:prolog_predicate/1 static 3
+predicate user:prolog_sets_drive/0 static 1
+predicate user:start_hyp/1 static 1

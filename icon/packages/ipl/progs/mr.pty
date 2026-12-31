@@ -1,0 +1,1 @@
+the mail reader mr reads its mailbox from in_files mr_spool.mbox and prints the list on a pseudo-terminal of 24 by 80; its keys (mr.keys) type q at the list prompt

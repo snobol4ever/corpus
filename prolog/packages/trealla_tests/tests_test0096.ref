@@ -1,0 +1,8 @@
+ERROR: tests_test0096.pl:2:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: tests_test0096.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: tests_test0096.pl:6:28: Syntax error: Operator expected
+ERROR: tests_test0096.pl:32: Initialization goal raised exception:
+ERROR: run/0: Unknown procedure: sudoku/1
+

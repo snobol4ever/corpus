@@ -1,0 +1,76 @@
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:13:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:13:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:17:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:17:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:19:
+ERROR:    catch/3: Unknown procedure: modeh/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:19:
+Warning:    Goal (directive) failed: user:modeh(1,aleph_false)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:21:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:21:
+Warning:    Goal (directive) failed: user:modeb(*,human(-person))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:23:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:23:
+Warning:    Goal (directive) failed: user:modeb(1,male(+person))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:24:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:24:
+Warning:    Goal (directive) failed: user:modeb(1,female(+person))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:25:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:25:
+Warning:    Goal (directive) failed: user:modeb(1,not(male(+person)))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:26:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:26:
+Warning:    Goal (directive) failed: user:modeb(1,not(female(+person)))
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:28:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:28:
+Warning:    Goal (directive) failed: user:determination(aleph_false/0,human/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:29:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:29:
+Warning:    Goal (directive) failed: user:determination(aleph_false/0,male/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:30:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:30:
+Warning:    Goal (directive) failed: user:determination(aleph_false/0,female/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:31:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:31:
+Warning:    Goal (directive) failed: user:determination(aleph_false/0,not/1)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:33:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:33:
+Warning:    Goal (directive) failed: user:aleph_set(noise,0)
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:35:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:35:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:40:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:40:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:41:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:41:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:42:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:42:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:43:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:43:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:44:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_oojff35b/f/constraints.pl:44:
+Warning:    Goal (directive) failed: user:end_in_neg

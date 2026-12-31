@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_mamas_age.pl:46: Initialization goal raised exception:
+ERROR: mama/1: Unknown procedure: domain/3
+

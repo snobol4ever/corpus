@@ -1,0 +1,3 @@
+:- import ensure_dync_loaded/1 from consult.
+:- ensure_dync_loaded('factsP').
+n(X) :- node(X).

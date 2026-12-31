@@ -1,0 +1,84 @@
+pty 80x24 step 1
+x=nand(y,a)
+y=nand(x,b)
+p3=nand(b,a)
+p2=nand(p3,a)
+p1=nand(p3,a)
+z=nand(p2,p1)
+p6=nand(b,a)
+p5=nand(p6,a)
+p4=nand(p6,a)
+x=nand(p5,p4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+
+
+          x y z
+          0 1 0
+
+
+          0 0 0 0
+          a b c d
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 3
+
+
+          x y z
+          1 1 1a
+
+
+          1 0 0 0
+          a b c d
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 4
+
+
+          x y z
+          0 1 0b
+
+
+          1 1 0 0
+          a b c d

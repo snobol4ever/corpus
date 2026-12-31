@@ -1,0 +1,17 @@
+sort1: [a,b,c,f(y)]
+sort1_not_undone: [a,c]
+msort1: [a,b,b]
+keysort1_stable: [a-2,a-1,b-1,b-0]
+sort1_empty: []
+sort1_partial: caught(instantiation_error)
+sort1_not_list: caught(type_error(list,foo))
+keysort1_not_pair: caught(type_error(pair,a))
+reader: caught(existence_error(source_sink,src.pl))
+g_vars: [0,copied,7]
+list: ok
+memberchk: p
+decompose: ['/a/b/',c,'.pl','',abc,'']
+relative: ok
+prolog_file_name: [user,'x.txt','src.pl','nosuch.pl']
+absolute: ['/a/b/d',user]
+aux_names: ['$foo/2_$aux3',foo,2,bar,1]

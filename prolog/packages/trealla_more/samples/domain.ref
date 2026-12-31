@@ -1,0 +1,5 @@
+ERROR: samples/domain.pl:3:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: samples/domain.pl:3:
+Warning:    Goal (directive) failed: domain:use_module(library(atts))
+ERROR: samples/domain.pl:10:13: Syntax error: Operator expected

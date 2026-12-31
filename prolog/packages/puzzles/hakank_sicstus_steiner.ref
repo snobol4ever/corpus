@@ -1,0 +1,7 @@
+ERROR: hakank_sicstus_steiner.pl:63:21: Syntax error: Operator expected
+ERROR: hakank_sicstus_steiner.pl:94:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_steiner.pl:108:31: Syntax error: Operator expected
+ERROR: hakank_sicstus_steiner.pl:128:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_steiner.pl:131: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: steiner/2
+

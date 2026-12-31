@@ -1,0 +1,1 @@
+the menu program draws its screen from getch() reads and needs the pseudo-terminal of 24 by 80 (the terminal road)

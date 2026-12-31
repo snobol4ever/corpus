@@ -1,0 +1,18 @@
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:2:
+ERROR:    source_sink `library(reif)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:2:
+Warning:    Goal (directive) failed: user:use_module(library(reif))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:3:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:3:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:6:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:6:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:152:14: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_j701iw91/f/searching.pl:159:13: Syntax error: Operator expected

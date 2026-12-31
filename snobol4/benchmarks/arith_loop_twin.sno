@@ -1,0 +1,17 @@
+* arith_loop_twin -- a round adds the numbers from 1 to 10000 in a loop.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   N = 0
+        I = 1
+LOOP    N = N + I
+        I = I + 1
+        LE(I, 10000)                                     :S(LOOP)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'arith_loop_twin ' N
+END

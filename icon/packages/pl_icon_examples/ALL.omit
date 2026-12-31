@@ -1,0 +1,2 @@
+examples/chip8.icn: NEEDS_GRAPHICS_FACILITY (owed): it opens a window (link graphics and vidgets); its answer is a screen, owed to the screen road and a graphics build of SCRIP
+vidgets/randweav-2.icn: NEEDS_GRAPHICS_FACILITY (owed): it opens a window (link graphics and vidgets); its answer is a screen, owed to the screen road and a graphics build of SCRIP

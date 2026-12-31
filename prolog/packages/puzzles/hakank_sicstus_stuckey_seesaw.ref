@@ -1,0 +1,8 @@
+ERROR: hakank_sicstus_stuckey_seesaw.pl:19:
+ERROR:    source_sink `library(fdbg)' does not exist
+Warning: hakank_sicstus_stuckey_seesaw.pl:19:
+Warning:    Goal (directive) failed: user:use_module(library(fdbg))
+ERROR: hakank_sicstus_stuckey_seesaw.pl:82:23: Syntax error: Operator expected
+ERROR: hakank_sicstus_stuckey_seesaw.pl:95: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: fdbg_on/0
+

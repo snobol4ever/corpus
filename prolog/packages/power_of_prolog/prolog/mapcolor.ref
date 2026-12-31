@@ -1,0 +1,19 @@
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:5:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:72:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:72:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:73:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:73:
+Warning:    Goal (directive) failed: user:use_module(library(dcgs))
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:77:10: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:100:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:100:
+Warning:    Goal (directive) failed: user:use_module(library(between))
+ERROR: /tmp/s4e/designer_06/mine_eeut9pzt/f/mapcolor.pl:105:15: Syntax error: Operator expected

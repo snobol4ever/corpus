@@ -1,0 +1,2 @@
+# UNGRADABLE.tsv -- xsb_tests: since CEO-1927 (2026-10-23) the oracle is XSB, run as its own test scripts run each program; the rows here
+# named swipl's refusals and are gone. A program XSB gives no answer is an EXCLUDED.tsv NO_ORACLE_ANSWER row. name<TAB>CLASS<TAB>evidence.

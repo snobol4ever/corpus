@@ -1,0 +1,2 @@
+ERROR: ports/rpi4/bounce.pl:8: Initialization goal raised exception:
+ERROR: main/0: Unknown procedure: fb_size/2

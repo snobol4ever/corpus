@@ -1,0 +1,15 @@
+ERROR: issues_test1141.pl:9:2: Syntax error: Operator expected
+ERROR: issues_test1141.pl:10:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1141.pl:14:2: Syntax error: Operator expected
+ERROR: issues_test1141.pl:15:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1141.pl:21:2: Syntax error: Operator expected
+ERROR: issues_test1141.pl:22:
+ERROR:    No permission to modify static procedure `(;)/2'
+ERROR:    Defined at /usr/lib/swi-prolog/boot/init.pl:398
+ERROR: issues_test1141.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

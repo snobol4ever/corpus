@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:magic_hexagon/1 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sum38/1 static 1

@@ -1,0 +1,4 @@
+ERROR: samples/skynet_mixed.pl:101:
+ERROR:    source_sink `library(actors/tasks)' does not exist
+Warning: samples/skynet_mixed.pl:101:
+Warning:    Goal (directive) failed: user:use_module(library(actors/tasks))

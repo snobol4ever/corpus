@@ -1,0 +1,2 @@
+b([radial_restraint,negative_loops(dependent)])
+p([radial_restraint,negative_loops(cycle),negative_loops(dependent)])

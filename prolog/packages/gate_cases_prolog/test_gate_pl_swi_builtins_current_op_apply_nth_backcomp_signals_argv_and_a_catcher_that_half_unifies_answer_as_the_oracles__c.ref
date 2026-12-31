@@ -1,0 +1,3 @@
+ERROR: test_gate_pl_swi_builtins_current_op_apply_nth_backcomp_signals_argv_and_a_catcher_that_half_unifies_answer_as_the_oracles__c.pl:5: Initialization goal raised exception:
+ERROR: Unknown message: f(_3898,2)
+

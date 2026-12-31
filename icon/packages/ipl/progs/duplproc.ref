@@ -1,0 +1,9 @@
+"helper" is defined in 2 places:
+     ./beta.icn, line 1
+     ./alpha.icn, line 9
+"report" is defined in 2 places:
+     ./beta.icn, line 4
+     ./gamma.icn, line 2
+"trim_all" is defined in 2 places:
+     ./gamma.icn, line 5
+     ./alpha.icn, line 2

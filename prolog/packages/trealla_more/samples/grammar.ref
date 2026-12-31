@@ -1,0 +1,4 @@
+ERROR: samples/grammar.pl:4:
+ERROR:    source_sink `library(between)' does not exist
+Warning: samples/grammar.pl:4:
+Warning:    Goal (directive) failed: user:use_module(library(between))

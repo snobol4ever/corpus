@@ -1,0 +1,2 @@
+# ALL.mask -- line masks for prolog_aoc (FORMAT: entry<TAB>python-regex<TAB>reason; a PART: row masks the text of its capture group only)
+marvinkohl_Advent-of-Code-2025/day01b	PART:^(_G?[0-9]+)$	an unbound variable's printed name: swipl 9.0.4 writes its own stack address (_403344, a different number in every build and run) and SCRIP writes _G0; a variable's name is an implementation accident and no oracle answers it, so only the name is masked; the line still has to be a variable, and every other line of the entry is graded

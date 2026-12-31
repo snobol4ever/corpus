@@ -1,0 +1,16 @@
+ERROR: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:10:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:10:
+Warning:    Goal (directive) failed: time:use_module(library(format))
+ERROR: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:11:
+ERROR:    source_sink `library(iso_ext)' does not exist
+Warning: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:11:
+Warning:    Goal (directive) failed: time:use_module(library(iso_ext))
+ERROR: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:13:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_10/mine_xmhc0jc8/f/time.pl:13:
+Warning:    Goal (directive) failed: time:use_module(library(dcgs))
+Termination dump:
+predicate time:current_time/1 static 1
+predicate time:format_time/4 static 4
+predicate user:trealla_more_drive/0 static 1

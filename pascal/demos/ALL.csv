@@ -1,0 +1,5 @@
+rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compile_args
+1,basics/basics,basics/basics.pas,demos__pascal/basics/basics,pascal-demos,1352,0,131072,16384,300,
+3,p5/pcom/pcom,p5/pcom/pcom.pas,demos__pascal/p5/pcom/pcom,pascal-demos,6823,0,131072,16384,300,
+4,p5/pint/pint,p5/pint/pint.pas,demos__pascal/p5/pint/pint,pascal-demos,3222,0,327680,16384,300,
+8,startrek/startrek,startrek/startrek.pas,demos__pascal/startrek/startrek,pascal-demos,973,0,131072,16384,300,

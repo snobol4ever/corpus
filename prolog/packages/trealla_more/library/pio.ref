@@ -1,0 +1,13 @@
+ERROR: /tmp/s4e/developer_10/mine_on0gw1hp/f/pio.pl:17:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_10/mine_on0gw1hp/f/pio.pl:17:
+Warning:    Goal (directive) failed: pio:use_module(library(dcgs))
+Warning: /tmp/s4e/developer_10/mine_on0gw1hp/f/pio.pl:30:
+Warning:    Singleton variable in branch: Type
+Termination dump:
+predicate pio:phrase_from_file/2 static 1
+predicate pio:phrase_from_file/3 static 1
+predicate pio:phrase_to_file/2 static 1
+predicate pio:phrase_to_file/3 static 1
+predicate pio:phrase_to_stream/2 static 1
+predicate user:trealla_more_drive/0 static 1

@@ -1,0 +1,8 @@
+ERROR: issues_test1061.pl:1:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: issues_test1061.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(clpz))
+ERROR: issues_test1061.pl:5:7: Syntax error: Operator expected
+ERROR: issues_test1061.pl:2: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: grid/3
+

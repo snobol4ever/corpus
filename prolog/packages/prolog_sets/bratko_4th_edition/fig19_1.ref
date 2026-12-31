@@ -1,0 +1,7 @@
+Termination dump:
+predicate user:prec/2 static 4
+predicate user:prec_constr/2 static 2
+predicate user:precedence_constr/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:schedule/2 static 1
+predicate user:tasks/1 static 1

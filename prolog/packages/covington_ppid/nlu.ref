@@ -1,0 +1,21 @@
+Loading program. Please wait...
+
+ERROR: tokenize.pl:77:0: Syntax error: Unexpected end of file
+ERROR: readstr.pl:60:0: Syntax error: Unexpected end of file
+NATURAL LANGUAGE UNDERSTANDER
+Copyright 1987 Michael A. Covington
+
+Type sentences. Terminate by pressing Ctrl-C.
+ 
+Enter a sentence:
+>
+ERROR: nlu.pl:443:
+ERROR:    Stack limit (1.0Gb) exceeded
+ERROR:      Stack sizes: local: 0.8Gb, global: 0.1Gb, trail: 1Kb
+ERROR:      Stack depth: 17,504,758, last-call: 50%, Choice points: 13
+ERROR:      Possible non-terminating recursion:
+ERROR:        [17,504,758] user:readstring_aux(8752362, -1, _35019958)
+ERROR:        [17,504,756] user:readstring_aux(8752361, -1, _35019980)
+Warning: nlu.pl:443:
+Warning:    Goal (directive) failed: user:start
+ERROR: nlu.pl:445:0: Syntax error: Unexpected end of file

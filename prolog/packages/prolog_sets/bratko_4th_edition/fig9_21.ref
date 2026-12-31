@@ -1,0 +1,4 @@
+Termination dump:
+predicate user:path/5 static 1
+predicate user:path1/6 static 2
+predicate user:prolog_sets_drive/0 static 1

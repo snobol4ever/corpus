@@ -1,0 +1,13 @@
+ERROR: /tmp/s4e/developer_07/mine_b4kgwh7_/f/debug.pl:30:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/developer_07/mine_b4kgwh7_/f/debug.pl:30:
+Warning:    Goal (directive) failed: debug:use_module(library(format),[portray_clause/1])
+Termination dump:
+predicate debug:$/1 static 1
+predicate debug:$-/1 static 1
+predicate debug:'$exported_op'/3 static 3
+predicate debug:*/1 static 1
+predicate user:trealla_more_drive/0 static 1
+op(900,fx,$)
+op(900,fx,$-)
+op(950,fy,*)

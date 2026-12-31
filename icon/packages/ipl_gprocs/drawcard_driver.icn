@@ -1,0 +1,9 @@
+#  drawcard_driver.icn -- the grading vehicle for gprocs/drawcard.icn: cardmap() loads the card bitmap, drawcard() draws one card, a pixel read of it.
+link wopen
+link drawcard
+procedure main()
+   WOpen("size=200,200") | stop("no window");
+   cardmap();
+   drawcard(&window, 10, 10, "A");
+   write("card: ", Pixel(&window, 20, 20, 1, 1));
+end

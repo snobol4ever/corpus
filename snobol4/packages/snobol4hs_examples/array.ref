@@ -1,0 +1,18 @@
+
+
+
+array.sno(1) : ERROR 066 -- array first argument upper bound is not integer
+
+
+
+
+
+in file              array.sno
+in line              1
+in statement         1
+stmts executed       1
+execution time msec  0
+REGENERATIONS        0
+memory used (bytes)  11296
+memory left (bytes)  1037272
+

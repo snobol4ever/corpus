@@ -1,0 +1,5 @@
+:- import abolish_module_tables/1 from tables.
+:- table tp/1.
+tp(1).
+tp(2).
+c1(B-A) :- context_module(M), tp(_), findall(x, current_table(M:tp(_), _), L0), length(L0, B), abolish_module_tables(M), findall(x, current_table(M:tp(_), _), L1), length(L1, A).

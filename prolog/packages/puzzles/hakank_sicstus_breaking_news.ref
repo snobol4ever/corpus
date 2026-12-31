@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_breaking_news.pl:112:19: Syntax error: Operator expected
+ERROR: hakank_sicstus_breaking_news.pl:119: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: domain/3
+

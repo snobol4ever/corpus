@@ -1,0 +1,11 @@
+Termination dump:
+predicate user:control/1 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:round3/2 static 1
+predicate user:show_behaviour/1 static 2
+predicate user:show_state/1 static 2
+predicate user:simulate/2 static 2
+predicate user:state0/1 static 1
+predicate user:stop/1 static 1
+predicate user:time_step/1 static 1
+predicate user:transition/2 static 1

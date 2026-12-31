@@ -1,0 +1,4 @@
+Termination dump:
+predicate nnf:nnf/2 static 1
+predicate nnf:nnf/4 static 6
+predicate user:prolog_sets_drive/0 static 1

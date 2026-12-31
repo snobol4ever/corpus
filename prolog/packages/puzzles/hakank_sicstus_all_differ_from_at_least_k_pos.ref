@@ -1,0 +1,6 @@
+ERROR: hakank_sicstus_all_differ_from_at_least_k_pos.pl:70:24: Syntax error: Operator expected
+ERROR: hakank_sicstus_all_differ_from_at_least_k_pos.pl:82:22: Syntax error: Operator expected
+ERROR: hakank_sicstus_all_differ_from_at_least_k_pos.pl:107:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_all_differ_from_at_least_k_pos.pl:111: Initialization goal raised exception:
+ERROR: '$run_init_goal'/1: Unknown procedure: go/0
+

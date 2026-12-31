@@ -1,0 +1,9 @@
+Warning: issues_test1074.pl:8:
+Warning:    Singleton variables: [X]
+Warning: issues_test1074.pl:9:
+Warning:    Singleton variables: [X]
+ERROR: issues_test1074.pl:9:
+ERROR:    No permission to modify static procedure `(=)/2'
+ERROR: issues_test1074.pl:1: Initialization goal raised exception:
+ERROR: source_sink `library(quads)' does not exist
+

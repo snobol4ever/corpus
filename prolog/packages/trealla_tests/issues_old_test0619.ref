@@ -1,0 +1,8 @@
+Warning: issues_old_test0619.pl:4:
+Warning:    Singleton variables: [T]
+ERROR: issues_old_test0619.pl:7: Initialization goal raised exception:
+ERROR: Syntax error: Operand expected, unquoted comma or bar found
+ERROR: 
+ERROR: ** here **
+ERROR: [,@]. 
+

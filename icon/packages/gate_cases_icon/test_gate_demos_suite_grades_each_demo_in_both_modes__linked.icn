@@ -1,0 +1,4 @@
+link mod
+procedure main();
+   greet();
+end

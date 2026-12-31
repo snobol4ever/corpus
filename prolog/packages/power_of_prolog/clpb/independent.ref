@@ -1,0 +1,8 @@
+ERROR: /tmp/s4e/designer_06/mine_jq80q7jx/f/independent.pl:6:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/designer_06/mine_jq80q7jx/f/independent.pl:6:
+Warning:    Goal (directive) failed: user:use_module(library(format))
+ERROR: /tmp/s4e/designer_06/mine_jq80q7jx/f/independent.pl:8:
+ERROR:    Domain error: `module_header' expected, found `edge(al,fl)'
+Warning: /tmp/s4e/designer_06/mine_jq80q7jx/f/independent.pl:8:
+Warning:    Goal (directive) failed: user:use_module(edges)

@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_send_more_money_any_base.pl:66:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_send_more_money_any_base.pl:92:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_send_more_money_any_base.pl:119: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: sendmory/2
+

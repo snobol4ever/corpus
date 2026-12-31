@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_scheduling_speakers.pl:54:30: Syntax error: Operator expected
+ERROR: hakank_sicstus_scheduling_speakers.pl:60: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: schedule_speakers/3
+

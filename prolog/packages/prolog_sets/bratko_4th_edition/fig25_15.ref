@@ -1,0 +1,8 @@
+Termination dump:
+predicate user:prolog_sets_drive/0 static 1
+predicate user:transform/2 static 9
+predicate user:translate/1 static 3
+op(100,fy,~)
+op(110,xfy,&)
+op(120,xfy,v)
+op(130,xfy,=>)

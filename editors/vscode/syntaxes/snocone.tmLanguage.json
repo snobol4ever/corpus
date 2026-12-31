@@ -1,0 +1,645 @@
+{
+ "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+ "comment": "Written by grammar-src/build.mjs from grammar-src/snocone.mjs; change the source, not this file.",
+ "name": "Snocone",
+ "scopeName": "source.sc",
+ "patterns": [
+  {
+   "match": "\\A#!.*$",
+   "name": "comment.line.shebang.sc"
+  },
+  {
+   "include": "#code"
+  }
+ ],
+ "repository": {
+  "strings": {
+   "patterns": [
+    {
+     "begin": "'",
+     "end": "'(?!')",
+     "name": "string.quoted.single.sc",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.sc"
+      }
+     },
+     "patterns": [
+      {
+       "match": "''",
+       "name": "constant.character.escape.sc"
+      }
+     ]
+    },
+    {
+     "begin": "\"",
+     "end": "\"(?!\")",
+     "name": "string.quoted.double.sc",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.string.end.sc"
+      }
+     },
+     "patterns": [
+      {
+       "match": "\"\"",
+       "name": "constant.character.escape.sc"
+      }
+     ]
+    }
+   ]
+  },
+  "prototypes": {
+   "patterns": [
+    {
+     "begin": "(?i:\\b(DEFINE))(\\()\\s*(')",
+     "end": "'|$",
+     "beginCaptures": {
+      "1": {
+       "name": "support.function.sc"
+      },
+      "2": {
+       "name": "punctuation.section.parens.begin.sc"
+      },
+      "3": {
+       "name": "string.quoted.single.sc punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "string.quoted.single.sc punctuation.definition.string.end.sc"
+      }
+     },
+     "name": "meta.prototype.sc",
+     "patterns": [
+      {
+       "match": "\\G\\s*([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)",
+       "captures": {
+        "1": {
+         "name": "entity.name.function.sc"
+        }
+       }
+      },
+      {
+       "begin": "\\(",
+       "end": "\\)|(?=')",
+       "beginCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.begin.sc"
+        }
+       },
+       "endCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.end.sc"
+        }
+       },
+       "patterns": [
+        {
+         "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+         "name": "variable.parameter.sc"
+        },
+        {
+         "match": ",",
+         "name": "punctuation.separator.comma.sc"
+        }
+       ]
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.other.local.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      },
+      {
+       "match": "[^'\\s]",
+       "name": "string.quoted.single.sc"
+      }
+     ]
+    },
+    {
+     "begin": "(?i:\\b(DEFINE))(\\()\\s*(\")",
+     "end": "\"|$",
+     "beginCaptures": {
+      "1": {
+       "name": "support.function.sc"
+      },
+      "2": {
+       "name": "punctuation.section.parens.begin.sc"
+      },
+      "3": {
+       "name": "string.quoted.double.sc punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "string.quoted.double.sc punctuation.definition.string.end.sc"
+      }
+     },
+     "name": "meta.prototype.sc",
+     "patterns": [
+      {
+       "match": "\\G\\s*([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)",
+       "captures": {
+        "1": {
+         "name": "entity.name.function.sc"
+        }
+       }
+      },
+      {
+       "begin": "\\(",
+       "end": "\\)|(?=\")",
+       "beginCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.begin.sc"
+        }
+       },
+       "endCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.end.sc"
+        }
+       },
+       "patterns": [
+        {
+         "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+         "name": "variable.parameter.sc"
+        },
+        {
+         "match": ",",
+         "name": "punctuation.separator.comma.sc"
+        }
+       ]
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.other.local.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      },
+      {
+       "match": "[^\"\\s]",
+       "name": "string.quoted.double.sc"
+      }
+     ]
+    },
+    {
+     "begin": "(?i:\\b(DATA))(\\()\\s*(')",
+     "end": "'|$",
+     "beginCaptures": {
+      "1": {
+       "name": "support.function.sc"
+      },
+      "2": {
+       "name": "punctuation.section.parens.begin.sc"
+      },
+      "3": {
+       "name": "string.quoted.single.sc punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "string.quoted.single.sc punctuation.definition.string.end.sc"
+      }
+     },
+     "name": "meta.prototype.sc",
+     "patterns": [
+      {
+       "match": "\\G\\s*([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)",
+       "captures": {
+        "1": {
+         "name": "entity.name.type.sc"
+        }
+       }
+      },
+      {
+       "begin": "\\(",
+       "end": "\\)|(?=')",
+       "beginCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.begin.sc"
+        }
+       },
+       "endCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.end.sc"
+        }
+       },
+       "patterns": [
+        {
+         "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+         "name": "variable.other.member.sc"
+        },
+        {
+         "match": ",",
+         "name": "punctuation.separator.comma.sc"
+        }
+       ]
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.other.member.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      },
+      {
+       "match": "[^'\\s]",
+       "name": "string.quoted.single.sc"
+      }
+     ]
+    },
+    {
+     "begin": "(?i:\\b(DATA))(\\()\\s*(\")",
+     "end": "\"|$",
+     "beginCaptures": {
+      "1": {
+       "name": "support.function.sc"
+      },
+      "2": {
+       "name": "punctuation.section.parens.begin.sc"
+      },
+      "3": {
+       "name": "string.quoted.double.sc punctuation.definition.string.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "string.quoted.double.sc punctuation.definition.string.end.sc"
+      }
+     },
+     "name": "meta.prototype.sc",
+     "patterns": [
+      {
+       "match": "\\G\\s*([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)",
+       "captures": {
+        "1": {
+         "name": "entity.name.type.sc"
+        }
+       }
+      },
+      {
+       "begin": "\\(",
+       "end": "\\)|(?=\")",
+       "beginCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.begin.sc"
+        }
+       },
+       "endCaptures": {
+        "0": {
+         "name": "punctuation.section.parens.end.sc"
+        }
+       },
+       "patterns": [
+        {
+         "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+         "name": "variable.other.member.sc"
+        },
+        {
+         "match": ",",
+         "name": "punctuation.separator.comma.sc"
+        }
+       ]
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.other.member.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      },
+      {
+       "match": "[^\"\\s]",
+       "name": "string.quoted.double.sc"
+      }
+     ]
+    }
+   ]
+  },
+  "keywords": {
+   "patterns": [
+    {
+     "match": "(&)(?i:ALPHABET|ERRLIMIT|FNCLEVEL|FULLSCAN|LASTFILE|LASTLINE|MAXLNGTH|COMPARE|ERRTEXT|ERRTYPE|PROFILE|RTNTYPE|STCOUNT|STLIMIT|SUCCEED|ANCHOR|FTRACE|LASTNO|MAXINT|OUTPUT|ABEND|ABORT|FENCE|INPUT|LCASE|TRACE|UCASE|CASE|CODE|DUMP|FAIL|FILE|LINE|STNO|TRIM|ARB|BAL|REM)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "variable.language.keyword.sc",
+     "captures": {
+      "1": {
+       "name": "punctuation.definition.variable.sc"
+      }
+     }
+    },
+    {
+     "match": "(&)[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.other.keyword.sc",
+     "captures": {
+      "1": {
+       "name": "punctuation.definition.variable.sc"
+      }
+     }
+    }
+   ]
+  },
+  "numbers": {
+   "patterns": [
+    {
+     "match": "(?<![A-Za-z0-9_.])(?:\\d+\\.\\d*(?:[eEdD][+-]?\\d+)?|\\d+[eEdD][+-]?\\d+)",
+     "name": "constant.numeric.float.sc"
+    },
+    {
+     "match": "(?<![A-Za-z0-9_.])\\d+",
+     "name": "constant.numeric.integer.sc"
+    }
+   ]
+  },
+  "names": {
+   "patterns": [
+    {
+     "match": "(?i:\\b(?:BREAKX|NOTANY|ARBNO|BREAK|FENCE|RPOS|RTAB|SPAN|ANY|LEN|POS|TAB))(?=\\()",
+     "name": "support.function.pattern.sc"
+    },
+    {
+     "match": "(?i:\\b(?:BACKSPACE|IDENTICAL|PROTOTYPE|DATATYPE|COLLECT|CONVERT|ENDFILE|INTEGER|REPLACE|REVERSE|SETEXIT|DEFINE|DETACH|DIFFER|OUTPUT|REWIND|STOPTR|SUBSTR|UNLOAD|APPLY|ARRAY|CLEAR|EJECT|FIELD|IDENT|INPUT|LOCAL|OPSYN|REMDR|RSORT|TABLE|TRACE|VALUE|ATAN|CHAR|CHOP|CODE|COPY|DATA|DATE|DUMP|DUPL|EVAL|EXIT|HOST|ITEM|LOAD|LPAD|RPAD|SIZE|SORT|SQRT|TIME|TRIM|ARG|COS|EXP|LEQ|LGE|LGT|LLE|LLT|LNE|SET|SIN|TAN|EQ|GE|GT|LE|LN|LT|NE))(?=\\()",
+     "name": "support.function.sc"
+    },
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*(?=\\()",
+     "name": "entity.name.function.call.sc"
+    },
+    {
+     "match": "\\b(?:SUCCEED|ABORT|FENCE|FLUSH|FAIL|ARB|BAL|REM)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "support.constant.pattern.sc"
+    },
+    {
+     "match": "\\b(?:TERMINAL|OUTPUT|INPUT)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "support.variable.io.sc"
+    },
+    {
+     "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+     "name": "variable.other.sc"
+    }
+   ]
+  },
+  "operators": {
+   "patterns": [
+    {
+     "match": "(?<=[ \\t])[.$](?=[ \\t]|$)",
+     "name": "keyword.operator.pattern-assignment.sc"
+    },
+    {
+     "match": "(?<=[ \\t])\\|(?=[ \\t]|$)",
+     "name": "keyword.operator.alternation.sc"
+    },
+    {
+     "match": "(?<=[ \\t])\\?(?=[ \\t]|$)",
+     "name": "keyword.operator.match.sc"
+    },
+    {
+     "match": "(?<=[ \\t])(?:\\*\\*|[-+*/^!])(?=[ \\t]|$)",
+     "name": "keyword.operator.arithmetic.sc"
+    },
+    {
+     "match": "\\$",
+     "name": "keyword.operator.indirection.sc"
+    },
+    {
+     "match": "\\.",
+     "name": "keyword.operator.name.sc"
+    },
+    {
+     "match": "\\*",
+     "name": "keyword.operator.deferred.sc"
+    },
+    {
+     "match": "@",
+     "name": "keyword.operator.cursor.sc"
+    },
+    {
+     "match": "[-+]",
+     "name": "keyword.operator.arithmetic.sc"
+    },
+    {
+     "match": "=",
+     "name": "keyword.operator.assignment.sc"
+    },
+    {
+     "match": "[|?~%#&/^!\\\\]",
+     "name": "keyword.operator.sc"
+    }
+   ]
+  },
+  "code": {
+   "patterns": [
+    {
+     "include": "#comments"
+    },
+    {
+     "begin": "\\b(function|procedure)\\s+([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)\\s*(\\()",
+     "end": "\\)",
+     "name": "meta.function.sc",
+     "beginCaptures": {
+      "1": {
+       "name": "storage.type.function.sc"
+      },
+      "2": {
+       "name": "entity.name.function.sc"
+      },
+      "3": {
+       "name": "punctuation.section.parens.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.section.parens.end.sc"
+      }
+     },
+     "patterns": [
+      {
+       "include": "#comments"
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.parameter.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      }
+     ]
+    },
+    {
+     "match": "\\b(function|procedure)\\b",
+     "name": "storage.type.function.sc"
+    },
+    {
+     "begin": "\\b(struct)\\s+([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)\\s*(\\{)",
+     "end": "\\}",
+     "name": "meta.struct.sc",
+     "beginCaptures": {
+      "1": {
+       "name": "storage.type.struct.sc"
+      },
+      "2": {
+       "name": "entity.name.type.sc"
+      },
+      "3": {
+       "name": "punctuation.section.block.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.section.block.end.sc"
+      }
+     },
+     "patterns": [
+      {
+       "include": "#comments"
+      },
+      {
+       "match": "[A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*",
+       "name": "variable.other.member.sc"
+      },
+      {
+       "match": ",",
+       "name": "punctuation.separator.comma.sc"
+      }
+     ]
+    },
+    {
+     "match": "\\bstruct\\b",
+     "name": "storage.type.struct.sc"
+    },
+    {
+     "match": "\\b(import)\\b",
+     "name": "keyword.control.import.sc"
+    },
+    {
+     "match": "\\b(goto)\\s+([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)",
+     "captures": {
+      "1": {
+       "name": "keyword.control.sc"
+      },
+      "2": {
+       "name": "entity.name.label.reference.sc"
+      }
+     }
+    },
+    {
+     "match": "\\b(?:continue|default|freturn|nreturn|return|switch|break|while|case|else|goto|for|do|if)(?![A-Za-z0-9_.[^\\x00-\\x7F]])",
+     "name": "keyword.control.sc"
+    },
+    {
+     "match": "^\\s*([A-Za-z[^\\x00-\\x7F]][A-Za-z0-9_.[^\\x00-\\x7F]]*)\\s*(:)(?!\\s*[SF]?\\()",
+     "captures": {
+      "1": {
+       "name": "entity.name.label.sc"
+      },
+      "2": {
+       "name": "punctuation.separator.label.sc"
+      }
+     }
+    },
+    {
+     "include": "#prototypes"
+    },
+    {
+     "include": "#strings"
+    },
+    {
+     "include": "#keywords"
+    },
+    {
+     "include": "#numbers"
+    },
+    {
+     "include": "#names"
+    },
+    {
+     "match": "[-+*/^]=",
+     "name": "keyword.operator.assignment.compound.sc"
+    },
+    {
+     "include": "#operators"
+    },
+    {
+     "match": "\\{",
+     "name": "punctuation.section.block.begin.sc"
+    },
+    {
+     "match": "\\}",
+     "name": "punctuation.section.block.end.sc"
+    },
+    {
+     "match": "\\(",
+     "name": "punctuation.section.parens.begin.sc"
+    },
+    {
+     "match": "\\)",
+     "name": "punctuation.section.parens.end.sc"
+    },
+    {
+     "match": "\\[",
+     "name": "punctuation.section.brackets.begin.sc"
+    },
+    {
+     "match": "\\]",
+     "name": "punctuation.section.brackets.end.sc"
+    },
+    {
+     "match": ",",
+     "name": "punctuation.separator.comma.sc"
+    },
+    {
+     "match": ";",
+     "name": "punctuation.terminator.statement.sc"
+    },
+    {
+     "match": ":",
+     "name": "punctuation.separator.colon.sc"
+    }
+   ]
+  },
+  "comments": {
+   "patterns": [
+    {
+     "begin": "/\\*",
+     "end": "\\*/",
+     "name": "comment.block.sc",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.begin.sc"
+      }
+     },
+     "endCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.end.sc"
+      }
+     }
+    },
+    {
+     "begin": "//",
+     "end": "$",
+     "name": "comment.line.double-slash.sc",
+     "beginCaptures": {
+      "0": {
+       "name": "punctuation.definition.comment.sc"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

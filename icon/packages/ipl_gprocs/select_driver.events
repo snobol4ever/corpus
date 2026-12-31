@@ -1,0 +1,6 @@
+move 10 10
+press 1
+move 40 40
+move 60 60
+release 1
+wait

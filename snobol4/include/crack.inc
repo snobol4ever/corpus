@@ -1,0 +1,25 @@
+* (c) Copyright 1976 Bell Telephone Laboratories, Inc.
+* (c) Copyright 1986, 1998 Catspaw, Inc.
+* Program material provided courtesy of Dr. James F. Gimpel.
+* Permission to distribute these programs was obtained by
+* Catspaw, Inc. from James F. Gimpel and AT&T Bell Laboratories.
+* Catspaw, Inc. grants permission to make and distribute verbatim
+* copies of these programs provided the copyright notice and this
+* permission notice are preserved on all copies.
+* Catspaw, Inc. further grants permission to incorporate these
+* programs and functions into programs you are developing for any
+* commercial or non-commercial purpose.
+* CRACK.inc - CRACK(S,B) will convert from string to array
+*	      breaking at the character B.
+*
+-INCLUDE "count.inc"
+	DEFINE('CRACK(S,B)I,PAT')		:(CRACK_END)
+CRACK	IDENT(B,NULL)				:S(CRACK_1)
+	S   RTAB(1) B ABORT | REM . S  =  S B
+	CRACK  =  ARRAY(COUNT(S,B))
+	PAT  =  BREAK(B) . *CRACK[I]  LEN(1)
+CRACK_2	I  =  I + 1
+	S   PAT  =				:S(CRACK_2)F(RETURN)
+CRACK_1	CRACK  =  ARRAY(SIZE(S))
+	PAT  =  LEN(1) . *CRACK[I]		:(CRACK_2)
+CRACK_END

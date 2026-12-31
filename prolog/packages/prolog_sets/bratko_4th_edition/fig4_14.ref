@@ -1,0 +1,5 @@
+Termination dump:
+predicate user:del/3 static 2
+predicate user:prolog_sets_drive/0 static 1
+predicate user:sol/5 static 2
+predicate user:solution/1 static 1

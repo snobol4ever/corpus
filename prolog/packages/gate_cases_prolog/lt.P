@@ -1,0 +1,5 @@
+:- table lp(_, lattice(gt(_,_,_))).
+lp(a,1).
+lp(a,3).
+lp(a,2).
+gt(X,Y,Z) :- ( X > Y -> Z = X ; Z = Y ).

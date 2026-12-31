@@ -1,0 +1,3 @@
+ERROR: misc_uri.pl:6: Initialization goal raised exception:
+ERROR: p/1: Unknown procedure: '$uri_parse'/6
+

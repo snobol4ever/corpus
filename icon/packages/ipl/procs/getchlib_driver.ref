@@ -1,0 +1,75 @@
+pty 80x24 step 1
+getch:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 step 2
+getch:
+  "a"
+       "b"
+            "c"
+               getche:
+                      d  "d"
+                            getse:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pty 80x24 end
+getch:
+  "a"
+       "b"
+            "c"
+               getche:
+                      d  "d"
+                            getse:
+                                  ef  "ef"
+                                          done
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

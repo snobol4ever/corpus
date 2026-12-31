@@ -1,0 +1,28 @@
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:7:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:7:
+Warning:    Goal (directive) failed: when:use_module(library(atts))
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:8:
+ERROR:    source_sink `library(dcgs)' does not exist
+Warning: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:8:
+Warning:    Goal (directive) failed: when:use_module(library(dcgs))
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:10:
+ERROR:    source_sink `library(lambda)' does not exist
+Warning: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:10:
+Warning:    Goal (directive) failed: when:use_module(library(lambda))
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:12:
+ERROR:    source_sink `library(format)' does not exist
+Warning: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:12:
+Warning:    Goal (directive) failed: when:use_module(library(format))
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:15:13: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:29:32: Syntax error: Operator expected
+ERROR: /tmp/s4e/developer_10/mine_yq2sn_mh/f/when.pl:63:11: Syntax error: Operator expected
+ERROR: Exported procedure when:when/2 is not defined
+Termination dump:
+predicate user:trealla_more_drive/0 static 1
+predicate when:attribute_goals/3 static 1
+predicate when:gather_when_goals/4 static 2
+predicate when:reinforce_goal/2 static 1
+predicate when:remove_goal/3 static 2
+predicate when:verify_attributes/3 static 1
+predicate when:when_condition/1 static 5

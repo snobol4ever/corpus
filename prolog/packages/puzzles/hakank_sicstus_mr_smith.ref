@@ -1,0 +1,5 @@
+ERROR: hakank_sicstus_mr_smith.pl:44:9: Syntax error: Operator expected
+ERROR: hakank_sicstus_mr_smith.pl:53:16: Syntax error: Operator expected
+ERROR: hakank_sicstus_mr_smith.pl:70: Initialization goal raised exception:
+ERROR: findall_loop/4: Unknown procedure: mr_smith/1
+

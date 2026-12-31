@@ -1,0 +1,507 @@
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:10:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:10:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:14:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:14:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:15:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:15:
+Warning:    Goal (directive) failed: user:aleph_set(i,2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:16:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:16:
+Warning:    Goal (directive) failed: user:aleph_set(clauselength,10)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:17:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:17:
+Warning:    Goal (directive) failed: user:aleph_set(minacc,0.6)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:18:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:18:
+Warning:    Goal (directive) failed: user:aleph_set(noise,3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:19:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:19:
+Warning:    Goal (directive) failed: user:aleph_set(minscore,3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:20:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:20:
+Warning:    Goal (directive) failed: user:aleph_set(minpos,3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:21:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:21:
+Warning:    Goal (directive) failed: user:aleph_set(nodes,5000)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:22:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:22:
+Warning:    Goal (directive) failed: user:aleph_set(explore,true)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:23:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:23:
+Warning:    Goal (directive) failed: user:aleph_set(max_features,10)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:25:
+ERROR:    catch/3: Unknown procedure: modeh/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:25:
+Warning:    Goal (directive) failed: user:modeh(1,eastbound(+train))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:26:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:26:
+Warning:    Goal (directive) failed: user:modeb(1,short(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:27:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:27:
+Warning:    Goal (directive) failed: user:modeb(1,closed(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:28:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:28:
+Warning:    Goal (directive) failed: user:modeb(1,long(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:29:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:29:
+Warning:    Goal (directive) failed: user:modeb(1,open_car(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:30:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:30:
+Warning:    Goal (directive) failed: user:modeb(1,double(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:31:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:31:
+Warning:    Goal (directive) failed: user:modeb(1,jagged(+car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:32:23: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:33:22: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:34:24: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:35:
+ERROR:    catch/3: Unknown procedure: modeb/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:35:
+Warning:    Goal (directive) failed: user:modeb(*,has_car(+train,-car))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:37:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:37:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,short/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:38:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:38:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,closed/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:39:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:39:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,long/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:40:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:40:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,open_car/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:41:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:41:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,double/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:42:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:42:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,jagged/1)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:43:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:43:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,shape/2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:44:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:44:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,wheels/2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:45:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:45:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,has_car/2)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:46:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:46:
+Warning:    Goal (directive) failed: user:determination(eastbound/1,load/3)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:50:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:50:
+Warning:    Goal (directive) failed: user:aleph_set(portray_examples,true)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:70:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:70:
+Warning:    Goal (directive) failed: user:begin_bg
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:94:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:119:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:122:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:125:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:127:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:128:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:131:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:136:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:139:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:141:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:142:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:145:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:146:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:148:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:151:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:156:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:160:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:164:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:169:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:171:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:172:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:173:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:177:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:183:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:186:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:189:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:192:
+Warning:    Clauses of double/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:168
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous double/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:193:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:194:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:196:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:199:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:204:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:206:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:207:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:208:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:210:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:211:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:212:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:214:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:218:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:221:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:223:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:224:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:227:
+Warning:    Clauses of double/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:168
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous double/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:228:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: double/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:231:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: jagged/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:234:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:239:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:241:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:242:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:243:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:245:
+Warning:    Clauses of closed/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:91
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous closed/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:246:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: closed/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:247:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:249:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:253:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:257:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:258:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:259:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:261:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:265:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:266:
+Warning:    Clauses of jagged/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:230
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous jagged/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:267:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: jagged/1
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:269:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:273:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:279:
+Warning:    Clauses of has_car/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:110
+Warning:    Current predicate: wheels/2
+Warning:    Use :- discontiguous has_car/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:281:
+Warning:    Clauses of short/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:90
+Warning:    Current predicate: has_car/2
+Warning:    Use :- discontiguous short/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:282:
+Warning:    Clauses of long/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:92
+Warning:    Current predicate: short/1
+Warning:    Use :- discontiguous long/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:283:
+Warning:    Clauses of shape/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:98
+Warning:    Current predicate: long/1
+Warning:    Use :- discontiguous shape/2. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:285:
+Warning:    Clauses of open_car/1 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:95
+Warning:    Current predicate: shape/2
+Warning:    Use :- discontiguous open_car/1. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:287:
+Warning:    Clauses of load/3 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:102
+Warning:    Current predicate: open_car/1
+Warning:    Use :- discontiguous load/3. to suppress this message
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:289:
+Warning:    Clauses of wheels/2 are not together in the source-file
+Warning:    Earlier definition at /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:106
+Warning:    Current predicate: load/3
+Warning:    Use :- discontiguous wheels/2. to suppress this message
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:291:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:291:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:293:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:293:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:300:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:300:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:301:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:301:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:308:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/features.pl:308:
+Warning:    Goal (directive) failed: user:end_in_neg

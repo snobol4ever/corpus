@@ -1,0 +1,17 @@
+* ident_call2 -- a round calls IDENT with two arguments 10000 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        rounds = +INPUT
+        limit = +INPUT
+        start = TIME()
+round   count = 0
+        i = 1
+loop    count = count + 1
+        IDENT(count, count)
+        i = LT(i, 10000) i + 1                           :S(loop)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'ident_call2 ' count
+END

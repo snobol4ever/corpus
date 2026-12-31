@@ -1,0 +1,41 @@
+hello
+Unicon Version 13.3.  September 06, 2026
+15:39:45
+3.141592653589793
+2026/12/02
+Wednesday, December 2, 2026  3:39 pm
+13
+socrates
+world
+UNIX
+POSIX
+DBM
+ASCII
+co-expressions
+native coswitch
+concurrent threads
+dynamic loading
+environment variables
+event monitoring
+external functions
+keyboard functions
+large integers
+multiple programs
+pattern type
+pipes
+pseudo terminals
+system function
+messaging
+graphics
+3D graphics
+X Windows
+libz file compression
+JPEG images
+PNG images
+secure sockets layer encryption
+CCompiler gcc 13.3.0
+Physical memory: 32215998464 bytes
+Revision 1_d784f58
+Arch x86_64
+CPU cores 16
+Binaries at /home/oracles/unicon-graphics/bin/

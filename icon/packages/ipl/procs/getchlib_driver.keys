@@ -1,0 +1,5 @@
+type abcd
+wait
+type ef
+key Return
+wait

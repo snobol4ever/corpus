@@ -1,0 +1,53 @@
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:14:
+ERROR:    source_sink `library(aleph)' does not exist
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:14:
+Warning:    Goal (directive) failed: user:use_module(library(aleph))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:18:
+ERROR:    catch/3: Unknown procedure: aleph/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:18:
+Warning:    Goal (directive) failed: user:aleph
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:20:
+ERROR:    catch/3: Unknown procedure: mode/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:20:
+Warning:    Goal (directive) failed: user:mode(1,p(+indep,+dep))
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:21:36: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:23:
+ERROR:    catch/3: Unknown procedure: determination/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:23:
+Warning:    Goal (directive) failed: user:determination(p/2,lin_regress1/5)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:25:
+ERROR:    catch/3: Unknown procedure: lazy_evaluate/1
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:25:
+Warning:    Goal (directive) failed: user:lazy_evaluate(lin_regress1/5)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:29:
+ERROR:    catch/3: Unknown procedure: positive_only/1
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:29:
+Warning:    Goal (directive) failed: user:positive_only(lin_regress1/5)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:31:
+ERROR:    catch/3: Unknown procedure: aleph_set/2
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:31:
+Warning:    Goal (directive) failed: user:aleph_set(portray_literals,true)
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:42:
+ERROR:    catch/3: Unknown procedure: begin_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:42:
+Warning:    Goal (directive) failed: user:begin_bg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:77:
+ERROR:    catch/3: Unknown procedure: end_bg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:77:
+Warning:    Goal (directive) failed: user:end_bg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:78:
+ERROR:    catch/3: Unknown procedure: begin_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:78:
+Warning:    Goal (directive) failed: user:begin_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:83:
+ERROR:    catch/3: Unknown procedure: end_in_pos/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:83:
+Warning:    Goal (directive) failed: user:end_in_pos
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:84:
+ERROR:    catch/3: Unknown procedure: begin_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:84:
+Warning:    Goal (directive) failed: user:begin_in_neg
+ERROR: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:88:
+ERROR:    catch/3: Unknown procedure: end_in_neg/0
+Warning: /tmp/s4e/designer_06/mine_asl39zjp/f/numbers_line.pl:88:
+Warning:    Goal (directive) failed: user:end_in_neg

@@ -1,0 +1,13 @@
+Termination dump:
+predicate user:add_conds/3 static 2
+predicate user:add_intervals/4 static 2
+predicate user:add_times/3 static 2
+predicate user:depth_first/3 static 2
+predicate user:instantiate_times/1 static 2
+predicate user:no_conflict/2 static 2
+predicate user:no_conflict1/2 static 1
+predicate user:plan/3 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:s/2 static 2
+predicate user:show_pop/1 static 1
+op(100,fx,~)

@@ -1,0 +1,4 @@
+ERROR: samples/sqlite3.pl:1:
+ERROR:    source_sink `library(sqlite3)' does not exist
+Warning: samples/sqlite3.pl:1:
+Warning:    Goal (directive) failed: user:use_module(library(sqlite3))

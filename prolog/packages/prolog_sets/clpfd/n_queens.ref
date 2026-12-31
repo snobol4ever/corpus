@@ -1,0 +1,5 @@
+Termination dump:
+predicate user:n_queens/2 static 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:safe_queens/1 static 2
+predicate user:safe_queens/3 static 2

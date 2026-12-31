@@ -1,0 +1,14 @@
+% xr4_explain_u_val (officer_04 2026-12-02): explain_u_val/3 names why an answer is undefined; radial_restraint when it rests on an
+% abstracted answer (XSB 5.0.0's word; the manual says bounded_rationality), negative_loops(cycle) and negative_loops(dependent) as WFS.
+:- import explain_u_val/3 from tables.
+:- set_prolog_flag(max_table_answer_size_action, bounded_rationality).
+:- set_prolog_flag(max_table_answer_size, 3).
+:- table p/0, q/0, r/0, s/1, b/0.
+p :- q, tnot(p).
+p :- s(X), X = f(f(f(f(f(0))))).
+b :- s(X), X = f(f(f(f(f(0))))).
+q :- tnot(r).
+r :- tnot(q).
+s(f(X)) :- s(X).
+s(0).
+test :- (p ; true), (b ; true), findall(R, explain_u_val(p, p, R), L), sort(L, S), writeln(p(S)), findall(R, explain_u_val(b, b, R), L2), sort(L2, S2), writeln(b(S2)).

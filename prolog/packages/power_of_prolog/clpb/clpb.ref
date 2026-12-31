@@ -1,0 +1,23 @@
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:41:
+ERROR:    catch/3: Unknown procedure: module/2
+ERROR:      However, there are definitions for:
+ERROR:            module/1
+Warning: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:41:
+Warning:    Goal (directive) failed: user:module(clpb,[sat/1,taut/2,labeling/1,sat_count/2,weighted_maximum/3,random_labeling/2])
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:51:
+ERROR:    source_sink `library(between)' does not exist
+Warning: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:51:
+Warning:    Goal (directive) failed: user:use_module(library(between))
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:52:
+ERROR:    source_sink `library(atts)' does not exist
+Warning: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:52:
+Warning:    Goal (directive) failed: user:use_module(library(atts))
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:54:
+ERROR:    source_sink `library(types)' does not exist
+Warning: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:54:
+Warning:    Goal (directive) failed: user:use_module(library(types))
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:57:7: Syntax error: Operator expected
+Warning: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:156:
+Warning:    Local definition of user:sum_list/2 overrides weak import from lists
+ERROR: /tmp/s4e/designer_06/mine_36689oup/f/clpb.pl:1963: Initialization goal raised exception:
+ERROR: make_clpb_var/1: Unknown procedure: bb_put/2

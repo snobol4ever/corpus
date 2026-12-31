@@ -1,0 +1,4 @@
+procedure arithmetic_mean procedure arithmetic_mean 1
+procedure mean procedure mean 1
+procedure geometric_mean procedure geometric_mean 1
+procedure harmonic_mean procedure harmonic_mean 1

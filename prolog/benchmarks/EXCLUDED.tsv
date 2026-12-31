@@ -1,0 +1,13 @@
+# EXCLUDED.tsv -- kernel<TAB>reason. Read by scripts/test_gate_bench_rivals_coverage.sh as the DECLARED bucket: a kernel here counts as
+# covered without a MEASURED (AGREE) row in triangulation-*.tsv, per ARCH-BENCH-CAMPAIGN-README-TABLES.md's three-bucket contract
+# (measured / declared / refuse). Every line here is a real, checked finding, not a placeholder; a kernel that produces a real AGREE
+# row is REMOVED from this file, never left declared (this file's own rule since 2026-08-27).
+# ⭐ THE UNIVERSE IS THE 23 KERNELS UNDER bench/, THE KERNEL COLUMN OF fixed-iter-n.tsv (ceo CEO-1281, 2026-09-26): every kernel has a
+#   committed count since corpus a91273cef (queensn and witness_depth_nrev8 got theirs that day; the "21 kernels" ruling of 2026-09-01
+#   and the 2026-09-13 CEO-567 retirement note that stood here are history, in git). Every kernel declares its heap and stack in its
+#   .heap/.stack sidecars (tak 65536 KB of stack, measured), and the three-angle harness carries them as -d/-s switches.
+# ⭐ THE DECLARED BUCKET IS EMPTY: in triangulation-20260926T162211Z.tsv (SCRIP 3d66e3e09, corpus a91273cef, the WORK-basis cross-proof,
+#   TOL_PCT=10) all 23 kernels carry an AGREE row on gprolog, mode 3 and mode 4, and 20 of 23 on swipl (fib, nreverse and qsort read
+#   0.85x, 1.12x and 1.21x between swipl's own two angles at their committed counts -- swipl's variance, re-read the same sitting).
+#   The fourteen 2026-09-02 lines (single-shot crashes, wrong answers, startup-dominated counts) were all cured or recalibrated by
+#   2026-09-26 and are in this file's git history with their evidence; none names a current reading.

@@ -1,0 +1,19 @@
+'z' ? ARB FAIL
+'a' ? ABORT
+'z' ? BAL FAIL
+'1' ? TAB(0) | ARBNO(LEN(1))
+'ab' ? 'y' &ARB | &COMPARE
+'zz' ? REM FAIL
+'zz' ? TAB(1) FAIL
+'zz' ? RTAB(0) FAIL
+'zz' ? SPAN('z') FAIL
+'zz' ? BREAK('q') FAIL
+'zz' ? BREAKX('q') FAIL
+'zz' ? FENCE(ARB) FAIL
+'zz' ? FENCE(ARB)
+'zz' ? ABORT 'q'
+'zz' ? &BAL FAIL
+'zz' ? &REM FAIL
+'zz' ? &ABORT
+'zz' ? ARB
+'zz' ? FAIL

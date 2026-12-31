@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_build_a_house.pl:50: Initialization goal raised exception:
+ERROR: build/1: Unknown procedure: domain/3
+

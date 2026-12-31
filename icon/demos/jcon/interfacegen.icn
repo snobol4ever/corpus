@@ -1,0 +1,2 @@
+#  interfacegen.icn -- SCRIP demo entry for JCON's interfacegen (single module).
+link "../../../icon/packages/jcon-compiler/interfacegen"

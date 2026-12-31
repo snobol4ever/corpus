@@ -1,0 +1,42 @@
+* INSERT bug uncovered by PLUSOPS and GNAT tools
+
+-PLUSOPS 1
+
+* worked;
+	a = 'hello world'
+	a ' ' = 'x' 'y'
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 + 2 / 3
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 2 / 3
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 + 2 * 3
+	OUTPUT = a
+
+* failed;
+	a = 'hello world'
+	a ' ' = 'x' 'y' 'z'
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 + 2 / 3 4
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 + 2 3
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 + 2 + 3
+	OUTPUT = a
+
+	a = 'hello world'
+	a ' ' = 1 * 2 * 3
+	OUTPUT = a
+END

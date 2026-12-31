@@ -1,0 +1,17 @@
+% xw30_cs_body_delays (officer_04 2026-12-02; compl_semantics step 2): one compl_semantics table whose body repeats the loop and mixes it
+% with tnot (test_wcs_1's t3, t4, t5, t7 shapes): one delay list holds several positive literals and a negative one, in body order.
+% Ref cut from XSB 5.0.0, twice, the same.
+:- import numbervars/1 from num_vars.
+:- import member/2 from basics.
+:- table t3/1, t4/1, t5/1, t7/1 as compl_semantics.
+t3(X) :- t3(X), t3(X).
+t4(X) :- t4(X), tnot(t4(X)).
+t5(X) :- t5(X), tnot(t5(X)), t5(X).
+t7(X) :- t7(X), t7(X), t7(X).
+show(N,G) :- findall(A, (G, get_residual(G,R), copy_term(ans(N,G,R),A), numbervars(A)), L), sort(L,S), member(X,S), writeln(X), fail.
+show(N,_) :- writeln(done(N)).
+test :- show(t3,t3(a)), fail.
+test :- show(t4,t4(a)), fail.
+test :- show(t5,t5(a)), fail.
+test :- show(t7,t7(_)), fail.
+test.

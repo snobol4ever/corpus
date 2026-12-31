@@ -1,0 +1,11 @@
+* popen output test
+	OUTPUT(.o, 99,, "|cat >popen2.dat")
+	o = "Hello World"
+	ENDFILE(99)
+
+	INPUT(.i, 98,, "popen2.dat")
+	OUTPUT = i
+	ENDFILE(98)
+
+	delete("popen2.dat")
+END

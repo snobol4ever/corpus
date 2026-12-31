@@ -1,0 +1,1 @@
+the library getchlib reads keystrokes from the terminal: its driver types the keys (getchlib_driver.keys) on a pseudo-terminal of 24 by 80

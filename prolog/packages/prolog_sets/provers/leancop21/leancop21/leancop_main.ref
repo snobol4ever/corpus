@@ -1,0 +1,82 @@
+Termination dump:
+predicate user:assert_clauses/2 static 2
+predicate user:assert_clauses2/3 static 2
+predicate user:assert_renvar/2 static 2
+predicate user:axiom_path/1 dynamic 1
+predicate user:basic_equal_axioms/1 static 1
+predicate user:calc_proof/3 static 1
+predicate user:calc_proof/6 static 3
+predicate user:clause_num_sub/7 static 2
+predicate user:collect_func/2 static 2
+predicate user:collect_predfunc/3 static 2
+predicate user:def/3 static 3
+predicate user:def/8 static 6
+predicate user:def_nnf/5 static 1
+predicate user:delete2/3 static 3
+predicate user:dnf/2 static 5
+predicate user:fml2cop/2 static 2
+predicate user:fof2cop/5 static 1
+predicate user:instance1/2 static 1
+predicate user:leancop_compact_proof/1 static 1
+predicate user:leancop_connect_proof/2 static 1
+predicate user:leancop_equal/2 static 1
+predicate user:leancop_main/3 static 1
+predicate user:leancop_proof/2 static 1
+predicate user:leancop_readable_proof/2 static 1
+predicate user:leancop_tptp2/2 static 1
+predicate user:leancop_tptp2/5 static 1
+predicate user:lit/4 dynamic 0
+predicate user:make_matrix/3 static 1
+predicate user:mat/2 static 4
+predicate user:member2/2 static 2
+predicate user:mreorder/3 static 2
+predicate user:mreorder2/4 static 2
+predicate user:op_tptp2/4 static 17
+predicate user:output_result/5 static 1
+predicate user:pathlim/0 dynamic 0
+predicate user:print_assume/2 static 1
+predicate user:print_clause/4 static 1
+predicate user:print_clauses/3 static 4
+predicate user:print_connect_proof/1 static 1
+predicate user:print_connect_proof/2 static 2
+predicate user:print_connect_proof_step/4 static 1
+predicate user:print_ending/0 static 1
+predicate user:print_explanations/0 static 1
+predicate user:print_fact/2 static 1
+predicate user:print_introduction/0 static 1
+predicate user:print_proof/1 static 1
+predicate user:print_proof/2 static 2
+predicate user:print_proof_step/4 static 1
+predicate user:print_redu/2 static 1
+predicate user:print_sp/1 static 5
+predicate user:print_step/1 static 2
+predicate user:prolog/1 dynamic 1
+predicate user:prolog_sets_drive/0 static 1
+predicate user:proof/1 dynamic 1
+predicate user:prove/2 static 1
+predicate user:prove/3 static 2
+predicate user:prove/6 static 2
+predicate user:prove2/3 static 1
+predicate user:subst_axiom/6 static 2
+predicate user:subst_func_axioms/2 static 2
+predicate user:subst_pred_axioms/2 static 2
+predicate user:union1/3 static 3
+predicate user:union2/3 static 4
+predicate user:univar/3 static 2
+op(299,fx,$)
+op(300,xf,!)
+op(400,xfx,=)
+op(500,fy,!)
+op(500,fy,?)
+op(500,fy,all)
+op(500,fy,ex)
+op(500,fy,~)
+op(500,xfy,:)
+op(1000,xfy,&)
+op(1000,xfy,~&)
+op(1100,xfy,'|')
+op(1100,xfy,'~|')
+op(1110,xfy,<=)
+op(1110,xfy,=>)
+op(1130,xfy,<=>)
+op(1130,xfy,<~>)

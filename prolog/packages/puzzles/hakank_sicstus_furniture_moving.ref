@@ -1,0 +1,4 @@
+ERROR: hakank_sicstus_furniture_moving.pl:76:7: Syntax error: Operator expected
+ERROR: hakank_sicstus_furniture_moving.pl:107: Initialization goal raised exception:
+ERROR: go/0: Unknown procedure: move/1
+

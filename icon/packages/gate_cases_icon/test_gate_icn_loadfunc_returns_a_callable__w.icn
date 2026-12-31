@@ -1,0 +1,14 @@
+procedure main()
+   local d;
+   d := "/home/packages/icon/icon-master/ipl/cfuncs/libcfunc.so";
+   write("int  :", loadfunc(d,"bitcount")(21));
+   write("img  :", image(loadfunc(d,"bitcount")));
+   write("type :", type(loadfunc(d,"bitcount")));
+   write("coerce:", loadfunc(d,"bitcount")("16"));
+   write("clash :", image(loadfunc(d,"bitcount")));
+   write("proc  :", image(bitcount));
+   write("end");
+end
+procedure bitcount(a)
+   return "stub";
+end

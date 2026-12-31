@@ -1,0 +1,52 @@
+linden	-s	-w	200	-h	200
+drip	-n	4	-c	1.0	-d	10	-W	64	-H	64
+splat	60	40
+vqueens	-n	4
+colrname	rgb.txt
+giftoims	babbage.gif
+imgcolrs	babbage.gif
+iview	cat.xpm	plaid.xpm
+imgtolst	cat.xpm
+rstarlab	300
+imstogif	t.ims
+zoomtile	-z	4	-g	t.blp
+striper	-d	b	cat.xpm
+gallery	cat.xpm	plaid.xpm
+gif2wif	t.gif
+gxplor	-s
+flohisto	t88.blp
+gif2rows	tiny.gif
+giftopat	tiny.gif
+poller	tiny.gif
+rectile	-w	8	-h	4	tiny.gif
+seamcut	tiny.gif
+xpmtoims	-g16	-d
+trycolor	-W	64	-H	64
+imgpaper	-w	64	-h	48	-i	-m	tiny.gif
+fstarlab	200
+xformpat	center	16	16
+pat2gif	p8.blp
+gif2blp	gpxtest.gif
+fileimag	note.txt
+ca21	-H
+img2grid	-s	1	brennan.gif
+spectra	brennan.gif
+repeater	-h	2	-v	2	brennan.gif
+picktile	-f	-w	8	gpxtest.gif
+scroll	-f	brennan.gif
+ipicker	gpxtest.gif	brennan.gif
+colorwif	-o	1
+trkvu	track.log
+dlgvu	-q	route.txt
+isd2ill	-v	-h	p8.isd
+isd2grid	-n	t
+colorup	-o	1
+fev	fev.txt
+gif2isd	bw.gif
+plat	colors.clr
+blp2grid	pat.blp
+findrpt	tile.gif
+sympmm	small.gif
+scroller	bands.gif
+recticle	-i
+mirroror	small.gif

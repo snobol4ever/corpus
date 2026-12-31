@@ -1,0 +1,7 @@
+Termination dump:
+predicate random:maybe/0 static 1
+predicate random:maybe/1 static 1
+predicate random:maybe/2 static 1
+predicate random:random_integer/3 static 1
+predicate random:set_random/1 static 2
+predicate user:trealla_more_drive/0 static 1

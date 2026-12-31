@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_volsay1.pl:35: Initialization goal raised exception:
+ERROR: Domain error: `labeling_option' expected, found `maximize(_13296)'
+

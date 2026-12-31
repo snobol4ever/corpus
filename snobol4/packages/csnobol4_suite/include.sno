@@ -1,0 +1,8 @@
+	OUTPUT = &FILE ':' &LINE
+-INCLUDE "line2.sno"
+	OUTPUT = &FILE ':' &LINE
+-INCLUDE "line2.sno "
+	OUTPUT = &FILE ':' &LINE
+-INCLUDE "line2.sno"
+	OUTPUT = &FILE ':' &LINE
+END

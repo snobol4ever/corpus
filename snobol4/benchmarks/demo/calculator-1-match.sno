@@ -1,0 +1,30 @@
+* calculator-1-match -- a round matches the data 10 times.
+* stdin: line 1 the rounds, line 2 a limit in units of TIME(), 0 for none; with no input one round runs.
+        &TRIM   =  0
+        I       =  SPAN('0123456789')
+        V       =  ANY(&LCASE)
+        A       =  I | V | '(' *X ')'
+        F       =  '+' *F | '-' *F | A
+        T       =  F '*' *T | F '/' *T | F
+        X       =  T '+' *X | T '-' *X | T
+        C       =  POS(0) ARBNO(X CHAR(10)) RPOS(0)
+        rounds = +INPUT
+        limit = +INPUT
+        src =
+        nl = CHAR(10)
+load    line = INPUT                                     :F(loaded)
+        src = src line nl                                :(load)
+loaded
+        start = TIME()
+round   hits = 0
+        k = 1
+again   src C                                            :F(report)
+        hits = hits + 1
+        k = LT(k, 10) k + 1                              :S(again)
+        done = done + 1
+        GE(done, rounds)                                 :S(report)
+        EQ(limit, 0)                                     :S(round)
+        LT(TIME() - start, limit)                        :S(round)
+report  OUTPUT = 'rounds ' done
+        OUTPUT = 'calculator-1-match ' hits ' ' SIZE(src)
+END

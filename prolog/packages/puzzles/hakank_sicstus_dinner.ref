@@ -1,0 +1,3 @@
+ERROR: hakank_sicstus_dinner.pl:55: Initialization goal raised exception:
+ERROR: Domain error: `clpfd_expression' expected, found `_10018/2'
+

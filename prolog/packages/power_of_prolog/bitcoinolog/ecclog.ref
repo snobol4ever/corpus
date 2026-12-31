@@ -1,0 +1,10 @@
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:13:
+ERROR:    source_sink `library(clpz)' does not exist
+Warning: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:13:
+Warning:    Goal (directive) failed: ecclog:use_module(library(clpz))
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:37:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:61:9: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:110:14: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:131:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:151:17: Syntax error: Operator expected
+ERROR: /tmp/s4e/designer_06/mine_m9brh9ei/f/ecclog.pl:168:18: Syntax error: Operator expected
